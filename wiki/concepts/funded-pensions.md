@@ -1,0 +1,49 @@
+---
+type: concept
+title: Pay-as-you-go and funded pensions
+aliases: ["funded pensions", "pay-as-you-go", "PAYG", "pension reform"]
+tags: [retirement, policy, capital-flows]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Pay-as-you-go and funded pensions
+
+Two ways to pay for retirement. In a pay-as-you-go system, the contributions of today's workers pay today's retirees. In a funded system, contributions are invested and pensions are paid from the assets that build up.
+
+## Why investors care
+
+Funded systems create large pools of long-term money that is invested in public and private markets, which deepens a country's capital markets. A shift from one system to the other therefore changes how much money flows into stocks and bonds ([[fink-2026-chairmans-letter|Fink 2026]], pp. 10–11).
+
+## United States: Social Security
+
+- It runs largely pay-as-you-go. Payroll taxes pay current retirees, and the trust fund is invested mainly in US Treasury bonds ([[fink-2026-chairmans-letter|Fink 2026]], p. 8).
+- It keeps nearly 29 million Americans out of poverty each year ([[fink-2026-chairmans-letter|Fink 2026]], p. 7, fn 22, citing the Census Bureau).
+- Current projections show the trust fund unable to pay full benefits by 2033 ([[fink-2026-chairmans-letter|Fink 2026]], p. 8, fn 24, citing the 2025 trustees' summary).
+- Senators Cassidy and Kaine have proposed a second fund beside the trust fund, invested in stocks and bonds. It would start with about $1.5 trillion and be left to grow for 75 years, then repay the Treasury and supplement payroll taxes. Current and near retirees would see no change ([[fink-2026-chairmans-letter|Fink 2026]], p. 8).
+- Precedents Fink cites: the federal Thrift Savings Plan, the public pension plans covering about six million state and local employees who are outside Social Security, and Australia's superannuation system ([[fink-2026-chairmans-letter|Fink 2026]], p. 8, fn 23).
+
+## Germany and Europe
+
+- Germany relies mainly on a pay-as-you-go public pension. Its total pension assets are low relative to GDP compared with several other advanced European countries ([[fink-2026-chairmans-letter|Fink 2026]], p. 10, fn 33, citing the OECD).
+- In late 2025 the German government proposed expanding tax-advantaged, state-supported private retirement saving. A commission is examining the sustainability of the whole system ([[fink-2026-chairmans-letter|Fink 2026]], p. 10, fn 34–35).
+- Across the EU there are fewer than three people of working age for each person over 65. Public spending on pensions, healthcare and long-term care is about a fifth of EU GDP ([[fink-2026-chairmans-letter|Fink 2026]], p. 10, fn 32, citing The Economist, 2026).
+- The Netherlands, Denmark and Sweden have funded systems with substantial assets invested in public and private markets ([[fink-2026-chairmans-letter|Fink 2026]], p. 11).
+- Ireland launched a national auto-enrollment retirement savings system in 2026 ([[fink-2026-chairmans-letter|Fink 2026]], p. 11, fn 36).
+- Mario Draghi and others argue that Europe needs deeper and more integrated capital markets. Fink sees pension reform in large economies such as Germany as a way to build them ([[fink-2026-chairmans-letter|Fink 2026]], p. 11, fn 38).
+
+## Switzerland
+
+No source yet. The letter does not mention the Swiss pension system, and the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) are not open to a Swiss resident.
+
+## Criticisms and limits
+
+- The only source so far argues for funded pensions and comes from a firm that manages pension money: more than half of BlackRock's assets are linked to retirement ([[fink-2026-chairmans-letter|Fink 2026]], p. 14).
+- The letter does not discuss who bears the investment risk when pension money moves into markets.
+- No figures are given for returns or costs of the funded systems it praises.
+
+## Related
+
+- [[capital-market-participation]]
+- [[economic-self-reliance]]
+- [[blackrock]]
