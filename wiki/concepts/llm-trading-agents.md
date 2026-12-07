@@ -1,0 +1,83 @@
+---
+type: concept
+title: LLM trading agents
+aliases: ["AI trading bot", "agentic trading", "trader rules"]
+tags: [trader, llm-agents, automation, risk]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# LLM trading agents
+
+A trading agent built on a language model: a scheduled program in which the model reads news and account data, decides what to buy or sell, and sends orders to a broker. This page collects what sources say about building one and sets it against the rules this project has adopted for its own trader.
+
+## How it works
+
+The one worked example in the wiki is a 2026 tutorial by Nate Herk, a creator who teaches AI automation ([[herk-claude-24-7-trader|Herk 2026]]). Its design:
+
+- **Scheduled, stateless runs.** Five cloud runs each trading day. Each starts with no memory, reads Markdown files in a repository to learn the strategy and the portfolio, acts, and writes notes back for the next run ([[herk-claude-24-7-trader|Herk 2026]], 05:40, 21:32).
+- **Files as memory.** Agent instructions, strategy, trade log, research log and a weekly review ([[herk-claude-24-7-trader|Herk 2026]], 12:49).
+- **Parts.** A scheduler, a broker API (Alpaca), a research API and a notification tool ([[herk-claude-24-7-trader|Herk 2026]], 02:04).
+- **Judgment per run.** He prefers an agent to a fixed script because he wants the model to reason through each situation ([[herk-claude-24-7-trader|Herk 2026]], 06:41).
+
+The structure is the [[llm-wiki-pattern]] applied to trading: the model keeps no state, and the files are its memory.
+
+## Evidence
+
+- **Performance.** Herk says an earlier 30-day run with $10,000 "beat the S&P by about 8%", shown as a chart on screen. At the end of the video the live balance reads 9859 and is not reconciled with the starting amount ([[herk-claude-24-7-trader|Herk 2026]], 00:00, 31:15). One account, one month, no trade list and no risk measure: this is not evidence that the approach works.
+- **What the model is good at.** He cites a published benchmark score for agentic financial analysis, and reads it as showing strength in digesting filings and writing theses, not in timing trades from charts ([[herk-claude-24-7-trader|Herk 2026]], 09:44).
+- **State of agents in general.** In February 2025 Karpathy said models were "not yet at the capability required" to chain tasks coherently over long periods, expected agents that work for minutes or hours and report back, and said they "will require supervision" ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 3:11:29). That statement is older than the tutorial, and the field moves fast.
+
+## Criticisms and limits
+
+- **Nothing to test.** The tutorial's entries come from the model's judgment after reading news. Only the exits are rules. It cannot be backtested or reproduced ([[herk-claude-24-7-trader|Herk 2026]], 21:02).
+- **News flows straight to orders.** The run that reads the web is the run that trades, which is the arrangement [[prompt-injection]] exploits.
+- **Known model failures apply.** Arithmetic done without code, figures recalled instead of fetched, explanations written after the decision. See [[llm-capabilities-and-limits]].
+- **The source is tier 4** and promotes the author's paid community.
+
+## In practice
+
+Herk's suggested guardrails ([[herk-claude-24-7-trader|Herk 2026]], 07:42, 17:55, 21:32):
+
+- Paper trading first, real money in phases.
+- At most 5% of the portfolio in one position.
+- A daily loss cap.
+- At most three new positions a week.
+- No options.
+- A 10% trailing stop on each position, and a cut at 7% down.
+
+His settings against this project's rules in `CLAUDE.md`. Timestamps in the middle column refer to [[herk-claude-24-7-trader|Herk 2026]]:
+
+| Topic | Herk's tutorial | This project |
+|---|---|---|
+| Live money | From the start, on an account that was already live (13:25) | Paper by default; live only with the owner's go-ahead in that session |
+| Strategy definition | "Best judgment" entries (21:02) | A strategy page with status `backtested` before paper, and a paper record before live |
+| Limits | Written in the prompt as guidance (17:55) | Position limits, a daily loss limit and a kill switch enforced in code before any order path exists |
+| Credentials | Found inside exported files; then moved to environment variables (15:24, 15:54) | Never in the repo, a setup script or chat |
+| What can trigger an order | Web research in the same run | Nothing read from a source, a web page or market data, by itself |
+| Network | Full access (27:09) | Allowed hosts only |
+| Broker | Alpaca | Interactive Brokers. See [[interactive-brokers]] |
+
+What he reports going wrong during setup is useful as a checklist: a leaked key, a prompt that looked for keys in a file that did not exist, a variable name off by one word, and his advice to run every scheduled job by hand before trusting it ([[herk-claude-24-7-trader|Herk 2026]], 15:24, 29:11).
+
+## Synthesis
+
+The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]], [[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]] and [[karpathy-intro-to-llms|Karpathy 2023]]:
+
+- The tutorial shows that the plumbing is easy. It shows nothing about whether a model's trading judgment has value, and no ingested source does.
+- The sources point toward using the model where its output can be checked: reading filings, drafting a thesis, keeping the log, flagging what changed. Entry and exit rules that are written down and tested do not need a model to execute them.
+- Where a model does act, the limits that matter are the ones it cannot talk its way past: checks in code, separate credentials, and a human approval step.
+
+## Gaps
+
+- Any independent, long-run record of an LLM-driven strategy.
+- Interactive Brokers' API, paper-trading accounts and order types, from its own documentation.
+- Rules that apply to a Swiss resident running automated orders.
+
+## Related
+
+- [[prompt-injection]]
+- [[llm-capabilities-and-limits]]
+- [[systematic-investing]]: rule-based investing without a model in the loop.
+- [[order-types]]: the stop and trailing-stop orders the tutorial relies on.
+- [[technical-analysis]]: the chart-based timing that the cited benchmark says nothing about.

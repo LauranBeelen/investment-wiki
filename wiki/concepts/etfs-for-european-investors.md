@@ -1,0 +1,148 @@
+---
+type: concept
+title: ETFs for European investors
+aliases: ["UCITS ETFs", "accumulating versus distributing", "European ETFs", "ETFs in Switzerland", "justETF"]
+tags: [etf, europe, switzerland, taxes, brokers]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# ETFs for European investors
+
+An exchange-traded fund (ETF) is an index fund that trades on a stock exchange, and it is the form in which a resident of most European countries buys an index fund ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:04). This page collects what the wiki's sources say about choosing, buying and being taxed on one from Europe, and sets out the Swiss case separately. For what an index fund is and the case for it, see [[index-funds]].
+
+> [!note] Tier 4 only
+> Every claim on this page comes from creator videos. One is made for European residents (Crosshill, October 2025) and leaves its hardest questions to the speaker's paid course. The others are by a UK creator (Tilbury) whose fund and broker picks appear in sponsored app demonstrations. None is a tax source. Nothing here can be relied on until a primary source confirms it.
+
+## How it works
+
+### UCITS
+
+No source explains the term. It appears only inside fund names: "iShares MSCI World UCITS ETF" and "iShares USD Treasury Bond 7-10 Year UCITS ETF" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:26, 11:57). Crosshill's captions read "iShares core S&P 500 usage ETF", which is probably the captions' rendering of the same word ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36, 18:37). The wiki cannot yet say what the label means or why the funds offered to Europeans carry it.
+
+### Accumulating and distributing share classes
+
+- An accumulating ETF does not pay dividends out. It keeps the money in the fund and reinvests it ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48). Crosshill presents this only as a way to reduce dividend tax. See "Tax by country" below.
+- In his own demonstration the search returns both an accumulating and a distributing version, and he does not say which he buys ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
+- Tilbury tells viewers to look for "accumulation or distribution in the brackets" and says he always picks accumulation because it reinvests dividends automatically ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:26). His reason is convenience. He speaks to a UK audience and does not mention tax here.
+- Neither compares the costs of the two classes.
+
+### Physical and synthetic, large cap and small cap
+
+Crosshill lists these among the "technical parameters" that distinguish ETFs and explains neither pair ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:06). The word "physical" otherwise appears only for gold: the iShares Physical Gold ETF ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 16:42–17:14), and GLD, described as a share in a trust that holds physical gold ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 46:05–46:38). No source says what a synthetic fund is.
+
+### Currency of the listing
+
+- The same fund can be bought in euros, pounds or dollars. Crosshill buys it in euros on the German stock exchange, where one share cost €589 in October 2025 ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13, 20:44).
+- Tilbury describes VOO, traded on the US market, and a State Street fund traded on the London Stock Exchange as "two different companies selling the same product on opposite sides of the Atlantic". Which to buy "depends where you live and what app you're using" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 21:13–21:43).
+- No source separates the currency a fund trades in from the currency of what it holds, and none mentions currency-hedged share classes or Swiss francs.
+
+### Choosing a fund
+
+- Crosshill calls justetf.com "the best place to choose ETFs for European investors". It lists "a few thousand" stock ETFs ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36).
+- No single ETF is best for everyone. The choice depends on goals, age and country of residence, because "tax rules are different across Europe": a fund that is great for an investor in Germany "may not be optimal" for one in Spain ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:06, 18:37).
+- He declines to name the best fund and points to his paid training ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37).
+- Cost rules of thumb (an expense ratio under 0.2% or under 0.5%) are on [[index-funds]].
+
+## Evidence
+
+- No source cites a law, a tax authority or a fund document for anything on this page. Crosshill's tax statements are one sentence each.
+- The only figures on European take-up come from an ETF issuer. About a third of Europeans hold stocks, against more than half of US households ([[fink-2026-chairmans-letter|Fink 2026]], p. 2, fn 4, quoting the Financial Times, 2025). [[blackrock|BlackRock]] reports that net inflows to its iShares ETFs in Europe were 50% higher in 2025 than in 2024, as first-time investors arrived through monthly savings plans ([[fink-2026-chairmans-letter|Fink 2026]], p. 15). BlackRock issues the iShares funds named below.
+
+## Criticisms and limits
+
+- Crosshill's description says he "will never recommend you use a specific investment platform or buy a particular investment". In the video he names five brokers and buys a named ETF on screen ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:41, 21:15).
+- After buying a fund of 500 US companies he says the money is in "different industries, different regions" ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:45). See [[global-diversification]].
+- Tilbury's broker changes with his sponsor: Trading 212 in three videos from July 2023 to March 2026, eToro in September 2026. See [[trading-212]].
+- The fund Tilbury uses as "international" is a world fund that he says overlaps heavily with the S&P 500 ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 24:51).
+
+## In practice
+
+### Funds named for European or UK investors
+
+The full table, with US funds and each video's sponsor, is on [[index-funds]].
+
+| Fund as named | Ticker | Stated use | Source |
+|---|---|---|---|
+| iShares Core S&P 500 ETF | not given | "The biggest most popular ETF in Europe"; he buys €50 of it | [[crosshill-investing-2026-europe\|Crosshill 2025]], 18:37, 21:15 |
+| iShares Core MSCI World ETF | not given | Developed markets: America, Europe, Japan, Australia | [[crosshill-investing-2026-europe\|Crosshill 2025]], 17:36 |
+| iShares Core MSCI Emerging Markets ETF | not given | "Smaller faster growing economies" | [[crosshill-investing-2026-europe\|Crosshill 2025]], 18:06 |
+| Vanguard funds "in the UK" | VUSA, VWRL, VFEM | S&P 500; counterpart of a total-market fund; emerging markets | [[tilbury-68k-month-stocks\|Tilbury 2023]], 11:21–14:30 |
+| iShares MSCI World UCITS ETF | IWDA | "International" slot of a three-fund portfolio | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 11:26 |
+| iShares USD Treasury Bond 7-10 Year UCITS ETF | IBTM | Bond slot | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 11:57 |
+| Vanguard FTSE All-World ETF | VWRP | Global fund; expense ratio 0.19% in March 2026 | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 08:17–09:19 |
+| State Street S&P 500 fund on the London Stock Exchange | "SPYF" or "SPY 5" (captions) | "Domestic" slot | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 21:43, 24:19 |
+| iShares World; iShares EM; a US government bond ETF | SWDA; EIMI; IB01 | International, emerging markets and bond slots; listing not stated | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 24:19–25:55 |
+| iShares Physical Gold ETF | not given | Regular gold purchases | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 16:42–17:14 |
+
+Cathie Wood mentions that her firm's fund "here in Europe" differs from its US range; the captions give its name as "ARKI". It is actively managed, not an index fund ([[doac-cathie-wood-interview|Wood 2025]], 1:00:26–1:01:31).
+
+The US creators name US-listed funds (VOO, SPY, SPLG, QQQ, VTI, VT, ACWI). No source says whether a European resident can buy them.
+
+### Brokers named for Europe
+
+A fund cannot be bought from the fund company. A broker is needed, and it also holds the investments afterwards, so Crosshill wants a licensed, big, reputable firm. The right one depends on country, experience and the amount invested ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:09, 19:41).
+
+| Broker | What is said | Source | Tie |
+|---|---|---|---|
+| [[interactive-brokers\|Interactive Brokers]] | For "sophisticated investors with large portfolios". An option for people outside the US | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41; [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 10:21 | None stated |
+| Saxo | Same group as Interactive Brokers | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
+| [[trading-212\|Trading 212]] | For beginners; used for his demonstration. Offered to viewers "in the UK or Europe" | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41; [[tilbury-68k-month-stocks\|Tilbury 2023]], 06:41 | None for Crosshill; sponsor of three Tilbury videos |
+| Trade Republic, Lightyear | For beginners | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
+| eToro | "Ticks all of the checklist"; 0% commission on stocks; the description limits the sign-up offer to "UK & Europe residents" | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 11:54, 14:29 | Sponsor |
+
+No source gives a fee, a list of countries served or a comparison. "The UK or Europe" is never broken down by country. Tilbury's four checks for a platform are regulation and insurance, low fees, the right accounts and ease of use. The protection limits he quotes are for the US and the UK only ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:22–11:54).
+
+### Tax by country
+
+All from Crosshill, one line each, with no detail, date or source ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:16–23:51):
+
+| Country | What he says | Locator |
+|---|---|---|
+| Greece, Cyprus, Georgia | ETFs can be held tax-free "if you choose the right funds to buy". He does not say which | 22:16, 22:48 |
+| Most European countries | Two taxes: on dividends and on capital gains. Accumulating ETFs "shield you from dividend taxes" | 22:48, 23:19 |
+| Switzerland, Austria, UK, Denmark | The accumulating shield "doesn't work" | 23:19 |
+| Most countries | Capital gains tax is "usually" due when an ETF is sold at a profit, so buy and hold | 23:19 |
+| UK, France, Denmark | Special accounts with reduced tax: "the ISA in the UK, the PA in France, or the ASK in Denmark" (as captioned) | 23:19, 23:51 |
+
+Not paying is a legal problem as well as a financial one (22:16). Where to find one's own country's rules: his training (23:51). Tilbury's UK figures (the ISA, the capital gains allowance) and the US accounts are on [[tax-advantaged-accounts]].
+
+## Switzerland
+
+What the sources state:
+
+- One passage on tax: "In most European countries, accumulating ETFs shield you from dividend taxes. But there are some countries where this doesn't work. For example, Switzerland, Austria, the UK, and Denmark." ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48–23:19; Switzerland is named at 23:19). He does not say why, or what the tax treatment in those four countries is.
+- By the same source, the right fund and the right broker depend on the country of residence, so advice built for Germany, the UK or the US does not transfer ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37, 19:09).
+- The only other mention of Switzerland in any source is about the franc. An anonymous video calls it a "safe haven asset" for savers who hold dollars and quotes 1.1074 US dollars per franc in early 2023 ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 04:09–05:12). It says nothing about investing from Switzerland.
+
+No other source mentions the country. Tilbury tells viewers elsewhere to use "whatever your country's version" of a tax-sheltered account is ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:14:07).
+
+## Gaps
+
+None of the following is answered by any source. They are listed as questions and deliberately left open.
+
+- **UCITS:** what the label means and whether it matters to a Swiss resident.
+- **Fund domicile and withholding tax:** where a fund is domiciled, what tax is withheld on dividends inside it, and how that differs between funds.
+- **Swiss tax treatment:** how dividends kept inside an accumulating fund are taxed, whether capital gains are taxed, and any tax on the holding itself.
+- **Tax-advantaged accounts:** whether Switzerland has an account in which ETFs can be held with reduced tax. See [[tax-advantaged-accounts]].
+- **Brokers:** which of the brokers named accept Swiss residents, on what terms, and which Swiss brokers exist. No Swiss broker is named anywhere.
+- **Stamp duty:** whether any duty or transaction tax applies to buying or selling an ETF.
+- **Currency risk in francs:** which listing currency to choose, what a fund of US or global stocks means for someone who spends francs, and whether hedged share classes exist.
+- **US-listed ETFs:** whether a Swiss resident can buy them.
+- **Physical against synthetic** replication, and which is which among the funds named.
+- **Costs:** fund fees for the funds named, broker fees, spreads and currency conversion charges.
+
+## Synthesis
+
+The one Europe-specific source maps the decisions (share class, replication, listing currency, broker, country tax) and withholds the answers for its course, so its gaps are also its sales pitch, as its source page notes. The UK creator supplies tickers, but from inside sponsored demonstrations and for UK accounts. For Switzerland the single stated fact is negative: by Crosshill's own account, the tax argument he gives for accumulating funds does not hold there, and he does not say what does. The page is therefore mostly a list of questions. It rests on Crosshill 2025 and the five Tilbury videos, all tier 4.
+
+## Related
+
+- [[index-funds]]: definition, costs, the full table of funds named.
+- [[tax-advantaged-accounts]]: account types by country.
+- [[global-diversification]]: S&P 500, MSCI World and all-world funds compared.
+- [[bonds]]: the bond ETFs named hold US Treasuries in dollars.
+- [[order-types]]: Crosshill's purchase on Trading 212, step by step.
+- [[trading-212]], [[interactive-brokers]]: what the sources say about each broker.
+- [[blackrock]]: issuer of the iShares funds.
+- [[finance-video-red-flags]]: sponsored picks and course funnels.
