@@ -43,7 +43,8 @@ INGESTED_SOURCE = ["tier", "ingested"]
 
 FENCE = re.compile(r"```.*?```", re.S)
 INLINE_CODE = re.compile(r"`[^`\n]*`")
-LINK = re.compile(r"\[\[([^\]\|#]+)(?:#[^\]\|]*)?(?:\|[^\]]*)?\]\]")
+# Inside a table Obsidian needs the pipe escaped: [[page\|shown text]].
+LINK = re.compile(r"\[\[([^\]\|#\\]+)(?:#[^\]\|\\]*)?(?:\\?\|[^\]]*)?\]\]")
 
 
 def split_frontmatter(text):
