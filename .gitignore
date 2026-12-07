@@ -1,0 +1,14 @@
+# Obsidian: keep shared settings, drop per-machine state
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and OS files
+.env
+.env.*
+.DS_Store
