@@ -7,7 +7,7 @@ updated: 2026-12-08
 
 # Overview
 
-The wiki rests on 27 sources: one chairman's letter, 22 YouTube videos and four blog articles. Another 13 sources are captured and queued: 11 videos and two blog articles. The catalog is in [[index]].
+The wiki rests on 29 sources: one chairman's letter, 22 YouTube videos and six blog articles. Another 11 videos are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
@@ -15,7 +15,7 @@ The wiki rests on 27 sources: one chairman's letter, 22 YouTube videos and four 
 |---|---|---|
 | 1, primary records | 0 | |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
-| 3, informed commentary | 9 | The Fink letter, the Grantham and Wood interviews, interviews with a tester of trading rules and with a discretionary chart trader, and four of that trader's blog posts with result tables |
+| 3, informed commentary | 11 | The Fink letter, the Grantham and Wood interviews, interviews with a tester of trading rules and with a discretionary chart trader, and six of that trader's blog posts, five of them with result tables |
 | 4, unverified or promotional | 17 | Creator videos |
 
 Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
@@ -36,7 +36,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Systematic trading.** One practitioner's account of trading by tested rules: how backtests mislead, why edges fade, and the strategy families he trades, described without their rules. See [[systematic-investing]], [[backtesting-pitfalls]], [[strategy-decay]], [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[position-sizing]], [[short-selling]], [[volatility-funds]], [[cesar-alvarez]] and the strategy page [[strategy-rotation-by-recent-performance]].
 
-**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. In the interview he shows no test and says his method cannot be written as rules. Four posts from his blog do show tests, of moving averages. They are the first result tables in the wiki and are gathered on [[moving-averages]], with the method lessons on [[backtesting-pitfalls]]. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
+**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. In the interview he shows no test and says his method cannot be written as rules. Six posts from his blog do show data, on moving averages and on Fibonacci ratios. They hold the first result tables in the wiki and are gathered on [[moving-averages]] and [[fibonacci-levels]], with the method lessons on [[backtesting-pitfalls]]. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
 
 **Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
 
@@ -50,7 +50,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Does price history tell you anything?** Chart traders build on it; Buffett leaves it out. See [[technical-analysis]].
 - **Property or shares?** One creator says they returned about the same, another that her property did far worse. See [[housing-as-an-investment]].
 - **Does every trade need a stop-loss?** A trading-bot tutorial sets one on every position. A tester of trading rules says stops made one family of his strategies worse. A chart trader uses one on every trade and only ever tightens it. See [[order-types]].
-- **Do moving averages and Fibonacci levels mean anything?** Creator videos teach them as levels where price turns. A chart trader says his tests found no edge in either. His published tests support that for averages as levels and as crossover signals. Whether a 200-day average works as a switch for the whole market is open: his own table leans toward it and he reads it as chance. His Fibonacci tests are queued. See [[moving-averages]] and [[technical-analysis]].
+- **Do moving averages and Fibonacci levels mean anything?** Creator videos teach them as levels where price turns. A chart trader says his tests found no edge in either. His published tests support that for averages as levels and as crossover signals. Whether a 200-day average works as a switch for the whole market is open: his own table leans toward it and he reads it as chance. His Fibonacci posts show no clustering of pullbacks at the ratios, in real prices or in random ones. See [[moving-averages]], [[fibonacci-levels]] and [[technical-analysis]].
 - **Do trend rules work on single stocks?** The same chart trader says mean reversion gives them trouble; the tester of trading rules trades them. Neither shows a test. See [[trend-following-and-breakouts]].
 - **Rules or judgment?** One practitioner trades only by coded, tested rules. Another says his judgment beat his own systems and cannot be written down. Neither shows a record. See [[discretionary-trading]].
 - **Can timing work?** Fink and the creators say staying invested beats timing. The same tester says timing helps if it is "halfway right", and shows no record. See [[time-in-the-market]].
@@ -58,7 +58,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 ## What is missing
 
-- **Evidence.** No primary data, no research papers, no books. Nearly every number in the wiki is quoted from memory by a speaker with something to sell. The exception is four self-published blog posts with result tables, on [[moving-averages]].
+- **Evidence.** No primary data, no research papers, no books. Nearly every number in the wiki is quoted from memory by a speaker with something to sell. The exception is a set of self-published blog posts with result tables, on [[moving-averages]] and [[fibonacci-levels]].
 - **Switzerland.** One sentence on ETF taxation. Nothing on pension pillars, tax, fund domicile, brokers or the franc.
 - **Systematic investing.** One interview, with no rules and no results.
 - **Options and derivatives.** In scope and empty, apart from a short page on [[volatility-funds]].

@@ -26,6 +26,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[grimes-death-and-golden-crosses]]: Adam Grimes's blog, September 2014. The same test on the Dow since 1925 and on 100 stocks: no effect. A remark on mean reversion in single stocks.
 - [[grimes-200-day-moving-average]]: Adam Grimes's blog, October 2014. S&P 500 returns above and below the 200-day average, and a published crossover rule that stopped working.
 - [[grimes-moving-averages-digging-deeper]]: Adam Grimes's blog, October 2014. Fading closes through an average in stocks, futures and currencies; the effect turns out to be mean reversion. The wiki's most detailed result tables.
+- [[grimes-testing-fibonacci-part-1]]: Adam Grimes's blog, November 2013. Where about 83,000 pullbacks ended, in stocks, futures, currencies and random data: no clustering at Fibonacci ratios. No statistical test.
+- [[grimes-fibonacci-conclusions-part-2]]: Adam Grimes's blog, November 2013. What he takes from that test, and his speculation on why the ratios stay popular. No new data.
 
 ### Tier 4
 
@@ -62,8 +64,6 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[grimes-testing-fibonacci-part-1]]: Adam Grimes's blog test of Fibonacci retracement ratios, part 1, 2013.
-- [[grimes-fibonacci-conclusions-part-2]]: Adam Grimes's conclusions from his Fibonacci test, part 2, 2013.
 
 ## Concepts
 
@@ -102,8 +102,9 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 ### Trading
 
-- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary, several dismissals, and one chart trader's list of tools that failed his tests. No test shown by any source.
+- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary, several dismissals, and one chart trader's list of tools that failed his tests, two of them with published tables.
 - [[moving-averages]]: How sources use moving averages and what one set of published tests found. As levels and crossover signals: nothing. As a switch for the whole market: open.
+- [[fibonacci-levels]]: The claim that pullbacks stop at fixed ratios, and one set of data that shows no such clustering. Short page.
 - [[price-action-patterns]]: Four chart patterns as one trader describes them. No rules, so nothing to test.
 - [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. One trader's account; the conflict with the rule-based view is marked.
 - [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.

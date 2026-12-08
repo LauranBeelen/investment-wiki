@@ -48,7 +48,7 @@ Adam Grimes trades from charts by judgment and teaches it. He says he tested sev
 | How clean a pattern looks | "No difference whatsoever" across 800 to 1,000 of his own trades | 1:01:05 |
 | Indicators such as MACD | He uses them only to teach, and reads momentum from price | 1:22:50 |
 
-His standard is that a level "can't be both really important and invisible" in the data: if it matters, a test should show unusual activity around it ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02). He shows none of the tests in the interview and says nearly all of them are published on his blog ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Four of his posts on moving averages have been read and do show tables; they are gathered on [[moving-averages]]. Two posts on Fibonacci levels are queued: [[grimes-testing-fibonacci-part-1]] and [[grimes-fibonacci-conclusions-part-2]].
+His standard is that a level "can't be both really important and invisible" in the data: if it matters, a test should show unusual activity around it ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02). He shows none of the tests in the interview and says nearly all of them are published on his blog ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of his posts have been read and do show tables: four on moving averages, gathered on [[moving-averages]], and two on Fibonacci ratios, on [[fibonacci-levels]].
 
 The same posts test the two crossover signals the financial media quote most, the "death cross" and the "golden cross". Over 56 events of each on the Dow since 1925 he finds no effect ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3). A one-week fall after the death cross in the Russell 2000 rests on 19 events and did not repeat ([[grimes-death-cross|Grimes Sep 2014a]], para. 10). He adds that tests of chart patterns rarely report statistical significance at all ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 10).
 
@@ -57,7 +57,7 @@ The patterns he does trade are on [[price-action-patterns]]. He says they cannot
 > [!warning] Conflict
 > The glossary video presents moving averages and Fibonacci retracement as levels where price tends to turn, and calls one Fibonacci level "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). Tilbury lists moving averages among a beginner's tools ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 28:29). Grimes says his tests found no edge in either ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57, 1:58:15).
 >
-> Grimes is the stronger source: tier 3 against tier 4, and he describes tests where the videos assert. He also earns his living teaching chart reading, so the statement costs him something. For moving averages his blog posts now supply the tests: in his data no average is special, and the small effect around one in stocks is mean reversion that appears just as well without the average ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 11–13). See [[moving-averages]]. For Fibonacci levels the posts are queued and the statement is still unshown.
+> Grimes is the stronger source: tier 3 against tier 4, and he describes tests where the videos assert. He also earns his living teaching chart reading, so the statement costs him something. For moving averages his blog posts now supply the tests: in his data no average is special, and the small effect around one in stocks is mean reversion that appears just as well without the average ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 11–13). See [[moving-averages]]. For Fibonacci levels his posts show where about 82,000 market pullbacks ended, with no clustering at the ratios and the same picture in randomly generated prices ([[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], paras. 9–12). See [[fibonacci-levels]]. That covers where pullbacks stop, not whether trading the levels pays.
 >
 > Two things this conflict does not cover. Cesar Alvarez uses a 200-day average as a switch for the whole market, not as a level to buy at; that question is open and is marked on [[moving-averages]]. And Grimes himself uses Keltner channels, which are drawn around a moving average, to gauge momentum ([[rayner-adam-grimes-interview|Grimes 2023]], 1:25:29–1:26:00).
 
@@ -81,7 +81,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
-- Queued sources that may help: two articles from Adam Grimes's blog with his test of Fibonacci levels, an interview with a veteran chart trader (Peter Brandt), and course-style videos from three trading channels. They are listed in [[index]] and have not been read.
+- Queued sources that may help: an interview with a veteran chart trader (Peter Brandt) and course-style videos from three trading channels. They are listed in [[index]] and have not been read.
 
 ## Related
 
@@ -94,3 +94,4 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[finance-video-red-flags]]: how trading courses are sold.
 - [[price-action-patterns]], [[discretionary-trading]], [[day-trading]]: one chart trader's patterns, his case for judgment, and the odds of the shortest time frame.
 - [[moving-averages]]: the uses of one tool and the only tests of it in the wiki.
+- [[fibonacci-levels]]: the claim and the one set of data on it.

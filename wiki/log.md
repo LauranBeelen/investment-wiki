@@ -127,9 +127,18 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Tool: `tools/check_locators.py` now also checks paragraph numbers cited from captured articles.
 - Thirteen sources remain queued. Next: the two Fibonacci articles from the same blog.
 
-
 ## [2026-12-08] schema | Capture tool leaves out images embedded as data
 
 - One image in [[grimes-testing-fibonacci-part-1]] is embedded in the page as text (a data address), and the first capture copied its 117,000 characters into the raw file. `tools/article_capture.py` now writes a one-line marker for such an image instead.
 - The raw file for that article was captured again with the corrected tool. This is the one case so far of a raw capture being replaced: the article text and its paragraph numbers are unchanged, and the earlier file held image data that should never have been committed.
 - The embedded chart was read from the page for the takeaways note. It is not stored.
+
+## [2026-12-08] ingest | Two articles on Fibonacci ratios from Adam Grimes's blog
+
+- Sources, read as one group at the owner's request: [[grimes-testing-fibonacci-part-1]] and [[grimes-fibonacci-conclusions-part-2]]. Both tier 3, as confirmed by the owner after a takeaways note. Part 1 holds the data; part 2 is commentary. Figures were read from the post's images on this date.
+- New concept: [[fibonacci-levels]], a short page, as the owner chose.
+- Extended: [[technical-analysis]], [[backtesting-pitfalls]] (comparison with random data, joint tests, open use of hindsight), [[adam-grimes]], [[overview]].
+- The conflict between the creator glossary's "most common level where price tends to reverse" and Grimes's finding now has data behind one side. It is marked on [[fibonacci-levels]] and on [[technical-analysis]].
+- Recorded as limits: the posts contain no statistical test; they measure where pullbacks end and do not test a trading rule; the intraday tests he mentions in the interview are not in them.
+- All six queued articles from the blog are now read. Eleven videos remain queued. Next: [[rayner-peter-brandt-interview]].
+

@@ -73,8 +73,8 @@ Added on 2026-12-08, after the owner allowed the host `www.adamhgrimes.com`: six
 | [[grimes-moving-averages-digging-deeper]] | 1,800 | The follow-up to [[grimes-200-day-moving-average]], written to give more detail on the same tests. Read on 2026-12-08 |
 | [[grimes-death-cross]] | 1,300 | A test of the "death cross" signal, prompted by one approaching in the Russell 2000 index. Read on 2026-12-08 |
 | [[grimes-death-and-golden-crosses]] | 1,400 | The follow-up to [[grimes-death-cross]]; its opening says the first post found a short-term signal for the death cross and none for the golden cross, so it may show where he did find something. Read on 2026-12-08 |
-| [[grimes-testing-fibonacci-part-1]] | 1,200 | The data and charts of his test of Fibonacci retracement ratios; the wiki's only statement on Fibonacci so far is an untested one from a tier 4 glossary video (see [[technical-analysis]]) |
-| [[grimes-fibonacci-conclusions-part-2]] | 1,300 | The conclusions he draws from the test in [[grimes-testing-fibonacci-part-1]] |
+| [[grimes-testing-fibonacci-part-1]] | 1,200 | The data and charts of his test of Fibonacci retracement ratios; the wiki's only statement on Fibonacci so far is an untested one from a tier 4 glossary video (see [[technical-analysis]]). Read on 2026-12-08 |
+| [[grimes-fibonacci-conclusions-part-2]] | 1,300 | The conclusions he draws from the test in [[grimes-testing-fibonacci-part-1]]. Read on 2026-12-08 |
 
 Also on the blog and not queued: "Reader question: what's wrong with Fibonacci?" (2016), "When is a human better than a machine? Using human discretion in quantitative testing." (2019), "Two Statistical Studies" (2011), "Market Myths: Data-Driven Insights on the Bearish Engulfing Pattern" (2024) and "The Breadth Myth: What Market Data Really Says" (2026).
 

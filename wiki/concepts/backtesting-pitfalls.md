@@ -61,7 +61,7 @@ He shows none of these tests in the interview. See [[technical-analysis]] for th
 
 ## Lessons from a set of published tests
 
-Grimes's four blog posts on moving averages show their method as they go. The points below are his, with the place each is made. The tests themselves are on [[moving-averages]].
+Grimes's blog posts on moving averages and on Fibonacci ratios show their method as they go. The points below are his, with the place each is made. The tests themselves are on [[moving-averages]] and [[fibonacci-levels]].
 
 - **Compare with the market's normal return, not with zero.** An index that rises 10% in an average year will be "up after the signal" most of the time whatever the signal is ([[grimes-death-cross|Grimes Sep 2014a]], para. 6).
 - **Report several horizons.** Quoting only the window that looks good is a common fault ([[grimes-death-cross|Grimes Sep 2014a]], para. 5).
@@ -74,6 +74,9 @@ Grimes's four blog posts on moving averages show their method as they go. The po
 - **Do not pick examples.** A few chosen charts can "show" that anything works ([[grimes-death-cross|Grimes Sep 2014a]], para. 16).
 - **Looking at each event invites curve fitting** ([[grimes-death-cross|Grimes Sep 2014a]], para. 13).
 - **Say what the sample leaves out.** His stock sample has no failed companies, and he says so ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 17).
+- **Compare with random data.** If computer-generated random prices give the same picture as real ones, the pattern may come from the way of measuring. His pullbacks retraced 65% on average in stocks and in random data alike ([[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], para. 9).
+- **A test checks the idea and its definition together.** A negative result may mean the idea is wrong or that it was specified badly, and it holds only for its sample ([[grimes-fibonacci-conclusions-part-2|Grimes Nov 2013b]], para. 2).
+- **Hindsight can be used openly, in the idea's favour.** He lets one test see the future to give the tool its best chance, and says so ([[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], para. 14).
 - **"Trust me" is not an argument**, which he says while withholding most of his own detail ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 8).
 
 These posts also show the limits of such tests. A result that is "not statistically significant" has not been shown to be zero; see the synthesis on [[moving-averages]].
@@ -109,3 +112,4 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[llm-trading-agents]]: a trading setup with nothing to backtest.
 - [[discretionary-trading]]: a method its own user says cannot be backtested.
 - [[moving-averages]]: four posts that apply these points.
+- [[fibonacci-levels]]
