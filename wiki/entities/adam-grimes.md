@@ -1,0 +1,55 @@
+---
+type: entity
+entity_kind: person
+title: Adam Grimes
+aliases: ["Grimes", "Adam H. Grimes", "MarketLife"]
+ticker:
+isin:
+tags: [person, trader, author, trading-educator, technical-analysis]
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+# Adam Grimes
+
+## What it is
+
+A discretionary chart trader, author and seller of trading courses, known in the wiki through one long interview. He is useful mainly for what he says did not survive his own tests. He teaches chart reading for a living, so those negative statements run against his interest. Nothing about his results has been verified.
+
+## Key facts
+
+All from his own account in the interview.
+
+- He trained as a pianist and composer and had no financial or mathematical training. He taught himself statistics and elementary calculus ([[rayner-adam-grimes-interview|Grimes 2023]], 16:24, 17:57–18:27).
+- He started in 1995 with a $3,000 commodity futures account, after buying a mail-order course, and lost the account several times ([[rayner-adam-grimes-interview|Grimes 2023]], 19:28, 22:03–23:06).
+- He has traded since then on time frames from minutes to weeks, and worked at the New York Mercantile Exchange, where he helped floor traders move to screens ([[rayner-adam-grimes-interview|Grimes 2023]], 38:40, 1:43:37).
+- He wrote "The Art and Science of Technical Analysis", about 600 pages, roughly ten years before the interview. Its statistical half was cut before publication ([[rayner-adam-grimes-interview|Grimes 2023]], 02:08, 07:25).
+- He trades by judgment from charts alone, holds for days to weeks, and wins a little more than half the time ([[rayner-adam-grimes-interview|Grimes 2023]], 31:52, 33:29, 1:16:04).
+- He says he sold algorithmic trading signals to hedge funds, which he does not name ([[rayner-adam-grimes-interview|Grimes 2023]], 1:39:28).
+- In November 2023 he planned to move toward systematic trading, for reasons of how he wants to spend his time ([[rayner-adam-grimes-interview|Grimes 2023]], 37:06, 42:52–43:54).
+
+## What he sells
+
+- Trading courses through his company MarketLife Trading, among them "Tradecraft", launched in 2023 and presented at length in the interview ([[rayner-adam-grimes-interview|Grimes 2023]], 1:42:34–1:52:33, 2:04:36).
+- "Power levels", a published set of support and resistance levels ([[rayner-adam-grimes-interview|Grimes 2023]], 1:57:11).
+- His blog, which he describes as free and as holding nearly all of his statistical research ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of its articles are queued; see [[source-suggestions-2026-12]].
+
+Anything he says about how traders should learn, or about the value of his patterns, is said by someone who sells that instruction.
+
+## What sources say
+
+- **Tools that showed no edge in his tests:** buying at a moving average, Fibonacci levels, published pivot levels, and the visual quality of his own setups. See [[technical-analysis]].
+- **Discretion against systems:** his own discretionary results were better than his systems, and he cannot reduce his method to rules. See [[discretionary-trading]].
+- **Patterns:** the failure test, the pullback, the complex pullback and the "anti" or snap pullback. See [[price-action-patterns]].
+- **Trade management:** stops outside the pattern, tightened and almost never widened, with profits often taken at one unit of risk. See [[order-types]] and [[position-sizing]].
+- **Day trading:** the hardest kind, with the statistics against it. See [[day-trading]].
+- **The industry:** many who claim to make money trading do not, and his first broker's advice followed commissions. See [[finance-video-red-flags]] and [[investment-industry-incentives]].
+
+How he compares with the wiki's other practitioner, [[cesar-alvarez]]: both say that most published trading ideas fail when tested and that published edges fade. They differ on method. Alvarez trades only by coded rules and withholds them. Grimes trades by judgment and says rules cannot capture it. Neither shows a record.
+
+## Related
+
+- [[rayner-teo]]: the interviewer, who names Grimes as an influence on his own trading.
+- [[larry-connors]]: co-author of the book the "anti" pattern comes from.
+- [[cesar-alvarez]]
+- [[technical-analysis]], [[discretionary-trading]], [[price-action-patterns]], [[day-trading]]

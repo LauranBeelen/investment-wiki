@@ -97,8 +97,21 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Nothing read or filed yet. [[rayner-adam-grimes-interview]] is read and waits for the owner's reply to the takeaways note.
 - Eighteen sources are now queued.
 
-
 ## [2026-12-08] setup | Image host for the Grimes articles allowed
 
 - `storage.ghost.io` is now on the environment's allowed hosts, so the 24 chart and table images in the six queued Grimes articles can be opened when each article is read. Checked with one table image from [[grimes-200-day-moving-average]], which was legible.
 - The images stay on their host. Binaries are not committed; figures taken from an image are written onto the source page at ingest.
+
+## [2026-12-08] ingest | The Art And Science Of Technical Analysis (With Adam Grimes)
+
+- Source: [[rayner-adam-grimes-interview]], a two-hour interview by Rayner Teo, recorded 2023-11-14 and uploaded 2023-12-06. Tier 3 for the guest's own statements. The owner saw a takeaways note first and confirmed the tier and the scope.
+- Scope, as agreed: the four patterns go on one descriptive page and get no strategy pages, because the guest says exact rules cannot be given. His course is recorded as a conflict of interest, with a few sentences on its card drill.
+- New concepts: [[price-action-patterns]], [[discretionary-trading]], [[day-trading]].
+- New entity: [[adam-grimes]].
+- Extended: [[technical-analysis]] (a table of the tools he says failed his tests), [[trend-following-and-breakouts]], [[order-types]], [[position-sizing]], [[systematic-investing]], [[strategy-decay]], [[backtesting-pitfalls]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[larry-connors]], [[rayner-teo]], [[overview]].
+- Contradictions marked with conflict callouts: on [[technical-analysis]], creator videos that teach moving averages and Fibonacci levels against his statement that his tests found no edge in either; on [[discretionary-trading]], judgment (Grimes) against coded rules (Alvarez). The existing callout on [[order-types]] gained him as a third voice on stops.
+- Not a contradiction, and recorded as a distinction: Alvarez's 200-day average is a switch for the whole market, where Grimes speaks of a level to buy at.
+- Conflicts of interest recorded: he sells courses and price levels and presents a course during the interview; the host names him as an influence. No test or record is shown.
+- A correction to the takeaways note: the course presentation runs about ten minutes, not nine.
+- Seventeen sources remain queued. Next: the six articles from his blog, read as two groups at the owner's request, moving averages first.
+

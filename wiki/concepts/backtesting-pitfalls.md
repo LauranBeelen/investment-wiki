@@ -47,6 +47,18 @@ Two further cautions from the same interview:
 - A strategy tested on a single instrument, such as one index fund, is easier to overfit than one tested across many stocks ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:32:37–1:33:08).
 - It is easy to invent a story afterwards for why a rule works in one place and not in another ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:37:47).
 
+## Testing a belief about a chart level
+
+A chart trader, Adam Grimes, adds a standard for claims that some price level matters. It comes from a different kind of trader and is about a different kind of test: not a strategy's returns, but whether anything unusual happens at the level at all.
+
+- **Significant and invisible do not go together.** If a level is important, a test should show unusual activity around it. A claim cannot be rescued by saying the effect does not show in the data ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02).
+- **Compare with levels that do show something.** In his intraday tests Fibonacci levels looked like coin flips, the day's high and low clearly did not, and round numbers fell between ([[rayner-adam-grimes-interview|Grimes 2023]], 2:02:02–2:02:33). The comparison is what makes the first result informative.
+- **Winning trades are not proof.** People defend a tool to him by recounting trades it gave them ([[rayner-adam-grimes-interview|Grimes 2023]], 1:58:48).
+- **Test your own eye.** He sorted 800 to 1,000 of his trades by how good the setup looked and found the look made no difference ([[rayner-adam-grimes-interview|Grimes 2023]], 1:01:05).
+- **One outcome says little.** A losing trade may have been a sound one and a large win may have been luck, so reviewing single trades for "mistakes" can teach the wrong lesson ([[rayner-adam-grimes-interview|Grimes 2023]], 1:12:30–1:13:00).
+
+He shows none of these tests in the interview. See [[technical-analysis]] for the list of what he says failed.
+
 ## Evidence
 
 None is shown. These are one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
@@ -76,3 +88,4 @@ None is shown. These are one practitioner's working habits, described from memor
 - [[strategy-rotation-by-recent-performance]]: his answer to not knowing when a strategy has died.
 - [[technical-analysis]]: chart tools, none of which the wiki holds a test for.
 - [[llm-trading-agents]]: a trading setup with nothing to backtest.
+- [[discretionary-trading]]: a method its own user says cannot be backtested.

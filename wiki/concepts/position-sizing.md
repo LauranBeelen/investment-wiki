@@ -32,6 +32,12 @@ The interview does not explain what the other three methods are.
 
 A position that doubles is twice the size of every new one. He sells at a profit target of 50% to 100% for that reason and often buys the same stock back at normal size ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:05:44–1:06:46). See [[trend-following-and-breakouts]].
 
+### Risk per trade as the unit
+
+Adam Grimes measures every trade in "R", the amount first risked. He thinks of it as a distance on the chart, from entry to stop, which multiplied by the position size gives the money at stake ([[rayner-adam-grimes-interview|Grimes 2023]], 1:32:14–1:32:44). Stops and targets are then stated in R: a stop tightened to 0.8 or 0.9 R, a profit taken at 1 R ([[rayner-adam-grimes-interview|Grimes 2023]], 1:33:15, 1:34:19). See [[order-types]].
+
+He does not say what share of his account one R is. What he does say is about the spread of outcomes: he aims for consistency, so that "no one trade is going to make my year", while one trade could still damage it badly ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:34–1:17:05). He contrasts a trader he knew who won about 11% of the time and lived on a few large trades ([[rayner-adam-grimes-interview|Grimes 2023]], 1:15:33–1:16:04).
+
 ## What other sources use
 
 | Source | Limit | Context |
@@ -62,6 +68,7 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 
 - A source that explains and tests the sizing methods Alvarez names.
 - How leverage and margin change the picture. See [[leverage]].
+- What share of an account one unit of risk should be. Grimes uses the unit and never sizes it.
 
 ## Related
 
@@ -69,3 +76,4 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 - [[mean-reversion-trading]], [[short-selling]], [[trend-following-and-breakouts]]
 - [[backtesting-pitfalls]]
 - [[llm-trading-agents]]
+- [[order-types]]: where the stop goes, which sets the risk a size is based on.

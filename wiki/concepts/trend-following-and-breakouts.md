@@ -42,6 +42,8 @@ A 200-day moving average of an index appears three times in the interview, as a 
 
 He does not state the rule. The usual reading, hold the fund while its price is above the average and step aside when it is below, is general knowledge (unsourced).
 
+A second practitioner bears on this. Adam Grimes says there is "no statistical edge to a moving average" and that he has not entered a trade at one in 15 years ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57–1:10:28). He is speaking of a moving average as a level to buy at on a single chart. Alvarez uses one as a switch for the whole market, which is a different claim, and the Grimes interview does not address it. Two articles in which Grimes tests the 200-day average are queued: [[grimes-200-day-moving-average]] and [[grimes-moving-averages-digging-deeper]]. The conflict over moving averages as levels is on [[technical-analysis]].
+
 ## Evidence
 
 None is shown.
@@ -49,6 +51,7 @@ None is shown.
 - He says trend following is the easiest of his strategies to stay with, since a rising position is comfortable to hold. Breakouts are harder to enter, because the price has just risen ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 54:19–55:22).
 - A breakout-style strategy of his on S&P 500 stocks stopped working for two years and he dropped it. In early 2024 he was researching a replacement ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:21:49–1:22:20, 1:53:48–1:54:19).
 - He observes that momentum now builds and fades faster than in 1999, which he puts down to faster information ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 27:59–28:29).
+- Grimes trades continuation by judgment instead of by rule: a strong move, a reluctant pause, an entry as the move resumes. He gives no rules and no results. See [[price-action-patterns]].
 
 ## Criticisms and limits
 
@@ -62,6 +65,7 @@ None is shown.
 
 - Published tests of momentum and trend following, which exist in the research literature. Titles are suggested in [[source-suggestions-2026-12]].
 - A tested, exactly stated moving-average rule, with costs and taxes.
+- Grimes's published tests of moving-average crossovers, also queued: [[grimes-death-cross]] and [[grimes-death-and-golden-crosses]].
 
 ## Related
 
@@ -70,3 +74,4 @@ None is shown.
 - [[strategy-rotation-by-recent-performance]]: the same "follow recent strength" idea applied to strategies instead of stocks.
 - [[time-in-the-market]]: the case against stepping in and out of the market.
 - [[backtesting-pitfalls]]
+- [[price-action-patterns]]: joining a move by judgment.

@@ -7,7 +7,7 @@ updated: 2026-12-08
 
 # Overview
 
-The wiki rests on 22 sources: one chairman's letter and 21 YouTube videos. Another 18 sources are captured and queued: 12 videos and six blog articles. The catalog is in [[index]].
+The wiki rests on 23 sources: one chairman's letter and 22 YouTube videos. Another 17 sources are captured and queued: 11 videos and six blog articles. The catalog is in [[index]].
 
 ## How solid it is
 
@@ -15,7 +15,7 @@ The wiki rests on 22 sources: one chairman's letter and 21 YouTube videos. Anoth
 |---|---|---|
 | 1, primary records | 0 | |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
-| 3, informed commentary | 4 | The Fink letter, the Grantham and Wood interviews, an interview with a tester of trading rules |
+| 3, informed commentary | 5 | The Fink letter, the Grantham and Wood interviews, and interviews with a tester of trading rules and with a discretionary chart trader |
 | 4, unverified or promotional | 17 | Creator videos |
 
 Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
@@ -36,7 +36,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Systematic trading.** One practitioner's account of trading by tested rules: how backtests mislead, why edges fade, and the strategy families he trades, described without their rules. See [[systematic-investing]], [[backtesting-pitfalls]], [[strategy-decay]], [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[position-sizing]], [[short-selling]], [[volatility-funds]], [[cesar-alvarez]] and the strategy page [[strategy-rotation-by-recent-performance]].
 
-**Short-term trading and automation.** So far only a glossary of chart tools and several dismissals of them, with no test of either, and one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]] and [[llm-trading-agents]].
+**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. He shows no test and says his method cannot be written as rules. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
 
 **Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
 
@@ -49,7 +49,9 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Which index?** Several creators recommend the S&P 500 alone; others, and Grantham, argue for funds that reach beyond the US. See [[global-diversification]].
 - **Does price history tell you anything?** Chart traders build on it; Buffett leaves it out. See [[technical-analysis]].
 - **Property or shares?** One creator says they returned about the same, another that her property did far worse. See [[housing-as-an-investment]].
-- **Does every trade need a stop-loss?** A trading-bot tutorial sets one on every position. A tester of trading rules says stops made one family of his strategies worse. See [[order-types]].
+- **Does every trade need a stop-loss?** A trading-bot tutorial sets one on every position. A tester of trading rules says stops made one family of his strategies worse. A chart trader uses one on every trade and only ever tightens it. See [[order-types]].
+- **Do moving averages and Fibonacci levels mean anything?** Creator videos teach them as levels where price turns. A chart trader says his tests found no edge in either; his published tests are queued. See [[technical-analysis]].
+- **Rules or judgment?** One practitioner trades only by coded, tested rules. Another says his judgment beat his own systems and cannot be written down. Neither shows a record. See [[discretionary-trading]].
 - **Can timing work?** Fink and the creators say staying invested beats timing. The same tester says timing helps if it is "halfway right", and shows no record. See [[time-in-the-market]].
 - **Passive or active?** Most sources favour index funds; Wood says passive work will be replaced. See [[index-funds]].
 

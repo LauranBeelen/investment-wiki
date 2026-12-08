@@ -52,7 +52,7 @@ Queued, with transcripts captured:
 | Source page | Length | Why this one |
 |---|---|---|
 | [[rayner-cesar-alvarez-interview]] | 2:00 | A system tester on which rules survive testing; closest to the systematic approach. Read on 2026-12-08 |
-| [[rayner-adam-grimes-interview]] | 2:06 | A trader who writes about the statistics behind chart patterns |
+| [[rayner-adam-grimes-interview]] | 2:06 | A trader who writes about the statistics behind chart patterns. Read on 2026-12-08 |
 | [[rayner-peter-brandt-interview]] | 2:16 | A veteran chart trader on risk and on how often he is wrong |
 | [[rayner-stock-trading-course]] | 1:37 | The channel's full beginner course, as a statement of what is taught |
 | [[trading-channel-day-trading-strategy]] | 0:45 | One complete rule set, which could become a strategy page to test |

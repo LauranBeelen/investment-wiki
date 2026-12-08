@@ -21,6 +21,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[doac-grantham-bubble-warning]]: Jeremy Grantham, 21-minute interview excerpt, June 2026. The US market as a bubble; bonds, cash and non-US shares; why the industry never warns.
 - [[doac-cathie-wood-interview]]: Cathie Wood, long interview, about May 2025. Five technology platforms and very large forecasts for assets her firm holds.
 - [[rayner-cesar-alvarez-interview]]: Cesar Alvarez, tester of trading rules and seller of signals, interviewed by a client, February 2024. How backtests mislead, why edges fade, strategy families in outline. No rules given.
+- [[rayner-adam-grimes-interview]]: Adam Grimes, discretionary chart trader and course seller, interviewed by an admirer, November 2023. Which chart tools failed his tests, judgment against systems, four patterns, how he moves stops. Nothing shown; no rules.
 
 ### Tier 4
 
@@ -46,7 +47,6 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
-- [[rayner-adam-grimes-interview]]: Rayner Teo with Adam Grimes on technical analysis, 2023.
 - [[rayner-peter-brandt-interview]]: Rayner Teo with Peter Brandt, 2024.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[trading-channel-day-trading-strategy]]: The Trading Channel's day-trading tutorial, 2021.
@@ -102,7 +102,10 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 ### Trading
 
-- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary and several dismissals; no test shown by any source.
+- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary, several dismissals, and one chart trader's list of tools that failed his tests. No test shown by any source.
+- [[price-action-patterns]]: Four chart patterns as one trader describes them. No rules, so nothing to test.
+- [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. One trader's account; the conflict with the rule-based view is marked.
+- [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
 - [[backtesting-pitfalls]]: How a test on past prices misleads, and one practitioner's checks.
 - [[strategy-decay]]: Why trading edges shrink, and how hard it is to tell that a strategy is broken.
@@ -132,8 +135,9 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
-- [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only second-hand.
-- [[rayner-teo]]: Trading creator and interview host; one interview read, three videos queued.
+- [[adam-grimes]]: Discretionary chart trader, author and course seller; what he says he tested and how to weigh it.
+- [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
+- [[rayner-teo]]: Trading creator and interview host; two interviews read, two videos queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
 - [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
 - [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.

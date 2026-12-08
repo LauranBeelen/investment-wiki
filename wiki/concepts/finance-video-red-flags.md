@@ -86,11 +86,14 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - Two winning calls recounted and no fund returns, fees or drawdowns ([[doac-cathie-wood-interview|Wood 2025]], 13:05, 40:20).
 - Workshop statistics that cannot be checked ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
 - About 50% in 2023 for a strategy the guest sells signals for, quoted from memory ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:12:59).
+- A win rate of "a little bit more than 50%", hedge fund clients "whose names you would know" and a correctly called top in gold, with nothing shown and nobody named ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:04, 1:39:28, 2:00:57).
+- The same guest says it of his own field: there are "a lot of people who are claiming to make money who don't actually make money" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:54:36). The mail-order course that started him promised millions from a few hundred dollars, which he calls "essentially scam marketing" ([[rayner-adam-grimes-interview|Grimes 2023]], 21:02).
 
 ### The interviewer has a stake
 
 - The host of two of the interviews says he is invested in two private companies the guest's fund holds, and does not challenge her forecasts ([[doac-cathie-wood-interview|Wood 2025]], 54:08, 1:22:33). See [[diary-of-a-ceo]].
 - The host of a trading interview is a paying client of his guest, who codes his trading systems, and asks nothing sceptical ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 00:00, 03:36). See [[rayner-teo]].
+- The same host says another guest was "instrumental" to his own trading, and gives him about ten minutes to present a paid course, with a coming discount ([[rayner-adam-grimes-interview|Grimes 2023]], 00:00, 1:42:34–1:52:33).
 
 ### Arithmetic that does not hold
 

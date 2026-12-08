@@ -44,11 +44,18 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 - Yang names "trailing stop orders" and "stop limit orders" and says he will not cover them ([[yang-investing-2026-beginners-guide|Yang 2025]], 21:32).
 - Herk's trading agent uses them as its exit rules. Its market-open run executes the planned trades and sets 10% trailing stops. Its midday run cuts positions that are down 7% and tightens the stops on winners ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). The orders go to the broker Alpaca through its API. The video does not say what order type the entries use, and the entries themselves follow no stated rule. See [[llm-trading-agents]].
 - Cesar Alvarez, who tests trading rules, uses a different stop for each kind of strategy: a fixed stop of 10% to 20% on breakouts, a trailing stop on trend following, and for mean reversion only a 50% stop plus a time limit that sells after about eight days whatever the price ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 57:58, 1:02:40–1:04:11). See [[trend-following-and-breakouts]].
+- Adam Grimes, a chart trader who decides by judgment, puts a stop on every trade. For his pullback patterns it sits a little outside the pattern; he guesses that is 1.5 to 2 times the average true range. For his failure-test pattern it sits inside the bar that failed ([[rayner-adam-grimes-interview|Grimes 2023]], 1:28:34–1:30:40, 1:32:14). See [[price-action-patterns]].
+- He then only tightens it. If the trade stalls he cuts the risk to 0.8 or 0.9 of the first amount; after a large bar in his favour the stop moves into that bar. He widens a stop in perhaps two trades in a hundred and never beyond where it started ([[rayner-adam-grimes-interview|Grimes 2023]], 1:32:44–1:33:46). He does not aim for a break-even stop, since his entry price is "just some number I made up" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:31:43).
+- He warns against tightening too fast, which produces "a constant string of very small losses which add up to a big loss" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:07:19), and says his stop decisions cannot be reduced to rules ([[rayner-adam-grimes-interview|Grimes 2023]], 1:35:20).
+- He often exits the whole position once the gain equals the amount first risked, which he says trades large wins for consistency ([[rayner-adam-grimes-interview|Grimes 2023]], 1:34:19).
+- He enters pullbacks with a buy stop order ([[rayner-adam-grimes-interview|Grimes 2023]], 1:08:21). That is an order to buy once the price rises to a set level (unsourced; he does not define it).
 
 > [!warning] Conflict
 > Herk's tutorial puts a 10% trailing stop on every position and cuts at 7% down ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). Alvarez says that in his tests of mean reversion strategies each tighter stop made the results worse and no stop was best, and he counts "you always have to have stops" among the things traders wrongly believe ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:46:04).
 >
 > They are not describing the same strategy. Herk's entries are a language model's judgment. Alvarez's are tested rules of one family, and he keeps stops on his other strategies. Alvarez is the stronger source: tier 3 against tier 4, and he describes tests where Herk describes a setting. He shows no results, and he controls risk by keeping positions small instead. What the two establish together is that a stop is a rule to test for the strategy at hand, not a default. See [[mean-reversion-trading]] and [[position-sizing]].
+>
+> Adam Grimes is a third voice: a stop on every trade, moved only tighter ([[rayner-adam-grimes-interview|Grimes 2023]], 1:33:15–1:33:46). His trades are continuation patterns held for days, not mean reversion, so he does not contradict Alvarez's test. He is tier 3 like Alvarez and, like him, shows no figures.
 
 ## Evidence
 
@@ -95,3 +102,4 @@ What the sources do not cover:
 - [[llm-trading-agents]]: order handling by an automated agent, and the repo's trader rules.
 - [[leverage]]: margin calls, where the broker sells without an order from the customer.
 - [[technical-analysis]]: trading methods that depend on entry and stop levels.
+- [[price-action-patterns]]: the patterns Grimes places these stops around.

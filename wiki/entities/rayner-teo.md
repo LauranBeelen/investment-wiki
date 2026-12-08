@@ -22,19 +22,21 @@ A trading creator whose YouTube channel teaches chart-based trading and carries 
 - The conversation with Cesar Alvarez places him in Singapore ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 02:34).
 - He says [[cesar-alvarez]] coded all of his quantitative trading systems and ran his backtests, and that he lacks the programming knowledge himself ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 00:00, 03:36).
 - What he sells, from the description of the same video: a "free training" called Stock Trading Secrets and a book, Price Action Trading Secrets. In early 2024 he was writing another book ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 03:36, description).
+- Grimes praises his teaching as a "sane approach" to trading ([[rayner-adam-grimes-interview|Grimes 2023]], 1:56:40). That is one seller of trading education about another, in the other's show.
 
 ## What sources say
 
 | Source | Guest | Status | Tier |
 |---|---|---|---|
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | Cesar Alvarez, his system developer | Read | 3 for the guest |
-| [[rayner-adam-grimes-interview]] | Adam Grimes | Queued | |
+| [[rayner-adam-grimes-interview\|Grimes 2023]] | Adam Grimes, a trader he names as an influence | Read | 3 for the guest |
 | [[rayner-peter-brandt-interview]] | Peter Brandt | Queued | |
 | [[rayner-stock-trading-course]] | None; his own course | Queued | |
 
-As an interviewer, on the one episode read so far:
+As an interviewer, on the two episodes read so far:
 
 - **He interviews a business associate.** Alvarez is his paid developer, and the episode sends viewers to Alvarez's sites and to his own products.
+- **He interviews a teacher of his.** He says Grimes was "instrumental" to his development as a trader and that he has read Grimes's book several times. The episode gives Grimes about ten minutes for a paid course ([[rayner-adam-grimes-interview|Grimes 2023]], 00:00, 02:08, 1:42:34–1:52:33).
 - **He does not challenge.** No claim is questioned and no evidence is asked for.
 - **The title outruns the content.** "Trading Strategies That Work" heads a conversation in which the guest declines to give any rules ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 31:35–32:07). See [[finance-video-red-flags]].
 - **He asks informed questions.** Several of the guest's most useful answers follow his prompts on stops, on rebalancing periods and on testing across indices ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:03:41, 1:30:02, 1:35:11).
@@ -44,3 +46,4 @@ As an interviewer, on the one episode read so far:
 - [[cesar-alvarez]]
 - [[technical-analysis]]: the subject of most of his channel.
 - [[finance-video-red-flags]]
+- [[adam-grimes]]

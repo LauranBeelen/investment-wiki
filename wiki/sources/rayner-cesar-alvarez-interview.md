@@ -170,7 +170,7 @@ A recorded conversation. No chart, table, backtest or account statement is shown
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[llm-trading-agents]], [[mean-reversion-trading]], [[order-types]], [[position-sizing]], [[short-selling]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[time-in-the-market]], [[trend-following-and-breakouts]], [[volatility-funds]]
+- Concepts: [[backtesting-pitfalls]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[llm-trading-agents]], [[mean-reversion-trading]], [[order-types]], [[position-sizing]], [[short-selling]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[time-in-the-market]], [[trend-following-and-breakouts]], [[volatility-funds]]
 - Entities: [[cesar-alvarez]], [[larry-connors]], [[rayner-teo]]
 - Strategies: [[strategy-rotation-by-recent-performance]]
 - Analyses: [[source-suggestions-2026-12]]

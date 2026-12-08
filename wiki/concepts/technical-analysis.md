@@ -26,18 +26,45 @@ Mark Tilbury gives the same short list for beginners: trend, support and resista
 
 ## Evidence
 
-None of the ingested sources shows any.
+None of the ingested sources shows any. Two practitioners describe tests without showing them.
 
 - The glossary video shows each tool on one hand-picked chart and offers no test, hit rate or sample, including for its statement that one Fibonacci level is "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). It presents moon phases in the same voice as moving averages ([[data-trader-every-trading-strategy|Data Trader 2024]], 04:04).
 - Statements that most short-term traders lose are just as unsupported. One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
 
+- Grimes says of day traders that "the statistics overwhelmingly say you're not going to make money", and names no statistics ([[rayner-adam-grimes-interview|Grimes 2023]], 1:40:31). See [[day-trading]].
 - A tester of trading rules says that when he began checking what he read in magazines and on websites, around 2000, a lot of it "really didn't test out" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 22:47). He goes on to describe families of price-based rules that he says do pass his tests, on [[mean-reversion-trading]] and [[trend-following-and-breakouts]]. He gives neither the rules nor the results.
+
+### Tools a chart trader says failed his tests
+
+Adam Grimes trades from charts by judgment and teaches it. He says he tested several of the tools in the table above and dropped them. See [[adam-grimes]].
+
+| Tool | What he says he found | Locator in [[rayner-adam-grimes-interview\|Grimes 2023]] |
+|---|---|---|
+| A moving average as a level to buy at | "No statistical edge." He has not entered at one in 15 years | 1:09:57–1:10:28 |
+| Fibonacci levels | No value. In intraday tests they "look like coin flips" | 1:58:15, 2:02:02–2:02:33 |
+| Published pivot levels, such as the Camarilla levels | None had a statistical edge | 1:57:44–1:58:15 |
+| The day's high and low | "Very definitely an influence" | 2:02:33 |
+| Round numbers | Somewhere between: a hint, not clearly significant | 2:02:33 |
+| How clean a pattern looks | "No difference whatsoever" across 800 to 1,000 of his own trades | 1:01:05 |
+| Indicators such as MACD | He uses them only to teach, and reads momentum from price | 1:22:50 |
+
+His standard is that a level "can't be both really important and invisible" in the data: if it matters, a test should show unusual activity around it ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02). He shows none of the tests in the interview and says nearly all of them are published on his blog ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of those articles are queued, starting with [[grimes-200-day-moving-average]] and [[grimes-testing-fibonacci-part-1]].
+
+The patterns he does trade are on [[price-action-patterns]]. He says they cannot be written as exact rules.
+
+> [!warning] Conflict
+> The glossary video presents moving averages and Fibonacci retracement as levels where price tends to turn, and calls one Fibonacci level "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). Tilbury lists moving averages among a beginner's tools ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 28:29). Grimes says his tests found no edge in either ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57, 1:58:15).
+>
+> Grimes is the stronger source: tier 3 against tier 4, and he describes tests where the videos assert. He also earns his living teaching chart reading, so the statement costs him something. It is still unshown here. The queued articles from his blog are where it can be checked.
+>
+> Two things this conflict does not cover. Cesar Alvarez uses a 200-day average as a switch for the whole market, not as a level to buy at; see [[trend-following-and-breakouts]]. And Grimes himself uses Keltner channels, which are drawn around a moving average, to gauge momentum ([[rayner-adam-grimes-interview|Grimes 2023]], 1:25:29–1:26:00).
 
 ## Criticisms and limits
 
 - **Buffett leaves charts out entirely.** In valuing a business he asks how much cash it will pay, when, and how sure he is; analyst recommendations, volume and the chart "do not enter into it" ([[buffett-lecture-investor-center|Buffett lecture]], 18:50, 19:21). He says of people trading online in bull markets that "you can't make any money over time doing that" ([[buffett-lecture-investor-center|Buffett lecture]], 28:45). See [[value-investing]].
 - **Long-term creators set it aside.** Tilbury says it suits active traders and that day-to-day prices should not matter much to a long-term investor; he looks at "the occasional chart" only to choose when to buy ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 31:02; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
 - **The tools cannot be proven wrong as stated.** Every claim in the glossary is carried by "could", "may" or "possible". Several tools are said to work only in trending markets or only in sideways ones, with no way given to tell which is which in advance, and many give opposite signals on the same chart ([[data-trader-every-trading-strategy|Data Trader 2024]], 08:08, 08:46).
+- **A chart trader's verdict on the tradition.** Grimes calls much of what technical analysis hands down "this mish mash of stuff that a lot of it just doesn't work" ([[rayner-adam-grimes-interview|Grimes 2023]], 2:04:05). He says people defend Fibonacci levels to him with stories of winning trades, which is not proof ([[rayner-adam-grimes-interview|Grimes 2023]], 1:58:48).
 - **No costs.** No source mentions spreads, commissions or taxes on frequent trading.
 - **Model-driven trading does not rescue it.** The author of an LLM trading tutorial reads the model's published benchmark as saying nothing about timing trades from charts ([[herk-claude-24-7-trader|Herk 2026]], 09:44).
 
@@ -52,7 +79,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
-- Queued sources that may help: long interviews with a discretionary trader who writes about the statistics of patterns (Adam Grimes) and a veteran chart trader (Peter Brandt), plus course-style videos from three trading channels. They are listed in [[index]] and have not been read.
+- Queued sources that may help: six articles from Adam Grimes's blog with the tests he refers to, an interview with a veteran chart trader (Peter Brandt), and course-style videos from three trading channels. They are listed in [[index]] and have not been read.
 
 ## Related
 
@@ -63,3 +90,4 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[llm-trading-agents]]
 - [[market-bubbles]]: momentum at the scale of the whole market.
 - [[finance-video-red-flags]]: how trading courses are sold.
+- [[price-action-patterns]], [[discretionary-trading]], [[day-trading]]: one chart trader's patterns, his case for judgment, and the odds of the shortest time frame.

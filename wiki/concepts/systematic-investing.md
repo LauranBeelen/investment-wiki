@@ -33,6 +33,15 @@ Cesar Alvarez has traded his own account by tested rules for about twenty years 
 - **Sizing is simple.** Equal positions. See [[position-sizing]].
 - **Rules do not remove emotion.** He calls that belief "the biggest lie there is". The hardest part is to keep following the rules during losses, and the moment a trader stops is usually the worst moment to stop ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 52:16–52:47, 1:47:06).
 
+A discretionary trader's view of the same ground. Adam Grimes trades by judgment and has built systems for others:
+
+- His own discretionary trading did "pretty consistently better" than his systems, he says, and older systematic traders told him that is normal for a good discretionary trader, of whom there are few ([[rayner-adam-grimes-interview|Grimes 2023]], 39:42–40:13).
+- He says he sold algorithmic signals to hedge funds, and that their research teams put the best holding period at about two days to two weeks, as he did ([[rayner-adam-grimes-interview|Grimes 2023]], 1:39:28–1:39:59).
+- He describes a "gray box": a system gives the entry and a person manages the trade, or the reverse ([[rayner-adam-grimes-interview|Grimes 2023]], 1:48:53–1:49:57).
+- In late 2023 he planned to move toward systematic trading himself, for reasons of time, not of results ([[rayner-adam-grimes-interview|Grimes 2023]], 37:06, 42:52–43:54).
+
+See [[discretionary-trading]], where the disagreement with Alvarez is marked.
+
 ## Criticisms and limits
 
 - **Both sources sell what they describe.** BlackRock gives money raised and no performance. Alvarez sells signals, gives a few figures from memory, and withholds every rule.
@@ -45,7 +54,7 @@ Cesar Alvarez has traded his own account by tested rules for about twenty years 
 
 - The research literature on factors, momentum and trend following, and on how backtests mislead. Titles are suggested in [[source-suggestions-2026-12]].
 - A practitioner book that publishes its rules and tests.
-- Two queued interviews with traders may add to this page. See [[rayner-teo]].
+- One queued interview with a trader, Peter Brandt, may add to this page. See [[rayner-teo]].
 
 ## Related
 
@@ -55,3 +64,4 @@ Cesar Alvarez has traded his own account by tested rules for about twenty years 
 - [[technical-analysis]]: the chart tools that many trading rules are built from.
 - [[llm-trading-agents]]: trading by a language model's judgment, the opposite of written rules.
 - [[ai-infrastructure-buildout]]: the other side of AI in the same letter.
+- [[discretionary-trading]]: trading by judgment, and the mixed forms between the two.

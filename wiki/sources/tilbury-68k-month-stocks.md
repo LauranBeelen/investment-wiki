@@ -115,7 +115,7 @@ Personal experience, one compound-interest calculation, and statistics quoted wi
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[leverage]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[day-trading]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[leverage]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
 - Entities: [[mark-tilbury]], [[s-and-p-500]], [[trading-212]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[s-and-p-500-top-10-weight]]

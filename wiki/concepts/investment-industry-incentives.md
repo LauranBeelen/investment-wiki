@@ -80,6 +80,11 @@ How to spot these patterns as a viewer is on [[finance-video-red-flags]].
 - **Secret rules.** Cesar Alvarez sells signals for strategies he trades and refuses to sell the rules, arguing that published rules lose their edge within months ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 31:35–32:07, 48:40–49:10). Whether or not that is true, it leaves subscribers unable to test what they pay for. See [[strategy-decay]].
 - **Growth against results.** He says more subscribers would earn him more and would swamp the stocks his signals pick, so he keeps the service small ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 36:15–37:19). A service that chose growth would be working against its own subscribers.
 - **Published strategies.** He says several strategies that Larry Connors published in books and courses stopped working once enough readers traded them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:20:47–1:21:18). The seller is paid at publication, whatever happens to the edge afterwards. See [[larry-connors]].
+- **Education as the product.** Adam Grimes sells trading courses and a set of published price levels, and uses part of a two-hour interview to present his newest course ([[rayner-adam-grimes-interview|Grimes 2023]], 1:42:34–1:52:33, 1:57:11). He also says his own tests found nothing in several widely taught chart tools. A seller of chart education who says much chart teaching is empty is arguing against part of his market and for his own version of it. See [[adam-grimes]].
+
+### Brokers paid per trade
+
+Grimes's first broker, in 1995, charged $100 for each completed trade on a $3,000 account. When a few hundred dollars were left, the broker called to recommend a call option; when Grimes said his chart pointed down, the broker recommended a put instead. Grimes took from it that the business was "sales-driven" and that nobody advising him knew more than he did ([[rayner-adam-grimes-interview|Grimes 2023]], 22:03, 26:11–27:14). He adds that commissions are now zero in many markets ([[rayner-adam-grimes-interview|Grimes 2023]], 1:55:07). The wiki has no source on how brokers that charge no commission are paid.
 
 ## Evidence
 
