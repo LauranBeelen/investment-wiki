@@ -83,4 +83,4 @@ None. Each tool is shown on one hand-picked chart. No test, hit rate, sample or 
 
 ## Feeds into
 
-- Concepts: [[fibonacci-levels]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[technical-analysis]]
+- Concepts: [[classical-chart-patterns]], [[fibonacci-levels]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[technical-analysis]]

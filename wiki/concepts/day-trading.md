@@ -27,6 +27,8 @@ Adam Grimes day traded at the start of his career and went back to it about a ye
 
 Other sources touch it only in passing:
 
+- Peter Brandt, a futures trader of fifty years, does not day trade. He places orders once a day outside market hours and looks at nothing shorter than a three-hour bar, and at that only to trim a stop ([[rayner-peter-brandt-interview|Brandt 2024]], 1:16:54, 1:19:30, 1:39:50). He once entered 30 to 40 trades a month and now aims for one or two a week ([[rayner-peter-brandt-interview|Brandt 2024]], 1:23:05–1:23:37).
+- He also warns about firms that offer to fund traders: the applicant pays a monthly fee to trade a paper account on trial, and in his words is "getting ripped off" ([[rayner-peter-brandt-interview|Brandt 2024]], 59:35–1:00:06). See [[investment-industry-incentives]].
 - Tilbury places day traders at the technical end of a scale that has long-term investors at the other ([[tilbury-68k-month-stocks|Tilbury 2023]], 07:12).
 - One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37).
 

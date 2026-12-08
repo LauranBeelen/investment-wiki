@@ -9,7 +9,7 @@ updated: 2026-12-08
 
 # Technical analysis
 
-The practice of deciding when to buy or sell from the history of price and volume alone: levels, chart patterns and indicators computed from past prices. It is the main toolkit of short-term traders. The wiki so far holds a glossary of its tools, several dismissals of it, and one practitioner who says he tests rules built from such tools and shows no results.
+The practice of deciding when to buy or sell from the history of price and volume alone: levels, chart patterns and indicators computed from past prices. It is the main toolkit of short-term traders. The wiki so far holds a glossary of its tools, several dismissals of it, and three practitioners: one who says he tests rules built from such tools and shows no results, one chart trader who publishes tests of the popular tools, and one who trades classical chart patterns and cites no test.
 
 ## How it works
 
@@ -26,7 +26,7 @@ Mark Tilbury gives the same short list for beginners: trend, support and resista
 
 ## Evidence
 
-The creator videos show none. Two practitioners describe tests in interviews, and one of them, Adam Grimes, publishes result tables on his blog.
+The creator videos show none. Two practitioners describe tests in interviews, and one of them, Adam Grimes, publishes result tables on his blog. A third, Peter Brandt, describes fifty years of practice and no test.
 
 - The glossary video shows each tool on one hand-picked chart and offers no test, hit rate or sample, including for its statement that one Fibonacci level is "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). It presents moon phases in the same voice as moving averages ([[data-trader-every-trading-strategy|Data Trader 2024]], 04:04).
 - Statements that most short-term traders lose are just as unsupported. One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
@@ -61,6 +61,24 @@ The patterns he does trade are on [[price-action-patterns]]. He says they cannot
 >
 > Two things this conflict does not cover. Cesar Alvarez uses a 200-day average as a switch for the whole market, not as a level to buy at; that question is open and is marked on [[moving-averages]]. And Grimes himself uses Keltner channels, which are drawn around a moving average, to gauge momentum ([[rayner-adam-grimes-interview|Grimes 2023]], 1:25:29–1:26:00).
 
+### A second chart trader: what he keeps and what he drops
+
+Peter Brandt has traded futures from classical chart patterns since 1978, by his own account, and cites no test. See [[peter-brandt]] and [[classical-chart-patterns]].
+
+| Tool | What he says | Locator in [[rayner-peter-brandt-interview\|Brandt 2024]] |
+|---|---|---|
+| Patterns with a horizontal boundary: head and shoulders, rectangles, right-angle triangles | The only thing he enters on | 1:11:41–1:12:14 |
+| Trend lines and symmetrical triangles | "I despise" them | 1:11:41–1:12:14 |
+| Indicator settings, such as the length of an RSI or of a moving average | "So much BS that it hurts my ears" | 46:04 |
+| Two moving averages, of 8 and 18 days | A rough measure of trend for his exits, nothing more | 1:49:43–1:50:13 |
+| Average true range | Sets how far beyond the pattern his entry order sits. He rejects it for trailing stops | 1:24:09, 1:37:13 |
+| Candlestick charts | Not his method. He uses candle bodies to place a stop and draws his lines through the wicks | 1:16:23, 1:45:05, 1:56:59 |
+| Relative strength | Read from which chart breaks out first, not from a computed figure | 2:07:57 |
+
+He adds that the patterns work less well than they did: "charts don't work as well", and they "fail all the time now" ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23). See [[strategy-decay]].
+
+Set beside Grimes: both treat indicator settings as beside the point. Grimes found no moving-average length special in his tests ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11), and Brandt refuses the argument. They differ on trend lines, which Brandt rejects and Grimes uses for entries ([[rayner-adam-grimes-interview|Grimes 2023]], 1:08:21). Grimes tested and published; Brandt reports practice. Neither supports the glossary's presentation of every tool as usable.
+
 ## Criticisms and limits
 
 - **Buffett leaves charts out entirely.** In valuing a business he asks how much cash it will pay, when, and how sure he is; analyst recommendations, volume and the chart "do not enter into it" ([[buffett-lecture-investor-center|Buffett lecture]], 18:50, 19:21). He says of people trading online in bull markets that "you can't make any money over time doing that" ([[buffett-lecture-investor-center|Buffett lecture]], 28:45). See [[value-investing]].
@@ -81,7 +99,8 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
-- Queued sources that may help: an interview with a veteran chart trader (Peter Brandt) and course-style videos from three trading channels. They are listed in [[index]] and have not been read.
+- A published test of the classical chart patterns with exact definitions. A candidate is listed on [[source-suggestions-2026-12]].
+- Queued sources that may help: course-style videos from three trading channels. They are listed in [[index]] and have not been read.
 
 ## Related
 
@@ -93,5 +112,6 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[market-bubbles]]: momentum at the scale of the whole market.
 - [[finance-video-red-flags]]: how trading courses are sold.
 - [[price-action-patterns]], [[discretionary-trading]], [[day-trading]]: one chart trader's patterns, his case for judgment, and the odds of the shortest time frame.
+- [[classical-chart-patterns]], [[peter-brandt]]: a futures trader's use of the classical shapes.
 - [[moving-averages]]: the uses of one tool and the only tests of it in the wiki.
 - [[fibonacci-levels]]: the claim and the one set of data on it.

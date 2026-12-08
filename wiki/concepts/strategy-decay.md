@@ -44,6 +44,8 @@ His own experience, without figures. Strategies he says he has dropped: several 
 
 A second practitioner agrees in one sentence. Adam Grimes says academics publish legitimate research that can be traded, and that "when it's published it usually stops working" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:56:09). He gives no example. He is a discretionary trader with no signals of this kind to protect, so the remark does not carry Alvarez's conflict of interest, but it is no more than a remark.
 
+A third describes decay in a method that was never written as rules. Peter Brandt has traded classical chart patterns in futures since 1978. He says charts in the 1970s and 80s "were magic" and patterns seldom failed, and that now "they fail all the time", with false breakouts and patterns that change shape as the norm. His response is to trade more patterns and to cut the failures quickly ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23–1:55:56). He puts the change down to wider participation and to high-frequency and algorithmic traders ([[rayner-peter-brandt-interview|Brandt 2024]], 1:56:27–1:56:59). See [[classical-chart-patterns]].
+
 ### A published rule, before and after
 
 The wiki's one worked example. Grimes repeated a rule from an academic paper by Brock, Lakonishok and LeBaron: trade the Dow as its price crosses the 50-day moving average. He shows two equity curves, with $100,000 put on each signal ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 15–17, figures):
@@ -63,6 +65,8 @@ What this does and does not show: a rule that worked for 66 years in the data st
 - **An alternative reading is not ruled out.** A strategy that stops working may never have had an edge, and its good backtest may have been overfitting. The interview does not say how he tells the two apart. See [[backtesting-pitfalls]].
 - **No measurement.** How fast edges shrink, and by how much, is stated as impression.
 - **It cuts against his own business.** He says the edges are shrinking and that he may one day replace his strategies with a simple moving-average rule ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:55:51–1:56:23). A seller of signals has no reason to say that unless he believes it.
+- **Brandt's account has no measurement either.** He gives no failure rate for then or now, and no evidence for the cause he names. He also says chartists are only 2% to 4% of open interest ([[rayner-peter-brandt-interview|Brandt 2024]], 53:52). If so, crowding by chartists is an unlikely cause, and he does not claim it.
+- **Markets or method.** Brandt describes the 1970s and early 1980s as exceptional markets, with very large swings in commodities and in interest rates ([[rayner-peter-brandt-interview|Brandt 2024]], 55:57–57:03). Patterns that worked then may have been riding those moves. The interview cannot separate the two.
 
 ## In practice
 
@@ -80,4 +84,5 @@ For the planned trader this suggests that a tested strategy is not finished work
 - [[mean-reversion-trading]], [[trend-following-and-breakouts]]: the strategy families he describes.
 - [[systematic-investing]]
 - [[investment-industry-incentives]]: other sellers whose advice lines up with their product.
+- [[classical-chart-patterns]]: a method traded by judgment whose user says it works less well than it did.
 - [[moving-averages]]

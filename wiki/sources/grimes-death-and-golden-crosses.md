@@ -82,5 +82,5 @@ Average return of the Dow after the number of trading days shown, 8 July 1925 to
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[mean-reversion-trading]], [[moving-averages]], [[technical-analysis]], [[trend-following-and-breakouts]]
+- Concepts: [[backtesting-pitfalls]], [[classical-chart-patterns]], [[mean-reversion-trading]], [[moving-averages]], [[technical-analysis]], [[trend-following-and-breakouts]]
 - Analyses: [[source-suggestions-2026-12]]

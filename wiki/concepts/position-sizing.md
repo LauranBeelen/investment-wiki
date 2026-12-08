@@ -38,26 +38,37 @@ Adam Grimes measures every trade in "R", the amount first risked. He thinks of i
 
 He does not say what share of his account one R is. What he does say is about the spread of outcomes: he aims for consistency, so that "no one trade is going to make my year", while one trade could still damage it badly ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:34–1:17:05). He contrasts a trader he knew who won about 11% of the time and lived on a few large trades ([[rayner-adam-grimes-interview|Grimes 2023]], 1:15:33–1:16:04).
 
+Peter Brandt, a futures trader, does size the unit. On a $1,000,000 account he wants to lose no more than $6,000 to $8,000 if the first stop is hit, which is 0.6% to 0.8% of capital, and he went to 1.1% on one trade in January 2024 ([[rayner-peter-brandt-interview|Brandt 2024]], 1:34:01–1:34:34). The number of contracts follows from that: the amount divided by the loss per contract between the entry price and the stop ([[rayner-peter-brandt-interview|Brandt 2024]], 1:33:31, 1:35:07). A wide stop therefore means a small position ([[rayner-peter-brandt-interview|Brandt 2024]], 1:38:48).
+
+- He says sizing is what ends up "flunking people out" of trading more than anything else, because they get too big too quickly ([[rayner-peter-brandt-interview|Brandt 2024]], 1:32:58).
+- In his first years he risked 5% to 10% of his capital on a trade, and says the idea frightens him now ([[rayner-peter-brandt-interview|Brandt 2024]], 1:05:52–1:06:22).
+- He states that a trader who risks 4% of capital on a trade will go broke, however good, and attributes this to probability theory ([[rayner-peter-brandt-interview|Brandt 2024]], 1:06:22). See "Criticisms and limits".
+- His results have the opposite shape to the one Grimes aims for. He is wrong on 45% to 50% of trades, and 10% to 15% of them produce 80% to 90% of the year's net profit ([[rayner-peter-brandt-interview|Brandt 2024]], 1:21:01, 1:41:23–1:42:27).
+- After entry he cuts the amount at risk as fast as he can. See [[order-types]] and [[classical-chart-patterns]].
+
 ## What other sources use
 
 | Source | Limit | Context |
 |---|---|---|
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 43:00 | 10% a position, 20% a strategy | Rule-based stock strategies, his own account |
+| [[rayner-peter-brandt-interview\|Brandt 2024]], 1:34:01 | 0.6% to 0.8% of capital lost if the stop is hit | Futures, his own account. The size of the position follows from the distance to the stop |
 | [[herk-claude-24-7-trader\|Herk 2026]], 17:56 | "Max 5% of my portfolio per position", at most three new positions a week | A suggested guardrail for a trading agent run by a language model |
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 09:52, 10:22 | About 20% of a portfolio in individual stocks; "closer to 5% if that" for a newer investor | A long-term investor's cap on all stock picks together |
 | [[buffett-lecture-investor-center\|Buffett lecture]], 28:15 | Few and large: a lifetime "punch card" of 20 decisions | Long-term ownership of businesses |
 
-These are not the same question. Alvarez and Herk size individual trades inside a trading account. Shah caps the whole stock-picking part of a portfolio, which is on [[asset-allocation]]. Buffett argues for concentration, which is on [[value-investing]].
+These are not the same question. Alvarez and Herk size individual trades inside a trading account. Brandt limits what a trade can lose if its stop is hit, not how much money is in it, so his figure cannot be set beside theirs: with a stop 5% away from the entry, a loss of 0.7% of capital corresponds to a position of 14% of capital (this page's arithmetic). Shah caps the whole stock-picking part of a portfolio, which is on [[asset-allocation]]. Buffett argues for concentration, which is on [[value-investing]].
 
 ## Evidence
 
-None is shown. Alvarez reports the direction of his tests and no figures. Herk's limits are suggestions in a tutorial, with no test. Shah's and Buffett's are judgments.
+None is shown. Alvarez reports the direction of his tests and no figures. Herk's limits are suggestions in a tutorial, with no test. Shah's and Buffett's are judgments. Brandt describes his own practice and shows no record.
 
 ## Criticisms and limits
 
 - **"90% of the time" is an impression**, not a count, and the interview says nothing about the other 10%.
 - **Equal sizing ignores differences in risk.** A volatile stock and a quiet one get the same money. Alvarez accepts that, and elsewhere ranks stocks by volatility when choosing among them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:41:55–1:42:25).
 - **His sizing for shorts rests on what he can bear**, not on a calculation.
+- **"Risk 4% and you go broke" is stated as a law.** Brandt gives no derivation ([[rayner-peter-brandt-interview|Brandt 2024]], 1:06:22). Whether a run of losses ruins an account also depends on how often the trader wins and by how much, which the remark leaves out (unsourced). It is recorded as his rule of thumb. By his own account he risked more than that for years and survived, which he puts down partly to luck ([[rayner-peter-brandt-interview|Brandt 2024]], 1:05:52–1:06:54).
+- **A stop does not cap the loss.** Brandt's limit assumes the stop is filled near its price. He says himself that news can make a market cascade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:46:06). The interview does not discuss a price that jumps past a stop.
 - **Limits in a prompt are not limits.** Herk writes his into the model's instructions. This project requires them in code. See [[llm-trading-agents]].
 
 ## In practice
@@ -68,10 +79,12 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 
 - A source that explains and tests the sizing methods Alvarez names.
 - How leverage and margin change the picture. See [[leverage]].
-- What share of an account one unit of risk should be. Grimes uses the unit and never sizes it.
+- What share of an account one unit of risk should be. Grimes uses the unit and never sizes it. Brandt gives his own figure, 0.6% to 0.8%, and no reasoning beyond experience.
+- The mathematics of ruin: how the chance of losing an account depends on the size of each bet, the share of winners and their size. It would show what Brandt's remark about 4% can and cannot mean.
 
 ## Related
 
+- [[classical-chart-patterns]]: the method Brandt's sizing belongs to.
 - [[asset-allocation]]: sizing at the level of the whole portfolio.
 - [[mean-reversion-trading]], [[short-selling]], [[trend-following-and-breakouts]]
 - [[backtesting-pitfalls]]

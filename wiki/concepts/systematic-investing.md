@@ -54,7 +54,7 @@ See [[discretionary-trading]], where the disagreement with Alvarez is marked.
 
 - The research literature on factors, momentum and trend following, and on how backtests mislead. Titles are suggested in [[source-suggestions-2026-12]].
 - A practitioner book that publishes its rules and tests.
-- One queued interview with a trader, Peter Brandt, may add to this page. See [[rayner-teo]].
+- Why a trader would choose rules, from someone who did not. Peter Brandt has traded by judgment for fifty years and says he would trade systematically and learn to code if he started today ([[rayner-peter-brandt-interview|Brandt 2024]], 1:49:11–1:49:43). He gives no rules and no comparison. See [[discretionary-trading]].
 
 ## Related
 

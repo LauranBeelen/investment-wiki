@@ -11,7 +11,7 @@ updated: 2026-12-08
 
 Trading in which a person decides each entry and exit by judgment, as opposed to [[systematic-investing|systematic]] trading, where written and tested rules decide. This page records what one discretionary trader says about the difference, and how it compares with the wiki's one systematic trader.
 
-The page rests on an interview with Adam Grimes, who sells courses that teach discretionary trading. See [[adam-grimes]].
+The page rests on interviews with two chart traders: Adam Grimes, who sells courses that teach discretionary trading, and Peter Brandt. See [[adam-grimes]] and [[peter-brandt]].
 
 ## How it works
 
@@ -35,6 +35,18 @@ He describes a middle ground that he says many professionals use ([[rayner-adam-
 
 For years he managed trades that a colleague had entered on fundamental grounds. He says it worked because neither was attached to the other's half ([[rayner-adam-grimes-interview|Grimes 2023]], 1:49:57–1:50:29). His course separates the two skills in the same way, with trades entered at random so that only the management is practised ([[rayner-adam-grimes-interview|Grimes 2023]], 1:46:48–1:48:53).
 
+### A second discretionary trader
+
+Peter Brandt trades futures from chart patterns by judgment. His account differs from Grimes's in where the judgment sits.
+
+- **Finding the pattern is judgment, and fast.** He gives a weekly chart one second and holds that a pattern needing study is not one ([[rayner-peter-brandt-interview|Brandt 2024]], 1:11:41, 1:14:17).
+- **Most of what follows is routine.** Orders are placed once a day outside market hours. Size, first stop and the Friday exit follow fixed habits ([[rayner-peter-brandt-interview|Brandt 2024]], 1:19:30, 1:28:17, 1:34:01). He calls himself "a glorified order enterer" ([[rayner-peter-brandt-interview|Brandt 2024]], 1:18:26).
+- **Part of it he will not state.** He declines to give the moving-average rule behind one of his exits, saying everyone has to work out his own ([[rayner-peter-brandt-interview|Brandt 2024]], 1:50:13).
+- **He would not start this way now.** If he were starting today he "would probably go in the direction of systematic trading", which he says "just wasn't a career path" when he began. He tells anyone who wants to trade to learn to code, and cannot code himself ([[rayner-peter-brandt-interview|Brandt 2024]], 1:49:11–1:49:43).
+- **Temperament decides.** Trading is "a human endeavor" more than an intellectual one, and those who last do so through their emotional make-up, not their choice of settings ([[rayner-peter-brandt-interview|Brandt 2024]], 47:04–47:35, 1:47:09).
+
+The method is on [[classical-chart-patterns]].
+
 ## Evidence
 
 None is shown.
@@ -42,6 +54,7 @@ None is shown.
 - Grimes says his discretionary trading was "pretty consistently better" than his own systematic trading. He gives no figures, periods or account records ([[rayner-adam-grimes-interview|Grimes 2023]], 39:42).
 - Older systematic traders told him a good discretionary trader will beat a system, but that such traders are few and that doing it this year is no assurance for next year. He calls that "absolutely true" ([[rayner-adam-grimes-interview|Grimes 2023]], 39:42–40:13).
 - He recalls that neural networks were expected to take over trading in the 1990s and did not, and does not expect AI to do so now ([[rayner-adam-grimes-interview|Grimes 2023]], 39:12–39:42).
+- Brandt gives his share of losing trades and says a few trades carry each year, both from memory ([[rayner-peter-brandt-interview|Brandt 2024]], 1:21:01, 1:41:23). A long-term record is claimed for him outside this source and has not been verified. See [[peter-brandt]].
 
 ## Criticisms and limits
 
@@ -55,6 +68,8 @@ None is shown.
 > Grimes says his judgment did better than his systems and that his method cannot be turned into rules ([[rayner-adam-grimes-interview|Grimes 2023]], 39:42, 56:24–56:56). Cesar Alvarez trades only by coded and tested rules and treats untested ideas from magazines and websites as mostly false ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 22:16–22:47).
 >
 > Neither source is stronger. Both are tier 3 interviews with the same host, both speakers sell what they describe, and neither shows a record. They agree on more than they differ: both say that much of what is taught about trading fails when tested, both say published edges fade, and Grimes concedes that good discretionary traders are rare. The difference that matters for this project is practical. A rule set can be tested before money is risked, and judgment cannot.
+>
+> Peter Brandt adds a third voice, on Alvarez's side of the practical question. He has traded by judgment for fifty years and says someone starting now should learn to code and trade by rules ([[rayner-peter-brandt-interview|Brandt 2024]], 1:49:11–1:49:43). He does not say his judgment failed him. He says the other path did not exist when he began. He is tier 3 like the others and shows no record.
 
 ## In practice
 
@@ -65,13 +80,15 @@ A trading agent run by a language model is closer to discretionary trading than 
 ## Gaps
 
 - Any measured comparison of discretionary and systematic traders or funds.
-- A record of a discretionary trader that someone else has verified.
+- A record of a discretionary trader that someone else has verified. Brandt's is the nearest candidate; see [[source-suggestions-2026-12]].
 - Research on whether trading judgment can be learned, and how long it takes.
 
 ## Related
 
 - [[systematic-investing]]: the rule-based side.
 - [[price-action-patterns]]: what Grimes applies his judgment to.
+- [[classical-chart-patterns]]: what Brandt applies his to.
+- [[peter-brandt]]
 - [[technical-analysis]]
 - [[backtesting-pitfalls]]: why a tested rule is not proof either.
 - [[day-trading]]

@@ -49,6 +49,14 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 - He warns against tightening too fast, which produces "a constant string of very small losses which add up to a big loss" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:07:19), and says his stop decisions cannot be reduced to rules ([[rayner-adam-grimes-interview|Grimes 2023]], 1:35:20).
 - He often exits the whole position once the gain equals the amount first risked, which he says trades large wins for consistency ([[rayner-adam-grimes-interview|Grimes 2023]], 1:34:19).
 - He enters pullbacks with a buy stop order ([[rayner-adam-grimes-interview|Grimes 2023]], 1:08:21). That is an order to buy once the price rises to a set level (unsourced; he does not define it).
+- Peter Brandt, a futures trader, runs his whole method through orders that rest in the market. See [[classical-chart-patterns]].
+  - **Entry.** A buy stop above a chart pattern, placed before the session opens. He places and changes orders once a day, in the late afternoon, and not while his markets trade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:16:54, 1:19:30, 1:22:33).
+  - **Good for the week.** He enters the orders on Sunday and leaves them standing ([[rayner-peter-brandt-interview|Brandt 2024]], 1:15:21).
+  - **A stop attached to the entry.** The protective sell stop is tied to the entry order and becomes live the moment the entry fills. An order to take profit at the target follows, usually the same day ([[rayner-peter-brandt-interview|Brandt 2024]], 1:26:14–1:26:44).
+  - **Where the stop goes.** Below the low of the last full day inside the pattern, then up to the low of the breakout day and the low of any retest ([[rayner-peter-brandt-interview|Brandt 2024]], 1:37:44–1:38:16, 1:43:01–1:44:35). He rejects trailing stops set at a multiple of the average true range and wants a stop to sit at a bar he can see ([[rayner-peter-brandt-interview|Brandt 2024]], 1:37:13).
+  - **Touch, not close.** The stop acts as soon as the price reaches it. Waiting for the close could turn a loss of 30 basis points into 100 on a day of news ([[rayner-peter-brandt-interview|Brandt 2024]], 1:45:36–1:46:06).
+  - **Break-even fast.** His "driving ambition" is a stop at his entry price within a week, and on half of each trade within a day or two ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:35:40).
+  - **A time exit.** Any trade showing a loss on Friday is closed before the weekend ([[rayner-peter-brandt-interview|Brandt 2024]], 1:28:17).
 
 > [!warning] Conflict
 > Herk's tutorial puts a 10% trailing stop on every position and cuts at 7% down ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). Alvarez says that in his tests of mean reversion strategies each tighter stop made the results worse and no stop was best, and he counts "you always have to have stops" among the things traders wrongly believe ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:46:04).
@@ -56,6 +64,11 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 > They are not describing the same strategy. Herk's entries are a language model's judgment. Alvarez's are tested rules of one family, and he keeps stops on his other strategies. Alvarez is the stronger source: tier 3 against tier 4, and he describes tests where Herk describes a setting. He shows no results, and he controls risk by keeping positions small instead. What the two establish together is that a stop is a rule to test for the strategy at hand, not a default. See [[mean-reversion-trading]] and [[position-sizing]].
 >
 > Adam Grimes is a third voice: a stop on every trade, moved only tighter ([[rayner-adam-grimes-interview|Grimes 2023]], 1:33:15–1:33:46). His trades are continuation patterns held for days, not mean reversion, so he does not contradict Alvarez's test. He is tier 3 like Alvarez and, like him, shows no figures.
+
+> [!warning] Conflict
+> Brandt works to have his stop at break-even within a week and moves half of each trade there within a day or two ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:35:40). Grimes does not aim for a break-even stop, because his entry price is "just some number I made up" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:31:43), and he warns that tightening too fast produces "a constant string of very small losses which add up to a big loss" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:07:19).
+>
+> Neither source is stronger. Both are tier 3 interviews with the same host, both men trade by judgment, and neither shows what the practice did to his results. Their trades differ. Brandt enters breakouts from ranges weeks long and says the trades that pay are in profit from the first day ([[rayner-peter-brandt-interview|Brandt 2024]], 1:42:27–1:43:01). Grimes enters pullbacks and often takes profit at one unit of risk. Brandt also stops tightening once he is at break-even ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:47). Whether a quick move to break-even helps is a question to test for a given entry rule, like the stop itself.
 
 ## Evidence
 
@@ -69,6 +82,7 @@ There is none beyond demonstration. Four videos show orders being placed in a re
 - A demonstration shows how an app works. It shows nothing about returns or about the quality of the price obtained.
 - Tilbury's walkthrough is of his sponsor's app. Crosshill notes that Trading 212's home screen, with its most-traded stocks and top winners and losers, is built for active traders and should be ignored by a long-term investor ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
 - Herk's stops sit under entries chosen by a language model's "best judgment", in a live account, with no test of whether the 10% and 7% levels help. This is looser than the trader rules in this repo allow.
+- Brandt's statement that a trade at a loss on Friday usually shows a larger loss the next week is offered as experience, with no count ([[rayner-peter-brandt-interview|Brandt 2024]], 1:54:53). It could be tested.
 
 ## In practice
 
@@ -92,6 +106,7 @@ What the sources do not cover:
 - **Order routing.** Where an order is sent, who fills it and how a fractional share is held.
 - **How stop orders behave** when a price falls fast, and what they cost.
 - **Interactive Brokers.** No demonstration uses the broker the owner plans to trade through. See [[interactive-brokers]].
+- **Orders attached to other orders.** Brandt's stop goes live when his entry fills. No source shows how the owner's broker handles such an order.
 
 ## Related
 
@@ -103,3 +118,4 @@ What the sources do not cover:
 - [[leverage]]: margin calls, where the broker sells without an order from the customer.
 - [[technical-analysis]]: trading methods that depend on entry and stop levels.
 - [[price-action-patterns]]: the patterns Grimes places these stops around.
+- [[classical-chart-patterns]]: the patterns Brandt places his orders around.

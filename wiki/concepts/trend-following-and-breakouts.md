@@ -32,6 +32,24 @@ The locators refer to [[rayner-cesar-alvarez-interview|Alvarez 2024]]. He stress
 - **Profit targets** are there for a reason other than taking profit. Without one, a single holding such as Apple, Tesla or Nvidia can grow until the whole result depends on it. Selling at the target and often buying back soon after resets the position to normal size ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:04:42–1:06:46). See [[position-sizing]].
 - **Ranking** by how much a stock has risen over three, six or nine months is common for both. For trend following he finds that choosing low volatility stocks gives good returns and much smaller drawdowns ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:42:25–1:43:30).
 
+### Breakouts from a chart pattern, by judgment
+
+Peter Brandt also buys breakouts, in futures and without coded rules. His level is the boundary of a chart pattern 8 to 16 weeks long, not a yearly high, and his entry is a resting stop order a fraction of the average true range beyond it ([[rayner-peter-brandt-interview|Brandt 2024]], 1:12:14–1:12:44, 1:24:09–1:25:11). See [[classical-chart-patterns]].
+
+| | Alvarez's breakout rule | Brandt's practice |
+|---|---|---|
+| Market | Stocks | Futures |
+| Entry | A new yearly or all-time high | The break of a pattern's boundary |
+| Stop | Fixed, 10% or 15% | Below the last day inside the pattern, then moved to break-even within a week |
+| Target | 50% or 75% | The pattern's "measured move" |
+| Holding time | About six months at most | Losing trades a few days, winning ones a week to two months |
+| Decided by | Code | Judgment |
+
+Brandt's side of the table: [[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:28:48, 1:37:44–1:38:16, 1:51:15.
+
+- **Strongest first.** Among related markets he buys the one whose chart breaks out first and sells the weakest. He calls that relative strength read from the chart ([[rayner-peter-brandt-interview|Brandt 2024]], 2:06:22–2:07:57). Alvarez's ranking by how much a stock has risen is the same idea, computed.
+- **Stocks, as a supposition.** If he traded stocks, Brandt says, after a fall of 10% to 15% in the indexes he would look for those making new 52-week highs ([[rayner-peter-brandt-interview|Brandt 2024]], 2:05:50–2:06:22). He does not trade stocks.
+
 ## A moving average on the whole market
 
 A 200-day moving average of an index appears three times in the interview, as a simple switch:
@@ -54,6 +72,7 @@ None is shown.
 - A breakout-style strategy of his on S&P 500 stocks stopped working for two years and he dropped it. In early 2024 he was researching a replacement ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:21:49–1:22:20, 1:53:48–1:54:19).
 - He observes that momentum now builds and fades faster than in 1999, which he puts down to faster information ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 27:59–28:29).
 - Grimes trades continuation by judgment instead of by rule: a strong move, a reluctant pause, an entry as the move resumes. He gives no rules and no results. See [[price-action-patterns]].
+- Brandt says false breakouts are now standard and that he has to trade more patterns to find the ones that work ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23–1:55:56). He is wrong on 45% to 50% of his trades and says 10% to 15% of them carry the year ([[rayner-peter-brandt-interview|Brandt 2024]], 1:21:01, 1:41:23–1:42:27). No record is shown.
 
 ## Criticisms and limits
 
@@ -78,6 +97,7 @@ None is shown.
 
 - [[mean-reversion-trading]]
 - [[technical-analysis]]
+- [[classical-chart-patterns]], [[peter-brandt]]: breakouts from chart patterns, traded by judgment.
 - [[strategy-rotation-by-recent-performance]]: the same "follow recent strength" idea applied to strategies instead of stocks.
 - [[time-in-the-market]]: the case against stepping in and out of the market.
 - [[backtesting-pitfalls]]

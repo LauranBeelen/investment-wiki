@@ -22,6 +22,7 @@ Those posts are the first sources in the wiki that show result tables for any tr
 | An entry condition for a stock | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 1:00:33–1:01:37 | Trend following buys a stock that is above its average. See [[trend-following-and-breakouts]] |
 | A switch for the whole market | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 49:41, 1:25:55, 1:56:23 | A 200-day rule on an index fund as a filter, a benchmark and a fallback |
 | The centre of a channel | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:25:29 | Grimes gauges momentum by whether price reaches the outer band of a Keltner channel drawn around an average |
+| A rough measure of trend, for exits | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:49:43–1:50:44, 2:00:03 | Brandt wants price above rising 8-day and 18-day averages while he holds a long trade, and exits half of it when either turns. He withholds the exact rule |
 
 ## What the tests show
 
@@ -98,6 +99,7 @@ Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-in
 - **Partly unshown.** The other periods, the exponential averages and the fading of the 200-day effect are reported in words.
 - **Significance is handled unevenly.** Two posts give p-values or significance marks. Two tell the reader what is significant.
 - **He has a view.** The posts open with the conclusion that popular tools are "meaningless" ([[grimes-death-cross|Grimes Sep 2014a]], para. 1). The tests support much of that, and the 200-day table less than he says.
+- **A user who dismisses the settings.** Brandt calls arguments over the length or type of an average "so much BS", and says of his own 8 days that 6 or 10 would do ([[rayner-peter-brandt-interview|Brandt 2024]], 46:04, 1:49:43). That fits Grimes's finding that no length is special ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11). It comes with no test of the exit he uses them for.
 
 ## In practice
 
@@ -119,4 +121,4 @@ A moving-average rule is one of the few ideas on the wiki's trading pages that c
 - [[backtesting-pitfalls]]: the method lessons in these posts.
 - [[strategy-decay]]: the rule that stopped working.
 - [[time-in-the-market]]: the case against stepping in and out.
-- [[adam-grimes]], [[cesar-alvarez]]
+- [[adam-grimes]], [[cesar-alvarez]], [[peter-brandt]]

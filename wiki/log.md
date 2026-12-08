@@ -142,3 +142,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as limits: the posts contain no statistical test; they measure where pullbacks end and do not test a trading rule; the intraday tests he mentions in the interview are not in them.
 - All six queued articles from the blog are now read. Eleven videos remain queued. Next: [[rayner-peter-brandt-interview]].
 
+## [2026-12-08] ingest | Trading For A Living (With Peter Brandt)
+
+- Source: [[rayner-peter-brandt-interview]], a 2:16 interview by Rayner Teo, uploaded 14 March 2024. Tier 3, as confirmed by the owner after a takeaways note: an identifiable professional on his own trading, with no record shown.
+- New pages: [[peter-brandt]] and [[classical-chart-patterns]]. The second is a concept page that sets what he specifies beside what he withholds. There is no strategy page, as the owner chose: finding the pattern is his judgment and two rules are not given.
+- Extended: [[position-sizing]] (0.6% to 0.8% of capital at risk per trade), [[order-types]] (resting and attached orders, break-even stops, the Friday exit), [[technical-analysis]], [[moving-averages]], [[trend-following-and-breakouts]], [[strategy-decay]], [[discretionary-trading]], [[day-trading]], [[investment-industry-incentives]] (firms that charge traders to be tested, as a section, as the owner chose), [[rayner-teo]], [[overview]].
+- Contradictions marked: on [[order-types]], Brandt's quick move to break-even against Grimes's refusal of break-even stops, neither stronger; on [[classical-chart-patterns]], Brandt's preference for obvious patterns against Grimes's sort of his own trades, Grimes slightly stronger. On [[discretionary-trading]] Brandt is added as a third voice: he would trade by rules if he started now.
+- Recorded as limits: no record is shown; his statement that risking 4% a trade means ruin has no derivation; he rejects probability for patterns and then makes a probability claim about Friday losers; he trades futures only.
+- His remarks on Bitcoin stay on the source page, since crypto is out of scope.
+- A web search found a paid membership on his website and several differing figures for his long-term return. They are recorded on [[source-suggestions-2026-12]] as pointers, not as wiki facts. Added to the suggested sources: Schwager's "Unknown Market Wizards", Brandt's own book, and the two books the patterns come from.
+- All three Rayner Teo interviews are now read. Ten videos remain queued.

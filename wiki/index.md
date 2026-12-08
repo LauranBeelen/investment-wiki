@@ -28,6 +28,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[grimes-moving-averages-digging-deeper]]: Adam Grimes's blog, October 2014. Fading closes through an average in stocks, futures and currencies; the effect turns out to be mean reversion. The wiki's most detailed result tables.
 - [[grimes-testing-fibonacci-part-1]]: Adam Grimes's blog, November 2013. Where about 83,000 pullbacks ended, in stocks, futures, currencies and random data: no clustering at Fibonacci ratios. No statistical test.
 - [[grimes-fibonacci-conclusions-part-2]]: Adam Grimes's blog, November 2013. What he takes from that test, and his speculation on why the ratios stay popular. No new data.
+- [[rayner-peter-brandt-interview]]: Peter Brandt, futures trader of fifty years, interviewed by an admirer, early 2024. Classical chart patterns, under 1% of capital at risk per trade, break-even stops, and his statement that patterns fail more than they did. No record shown.
 
 ### Tier 4
 
@@ -53,7 +54,6 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
-- [[rayner-peter-brandt-interview]]: Rayner Teo with Peter Brandt, 2024.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[trading-channel-day-trading-strategy]]: The Trading Channel's day-trading tutorial, 2021.
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book, read in full, 2024.
@@ -102,18 +102,19 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 ### Trading
 
-- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary, several dismissals, and one chart trader's list of tools that failed his tests, two of them with published tables.
+- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary, several dismissals, one chart trader's list of tools that failed his tests, two of them with published tables, and a second chart trader's list of what he keeps.
 - [[moving-averages]]: How sources use moving averages and what one set of published tests found. As levels and crossover signals: nothing. As a switch for the whole market: open.
 - [[fibonacci-levels]]: The claim that pullbacks stop at fixed ratios, and one set of data that shows no such clustering. Short page.
 - [[price-action-patterns]]: Four chart patterns as one trader describes them. No rules, so nothing to test.
-- [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. One trader's account; the conflict with the rule-based view is marked.
+- [[classical-chart-patterns]]: Head and shoulders, rectangles and triangles as one futures trader uses them, with what he specifies set apart from what he withholds. Not testable as stated.
+- [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. Two traders' accounts; the conflict with the rule-based view is marked.
 - [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
 - [[backtesting-pitfalls]]: How a test on past prices misleads, one practitioner's checks, and the method lessons from a set of published tests.
-- [[strategy-decay]]: Why trading edges shrink, how hard it is to tell that a strategy is broken, and one published rule before and after.
+- [[strategy-decay]]: Why trading edges shrink, how hard it is to tell that a strategy is broken, one published rule before and after, and a chart trader who says his patterns fail more than they did.
 - [[mean-reversion-trading]]: Buying short falls for a bounce. One practitioner's account, including his case against stop-losses, and one published test with numbers.
-- [[trend-following-and-breakouts]]: Buying new highs or stocks above a moving average; exits and ranking as one practitioner recalls them.
-- [[position-sizing]]: How much per trade. Equal sizes, size as the risk control, and the limits different sources use.
+- [[trend-following-and-breakouts]]: Buying new highs or stocks above a moving average, with exits and ranking as one practitioner recalls them, and breakouts from chart patterns as a futures trader describes them.
+- [[position-sizing]]: How much per trade. Equal sizes, size as the risk control, risk per trade as a share of capital, and the limits different sources use.
 - [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
 - [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
@@ -138,8 +139,9 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
 - [[adam-grimes]]: Discretionary chart trader, author and course seller; what he says he tested, what his blog shows, and how to weigh it.
+- [[peter-brandt]]: Futures trader who uses classical chart patterns; what he says about sizing, stops and decay, and why his record is still a claim.
 - [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
-- [[rayner-teo]]: Trading creator and interview host; two interviews read, two videos queued.
+- [[rayner-teo]]: Trading creator and interview host; three interviews read, one video queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
 - [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
 - [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.

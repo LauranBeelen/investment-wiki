@@ -86,6 +86,17 @@ How to spot these patterns as a viewer is on [[finance-video-red-flags]].
 
 Grimes's first broker, in 1995, charged $100 for each completed trade on a $3,000 account. When a few hundred dollars were left, the broker called to recommend a call option; when Grimes said his chart pointed down, the broker recommended a put instead. Grimes took from it that the business was "sales-driven" and that nobody advising him knew more than he did ([[rayner-adam-grimes-interview|Grimes 2023]], 22:03, 26:11–27:14). He adds that commissions are now zero in many markets ([[rayner-adam-grimes-interview|Grimes 2023]], 1:55:07). The wiki has no source on how brokers that charge no commission are paid.
 
+### Firms that charge traders to be tested
+
+Peter Brandt separates two things that share the name "prop firm". See [[peter-brandt]].
+
+- **Proprietary trading as he knew it.** A firm trades its own money and pays its traders. Commodities Corporation gave him money to trade in 1986 after seeing three years of his account statements and interviewing him, and paid him 5% of the sum a year plus 15% of net profits ([[rayner-peter-brandt-interview|Brandt 2024]], 1:07:24–1:09:32).
+- **"We fund you" firms today.** The applicant pays a monthly fee to trade a paper account on trial, in the hope of being given money to trade. Brandt says the applicant is "getting ripped off" and calls these "robber scam prop firms" ([[rayner-peter-brandt-interview|Brandt 2024]], 59:35–1:00:06, 1:08:58).
+
+He states the contrast as "prop firms would pay me" against "you have to pay him to paper trade" ([[rayner-peter-brandt-interview|Brandt 2024]], 1:08:58). This page's reading of it: in the first model the firm earns only if the trader makes money, and in the second it is paid by the applicant whether or not anyone is ever funded. He names no firm and gives no figures, and the wiki holds no source on how such programmes work.
+
+He also recalls what a trade cost a customer when he began: $50 a contract for a round trip, against a couple of dollars or nothing now ([[rayner-peter-brandt-interview|Brandt 2024]], 1:01:42).
+
 ## Evidence
 
 - **Grantham's show of hands.** In 1998–99 he spoke at what the captions give as "the annual bash of the Society of Analysts". Of 1,200 people in the room, 400 raised a hand as full-time stock market experts. All 400 agreed that a fall from the then 31 times earnings to "a more normal 17" within ten years would guarantee a major bear market, and fewer than 1% thought the fall would not happen. The people speaking for the large firms on the same stage told him not to get excited. He calls this "a huge betrayal of trust" and says the same is happening now ([[doac-grantham-bubble-warning|Grantham 2026]], 12:26–15:02).
@@ -116,6 +127,7 @@ Resting on [[doac-grantham-bubble-warning|Grantham 2026]], [[doac-cathie-wood-in
 - The event and year behind Grantham's show of hands, from a second source.
 - What GMO and ARK sell and charge, from their own documents.
 - How advice and fund distribution are paid for in Switzerland.
+- How "funded trader" programmes work, what they charge and what share of applicants is ever paid. Regulators' statements would be the place to look.
 
 ## Related
 
@@ -127,3 +139,4 @@ Resting on [[doac-grantham-bubble-warning|Grantham 2026]], [[doac-cathie-wood-in
 - [[market-bubbles]]: why warnings are rare, on Grantham's account.
 - [[index-funds]]: the evidence on active against passive funds.
 - [[beginner-investing-videos-compared]]: the creator videos side by side.
+- [[peter-brandt]]: the source of the remarks on firms that charge traders to be tested.

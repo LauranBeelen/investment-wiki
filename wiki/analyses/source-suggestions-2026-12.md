@@ -53,7 +53,7 @@ Queued, with transcripts captured:
 |---|---|---|
 | [[rayner-cesar-alvarez-interview]] | 2:00 | A system tester on which rules survive testing; closest to the systematic approach. Read on 2026-12-08 |
 | [[rayner-adam-grimes-interview]] | 2:06 | A trader who writes about the statistics behind chart patterns. Read on 2026-12-08 |
-| [[rayner-peter-brandt-interview]] | 2:16 | A veteran chart trader on risk and on how often he is wrong |
+| [[rayner-peter-brandt-interview]] | 2:16 | A veteran chart trader on risk and on how often he is wrong. Read on 2026-12-08 |
 | [[rayner-stock-trading-course]] | 1:37 | The channel's full beginner course, as a statement of what is taught |
 | [[trading-channel-day-trading-strategy]] | 0:45 | One complete rule set, which could become a strategy page to test |
 | [[cameron-how-to-day-trade-audiobook]] | 4:31 | His whole method in one place, as a book reading |
@@ -83,6 +83,8 @@ Shortlisted but not captured, because YouTube returned no captions for them: The
 Left out on purpose: forex courses (outside the wiki's scope), daily trade recaps, "how I turned $X into $Y" challenge videos, and equipment and platform reviews.
 
 **A caution on Warrior Trading.** A web search on 2026-12-08 found that the US Federal Trade Commission settled with Warrior Trading and Ross Cameron in April 2022. The FTC alleged that the company's earnings claims were misleading and that most customers lost money; the settlement included a $3 million judgment and a bar on unsubstantiated earnings claims. The company's own statement says the settlement concerns disclaimers and that the truth of Cameron's results was not in question. These are search results, not an ingested source: the FTC's complaint and order are public and would be a tier 1 source worth ingesting before the channel's videos are read (ftc.gov, "FTC v. Warrior Trading"). Until then the channel's result claims should be read with that in mind.
+
+**A note on Peter Brandt's record.** A web search on 2026-12-08 found the following. His website, which the interview's description links, sells a yearly "Factor" membership; an undated checkout page listed it at $247 a year. The same site gives an annual compounded return of 41.6% for his trading. A press piece repeats 41% "at last audit" and names no auditor. Jack Schwager's book "Unknown Market Wizards" is reported to give 58% a year over 27 years, with very high volatility. These are pointers, not wiki facts: none of them has been read, the figures disagree, and no audit has been seen. Until one of the sources listed under "Sixth" below is read, the record on [[peter-brandt]] stays a claim and [[rayner-peter-brandt-interview]] stays tier 3.
 
 ### Suggested sources (unsourced)
 
@@ -153,8 +155,11 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 
 | Source | Tier | Fills |
 |---|---|---|
-| Lo, Mamaysky and Wang, "Foundations of Technical Analysis" (2000); Park and Irwin's survey of technical-analysis studies (2007) | 2 | [[technical-analysis]] |
+| Lo, Mamaysky and Wang, "Foundations of Technical Analysis" (2000); Park and Irwin's survey of technical-analysis studies (2007) | 2 | [[technical-analysis]]; the first is the candidate test of the shapes on [[classical-chart-patterns]] |
 | Adam Grimes, "The Art and Science of Technical Analysis" | 2 | The book behind one queued interview |
+| Jack Schwager, "Unknown Market Wizards", the chapter on Peter Brandt. Added 2026-12-08 | 2 | [[peter-brandt]]'s record as reported by an author who is not a trading creator. It would decide whether his interview can move to tier 2 |
+| Peter Brandt, "Diary of a Professional Commodity Trader". Added 2026-12-08 | 2–3 | His own account of his trades over a period, and the rules he withholds in the interview. See [[classical-chart-patterns]] |
+| Edwards and Magee, "Technical Analysis of Stock Trends"; Richard Schabacker, "Technical Analysis and Stock Market Profits". Added 2026-12-08 | 2 | The books the classical chart patterns come from |
 | European regulators' required disclosures of the share of retail accounts that lose money on leveraged products | 1 | Retail outcomes |
 | FTC v. Warrior Trading: complaint and order (2022) | 1 | How trading courses are sold. See [[finance-video-red-flags]] |
 

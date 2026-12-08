@@ -47,7 +47,9 @@ Anything he says about how traders should learn, or about the value of his patte
 - **Day trading:** the hardest kind, with the statistics against it. See [[day-trading]].
 - **The industry:** many who claim to make money trading do not, and his first broker's advice followed commissions. See [[finance-video-red-flags]] and [[investment-industry-incentives]].
 
-How he compares with the wiki's other practitioner, [[cesar-alvarez]]: both say that most published trading ideas fail when tested and that published edges fade. They differ on method. Alvarez trades only by coded rules and withholds them. Grimes trades by judgment and says rules cannot capture it. Neither shows a record.
+How he compares with [[cesar-alvarez]], the wiki's tester of trading rules: both say that most published trading ideas fail when tested and that published edges fade. They differ on method. Alvarez trades only by coded rules and withholds them. Grimes trades by judgment and says rules cannot capture it. Neither shows a record.
+
+A third practitioner, [[peter-brandt]], also trades by judgment, in futures. He and Grimes disagree on break-even stops and on whether an obvious pattern is a better one. See [[order-types]] and [[classical-chart-patterns]].
 
 ## Related
 
