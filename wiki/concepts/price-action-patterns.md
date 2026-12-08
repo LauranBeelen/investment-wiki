@@ -1,7 +1,7 @@
 ---
 type: concept
 title: Price action patterns
-aliases: ["failure test", "2B", "pullback", "bull flag", "bear flag", "complex pullback", "anti", "snap pullback", "price action"]
+aliases: ["failure test", "pullback", "bull flag", "bear flag", "complex pullback", "anti", "snap pullback", "price action"]
 tags: [trading, technical-analysis, patterns]
 created: 2026-12-08
 updated: 2026-12-08
