@@ -97,3 +97,8 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Nothing read or filed yet. [[rayner-adam-grimes-interview]] is read and waits for the owner's reply to the takeaways note.
 - Eighteen sources are now queued.
 
+
+## [2026-12-08] setup | Image host for the Grimes articles allowed
+
+- `storage.ghost.io` is now on the environment's allowed hosts, so the 24 chart and table images in the six queued Grimes articles can be opened when each article is read. Checked with one table image from [[grimes-200-day-moving-average]], which was legible.
+- The images stay on their host. Binaries are not committed; figures taken from an image are written onto the source page at ingest.
