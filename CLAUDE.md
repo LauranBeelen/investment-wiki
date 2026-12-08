@@ -21,7 +21,7 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 | `wiki/<type>/` | The pages, one folder per page type (see "Page types"). |
 | `templates/` | Skeleton for each page type. |
 | `tools/wiki_lint.py` | Mechanical health check: `uv run tools/wiki_lint.py`. |
-| `tools/check_locators.py` | Checks that every timestamp cited beside a source link exists in that source's transcript: `python3 tools/check_locators.py`. |
+| `tools/check_locators.py` | Checks that every timestamp or paragraph number cited beside a source link exists in that source's capture: `python3 tools/check_locators.py`. |
 | `tools/youtube_capture.py` | Captures a YouTube video's captions, chapters and description into `raw/transcripts/`. |
 | `tools/article_capture.py` | Captures a web article's text into `raw/articles/`, with numbered paragraphs for citing. |
 | `tools/feeds_into.py` | Rebuilds the "Feeds into" list on every ingested source page from the pages that cite it: `python3 tools/feeds_into.py`. Run it before the checks. |
@@ -138,7 +138,7 @@ When the owner points at a whole channel, feed or archive, list what is there, p
 
 ### Lint
 
-1. Run `uv run tools/wiki_lint.py`: broken links, orphan pages, pages missing from the index, missing frontmatter. Run `python3 tools/check_locators.py`: cited timestamps that are not in the transcript.
+1. Run `uv run tools/wiki_lint.py`: broken links, orphan pages, pages missing from the index, missing frontmatter. Run `python3 tools/check_locators.py`: cited timestamps and paragraph numbers that are not in the capture.
 2. Then check by reading: contradictions between pages, dated facts older than a year, claims with no citation, concepts mentioned on several pages that lack their own page, pages that discuss the same thing without linking to each other, claims that rest on tier 4 sources alone, sources still queued, an overview that has fallen behind.
 3. Fix what can be fixed. List what needs a new source and suggest where to look, and suggest questions worth asking next.
 4. Log it and commit as `lint: <date>`.
