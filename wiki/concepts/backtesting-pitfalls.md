@@ -81,6 +81,17 @@ Grimes's blog posts on moving averages and on Fibonacci ratios show their method
 
 These posts also show the limits of such tests. A result that is "not statistically significant" has not been shown to be zero; see the synthesis on [[moving-averages]].
 
+## Examples in place of a test
+
+A creator tutorial shows what a setup looks like when it is presented with examples and no test. See [[pullback-to-broken-swing-level]].
+
+- **Chosen examples.** It shows three charts, all winners. The author says of chart examples on YouTube that people cherry-pick them and "i do it too" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 11:58).
+- **Labels applied with hindsight.** His trend rule confirms a pullback low only once price has made a new high ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 05:47). On a finished chart every such low is already visible. A test has to label each bar using only the bars before it.
+- **Winners counted afterwards.** On one chart he says a trader following the trend "would have won one two three four possibly five different trades" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 15:36). The trades are read off the finished chart.
+- **A win rate without a sample.** About half the trades win at two to one, "at least from my own point of view and my own trading" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 31:18, 40:37). No count, period, market or cost is given.
+- **"Proven."** The word is used for his own experience of the setup over nearly a decade ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11).
+- **An outcome shown after an edit.** The one trade presented as live is already open when the recording starts, and its result appears after a cut ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:04–02:35).
+
 ## Evidence
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
@@ -105,6 +116,7 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 
 ## Related
 
+- [[pullback-to-broken-swing-level]]: a setup that has examples and no test.
 - [[strategy-decay]]: what happens after a sound backtest.
 - [[systematic-investing]]
 - [[strategy-rotation-by-recent-performance]]: his answer to not knowing when a strategy has died.

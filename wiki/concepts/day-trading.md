@@ -32,6 +32,12 @@ Other sources touch it only in passing:
 - Tilbury places day traders at the technical end of a scale that has long-term investors at the other ([[tilbury-68k-month-stocks|Tilbury 2023]], 07:12).
 - One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37).
 
+A creator who sells day-trading education frames it differently:
+
+- Steven Hart says the biggest reason day traders fail is that they have no strategy they can stay consistent with, or that they trade one that loses ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 00:00). His remedy is a setup he calls rules-based, though he says its trend step cannot be made fully objective ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 04:13). See [[pullback-to-broken-swing-level]].
+- The setup is not specific to day trading. He says he uses it on every time frame, and one of his three examples is held through a gap between sessions ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 03:07, 39:36).
+- He claims that about half of its trades win at two to one, and shows no record ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 40:37).
+
 ## Evidence
 
 None. Grimes appeals to statistics without naming them, and the creators give no source. What the sources share is a direction: nobody in the wiki says day trading pays for most people who try it. That agreement is between unsupported statements and proves nothing by itself. See [[technical-analysis]] for the same gap.
@@ -41,7 +47,12 @@ None. Grimes appeals to statistics without naming them, and the creators give no
 - **A seller of swing-trading courses is saying swing trading is better.** Grimes teaches the daily-chart patterns he favours here.
 - **No costs or taxes.** No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax.
 - **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. It is listed as a gap in [[source-suggestions-2026-12]].
-- **The queued sources are from the other side.** Five queued videos come from channels that teach day trading and sell courses on it. Four are from a company that, according to a web search recorded in [[source-suggestions-2026-12]], settled with a US regulator in 2022 over its earnings claims.
+- **The queued sources are from the other side.** Four queued videos come from a company that teaches day trading and sells courses on it. According to a web search recorded in [[source-suggestions-2026-12]], it settled with a US regulator in 2022 over its earnings claims.
+
+> [!warning] Conflict
+> Hart puts day traders' failure down to the lack of a consistent strategy ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 00:00). Grimes says day trading is the hardest kind of trading in itself, that the statistics are against it, and that most people do better on daily charts ([[rayner-adam-grimes-interview|Grimes 2023]], 1:38:57–1:39:28, 1:40:31).
+>
+> Grimes is the stronger source, tier 3 against tier 4. Both sell what their diagnosis points to: Grimes teaches trading on daily charts, and Hart's sentence opens a video that sells a strategy course. Neither cites data.
 
 ## Gaps
 
@@ -57,3 +68,4 @@ None. Grimes appeals to statistics without naming them, and the creators give no
 - [[order-types]]
 - [[investor-behaviour]]
 - [[finance-video-red-flags]]: how trading courses are sold.
+- [[pullback-to-broken-swing-level]]: a creator's setup sold as a day-trading strategy.

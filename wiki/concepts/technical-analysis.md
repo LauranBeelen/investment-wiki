@@ -24,6 +24,8 @@ A 12-minute creator video runs through 22 tools. They fall into four families ([
 
 Mark Tilbury gives the same short list for beginners: trend, support and resistance, volume, and moving averages such as the 50-day ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 28:29). He places technical and fundamental analysis at two ends of a scale, with day traders at the technical end ([[tilbury-68k-month-stocks|Tilbury 2023]], 07:12).
 
+One creator tutorial builds a full setup from three of these tools: swing structure to define the trend, a broken support or resistance level as the place to trade, and a double top or bottom as the trigger ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11). It is the only source in the wiki that states an entry, a stop and a target together, and it shows no test. See [[pullback-to-broken-swing-level]].
+
 ## Evidence
 
 The creator videos show none. Two practitioners describe tests in interviews, and one of them, Adam Grimes, publishes result tables on his blog. A third, Peter Brandt, describes fifty years of practice and no test.
@@ -31,6 +33,7 @@ The creator videos show none. Two practitioners describe tests in interviews, an
 - The glossary video shows each tool on one hand-picked chart and offers no test, hit rate or sample, including for its statement that one Fibonacci level is "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). It presents moon phases in the same voice as moving averages ([[data-trader-every-trading-strategy|Data Trader 2024]], 04:04).
 - Statements that most short-term traders lose are just as unsupported. One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
 
+- The tutorial with the full setup shows three winning examples and claims about 50% winners at two to one, from its author's own trading and with no sample ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 31:18, 40:37). He says of chart examples on YouTube that people cherry-pick them and "i do it too" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 11:58).
 - Grimes says of day traders that "the statistics overwhelmingly say you're not going to make money", and names no statistics ([[rayner-adam-grimes-interview|Grimes 2023]], 1:40:31). See [[day-trading]].
 - A tester of trading rules says that when he began checking what he read in magazines and on websites, around 2000, a lot of it "really didn't test out" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 22:47). He goes on to describe families of price-based rules that he says do pass his tests, on [[mean-reversion-trading]] and [[trend-following-and-breakouts]]. He gives neither the rules nor the results.
 
@@ -100,7 +103,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
 - A published test of the classical chart patterns with exact definitions. A candidate is listed on [[source-suggestions-2026-12]].
-- Queued sources that may help: course-style videos from three trading channels. They are listed in [[index]] and have not been read.
+- Queued sources that may help: course-style videos from two trading channels. They are listed in [[index]] and have not been read.
 
 ## Related
 
@@ -113,5 +116,6 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[finance-video-red-flags]]: how trading courses are sold.
 - [[price-action-patterns]], [[discretionary-trading]], [[day-trading]]: one chart trader's patterns, his case for judgment, and the odds of the shortest time frame.
 - [[classical-chart-patterns]], [[peter-brandt]]: a futures trader's use of the classical shapes.
+- [[pullback-to-broken-swing-level]]: a creator's setup with a stated entry, stop and target, kept as an untested idea.
 - [[moving-averages]]: the uses of one tool and the only tests of it in the wiki.
 - [[fibonacci-levels]]: the claim and the one set of data on it.

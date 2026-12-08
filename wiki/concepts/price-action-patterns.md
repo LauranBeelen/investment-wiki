@@ -55,6 +55,10 @@ Locators are to [[rayner-adam-grimes-interview|Grimes 2023]].
 - Unlike a standard pullback, the bounce often forms near the moving average in the middle of his Keltner channels, before price has reached the outer channel ([[rayner-adam-grimes-interview|Grimes 2023]], 1:25:29–1:26:31).
 - He says he has known several people who built a trading career on this pattern alone ([[rayner-adam-grimes-interview|Grimes 2023]], 1:23:22).
 
+### A creator's version with stated rules
+
+One tutorial teaches a pullback setup of the same family and calls it rules-based: the trend from a higher time frame, a return to a level the trend broke, and a double top or bottom as the trigger ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11). Its author gives an entry, a stop and a target, which Grimes does not. He also says, as Grimes does, that picking the swing points cannot be made fully objective ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 04:13, 18:13). The tutorial is tier 4 and untested. See [[pullback-to-broken-swing-level]].
+
 ## Stops
 
 How he manages the trade once it is open is on [[order-types]]. The part specific to the patterns:
@@ -80,7 +84,7 @@ None is shown, and one of his own findings cuts against reading patterns closely
 
 ## In practice
 
-Nothing here can become a strategy page. A strategy page needs rules that could be tested, and the source of these patterns says they cannot be written as rules. They are recorded so that the wiki can recognize the terms when other sources use them.
+Nothing here can become a strategy page. A strategy page needs rules that could be tested, and the source of these patterns says they cannot be written as rules. They are recorded so that the wiki can recognize the terms when other sources use them. The one pullback setup with a strategy page comes from a different source and is untested; see [[pullback-to-broken-swing-level]].
 
 ## Gaps
 
@@ -96,3 +100,4 @@ Nothing here can become a strategy page. A strategy page needs rules that could 
 - [[discretionary-trading]]
 - [[order-types]], [[position-sizing]]
 - [[day-trading]]
+- [[pullback-to-broken-swing-level]]

@@ -159,5 +159,6 @@ Recorded because it is the conflict of interest. The description is his own.
 
 - Concepts: [[backtesting-pitfalls]], [[classical-chart-patterns]], [[day-trading]], [[discretionary-trading]], [[fibonacci-levels]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[moving-averages]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[trend-following-and-breakouts]]
 - Entities: [[adam-grimes]], [[larry-connors]], [[rayner-teo]]
+- Strategies: [[pullback-to-broken-swing-level]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: his test of fundamental rules at short horizons; his remarks on the gold market and on all-time highs in November 2023.

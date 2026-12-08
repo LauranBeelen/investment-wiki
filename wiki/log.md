@@ -152,3 +152,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - His remarks on Bitcoin stay on the source page, since crypto is out of scope.
 - A web search found a paid membership on his website and several differing figures for his long-term return. They are recorded on [[source-suggestions-2026-12]] as pointers, not as wiki facts. Added to the suggested sources: Schwager's "Unknown Market Wizards", Brandt's own book, and the two books the patterns come from.
 - All three Rayner Teo interviews are now read. Ten videos remain queued.
+
+## [2026-12-08] ingest | The Only Day Trading Strategy You Will Ever Need (The Trading Channel)
+
+- Source: [[trading-channel-day-trading-strategy]], a 45-minute tutorial by Steven Hart, uploaded 16 June 2021. Tier 4, as confirmed by the owner after a takeaways note: creator content from a seller of trading mentorship, with three chosen examples and no test.
+- It was queued as "one complete rule set" and is not one. Entry, stop and target are stated; the trend and the level they depend on are judgment, by the author's own repeated statement.
+- New strategy page, as the owner chose: [[pullback-to-broken-swing-level]], status `idea`. It lists what the source specifies, what it leaves open and what a test would need. It is framed for stocks and funds. The source's currency and Litecoin examples stay on the source page.
+- Extended: [[day-trading]], [[price-action-patterns]], [[technical-analysis]], [[backtesting-pitfalls]] (examples in place of a test), [[finance-video-red-flags]], [[investment-industry-incentives]], [[order-types]], [[position-sizing]], [[classical-chart-patterns]], [[overview]].
+- Contradiction marked on [[day-trading]]: why day traders fail, Hart against Grimes, Grimes stronger.
+- Recorded as limits: the claimed result of about 50% winners at two to one has no sample; the one "live" trade is shown after an edit; no costs; the stop differs between examples; one example is not a day trade.
+- No further videos from this channel are queued, as the owner chose. Nine videos remain queued.

@@ -117,6 +117,7 @@ The parts that do not depend on the pattern could be tested with any entry rule.
 - [[price-action-patterns]]: the patterns Adam Grimes trades.
 - [[technical-analysis]]
 - [[trend-following-and-breakouts]]: breakouts entered by rule.
+- [[pullback-to-broken-swing-level]]: a creator's setup that enters on the return to a broken level and uses a double bottom as its trigger.
 - [[strategy-decay]]
 - [[position-sizing]], [[order-types]]
 - [[discretionary-trading]]

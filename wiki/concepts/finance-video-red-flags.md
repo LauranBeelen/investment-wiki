@@ -29,6 +29,7 @@ A finance video has three layers that can each say something different: the titl
 | [[fintek-buffett-advice-2026\|Fin Tek 2025]] | Buffett's advice "for 2026" | Old, general clips; the application to 2026 is the host's |
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]] | "Before it's too late" | She says it is not a view that America is doomed (08:18) |
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | "Trading Strategies That Work" | The guest declines to give the rules of any strategy he trades (31:35) |
+| [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | "The Only Day Trading Strategy You Will Ever Need"; the description calls it "rules-based and profitable" | He says repeatedly that the trend step cannot be made objective (04:13, 08:21, 18:13, 33:22), and no result is shown |
 
 ### Titles are re-dated to look current
 
@@ -52,6 +53,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A paid community that holds the setup document ([[herk-claude-24-7-trader|Herk 2026]]).
 - A "secret checklist" sign-up inserted into someone else's lecture ([[buffett-lecture-investor-center|Buffett lecture]], 08:52).
 - The guest's own funds as the answer to "where should I put $1,000?" ([[doac-cathie-wood-interview|Wood 2025]], 59:24).
+- A mentorship programme with weekly trade alerts, pitched at the end of a strategy tutorial and placed first in its description, which also seeks "500 new or struggling traders" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 43:12–44:14).
 
 ### Words are put in someone's mouth
 
@@ -64,6 +66,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - "Regulated by an official board" in the opening, while the description says she gives no investment advice ([[nischa-what-id-buy-2026|Shah Jul 2026]], 00:00).
 - "Former financial advisor" ([[yang-investing-2026-beginners-guide|Yang 2025]], 00:00); eighteen years at an unnamed firm ([[crosshill-investing-2026-europe|Crosshill 2025]]); "40 years" of investing in one video and 35 in another six months earlier ([[tilbury-changing-investing-ai|Tilbury Mar 2026]]; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 00:00).
 - An anonymous narrator with no stated background at all ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]]; [[data-trader-every-trading-strategy|Data Trader 2024]]).
+- "Honest Trading Coach", "top 15 Trading educator on YouTube" and systems "used by top traders around the world", all from the uploader's own description ([[trading-channel-day-trading-strategy|Trading Channel 2021]]).
 
 ### Guarantees and absolutes
 
@@ -72,6 +75,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - "The stock market always wins"; "you haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30, 15:00).
 - An index fund "can't hurt me" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 06:50).
 - Precious metals "will always rise" with inflation; land's "demand will never fall" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 01:02, 08:49).
+- "The only day trading strategy you will ever need" as a title; a refund offer called "kind of a no risk offer"; a risk plan said to cut the chance of losing an account "by 99" percent ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 41:40, 44:14).
 
 ### Numbers without a source, repeated from video to video
 
@@ -88,6 +92,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - About 50% in 2023 for a strategy the guest sells signals for, quoted from memory ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:12:59).
 - A win rate of "a little bit more than 50%", hedge fund clients "whose names you would know" and a correctly called top in gold, with nothing shown and nobody named ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:04, 1:39:28, 2:00:57).
 - The same guest says it of his own field: there are "a lot of people who are claiming to make money who don't actually make money" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:54:36). The mail-order course that started him promised millions from a few hundred dollars, which he calls "essentially scam marketing" ([[rayner-adam-grimes-interview|Grimes 2023]], 21:02).
+- A trade presented as live whose outcome appears after an edit, said to have made "over a couple of thousand dollars", and a win rate near 50% at two to one quoted from the author's own trading ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:35, 40:37).
 
 ### The interviewer has a stake
 

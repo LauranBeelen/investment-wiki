@@ -7,7 +7,7 @@ updated: 2026-12-08
 
 # Overview
 
-The wiki rests on 30 sources: one chairman's letter, 23 YouTube videos and six blog articles. Another 10 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 31 sources: one chairman's letter, 24 YouTube videos and six blog articles. Another 9 videos are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
@@ -16,7 +16,7 @@ The wiki rests on 30 sources: one chairman's letter, 23 YouTube videos and six b
 | 1, primary records | 0 | |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
 | 3, informed commentary | 12 | The Fink letter, the Grantham and Wood interviews, interviews with a tester of trading rules and with two chart traders, and six blog posts by one of those traders, five of them with result tables |
-| 4, unverified or promotional | 17 | Creator videos |
+| 4, unverified or promotional | 18 | Creator videos |
 
 Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
 
@@ -36,7 +36,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Systematic trading.** One practitioner's account of trading by tested rules: how backtests mislead, why edges fade, and the strategy families he trades, described without their rules. See [[systematic-investing]], [[backtesting-pitfalls]], [[strategy-decay]], [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[position-sizing]], [[short-selling]], [[volatility-funds]], [[cesar-alvarez]] and the strategy page [[strategy-rotation-by-recent-performance]].
 
-**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. In the interview he shows no test and says his method cannot be written as rules. Six posts from his blog do show data, on moving averages and on Fibonacci ratios. They hold the first result tables in the wiki and are gathered on [[moving-averages]] and [[fibonacci-levels]], with the method lessons on [[backtesting-pitfalls]]. A second chart trader, with fifty years in futures, describes classical chart patterns, under 1% of capital at risk per trade and stops moved quickly to break-even, and says the patterns fail more often than they did. He shows no record and withholds two of his rules. See [[classical-chart-patterns]] and [[peter-brandt]]. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
+**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. In the interview he shows no test and says his method cannot be written as rules. Six posts from his blog do show data, on moving averages and on Fibonacci ratios. They hold the first result tables in the wiki and are gathered on [[moving-averages]] and [[fibonacci-levels]], with the method lessons on [[backtesting-pitfalls]]. A second chart trader, with fifty years in futures, describes classical chart patterns, under 1% of capital at risk per trade and stops moved quickly to break-even, and says the patterns fail more often than they did. He shows no record and withholds two of his rules. See [[classical-chart-patterns]] and [[peter-brandt]]. One creator tutorial states an entry, a stop and a target for a pullback setup. It is kept as an untested strategy page, [[pullback-to-broken-swing-level]]. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
 
 **Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
 
@@ -64,7 +64,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Switzerland.** One sentence on ETF taxation. Nothing on pension pillars, tax, fund domicile, brokers or the franc.
 - **Systematic investing.** One interview, with no rules and no results.
 - **Options and derivatives.** In scope and empty, apart from a short page on [[volatility-funds]].
-- **Any tested strategy.** Both strategy pages have status `idea`.
+- **Any tested strategy.** All three strategy pages have status `idea`.
 - **Indicator data.** The three indicator pages have no data source yet, so the tracker has nothing to collect.
 
 What to ingest to repair this, in order, is in [[source-suggestions-2026-12]].

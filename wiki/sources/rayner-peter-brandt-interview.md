@@ -173,5 +173,6 @@ Crypto is outside the wiki's scope, so these claims stay on this page.
 
 - Concepts: [[classical-chart-patterns]], [[day-trading]], [[discretionary-trading]], [[investment-industry-incentives]], [[moving-averages]], [[order-types]], [[position-sizing]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[trend-following-and-breakouts]]
 - Entities: [[peter-brandt]], [[rayner-teo]]
+- Strategies: [[pullback-to-broken-swing-level]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: his advice to young people; his recollections of interest rates and index levels around 1981; his remarks on Bitcoin, which are out of scope.

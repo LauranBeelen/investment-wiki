@@ -49,13 +49,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[wealth-rebuilds-6-assets-better-than-cash]]: Anonymous channel on gold, currencies, bonds and property as alternatives to cash, April 2023. Many unsupported absolutes.
 - [[herk-claude-24-7-trader]]: Nate Herk's tutorial for an LLM agent that trades a live account on a schedule, April 2026.
 - [[data-trader-every-trading-strategy]]: A 12-minute glossary of 22 chart-trading tools, June 2024. No evidence for any.
+- [[trading-channel-day-trading-strategy]]: Steven Hart's tutorial on one trend-continuation setup, June 2021. Entry, stop and target are stated; the trend step is judgment by his own account. No evidence, and it ends in a pitch for his mentorship.
 
 ### Queued
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
-- [[trading-channel-day-trading-strategy]]: The Trading Channel's day-trading tutorial, 2021.
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book, read in full, 2024.
 - [[cameron-level-2-market-data]]: Ross Cameron on order-book data, 2016.
 - [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, 2021.
@@ -163,6 +163,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 - [[monthly-index-fund-investing]]: The rule set the beginner videos share. Status `idea`; not specified tightly enough to test.
 - [[strategy-rotation-by-recent-performance]]: Trade only the recently best of a list of strategies. Status `idea`; the ranking formula and the strategies are not given.
+- [[pullback-to-broken-swing-level]]: Enter on a double bottom where price returns to a level the trend broke. Status `idea`; from a tier 4 tutorial, untested, and the trend step is not yet a rule.
 
 ## Indicators
 

@@ -57,6 +57,7 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
   - **Touch, not close.** The stop acts as soon as the price reaches it. Waiting for the close could turn a loss of 30 basis points into 100 on a day of news ([[rayner-peter-brandt-interview|Brandt 2024]], 1:45:36–1:46:06).
   - **Break-even fast.** His "driving ambition" is a stop at his entry price within a week, and on half of each trade within a day or two ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:35:40).
   - **A time exit.** Any trade showing a loss on Friday is closed before the weekend ([[rayner-peter-brandt-interview|Brandt 2024]], 1:28:17).
+- A creator's trend-continuation setup enters at the close of a confirming candle and puts the stop below the low of a double bottom. In one example the stop sits a further average true range lower, which he describes as the average movement of the last 14 candles ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 35:27–36:00, 38:35–39:06). See [[pullback-to-broken-swing-level]].
 
 > [!warning] Conflict
 > Herk's tutorial puts a 10% trailing stop on every position and cuts at 7% down ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). Alvarez says that in his tests of mean reversion strategies each tighter stop made the results worse and no stop was best, and he counts "you always have to have stops" among the things traders wrongly believe ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:46:04).

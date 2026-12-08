@@ -70,6 +70,7 @@ The ties recorded on the source pages, by video:
 | [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]] | A "free course" on earning from YouTube. Commercial platforms named in the script, with no statement on payment | description |
 | [[herk-claude-24-7-trader\|Herk 2026]] | Courses, a paid community and consulting. An affiliate code | description |
 | [[data-trader-every-trading-strategy\|Data Trader 2024]] | An affiliate link to the charting software used | description |
+| [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | His own mentorship programme with trade alerts and a refund offer. A discount link, a free currency-trading course and a paid report | 43:12–44:14; description |
 
 The two interviews with professionals have ties too. The Wood episode carries a sponsor read for LinkedIn Jobs and links to ARK's own site and report ([[doac-cathie-wood-interview|Wood 2025]], 57:52, description). The Grantham clip has no sponsor and two requests to subscribe ([[doac-grantham-bubble-warning|Grantham 2026]], 16:34, 20:42). See [[diary-of-a-ceo]].
 
