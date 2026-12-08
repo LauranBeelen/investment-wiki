@@ -47,7 +47,7 @@ Companies the sources name as missing from a US-only fund: TSMC, Samsung, Toyota
 
 **US core plus the world.** The UK creators and the European one.
 
-- Shah has "always invested globally alongside the US" and will send "a larger percentage" of new money to global stocks. She says this is risk reduction, not a forecast that America will do badly, and she still calls the S&P 500 "a very good place to start" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 06:13, 08:18). She gives no percentages and names no fund. The fund she shows a month later holds thousands of companies in about 50 countries ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
+- Shah has "always invested globally alongside the US" and will direct "a larger percentage of my investments" to global stocks from now on. She says this is risk reduction, not a forecast that America will do badly, and she still calls the S&P 500 "a very good place to start" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 06:13, 08:18). She gives no percentages and names no fund. The fund she shows a month later holds thousands of companies in about 50 countries ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
 - Tilbury puts less into the S&P 500 than before but keeps "the majority of my stock market portfolio" there, and adds an all-world fund ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40, 08:17). Six months later he is "experimenting with more and more" global investing ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:08:51). In 2023 his only non-US holding was "a little bit" of emerging markets, which he called "definitely the most risky" ([[tilbury-68k-month-stocks|Tilbury 2023]], 13:27–14:30).
 - Crosshill names S&P 500, MSCI World and emerging markets ETFs as the large choices, says the right one depends on the investor, and buys the S&P 500 fund for his demonstration ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36–18:37).
 
@@ -75,6 +75,15 @@ Thin. No source gives the returns of US and non-US shares over a stated period. 
 - **A US fund is described as if it were global.** Crosshill says his S&P 500 purchase spreads money over "different regions" ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:45). Call to Leap calls its S&P 500 ETF "all of the biggest companies in the world" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 04:41).
 - **Labels do not match contents.** Tilbury introduces his second fund as "companies outside the US" and then picks an MSCI World ETF ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:24–11:57). For US viewers he offers "Fidelity's international fund" as the counterpart of an all-world fund without saying what it holds ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:19).
 - **The emerging markets case rests on an anecdote about property.** Tilbury's example of growth is a Shenzhen apartment, not a share index ([[tilbury-68k-month-stocks|Tilbury 2023]], 13:59).
+
+## In practice
+
+How the sources carry out the positions above:
+
+- **By redirecting money.** Shah will direct a larger percentage of her investments to global stocks "going forward". She does not say whether that means new contributions only or selling US holdings ([[nischa-changing-how-i-invest|Shah Jun 2026]], 08:18). Tilbury is "putting less money into the S&P 500", keeps the majority of his share portfolio there, and adds an all-world fund beside it ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40, 08:17).
+- **One fund or several.** An all-world fund holds every country in one product ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17–08:47). The alternative is a US fund and a world fund side by side, set to fixed percentages, as in Tilbury's 60% and 30% ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 12:58). The funds are listed on [[index-funds]].
+- **No fund named.** Grantham speaks of "good broad indices" outside the US and names no product ([[doac-grantham-bubble-warning|Grantham 2026]], 09:19). Shah names none in June 2026.
+- **Which fund, for which country.** Crosshill says the right ETF depends on where the investor lives and leaves the answer to his own training, linked in the description ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37). No source says which of these funds a Swiss resident can buy or how they are taxed. See [[etfs-for-european-investors]].
 
 ## Synthesis
 

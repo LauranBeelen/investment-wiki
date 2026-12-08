@@ -12,7 +12,7 @@ updated: 2026-12-07
 An exchange-traded fund (ETF) is an index fund that trades on a stock exchange, and it is the form in which a resident of most European countries buys an index fund ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:04). This page collects what the wiki's sources say about choosing, buying and being taxed on one from Europe, and sets out the Swiss case separately. For what an index fund is and the case for it, see [[index-funds]].
 
 > [!note] Tier 4 only
-> Every claim on this page comes from creator videos. One is made for European residents (Crosshill, October 2025) and leaves its hardest questions to the speaker's paid course. The others are by a UK creator (Tilbury) whose fund and broker picks appear in sponsored app demonstrations. None is a tax source. Nothing here can be relied on until a primary source confirms it.
+> Every claim on this page comes from creator videos. One is made for European residents (Crosshill, October 2025) and leaves its hardest questions to the speaker's own course, whose price is not stated. The others are by a UK creator (Tilbury) whose fund and broker picks appear in sponsored app demonstrations. None is a tax source. Nothing here can be relied on until a primary source confirms it.
 
 ## How it works
 
@@ -41,7 +41,7 @@ Crosshill lists these among the "technical parameters" that distinguish ETFs and
 
 - Crosshill calls justetf.com "the best place to choose ETFs for European investors". It lists "a few thousand" stock ETFs ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36).
 - No single ETF is best for everyone. The choice depends on goals, age and country of residence, because "tax rules are different across Europe": a fund that is great for an investor in Germany "may not be optimal" for one in Spain ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:06, 18:37).
-- He declines to name the best fund and points to his paid training ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37).
+- He declines to name the best fund and points to his own training ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37).
 - Cost rules of thumb (an expense ratio under 0.2% or under 0.5%) are on [[index-funds]].
 
 ## Evidence
@@ -99,13 +99,13 @@ All from Crosshill, one line each, with no detail, date or source ([[crosshill-i
 
 | Country | What he says | Locator |
 |---|---|---|
-| Greece, Cyprus, Georgia | ETFs can be held tax-free "if you choose the right funds to buy". He does not say which | 22:16, 22:48 |
-| Most European countries | Two taxes: on dividends and on capital gains. Accumulating ETFs "shield you from dividend taxes" | 22:48, 23:19 |
-| Switzerland, Austria, UK, Denmark | The accumulating shield "doesn't work" | 23:19 |
-| Most countries | Capital gains tax is "usually" due when an ETF is sold at a profit, so buy and hold | 23:19 |
-| UK, France, Denmark | Special accounts with reduced tax: "the ISA in the UK, the PA in France, or the ASK in Denmark" (as captioned) | 23:19, 23:51 |
+| Greece, Cyprus, Georgia | ETFs can be held tax-free "if you choose the right funds to buy". He does not say which | [[crosshill-investing-2026-europe\|Crosshill 2025]], 22:16, 22:48 |
+| Most European countries | Two taxes: on dividends and on capital gains. Accumulating ETFs "shield you from dividend taxes" | [[crosshill-investing-2026-europe\|Crosshill 2025]], 22:48, 23:19 |
+| Switzerland, Austria, UK, Denmark | The accumulating shield "doesn't work" | [[crosshill-investing-2026-europe\|Crosshill 2025]], 23:19 |
+| Most countries | Capital gains tax is "usually" due when an ETF is sold at a profit, so buy and hold | [[crosshill-investing-2026-europe\|Crosshill 2025]], 23:19 |
+| UK, France, Denmark | Special accounts with reduced tax: "the ISA in the UK, the PA in France, or the ASK in Denmark" (as captioned) | [[crosshill-investing-2026-europe\|Crosshill 2025]], 23:19, 23:51 |
 
-Not paying is a legal problem as well as a financial one (22:16). Where to find one's own country's rules: his training (23:51). Tilbury's UK figures (the ISA, the capital gains allowance) and the US accounts are on [[tax-advantaged-accounts]].
+Not paying is a legal problem as well as a financial one ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:16). Where to find one's own country's rules: his training ([[crosshill-investing-2026-europe|Crosshill 2025]], 23:51). Tilbury's UK figures (the ISA, the capital gains allowance) and the US accounts are on [[tax-advantaged-accounts]].
 
 ## Switzerland
 

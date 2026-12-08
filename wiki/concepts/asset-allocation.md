@@ -68,13 +68,6 @@ The emergency fund comes first and is covered on [[financial-order-of-operations
 - **Wealth Rebuilds:** precious metals "will always rise in value when inflation rips through the ceiling", and gold is "supposed to go up to ten thousand dollars by 2032". It also recommends mining shares, futures and options as "great ways" into industrial commodities ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 01:02–03:37). Flagged: the channel is anonymous, the statements are absolutes, its gold price history is wrong on its own dates, and no risk is mentioned.
 - Yang lists gold and silver among the alternatives and chooses stocks ([[yang-investing-2026-beginners-guide|Yang 2025]], 03:06).
 
-### Rebalancing
-
-- A portfolio drifts. An 80% stock, 20% bond mix becomes 90% stocks after a strong year, which is more risk than the investor chose ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 59:35).
-- Tilbury gives two remedies: sell some of what has grown and buy what lags, or send new monthly contributions to the laggards. He prefers the second, because it avoids selling winners and a possible capital gains tax bill. Checking once or twice a year is "more than enough" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:00:06–1:00:38).
-- Some funds do it internally: a target date fund ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36), and a global fund between countries ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47).
-- A script attributed to Buffett (unverified) says the opposite: do not rebalance, let winners run, sell only if the business changes, and let the allocation drift. Its reason is a US capital gains tax of "20% or more" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 25:06–26:08). Both sources agree on steering new money instead of selling. They disagree on whether the original mix should be restored. Both are tier 4, and the script's attribution is false on the evidence of its source page, so neither settles it.
-
 ## Evidence
 
 No source shows the return or the worst fall of any mix it proposes. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
@@ -88,6 +81,21 @@ No source shows the return or the worst fall of any mix it proposes. The percent
 - **Grantham's advice pulls two ways.** "Don't own US stocks" is absolute, while his first rule is to be diversified ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49).
 - **Country and currency.** The bond funds named hold US Treasuries in dollars. No source discusses what that means for an investor who spends another currency, and none mentions Swiss francs. The tax point in the rebalancing advice is UK and US only.
 - **The age rules ignore price, and the valuation view ignores age.** No source combines them.
+
+## In practice
+
+### Setting it up
+
+- **In an app.** Tilbury builds his three-fund mix as a "pie" in Trading 212: he adds an S&P 500 fund, a world fund and a US Treasury bond fund, sets them to 60%, 30% and 10%, and switches on auto invest so that each deposit is split the same way ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:55–13:29). Trading 212 sponsors that video. See [[trading-212]].
+- **In one fund.** A target date fund holds the mix and changes it for the investor ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36–55:36).
+- **Country.** The demonstration is for a UK viewer, and the US alternatives he mentions are American funds. No source shows the same thing for a Swiss resident. See [[etfs-for-european-investors]].
+
+### Rebalancing
+
+- A portfolio drifts. An 80% stock, 20% bond mix becomes 90% stocks after a strong year, which is more risk than the investor chose ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 59:35).
+- Tilbury gives two remedies: sell some of what has grown and buy what lags, or send new monthly contributions to the laggards. He prefers the second, because it avoids selling winners and a possible capital gains tax bill. Checking once or twice a year is "more than enough" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:00:06–1:00:38).
+- Some funds do it internally: a target date fund ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36), and a global fund between countries ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47).
+- A script attributed to Buffett (unverified) says the opposite: do not rebalance, let winners run, sell only if the business changes, and let the allocation drift. Its reason is a US capital gains tax of "20% or more" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 25:06–26:08). Both sources agree on steering new money instead of selling. They disagree on whether the original mix should be restored. Both are tier 4, and the script's attribution is false on the evidence of its source page, so neither settles it.
 
 ## Synthesis
 

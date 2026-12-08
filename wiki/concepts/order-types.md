@@ -9,7 +9,7 @@ updated: 2026-12-07
 
 # Order types
 
-An order is the instruction a customer gives a broker to buy or sell. Its type says at what price and when it may be carried out. Three beginner videos demonstrate market, limit, recurring and fractional orders in retail apps, and one automation video has an agent setting stop orders. All four are tier 4, and none says what an order costs.
+An order is the instruction a customer gives a broker to buy or sell. Its type says at what price and when it may be carried out. Four beginner videos demonstrate market, limit, recurring and fractional orders in retail apps, and one automation video has an agent setting stop orders. All are tier 4, and none says what an order costs.
 
 ## How it works
 
@@ -45,6 +45,19 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 
 ## Evidence
 
+There is none beyond demonstration. Four videos show orders being placed in a retail app, and they are listed under "In practice". No source measures what an order type costs or saves, and no source cites a study, a broker's documents or an exchange's rules.
+
+## Criticisms and limits
+
+> [!warning] Conflict
+> Crosshill says he normally teaches a limit order, to avoid overpaying, and uses a market order in the video only "for simplicity" ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:44, 21:15). Tilbury says that for long-term investing he "always" uses the default market order ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:18), and Call to Leap picks a market order "to keep things simple" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 11:54). All are tier 4 and none gives a figure for what either choice costs, so neither view is the stronger.
+
+- A demonstration shows how an app works. It shows nothing about returns or about the quality of the price obtained.
+- Tilbury's walkthrough is of his sponsor's app. Crosshill notes that Trading 212's home screen, with its most-traded stocks and top winners and losers, is built for active traders and should be ignored by a long-term investor ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
+- Herk's stops sit under entries chosen by a language model's "best judgment", in a live account, with no test of whether the 10% and 7% levels help. This is looser than the trader rules in this repo allow.
+
+## In practice
+
 The demonstrations, with the figures spoken:
 
 | Source | App | Recorded before | What is shown |
@@ -55,15 +68,6 @@ The demonstrations, with the figures spoken:
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 11:24–11:54 | Not named | 6 April 2025 | One share of SCHD at market, "around 20 something dollars" |
 
 Crosshill's fill is captioned as "0.0476012 shares at 589.90 per share". Those figures multiply to about €28, not €50, so one of them is garbled ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:15).
-
-## Criticisms and limits
-
-> [!warning] Conflict
-> Crosshill says he normally teaches a limit order, to avoid overpaying, and uses a market order in the video only "for simplicity" ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:44, 21:15). Tilbury says that for long-term investing he "always" uses the default market order ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:18), and Call to Leap picks a market order "to keep things simple" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 11:54). All are tier 4 and none gives a figure for what either choice costs, so neither view is the stronger.
-
-- A demonstration shows how an app works. It shows nothing about returns or about the quality of the price obtained.
-- Tilbury's walkthrough is of his sponsor's app. Crosshill notes that Trading 212's home screen, with its most-traded stocks and top winners and losers, is built for active traders and should be ignored by a long-term investor ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
-- Herk's stops sit under entries chosen by a language model's "best judgment", in a live account, with no test of whether the 10% and 7% levels help. This is looser than the trader rules in this repo allow.
 
 ## Gaps
 

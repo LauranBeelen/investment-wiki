@@ -17,13 +17,13 @@ The claim that most of the stock market's gain comes from a small number of very
 
 All of the statistics come from one video. Crosshill states them as fact, for the US market, in October 2025, and names no source for any of them ([[crosshill-investing-2026-europe|Crosshill 2025]], 08:44–11:24):
 
-- Over the past 90 years, 11% of all stocks went to zero (08:44, 09:17).
-- "As many as 40%" suffered catastrophic losses, which he defines as a fall of 70% that is never recovered (09:17).
-- In technology, "as many as 60%" ended with catastrophic losses and 70% did worse than the overall market (09:48).
-- "The average stock is actually a loser" (10:21).
-- 25 stocks out of 28,000 created one-third of all shareholder wealth in the US stock market between 1926 and 2022 (10:21, 10:52). The 25 are shown on screen and not read out.
+- Over the past 90 years, 11% of all stocks went to zero ([[crosshill-investing-2026-europe|Crosshill 2025]], 08:44, 09:17).
+- "As many as 40%" suffered catastrophic losses, which he defines as a fall of 70% that is never recovered ([[crosshill-investing-2026-europe|Crosshill 2025]], 09:17).
+- In technology, "as many as 60%" ended with catastrophic losses and 70% did worse than the overall market ([[crosshill-investing-2026-europe|Crosshill 2025]], 09:48).
+- "The average stock is actually a loser" ([[crosshill-investing-2026-europe|Crosshill 2025]], 10:21).
+- 25 stocks out of 28,000 created one-third of all shareholder wealth in the US stock market between 1926 and 2022 ([[crosshill-investing-2026-europe|Crosshill 2025]], 10:21, 10:52). The 25 are shown on screen and not read out.
 
-His explanation: the market as a whole is very profitable "because there are just a few ultra successful stocks which pull up the average for everybody else", and guessing them in advance is "pretty much impossible" for an amateur and hard for professionals (10:52, 11:24).
+His explanation: the market as a whole is very profitable "because there are just a few ultra successful stocks which pull up the average for everybody else", and guessing them in advance is "pretty much impossible" for an amateur and hard for professionals ([[crosshill-investing-2026-europe|Crosshill 2025]], 10:52, 11:24).
 
 ### Winners, as illustration
 
@@ -63,12 +63,12 @@ None of the price figures has a source, and none says whether dividends are coun
 
 Buffett's point is about industries, not single stocks: an industry can change the world and still make no money for the people who finance it ([[buffett-lecture-investor-center|Buffett lecture]], 11:29–15:40). His figures are quoted from memory in a live talk of the early 2000s.
 
-- **Cars.** About 2,000 US car companies existed. "Three basically survive", and they have not done well at many times (11:29, 12:02).
-- **The loser was easier to pick.** "There were 20 million horses in 1900 and there's about 4 million horses now" (12:32).
-- **Airlines.** There were over 400 aircraft companies in the 1920s and 1930s. At the end of 1991 the combined earnings of all airline companies since the Wright brothers "came to less than zero" (14:06). He counts his own purchase of USAir preferred stock in 1989 among his mistakes (25:04).
-- **Television and radio.** 20 to 25 million television sets a year are sold in the United States and he thinks none is made there. Over 500 companies made radios in the 1920s and he knows of no US maker now (14:36, 15:07).
-- **The contrast.** Coca-Cola, started in a pharmacy, sells about 1.1 billion servings a day more than a century later (15:07, 15:40).
-- **Applied to his own time.** He stays out of internet and technology companies because he does not know who will win (15:40, 16:12).
+- **Cars.** About 2,000 US car companies existed. "Three basically survive", and they have not done well at many times ([[buffett-lecture-investor-center|Buffett lecture]], 11:29, 12:02).
+- **The loser was easier to pick.** "There were 20 million horses in 1900 and there's about 4 million horses now" ([[buffett-lecture-investor-center|Buffett lecture]], 12:32).
+- **Airlines.** There were over 400 aircraft companies in the 1920s and 1930s. At the end of 1991 the combined earnings of all airline companies since the Wright brothers "came to less than zero" ([[buffett-lecture-investor-center|Buffett lecture]], 14:06). He counts his own purchase of USAir preferred stock in 1989 among his mistakes ([[buffett-lecture-investor-center|Buffett lecture]], 25:04).
+- **Television and radio.** 20 to 25 million television sets a year are sold in the United States and he thinks none is made there. Over 500 companies made radios in the 1920s and he knows of no US maker now ([[buffett-lecture-investor-center|Buffett lecture]], 14:36, 15:07).
+- **The contrast.** Coca-Cola, started in a pharmacy, sells about 1.1 billion servings a day more than a century later ([[buffett-lecture-investor-center|Buffett lecture]], 15:07, 15:40).
+- **Applied to his own time.** He stays out of internet and technology companies because he does not know who will win ([[buffett-lecture-investor-center|Buffett lecture]], 15:40, 16:12).
 
 A creator replays the car passage in October 2025 as a caution about AI stocks ([[fintek-buffett-advice-2026|Fin Tek 2025]], 08:43, 09:45). The application to AI is the creator's, not Buffett's.
 

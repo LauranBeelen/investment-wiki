@@ -83,7 +83,7 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 > - **Grantham** (tier 3, 2026): from 2000 to 2010 an investor in the US market "simply lost money". In Japan an investor had lost money after 20 years, had not got back after 30, and needed 35 years to recover ([[doac-grantham-bubble-warning|Grantham 2026]], 09:50–10:21).
 > - A creator adds, without a reference, that the US market returned "only 2%" a year from 2000 through 2012, "less than inflation" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 11:19).
 >
-> **Basis.** The claims are not measured the same way. Buffett quotes index levels; he remarks "you got dividends too" and leaves them out (46:06), and says nothing about inflation. Grantham does not say whether his figures include dividends or inflation. Maggiulli's sentence, as Yang quotes it, is for "real" returns with dividends. Fink's 1989 figure is after inflation with dividends reinvested. Tilbury, Shah and the script state no basis at all. No source in the wiki puts the two sides on one basis.
+> **Basis.** The claims are not measured the same way. Buffett quotes index levels; he remarks "you got dividends too" and leaves them out ([[buffett-lecture-investor-center|Buffett lecture]], 46:06), and says nothing about inflation. Grantham does not say whether his figures include dividends or inflation. Maggiulli's sentence, as Yang quotes it, is for "real" returns with dividends. Fink's 1989 figure is after inflation with dividends reinvested. Tilbury, Shah and the script state no basis at all. No source in the wiki puts the two sides on one basis.
 >
 > **Which is stronger.** Buffett and Grantham, for the facts they state. Those facts are enough to reject the unqualified wordings: a price index that halves over 19 years or stands still for 17 is not a market that "always wins" or recovers in "at worst years", and "hold at least 3 to 5 years" is shorter than several of these stretches. They do not settle the careful wording. Buffett's two flat periods are 19 and 17 years long, just under the 20 in the claim (my arithmetic), and they exclude dividends. Grantham's 20-year loss is in Japan, while the claim is made for US stocks. Japan does show that the rule is not a law of stock markets in general.
 
@@ -92,6 +92,15 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 - **"Not a loss until you sell"** treats a fall in market value as nothing. It is true only if the price comes back, and the fallen companies on [[stock-return-skew]] did not.
 - **One country.** Every figure for staying invested is for the US. Tilbury himself cites Japan after 1989 as a market that "spent decades going absolutely nowhere" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:24). See [[global-diversification]].
 - **Valuation is waved through.** Yang reports that expensive markets have returned less over five years and advises buying regardless. The case that price matters in 2026 is on [[market-bubbles]].
+
+## In practice
+
+What the sources tell a saver to do with the claim. All of it is from tier 4 videos and for US funds.
+
+- **Buy on a schedule and do not wait for a fall.** "Market high or market low, just keep buying" ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:17, 11:47). See [[dollar-cost-averaging]] and [[monthly-index-fund-investing]].
+- **Keep money that is needed soon out of shares.** Invest only money not needed for several years, and hold for at least three to five ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 09:20, 12:56). Shah keeps cash for goals within five years ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55). See [[asset-allocation]].
+- **Do not sell in a fall.** A fall becomes a loss only when the holding is sold ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). See [[investor-behaviour]].
+- No source applies any of this to a market other than the US, or to an investor who spends Swiss francs.
 
 ## Synthesis
 
