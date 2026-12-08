@@ -23,6 +23,7 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 | `tools/wiki_lint.py` | Mechanical health check: `uv run tools/wiki_lint.py`. |
 | `tools/check_locators.py` | Checks that every timestamp cited beside a source link exists in that source's transcript: `python3 tools/check_locators.py`. |
 | `tools/youtube_capture.py` | Captures a YouTube video's captions, chapters and description into `raw/transcripts/`. |
+| `tools/article_capture.py` | Captures a web article's text into `raw/articles/`, with numbered paragraphs for citing. |
 | `tools/feeds_into.py` | Rebuilds the "Feeds into" list on every ingested source page from the pages that cite it: `python3 tools/feeds_into.py`. Run it before the checks. |
 | `docs/method/` | Notes on how this knowledge base is built: the LLM wiki pattern, what language models can be trusted with, prompt injection. Reference for whoever maintains the repo. Not part of the wiki: never listed in the index, counted in the overview or cited on a wiki page. |
 
@@ -38,7 +39,7 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 
 1. **Google Drive folder "Investment Wiki Sources"** (id `11SFnUMjqn_dgFFrhCbI2SL1YCDk-NHZ6`). A file there with no source page yet is waiting to be ingested.
 2. **Files uploaded in a session.** Copy an uploaded binary into the Drive folder so the original is kept.
-3. **URLs.** Every route out of the container, the web fetch tool included, is limited to the hosts the cloud environment allows. If a site is blocked, ask the owner to allow its host or to save the page to Drive. Web search still works for finding sources.
+3. **URLs.** Every route out of the container, the web fetch tool included, is limited to the hosts the cloud environment allows. If a site is blocked, ask the owner to allow its host or to save the page to Drive. Web search still works for finding sources. `python3 tools/article_capture.py URL=slug [URL=slug ...]` writes an article's text to `raw/articles/<slug>-raw.md` and numbers its paragraphs. It does not fetch images, and a site's images often sit on a second host that has to be allowed as well.
 4. **YouTube.** `uv run tools/youtube_capture.py VIDEO=slug [VIDEO=slug ...]` writes captions with timestamps, chapters and the uploader's description to `raw/transcripts/<slug>-raw.md`. It needs `www.youtube.com` on the allowed hosts. YouTube limits caption requests, so large batches run slowly.
 
 Capture rules:
@@ -75,7 +76,7 @@ For video and podcast sources:
 
 - **Files:** kebab-case names, unique across the whole vault. Link with `[[file-name]]` or `[[file-name|shown text]]`.
 - **Frontmatter:** every wiki page has `type`, `title`, `created`, `updated`, plus the fields in its template.
-- **Citations:** every claim that is not common knowledge ends with a link to its source page and a locator, e.g. `([[graham-intelligent-investor]], ch. 20)` or `([[some-interview]], 41:10)`.
+- **Citations:** every claim that is not common knowledge ends with a link to its source page and a locator, e.g. `([[graham-intelligent-investor]], ch. 20)`, `([[some-interview]], 41:10)` or, for a captured article, `([[some-article]], para. 12)`.
 - **Dates on facts:** prices, rates, valuations, fees, holdings and anything else that moves carry an as-of date in the sentence.
 - **Three voices, kept apart:**
   - What sources say: cited.
