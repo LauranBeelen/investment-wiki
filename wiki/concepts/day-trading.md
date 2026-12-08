@@ -9,7 +9,7 @@ updated: 2026-12-08
 
 # Day trading
 
-Buying and selling within the same day, on charts of minutes, so that no position is held overnight (unsourced; no source in the wiki defines it). Its usual contrast is swing trading, which holds for days to weeks on daily charts. This page records what sources say about the odds of day trading. It holds one practitioner's judgment and several unsupported remarks, and no measurement.
+Buying and selling within the same day, on charts of minutes, so that no position is held overnight (unsourced; no source in the wiki defines it). Its usual contrast is swing trading, which holds for days to weeks on daily charts. This page records what sources say about the odds of day trading. It holds one practitioner's judgment, several unsupported remarks and a US regulator's case against a seller of day-trading courses. The case supplies the page's first figures, and they are allegations.
 
 ## What sources say
 
@@ -38,25 +38,55 @@ A creator who sells day-trading education frames it differently:
 - The setup is not specific to day trading. He says he uses it on every time frame, and one of his three examples is held through a gap between sessions ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 03:07, 39:36).
 - He claims that about half of its trades win at two to one, and shows no record ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 40:37).
 
+### A regulator's case against a course seller
+
+In April 2022 the US Federal Trade Commission (FTC) sued Warrior Trading and its founder Ross Cameron over how they sold day-trading courses, and settled with them in an agreed order. Everything below that comes from the complaint is allegation. It was never tested in court, and the defendants neither admitted nor denied it ([[ftc-v-warrior-trading-2022|FTC order 2022]], order finding 3). See [[ross-cameron]].
+
+- **The regulator's own view of day trading.** It "is neither illegal nor unethical" and "is highly risky". Day traders "typically suffer severe financial losses in their first months", and many never become profitable. No source is given ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 17–18).
+- **Two US bodies, as the complaint quotes them.** The Securities and Exchange Commission: most individual investors lack "the wealth, the time, or the temperament" for it. FINRA, which oversees US brokers: it "generally is not appropriate for someone of limited resources and limited investment or trading experience and low risk tolerance" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 19–20).
+- **A course's customers in a simulator.** The company recorded how its customers did in the practice simulator it sold. From November 2020 to March 2021, "74% of the accounts lost money, and only 10% earned more than $90" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82). No money was at stake, and the complaint says simulator data may not match real results.
+- **The same company's customers at brokers.** For customers identified by brokers the company worked with, and "certain trades" from May 2018 to May 2021, "the vast majority of customers made no money or lost money" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 84–85). No figure is given.
+- **The seller did not know.** The company said it did not track its students' results and that doing so "would present a practical impossibility" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 78–80).
+- **The seller's own diagnosis.** Cameron told people who had just signed up that most day traders lose money "not because trading is hard" but "because they don't have a proven strategy to trade" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54). It is the diagnosis Hart gives above.
+- **Research the seller cited.** The company's disclaimer summarised three studies of day traders: fewer than 3% predictably profitable in Taiwan from 1992 to 2006, and 50% and 35% of accounts profitable in two US samples around 2000 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 53). These are the company's summaries, quoted by the regulator. None of the studies has been read for the wiki.
+- **What the seller may no longer claim.** The order bars it from claiming that a customer can become consistently profitable through simulator practice or without significant capital, or can make money without spending significant time trading ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
+- **The company's account.** It told its customers that the settlement was about disclaimers, and that day trading "is risky, and it is not a way to 'get rich quick'" ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], paras. 3 and 7).
+
+### Small accounts and a US rule
+
+All from the same complaint. These are US rules for stock accounts.
+
+- FINRA's "Pattern Day Trading Rule" makes US brokers limit a customer's day trades unless the account holds at least $25,000 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22).
+- The risk statement FINRA requires brokers to give says "certain evidence indicates that an investment of less than $50,000 will significantly impair the ability of a day trader to make a profit" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 21). The evidence is not named.
+- Day traders often trade on borrowed money, which raises both gains and losses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 16). See [[leverage]].
+- The FTC alleged that the company advertised starting with as little as $500, and taught customers to "get around" the rule by opening several small accounts or by using foreign brokers that do not follow it ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 14 and 48–49).
+
 ## Evidence
 
-None. Grimes appeals to statistics without naming them, and the creators give no source. What the sources share is a direction: nobody in the wiki says day trading pays for most people who try it. That agreement is between unsupported statements and proves nothing by itself. See [[technical-analysis]] for the same gap.
+Thin. Grimes appeals to statistics without naming them, and the creators give no source. The FTC's complaint adds two findings about one company's customers. The simulator figure is specific and comes from the company's own records, and it measures practice trades. The broker finding concerns real money and comes with no numbers. Both are allegations in a case that was settled without a ruling. Their limits are listed on [[ftc-v-warrior-trading-2022]].
+
+What the sources share is a direction: nobody in the wiki says day trading pays for most people who try it. That now includes a regulator and, in its own small print, the company that sold the courses. Agreement between unsupported statements proves nothing by itself. The measurement would be in the three studies that small print names, which are not yet read. See [[technical-analysis]] for the same gap.
 
 ## Criticisms and limits
 
 - **A seller of swing-trading courses is saying swing trading is better.** Grimes teaches the daily-chart patterns he favours here.
 - **No costs or taxes.** No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax.
-- **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. It is listed as a gap in [[source-suggestions-2026-12]].
-- **The queued sources are from the other side.** Four queued videos come from a company that teaches day trading and sells courses on it. According to a web search recorded in [[source-suggestions-2026-12]], it settled with a US regulator in 2022 over its earnings claims.
+- **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. It is listed as a gap in [[source-suggestions-2026-12]]. The $25,000 rule above is a US rule, and no source says whether anything like it applies to a Swiss resident's account.
+- **The queued sources are from the other side.** Four queued videos come from Ross Cameron, whose company the FTC's case concerns. See [[ross-cameron]].
+- **The regulator's figures are allegations about one seller.** They describe customers of one company, in the US, up to 2021, and were never tested in court. They say nothing about day traders who did not buy that course.
 
 > [!warning] Conflict
 > Hart puts day traders' failure down to the lack of a consistent strategy ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 00:00). Grimes says day trading is the hardest kind of trading in itself, that the statistics are against it, and that most people do better on daily charts ([[rayner-adam-grimes-interview|Grimes 2023]], 1:38:57–1:39:28, 1:40:31).
 >
 > Grimes is the stronger source, tier 3 against tier 4. Both sell what their diagnosis points to: Grimes teaches trading on daily charts, and Hart's sentence opens a video that sells a strategy course. Neither cites data.
+>
+> Cameron gives Hart's diagnosis in nearly the same words: traders lose "not because trading is hard" but for want of "a proven strategy" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54). The FTC's allegations run against it. Customers who had bought his strategy and practised it in a simulator mostly lost there as well ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82). That supports Grimes's side as far as it goes: it is one company's customers, and an allegation the company settled without admitting.
 
 ## Gaps
 
-- Studies of retail day traders' results from brokerage or exchange records. These exist in the research literature and would be tier 2.
+- Studies of retail day traders' results from brokerage or exchange records. Three are named in the disclaimer the FTC quotes: Barber, Lee, Liu and Odean (2014), Garvey and Murphy (2005), and Jordan and Diltz (2003). They would be tier 2 and are listed in [[source-suggestions-2026-12]].
+- The SEC and FINRA documents the complaint quotes, read at first hand.
+- Whether a rule like the US minimum of $25,000 for frequent day trading applies to a Swiss resident, for example at [[interactive-brokers]].
 - Broker and regulator disclosures on the share of retail accounts that lose money.
 - The Swiss tax treatment of frequent trading.
 
@@ -69,3 +99,5 @@ None. Grimes appeals to statistics without naming them, and the creators give no
 - [[investor-behaviour]]
 - [[finance-video-red-flags]]: how trading courses are sold.
 - [[pullback-to-broken-swing-level]]: a creator's setup sold as a day-trading strategy.
+- [[ross-cameron]]: a seller of day-trading courses, and the US regulator's case against his company.
+- [[leverage]]: trading on borrowed money.

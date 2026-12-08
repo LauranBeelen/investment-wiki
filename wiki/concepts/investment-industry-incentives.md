@@ -83,6 +83,17 @@ How to spot these patterns as a viewer is on [[finance-video-red-flags]].
 - **Published strategies.** He says several strategies that Larry Connors published in books and courses stopped working once enough readers traded them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:20:47–1:21:18). The seller is paid at publication, whatever happens to the edge afterwards. See [[larry-connors]].
 - **Education as the product.** Adam Grimes sells trading courses and a set of published price levels, and uses part of a two-hour interview to present his newest course ([[rayner-adam-grimes-interview|Grimes 2023]], 1:42:34–1:52:33, 1:57:11). He also says his own tests found nothing in several widely taught chart tools. A seller of chart education who says much chart teaching is empty is arguing against part of his market and for his own version of it. See [[adam-grimes]].
 
+### A course seller, in a regulator's complaint
+
+The US Federal Trade Commission's case of 2022 against Warrior Trading gives the wiki its only figures on a business that sells trading education. They are the regulator's allegations, settled without admission. See [[ross-cameron]].
+
+- **Scale.** "Tens of millions of dollars in revenue" from January 2018 to March 2021, with more than $12.8 million spent on advertising in the same period ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 25 and 28).
+- **Recurring charges.** $997 for the first 30 days and then $197 a month charged automatically; $4,297 for 90 days, renewed automatically ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 72–73).
+- **A free event as the shop window.** Advertising leads to a free two-hour webinar that ends in the offer ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 50, 55 and 69).
+- **Paid whatever the customer earns.** The company said it did not track its students' results and could not ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 78–80). This page's reading: its income came from enrolments and renewals, so nothing in the business depended on customers making money. Brandt describes the same structure for firms that charge traders to be tested, below.
+- **Broker partners.** Customers were steered to brokers in a rebate programme. The company also negotiated lower commissions with foreign brokers for customers who wanted to avoid a US limit on day trading in small accounts ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 49 and 84). The complaint does not say whether any broker paid the company.
+- **After the order.** The company may make no earnings claim without written substantiation that a buyer can ask to see ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. I).
+
 ### Brokers paid per trade
 
 Grimes's first broker, in 1995, charged $100 for each completed trade on a $3,000 account. When a few hundred dollars were left, the broker called to recommend a call option; when Grimes said his chart pointed down, the broker recommended a put instead. Grimes took from it that the business was "sales-driven" and that nobody advising him knew more than he did ([[rayner-adam-grimes-interview|Grimes 2023]], 22:03, 26:11–27:14). He adds that commissions are now zero in many markets ([[rayner-adam-grimes-interview|Grimes 2023]], 1:55:07). The wiki has no source on how brokers that charge no commission are paid.
@@ -105,6 +116,7 @@ He also recalls what a trade cost a customer when he began: $50 a contract for a
 - **Institutions follow the crowd as well.** Warren Buffett says pension funds put a record low 9% of their net new money into stocks in 1978, when stocks were far cheaper than earlier in the decade ([[buffett-lecture-investor-center|Buffett lecture]], 48:42–49:13). See [[investor-behaviour]].
 - **The host's own case.** Wood's interviewer says her research is how he came to her fund ([[doac-cathie-wood-interview|Wood 2025]], 1:37:46).
 - **The creator table** rests on what each video and its description show. That part can be checked by anyone who opens them.
+- **The course seller's figures** come from a regulator's complaint and are allegations ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 25, 28 and 72–73).
 
 ## Criticisms and limits
 
@@ -141,3 +153,4 @@ Resting on [[doac-grantham-bubble-warning|Grantham 2026]], [[doac-cathie-wood-in
 - [[index-funds]]: the evidence on active against passive funds.
 - [[beginner-investing-videos-compared]]: the creator videos side by side.
 - [[peter-brandt]]: the source of the remarks on firms that charge traders to be tested.
+- [[ross-cameron]]: a course seller, and the US regulator's case against his company.

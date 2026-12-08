@@ -9,7 +9,7 @@ updated: 2026-12-08
 
 # Finance video red flags
 
-Patterns that recur in finance videos and that lower how much a claim in them can be trusted. The list is drawn from the 23 videos ingested on 2026-12-07 and is this wiki's own compilation; each item points to the place where it was seen. It is the reader's side of [[investment-industry-incentives]].
+Patterns that recur in finance videos and that lower how much a claim in them can be trusted. The list is drawn from the 23 videos ingested on 2026-12-07 and is this wiki's own compilation; each item points to the place where it was seen. Since 2026-12-08 it also draws on a US regulator's complaint against one seller of day-trading courses, which quotes that seller's advertising at length. Items from the complaint are the regulator's allegations. It is the reader's side of [[investment-industry-incentives]].
 
 ## How it works
 
@@ -54,6 +54,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A "secret checklist" sign-up inserted into someone else's lecture ([[buffett-lecture-investor-center|Buffett lecture]], 08:52).
 - The guest's own funds as the answer to "where should I put $1,000?" ([[doac-cathie-wood-interview|Wood 2025]], 59:24).
 - A mentorship programme with weekly trade alerts, pitched at the end of a strategy tutorial and placed first in its description, which also seeks "500 new or struggling traders" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 43:12–44:14).
+- Advertisements and videos that lead to a free two-hour webinar, which ends in an offer of programmes at $997 and $4,297 that renew automatically ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 50, 55, 69, 72–73).
 
 ### Words are put in someone's mouth
 
@@ -76,6 +77,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - An index fund "can't hurt me" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 06:50).
 - Precious metals "will always rise" with inflation; land's "demand will never fall" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 01:02, 08:49).
 - "The only day trading strategy you will ever need" as a title; a refund offer called "kind of a no risk offer"; a risk plan said to cut the chance of losing an account "by 99" percent ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 41:40, 44:14).
+- "I guarantee you that next week, the week after, the week after that, I'll be trading the one or two stocks each day that move up 20 to 30 percent"; "Learn To Trade With Certainty"; a viewer told that "you are one strategy away from living the life of your dreams" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32 and 54).
 
 ### Numbers without a source, repeated from video to video
 
@@ -93,6 +95,26 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A win rate of "a little bit more than 50%", hedge fund clients "whose names you would know" and a correctly called top in gold, with nothing shown and nobody named ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:04, 1:39:28, 2:00:57).
 - The same guest says it of his own field: there are "a lot of people who are claiming to make money who don't actually make money" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:54:36). The mail-order course that started him promised millions from a few hundred dollars, which he calls "essentially scam marketing" ([[rayner-adam-grimes-interview|Grimes 2023]], 21:02).
 - A trade presented as live whose outcome appears after an edit, said to have made "over a couple of thousand dollars", and a win rate near 50% at two to one quoted from the author's own trading ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:35, 40:37).
+- The seller's results shown and the buyers' unknown. Advertising cited "Verified Profits" and the founder's broker statements, while the company's small print said "We do not track the typical results of our current or past students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32, 37 and 53). The regulator alleged that most of those students lost money ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 82 and 85).
+
+### A disclaimer that works as part of the pitch
+
+All from the regulator's complaint against Warrior Trading, and so allegation. See [[ross-cameron]].
+
+- **Out of sight.** The sign-up page for a free webinar carried its disclaimer at the bottom, and a visitor could register without scrolling to it ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 53).
+- **In the same breath.** A video advertisement reports over $300,000 made in four days and then says the results "are not typical" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 37). A webinar warns that most people lose money and moves straight on to "$583.15 into over 100,000 dollars in 45 days, results not typical" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60).
+- **The contrast does the selling.** The FTC argues that telling viewers most day traders lose, while presenting the seller and his best students as "not typical", implies that the seller's strategy is what separates the two groups. On that reading the warning reinforces the claim ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 63).
+- **A regulator's standard.** The order defines a "clear and conspicuous" disclosure as one that is "difficult to miss", that is "unavoidable" online, and that is not "contradicted or mitigated by" anything else in the communication ([[ftc-v-warrior-trading-2022|FTC order 2022]], order definition C). The order defines the term, and no section of it then requires a disclaimer.
+- **The seller's account.** The company described the whole settlement to its customers as "regarding consumer disclaimers" ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], para. 3). See the conflict note on [[ross-cameron]].
+
+### Challenges, clubs and "verified" profits
+
+From the same complaint.
+
+- **The small-account challenge.** $583 grown "to over $1,000,000", and a later series in which $500 earned as an Uber driver became "$53k in 17 days" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 34 and 47). The regulator says the company promoted its strategies to people with limited resources ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 46).
+- **The day's profit in the thumbnail.** The channel's library of live sessions showed a profit figure on its thumbnails ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 45).
+- **A club of winners.** Students who sent broker statements showing $100,000 of profit received a badge. The founder said of the rest, "I'm sure there's people obviously who have lost money. We don't know the success of all of our students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 66). This page's reading: only those who volunteer are counted, and only winners have a reason to.
+- **A broker tie-in.** Buyers were steered to brokers in a rebate programme, advertised as an "opportunity to earn back the money spent" on the courses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 84).
 
 ### The interviewer has a stake
 
@@ -109,6 +131,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 ## Criticisms and limits
 
 - The sample is the 23 videos the owner happened to supply. It says nothing about how common each pattern is.
+- The items from the FTC's complaint are allegations about one company, which settled without admitting them. They show that the patterns exist and that a regulator acted on them, and no more.
 - A red flag lowers trust in a claim; it does not make the claim false. Much of the beginner advice in these videos is ordinary and may well be supported by better sources. It is simply not supported by these.
 - Higher-tier sources have conflicts too. The Fink letter is written by the head of an asset manager, and the Grantham and Wood interviews each come from a firm with a position to defend.
 - Captions lose everything shown only on screen, including disclosures.
@@ -128,3 +151,4 @@ Questions the ingest asks of every video, now written into `CLAUDE.md`:
 
 - [[investment-industry-incentives]]: why the incentives exist.
 - [[beginner-investing-videos-compared]], [[buffett-videos-compared]], [[grantham-versus-wood-on-valuation]]: the comparisons these observations came from.
+- [[ross-cameron]]: the seller in the FTC's case, and what the order now bars.

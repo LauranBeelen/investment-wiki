@@ -11,6 +11,10 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 ## Sources
 
+### Tier 1
+
+- [[ftc-v-warrior-trading-2022]]: The US Federal Trade Commission's complaint against Warrior Trading and Ross Cameron and the agreed order that settled it, 2022. The complaint is allegation. The order's terms, the $3 million payment and the refunds are of record.
+
 ### Tier 2
 
 - [[buffett-lecture-investor-center]]: Warren Buffett speaking to business students in the early 2000s, re-uploaded by a third party. Tier 2 for his own words. His method, his mistakes, a century of Dow history.
@@ -50,12 +54,12 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[herk-claude-24-7-trader]]: Nate Herk's tutorial for an LLM agent that trades a live account on a schedule, April 2026.
 - [[data-trader-every-trading-strategy]]: A 12-minute glossary of 22 chart-trading tools, June 2024. No evidence for any.
 - [[trading-channel-day-trading-strategy]]: Steven Hart's tutorial on one trend-continuation setup, June 2021. Entry, stop and target are stated; the trend step is judgment by his own account. No evidence, and it ends in a pitch for his mentorship.
+- [[warrior-trading-ftc-settlement-statement]]: Warrior Trading's letter to its customers about that settlement, April 2022. It says the case was about disclaimers and does not mention the payment. Kept as the defendants' side.
 
 ### Queued
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
-- [[ftc-v-warrior-trading-2022]]: The US Federal Trade Commission's complaint against Warrior Trading and Ross Cameron and the order that settled it, 2022.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book, read in full, 2024.
 - [[cameron-level-2-market-data]]: Ross Cameron on order-book data, 2016.
@@ -141,6 +145,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
 - [[adam-grimes]]: Discretionary chart trader, author and course seller; what he says he tested, what his blog shows, and how to weigh it.
 - [[peter-brandt]]: Futures trader who uses classical chart patterns; what he says about sizing, stops and decay, and why his record is still a claim.
+- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. Four videos queued.
 - [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
 - [[rayner-teo]]: Trading creator and interview host; three interviews read, one video queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.

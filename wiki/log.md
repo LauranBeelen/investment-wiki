@@ -173,3 +173,18 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - The two PDFs are in the Drive folder. `www.ftc.gov` was added to the environment's allowed hosts with the owner's approval; the site answers only requests that carry a browser's full set of headers.
 - Not captured: the complaint's five screenshots, its cover sheet and summonses, and the order's attachment, a reprint of the Telemarketing Sales Rule. One page of the complaint has no text layer and was typed from the page image.
 - Nothing is filed on topic pages yet. The takeaways note goes to the owner first. Nine videos and this filing are queued.
+
+## [2026-12-08] schema | article capture downloads with curl
+
+- `tools/article_capture.py` now downloads with curl when it is installed and sends a browser's headers. Python's own client stays as the fallback. Reason: `www.warriortrading.com` refuses requests over HTTP/1.1, which is all Python's client speaks, and `www.ftc.gov` refuses requests without a browser's headers.
+
+## [2026-12-08] ingest | FTC v. Warrior Trading, Inc. (complaint and stipulated order, 2022)
+
+- Source: [[ftc-v-warrior-trading-2022]], the US Federal Trade Commission's complaint of 19 April 2022 against Warrior Trading and Ross Cameron, the agreed order entered on 25 May 2022, and the agency's announcements. Tier 1 in two halves, as the owner confirmed after a takeaways note: the complaint is cited as allegation, the order's terms, the payment and the refunds as fact. It is the wiki's first primary record.
+- Second source, at the owner's request: [[warrior-trading-ftc-settlement-statement]], the company's letter to its customers dated 18 April 2022. Tier 4, kept as the defendants' side. `www.warriortrading.com` was added to the environment's allowed hosts with the owner's approval.
+- New entity page, covering the founder and the company together as the owner chose: [[ross-cameron]].
+- Extended: [[day-trading]] (the case, the simulator and broker findings, a US rule for small accounts), [[finance-video-red-flags]] (disclaimers that work as part of the pitch; challenges, clubs and "verified" profits), [[investment-industry-incentives]] (a course seller's revenue, advertising and recurring charges), [[backtesting-pitfalls]] (practice in a simulator is not a record), [[source-suggestions-2026-12]], [[index]], [[overview]].
+- Contradiction marked on [[ross-cameron]]: the company says the settlement is about disclaimers; the order has no section on disclaimers and consists of a bar on unsubstantiated earnings claims, a bar on four named claims and a payment of $3,000,000. The order is the stronger source. On [[day-trading]] the existing conflict over why day traders lose gained Cameron's statement and the regulator's allegations.
+- Found on reading and not in the note: the company's letter does not mention the payment or the allegation about customers' results; its page was last modified in December 2023 and has moved to a new address; the capture's "Author" line is a tool error and is flagged on the source page.
+- Added to the suggested sources: the three studies of day traders that the company's disclaimer cites, and the SEC and FINRA documents the complaint quotes.
+- Nine videos remain queued, four of them Cameron's.

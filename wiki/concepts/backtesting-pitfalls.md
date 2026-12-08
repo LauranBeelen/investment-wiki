@@ -92,6 +92,16 @@ A creator tutorial shows what a setup looks like when it is presented with examp
 - **"Proven."** The word is used for his own experience of the setup over nearly a decade ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11).
 - **An outcome shown after an edit.** The one trade presented as live is already open when the recording starts, and its result appears after a cut ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:04–02:35).
 
+## Practice in a simulator is not a record
+
+A US regulator's case against a seller of day-trading courses bears on paper trading. See [[ross-cameron]].
+
+- The seller told prospects to trade in a simulator before using real money: in his words, "if you can't make money in a simulator, you've got no business trading with real money" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60).
+- The regulator used the simulator's records against the seller, and still noted that simulator data "might not entirely represent customers' actual performance in the market" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82).
+- The agreed order bars the seller from claiming that simulator practice gives a customer enough experience to be consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
+
+This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. None of the documents says why the two differ. The wiki has no source yet on what separates simulated from live results, such as the prices orders are filled at, costs and the trader's own behaviour.
+
 ## Evidence
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
@@ -106,12 +116,13 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 
 ## In practice
 
-`CLAUDE.md` says a strategy needs a wiki page with status `backtested` before paper trading. It does not yet say what a backtest must include to earn that status. The checks above are candidates. None has been adopted, and a stronger source than one interview should come first.
+`CLAUDE.md` says a strategy needs a wiki page with status `backtested` before paper trading. It does not yet say what a backtest must include to earn that status. The checks above are candidates. None has been adopted, and a stronger source than one interview should come first. `CLAUDE.md` also asks for a paper track record before live trading. The section on simulators above is a reason to treat that record as a condition for going live and not as proof that live trading will pay.
 
 ## Gaps
 
 - Research on how backtests mislead, with numbers: work on overfitting and on testing many strategies at once. Titles are suggested in [[source-suggestions-2026-12]].
 - How to model costs and delisted companies in a test.
+- What separates paper or simulator results from live ones.
 - Documentation for whichever testing tool the project ends up using.
 
 ## Related
@@ -125,3 +136,4 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[discretionary-trading]]: a method its own user says cannot be backtested.
 - [[moving-averages]]: four posts that apply these points.
 - [[fibonacci-levels]]
+- [[ross-cameron]]: the course seller whose simulator records a regulator cited.
