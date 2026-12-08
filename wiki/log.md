@@ -213,3 +213,7 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Contradictions: on [[ross-cameron]] the book's date for the first million, 2019, joins the video against the "almost two years" of the 2020 webinar. On [[day-trading]] the conflict over why day traders lose gained the book's statement that day trading is very hard. Differences between the book and the video on giving back profit and on his accuracy are on [[position-sizing]] and [[ross-cameron]].
 - Added to the suggested sources: the taxi-driver study he retells at third hand, and the US rules on trading halts.
 - Seven videos remain queued, two of them Cameron's.
+
+## [2026-12-08] setup | Obsidian settings file saved the way Obsidian writes it
+
+- `.obsidian/app.json` no longer ends with a newline. Obsidian rewrites the file without one, which made the owner's copy differ from the repo's and blocked a pull. The settings themselves are unchanged. The file should stay without a final newline.
