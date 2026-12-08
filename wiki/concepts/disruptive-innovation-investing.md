@@ -80,7 +80,7 @@ These are recorded on the source page and bear on every row of the table.
 >
 > Buffett is the stronger source on whether a growing industry rewards its investors. He is tier 2, has a long audited record, and argues from what happened to whole industries, though his figures are from memory. Wood is tier 3, offers two winning calls of her own, and speaks about her own holdings. Two limits apply to Buffett. His remark dates from the early 2000s and describes his own competence. The uploader's description of the lecture lists Apple among Berkshire's holdings as of 2024, so his position on technology shares moved later. Neither source shows whether ARK's selections have paid.
 
-- Humphrey Yang makes the base-rate point in one sentence: Nvidia did far better than the index, but nobody knows in advance which companies will ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:14). The statistics that creators quote on how few stocks produce most of the gains are on [[stock-return-skew]].
+- Humphrey Yang puts the objection in one sentence: Nvidia did far better than the index, but nobody knows in advance which companies will ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:14). The statistics that creators quote on how few stocks produce most of the gains are on [[stock-return-skew]].
 - Jeremy Grantham, a year later, expects "AI and the more exciting stocks" to fall furthest ([[doac-grantham-bubble-warning|Grantham 2026]], 00:31). See [[market-bubbles]] and [[grantham-versus-wood-on-valuation]].
 
 ## In practice

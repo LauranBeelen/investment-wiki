@@ -18,6 +18,10 @@ updated:
 
 ## Why it matters
 
+## Readings quoted by sources
+
+Value, as-of date, source and locator. Not a data series; the tracker collects that.
+
 ## How to read it
 
 ## Caveats

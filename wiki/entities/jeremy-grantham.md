@@ -14,7 +14,7 @@ updated: 2026-12-07
 
 ## What it is
 
-An institutional investor known for warning about market bubbles. The wiki knows him from one source: a 21-minute clip from [[diary-of-a-ceo|The Diary Of A CEO]], uploaded on 2026-06-25, in which he says the US stock market is in a bubble.
+An investor who speaks as a member of a firm that manages client money and publishes market forecasts. The wiki knows him from one source: a 21-minute clip from [[diary-of-a-ceo|The Diary Of A CEO]], uploaded on 2026-06-25, in which he says the US stock market is in a bubble.
 
 What the clip establishes about who he is, and what it does not:
 
@@ -56,6 +56,7 @@ All from [[doac-grantham-bubble-warning|Grantham 2026]], and all in his own tell
 - The source page records three conflicts. He is tied to a firm that manages money and publishes forecasts. The clip is sold on his reputation for calling bubbles. And he names one himself: warning early costs a firm its clients, which is why he says the rest of the industry stays optimistic.
 - His first rule is to diversify, and his advice on shares is the absolute "Don't own US stocks". The clip does not reconcile the two.
 - Cathie Wood took the opposite view of the same kind of stocks on the same show about a year earlier. See [[grantham-versus-wood-on-valuation]].
+- **Country.** The routes for buying bonds that come up in the clip are American, and his housing figures are for England ([[doac-grantham-bubble-warning|Grantham 2026]], 05:10–05:41, 07:14–07:44). Switzerland is not mentioned, and neither is currency risk for an investor outside the US.
 
 ## Gaps
 

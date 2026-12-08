@@ -36,7 +36,7 @@ Conflicts and limits recorded on the source pages:
 - He has worked at OpenAI, and most of his demonstrations use its products. He says in the 2023 talk that he is not there to make product announcements for OpenAI ([[karpathy-intro-to-llms|Karpathy 2023]], 34:52).
 - The descriptions promote Eureka Labs; the lectures do not ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], description).
 - No sponsor or affiliate link was found in any of the four sources.
-- He predicts "a huge amount of wealth creation" from these models and gives no figure or mechanism ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 3:30:10). On hardware demand he remarks that it has driven Nvidia to "$3.4 trillion", as of early February 2025 ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 39:39). See [[ai-infrastructure-buildout]].
+- He predicts "a huge amount of wealth creation" from these models and gives no figure or mechanism ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 3:30:10). On hardware demand he remarks that it has driven Nvidia to "$3.4 trillion", as of early February 2025 ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 41:12). See [[ai-infrastructure-buildout]].
 
 ## Related
 

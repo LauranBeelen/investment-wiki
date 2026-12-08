@@ -1,0 +1,85 @@
+---
+type: concept
+title: Order types
+aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
+tags: [orders, brokers, execution]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Order types
+
+An order is the instruction a customer gives a broker to buy or sell. Its type says at what price and when it may be carried out. Three beginner videos demonstrate market, limit, recurring and fractional orders in retail apps, and one automation video has an agent setting stop orders. All four are tier 4, and none says what an order costs.
+
+## How it works
+
+### Market order
+
+- Buys now, at the latest available price ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:15). Tilbury compares it to a supermarket: "pay whatever price is on the tag right now" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 39:47).
+- If the market is closed, the order goes through when it opens. US-listed stocks trade 9:30 a.m. to 4:00 p.m. Eastern time, UK-listed stocks 8:00 a.m. to 4:30 p.m. UK time ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:50).
+
+### Limit order
+
+- Sets the highest price the buyer will pay, so that the buyer does not overpay ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:44, 21:15). It buys at that price "or lower" ([[yang-investing-2026-beginners-guide|Yang 2025]], 22:04), and triggers automatically once the price is met ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:18).
+- Nothing is bought until the price gets there. With VOO at $610.18, Yang enters a limit of $600 and the app shows zero of one share purchased ([[yang-investing-2026-beginners-guide|Yang 2025]], 22:04–23:05).
+- A limit order has a life. It can expire at the close of the session or stay good until a date; his app offers 15 February 2026. While it is open, the cash for it is set aside ([[yang-investing-2026-beginners-guide|Yang 2025]], 23:05, 24:10).
+
+### Fractional orders
+
+- The buyer names an amount of money instead of a number of shares. $100 buys 0.16378 shares of VOO at $611 ([[yang-investing-2026-beginners-guide|Yang 2025]], 18:57, 20:00).
+- One Apple share cost $190 in July 2023, and an app let the buyer put in as little as $1 ([[tilbury-68k-month-stocks|Tilbury 2023]], 05:38).
+- Call to Leap does not mention fractions and tells viewers to pick an ETF "within your price range" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 06:13).
+
+### Recurring orders
+
+- The app repeats a purchase on a schedule: every market day, week, two weeks or month. Yang sets up $200 every two weeks as an example ([[yang-investing-2026-beginners-guide|Yang 2025]], 20:30, 21:00).
+- Tilbury sets a monthly amount and a day of the month, and calls the result dollar cost averaging ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 41:21–42:24). See [[dollar-cost-averaging]].
+- Crosshill uses no recurring order. He suggests a calendar reminder and a manual purchase each month ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:45).
+
+### Stop and trailing-stop orders
+
+A stop order is an instruction to sell if the price falls to a set level, and a trailing stop moves that level up as the price rises (unsourced; no source in the wiki defines either).
+
+- Yang names "trailing stop orders" and "stop limit orders" and says he will not cover them ([[yang-investing-2026-beginners-guide|Yang 2025]], 21:32).
+- Herk's trading agent uses them as its exit rules. Its market-open run executes the planned trades and sets 10% trailing stops. Its midday run cuts positions that are down 7% and tightens the stops on winners ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). The orders go to the broker Alpaca through its API. The video does not say what order type the entries use, and the entries themselves follow no stated rule. See [[llm-trading-agents]].
+
+## Evidence
+
+The demonstrations, with the figures spoken:
+
+| Source | App | Recorded before | What is shown |
+|---|---|---|---|
+| [[yang-investing-2026-beginners-guide\|Yang 2025]], 18:57–23:38 | Robinhood (US) | 28 November 2025 | A $100 fractional order (not sent), a recurring order (not sent), a limit order at $600 (placed), then one share of VOO bought at market with the price at $610.47 |
+| [[crosshill-investing-2026-europe\|Crosshill 2025]], 20:13–21:15 | [[trading-212\|Trading 212]] | 9 October 2025 | €50 of the iShares Core S&P 500 ETF at market, on the euro listing of the German stock exchange, with one share at €589 |
+| [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 39:16–42:24 | eToro (the sponsor) | 30 September 2026 | A market order for Tesla and a monthly recurring order; the limit order is explained and not placed. No amounts are spoken |
+| [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 11:24–11:54 | Not named | 6 April 2025 | One share of SCHD at market, "around 20 something dollars" |
+
+Crosshill's fill is captioned as "0.0476012 shares at 589.90 per share". Those figures multiply to about €28, not €50, so one of them is garbled ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:15).
+
+## Criticisms and limits
+
+> [!warning] Conflict
+> Crosshill says he normally teaches a limit order, to avoid overpaying, and uses a market order in the video only "for simplicity" ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:44, 21:15). Tilbury says that for long-term investing he "always" uses the default market order ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:18), and Call to Leap picks a market order "to keep things simple" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 11:54). All are tier 4 and none gives a figure for what either choice costs, so neither view is the stronger.
+
+- A demonstration shows how an app works. It shows nothing about returns or about the quality of the price obtained.
+- Tilbury's walkthrough is of his sponsor's app. Crosshill notes that Trading 212's home screen, with its most-traded stocks and top winners and losers, is built for active traders and should be ignored by a long-term investor ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
+- Herk's stops sit under entries chosen by a language model's "best judgment", in a live account, with no test of whether the 10% and 7% levels help. This is looser than the trader rules in this repo allow.
+
+## Gaps
+
+What the sources do not cover:
+
+- **Costs.** No commission in money terms. The only statements are the sponsored brokers' "no commissions" and "0% commission on stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54).
+- **Spreads.** The difference between buying and selling prices is never mentioned, and neither is the charge for converting currency.
+- **Order routing.** Where an order is sent, who fills it and how a fractional share is held.
+- **How stop orders behave** when a price falls fast, and what they cost.
+- **Interactive Brokers.** No demonstration uses the broker the owner plans to trade through. See [[interactive-brokers]].
+
+## Related
+
+- [[dollar-cost-averaging]] and [[monthly-index-fund-investing]]: what recurring orders are used for.
+- [[index-funds]] and [[etfs-for-european-investors]]: what is being bought, and in which listing currency.
+- [[trading-212]], [[interactive-brokers]]: the brokers.
+- [[llm-trading-agents]]: order handling by an automated agent, and the repo's trader rules.
+- [[leverage]]: margin calls, where the broker sells without an order from the customer.
+- [[technical-analysis]]: trading methods that depend on entry and stop levels.
