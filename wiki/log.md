@@ -162,3 +162,14 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Contradiction marked on [[day-trading]]: why day traders fail, Hart against Grimes, Grimes stronger.
 - Recorded as limits: the claimed result of about 50% winners at two to one has no sample; the one "live" trade is shown after an edit; no costs; the stop differs between examples; one example is not a day trade.
 - No further videos from this channel are queued, as the owner chose. Nine videos remain queued.
+
+## [2026-12-08] schema | locator check covers captured filings
+
+- `tools/check_locators.py` now reads numbered paragraphs from `raw/filings/` as well as `raw/articles/`, so a citation of a court filing by paragraph number is checked the same way as one of an article.
+
+## [2026-12-08] ingest | queue: FTC v. Warrior Trading (complaint and stipulated order, 2022)
+
+- Captured at the owner's request, before the four queued videos from the same company: [[ftc-v-warrior-trading-2022]], status queued. The capture holds the complaint with its own paragraph numbers, the 20 pages of the stipulated order, and the agency's two press releases, refund page, case page and status-report entry.
+- The two PDFs are in the Drive folder. `www.ftc.gov` was added to the environment's allowed hosts with the owner's approval; the site answers only requests that carry a browser's full set of headers.
+- Not captured: the complaint's five screenshots, its cover sheet and summonses, and the order's attachment, a reprint of the Telemarketing Sales Rule. One page of the complaint has no text layer and was typed from the page image.
+- Nothing is filed on topic pages yet. The takeaways note goes to the owner first. Nine videos and this filing are queued.

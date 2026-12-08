@@ -161,7 +161,7 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Peter Brandt, "Diary of a Professional Commodity Trader". Added 2026-12-08 | 2–3 | His own account of his trades over a period, and the rules he withholds in the interview. See [[classical-chart-patterns]] |
 | Edwards and Magee, "Technical Analysis of Stock Trends"; Richard Schabacker, "Technical Analysis and Stock Market Profits". Added 2026-12-08 | 2 | The books the classical chart patterns come from |
 | European regulators' required disclosures of the share of retail accounts that lose money on leveraged products | 1 | Retail outcomes |
-| FTC v. Warrior Trading: complaint and order (2022) | 1 | How trading courses are sold. See [[finance-video-red-flags]] |
+| FTC v. Warrior Trading: complaint and order (2022). Captured and queued 2026-12-08 as [[ftc-v-warrior-trading-2022]] | 1 | How trading courses are sold. See [[finance-video-red-flags]] |
 
 **Seventh: data for the tracker.**
 

@@ -55,6 +55,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
+- [[ftc-v-warrior-trading-2022]]: The US Federal Trade Commission's complaint against Warrior Trading and Ross Cameron and the order that settled it, 2022.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book, read in full, 2024.
 - [[cameron-level-2-market-data]]: Ross Cameron on order-book data, 2016.
