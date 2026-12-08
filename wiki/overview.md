@@ -7,7 +7,7 @@ updated: 2026-12-08
 
 # Overview
 
-The wiki rests on 21 sources: one chairman's letter and 20 YouTube videos. Another 13 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 22 sources: one chairman's letter and 21 YouTube videos. Another 12 videos are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
@@ -15,7 +15,7 @@ The wiki rests on 21 sources: one chairman's letter and 20 YouTube videos. Anoth
 |---|---|---|
 | 1, primary records | 0 | |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
-| 3, informed commentary | 3 | The Fink letter, the Grantham and Wood interviews |
+| 3, informed commentary | 4 | The Fink letter, the Grantham and Wood interviews, an interview with a tester of trading rules |
 | 4, unverified or promotional | 17 | Creator videos |
 
 Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
@@ -34,11 +34,13 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Who is talking and why.** See [[investment-industry-incentives]], [[blackrock]], [[diary-of-a-ceo]], [[mark-tilbury]], [[nischa-shah]], [[humphrey-yang]] and [[trading-212]].
 
+**Systematic trading.** One practitioner's account of trading by tested rules: how backtests mislead, why edges fade, and the strategy families he trades, described without their rules. See [[systematic-investing]], [[backtesting-pitfalls]], [[strategy-decay]], [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[position-sizing]], [[short-selling]], [[volatility-funds]], [[cesar-alvarez]] and the strategy page [[strategy-rotation-by-recent-performance]].
+
 **Short-term trading and automation.** So far only a glossary of chart tools and several dismissals of them, with no test of either, and one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]] and [[llm-trading-agents]].
 
 **Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
 
-**From the first source.** [[capital-market-participation]], [[funded-pensions]], [[economic-self-reliance]], [[tokenization]] and [[systematic-investing]] still rest on the Fink letter alone.
+**From the first source.** [[capital-market-participation]], [[funded-pensions]], [[economic-self-reliance]] and [[tokenization]] still rest on the Fink letter alone.
 
 ## Where the sources disagree
 
@@ -47,14 +49,17 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Which index?** Several creators recommend the S&P 500 alone; others, and Grantham, argue for funds that reach beyond the US. See [[global-diversification]].
 - **Does price history tell you anything?** Chart traders build on it; Buffett leaves it out. See [[technical-analysis]].
 - **Property or shares?** One creator says they returned about the same, another that her property did far worse. See [[housing-as-an-investment]].
+- **Does every trade need a stop-loss?** A trading-bot tutorial sets one on every position. A tester of trading rules says stops made one family of his strategies worse. See [[order-types]].
+- **Can timing work?** Fink and the creators say staying invested beats timing. The same tester says timing helps if it is "halfway right", and shows no record. See [[time-in-the-market]].
 - **Passive or active?** Most sources favour index funds; Wood says passive work will be replaced. See [[index-funds]].
 
 ## What is missing
 
 - **Evidence.** No primary data, no research papers, no books. Nearly every number in the wiki is quoted from memory by a speaker with something to sell.
 - **Switzerland.** One sentence on ETF taxation. Nothing on pension pillars, tax, fund domicile, brokers or the franc.
-- **Systematic investing and options.** Both are in scope and both are empty.
-- **Any tested strategy.** The one strategy page has status `idea`.
+- **Systematic investing.** One interview, with no rules and no results.
+- **Options and derivatives.** In scope and empty, apart from a short page on [[volatility-funds]].
+- **Any tested strategy.** Both strategy pages have status `idea`.
 - **Indicator data.** The three indicator pages have no data source yet, so the tracker has nothing to collect.
 
 What to ingest to repair this, in order, is in [[source-suggestions-2026-12]].

@@ -20,6 +20,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[fink-2026-chairmans-letter]]: Larry Fink's 2026 chairman's letter for BlackRock. Strong conflict of interest. Argues for wider long-term investing; reports BlackRock's 2025 results.
 - [[doac-grantham-bubble-warning]]: Jeremy Grantham, 21-minute interview excerpt, June 2026. The US market as a bubble; bonds, cash and non-US shares; why the industry never warns.
 - [[doac-cathie-wood-interview]]: Cathie Wood, long interview, about May 2025. Five technology platforms and very large forecasts for assets her firm holds.
+- [[rayner-cesar-alvarez-interview]]: Cesar Alvarez, tester of trading rules and seller of signals, interviewed by a client, February 2024. How backtests mislead, why edges fade, strategy families in outline. No rules given.
 
 ### Tier 4
 
@@ -45,7 +46,6 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
-- [[rayner-cesar-alvarez-interview]]: Rayner Teo with system tester Cesar Alvarez, 2024.
 - [[rayner-adam-grimes-interview]]: Rayner Teo with Adam Grimes on technical analysis, 2023.
 - [[rayner-peter-brandt-interview]]: Rayner Teo with Peter Brandt, 2024.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
@@ -96,8 +96,15 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 ### Trading
 
-- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary and several dismissals; no test yet.
-- [[systematic-investing]]: Model-driven investing across thousands of securities. Thin: one source, no methods yet.
+- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary and several dismissals; no test shown by any source.
+- [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
+- [[backtesting-pitfalls]]: How a test on past prices misleads, and one practitioner's checks.
+- [[strategy-decay]]: Why trading edges shrink, and how hard it is to tell that a strategy is broken.
+- [[mean-reversion-trading]]: Buying short falls for a bounce. One practitioner's account, including his case against stop-losses.
+- [[trend-following-and-breakouts]]: Buying new highs or stocks above a moving average; exits and ranking as one practitioner recalls them.
+- [[position-sizing]]: How much per trade. Equal sizes, size as the risk control, and the limits different sources use.
+- [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
+- [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
 
 ### Macro and structure
@@ -118,6 +125,9 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[warren-buffett]]: What he says in the lecture, and how other videos use his name.
 - [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
+- [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
+- [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only second-hand.
+- [[rayner-teo]]: Trading creator and interview host; one interview read, three videos queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
 - [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
 - [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.
@@ -138,6 +148,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 ## Strategies
 
 - [[monthly-index-fund-investing]]: The rule set the beginner videos share. Status `idea`; not specified tightly enough to test.
+- [[strategy-rotation-by-recent-performance]]: Trade only the recently best of a list of strategies. Status `idea`; the ranking formula and the strategies are not given.
 
 ## Indicators
 

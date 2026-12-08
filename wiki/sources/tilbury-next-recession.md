@@ -104,7 +104,7 @@ Mostly personal recollection: what he saw in his own shops in 2008 and what he s
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[stock-return-skew]], [[time-in-the-market]]
+- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[short-selling]], [[stock-return-skew]], [[time-in-the-market]]
 - Entities: [[mark-tilbury]], [[s-and-p-500]], [[trading-212]]
 - Strategies: [[monthly-index-fund-investing]]
 - Not yet on any page: short selling.

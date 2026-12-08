@@ -1,0 +1,71 @@
+---
+type: concept
+title: Position sizing
+aliases: ["equal weighting", "position limits", "Kelly formula", "risk parity", "bet size"]
+tags: [trading, systematic, risk, trader]
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+# Position sizing
+
+The rule for how much of an account goes into each trade. It decides how much one bad trade can cost, separately from how often the strategy wins. This project's trader rules require position limits to be enforced in code, so the page also records what limits sources actually use.
+
+## How it works
+
+### Equal sizes
+
+Cesar Alvarez, who tests rule-based stock strategies, uses the simplest rule there is:
+
+- Each strategy he trades gets 20% of the account, and a strategy with ten positions puts 10% in each ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:00–44:02).
+- He has tested inverse-volatility sizing, risk parity and the Kelly formula. Some are "slightly better", but equal sizing does "just as good 90% of the time" and is far easier. He adds complexity only when it buys a lot ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:32–44:02).
+- He lists the belief that complicated sizing is the answer among the things traders wrongly hold true ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:46:36).
+
+The interview does not explain what the other three methods are.
+
+### Size as the risk control
+
+- In his mean reversion strategies a tight stop-loss made results worse, so the size of each position is what limits the damage. On the long side the worst case is losing the whole position, and his worst was about 75% ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 59:29). See [[mean-reversion-trading]].
+- A short position has no such ceiling. After one doubled against him he found he could not think. His fix was a thought exercise: assume the position doubles, ask whether he could still follow his rules, and shrink it until the answer is yes, then a little more. His example went from $10,000 to $7,000 a position ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 51:14–52:16). See [[short-selling]].
+
+### Stopping a winner from taking over
+
+A position that doubles is twice the size of every new one. He sells at a profit target of 50% to 100% for that reason and often buys the same stock back at normal size ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:05:44–1:06:46). See [[trend-following-and-breakouts]].
+
+## What other sources use
+
+| Source | Limit | Context |
+|---|---|---|
+| [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 43:00 | 10% a position, 20% a strategy | Rule-based stock strategies, his own account |
+| [[herk-claude-24-7-trader\|Herk 2026]], 17:56 | "Max 5% of my portfolio per position", at most three new positions a week | A suggested guardrail for a trading agent run by a language model |
+| [[nischa-changing-how-i-invest\|Shah Jun 2026]], 09:52, 10:22 | About 20% of a portfolio in individual stocks; "closer to 5% if that" for a newer investor | A long-term investor's cap on all stock picks together |
+| [[buffett-lecture-investor-center\|Buffett lecture]], 28:15 | Few and large: a lifetime "punch card" of 20 decisions | Long-term ownership of businesses |
+
+These are not the same question. Alvarez and Herk size individual trades inside a trading account. Shah caps the whole stock-picking part of a portfolio, which is on [[asset-allocation]]. Buffett argues for concentration, which is on [[value-investing]].
+
+## Evidence
+
+None is shown. Alvarez reports the direction of his tests and no figures. Herk's limits are suggestions in a tutorial, with no test. Shah's and Buffett's are judgments.
+
+## Criticisms and limits
+
+- **"90% of the time" is an impression**, not a count, and the interview says nothing about the other 10%.
+- **Equal sizing ignores differences in risk.** A volatile stock and a quiet one get the same money. Alvarez accepts that, and elsewhere ranks stocks by volatility when choosing among them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:41:55–1:42:25).
+- **His sizing for shorts rests on what he can bear**, not on a calculation.
+- **Limits in a prompt are not limits.** Herk writes his into the model's instructions. This project requires them in code. See [[llm-trading-agents]].
+
+## In practice
+
+`CLAUDE.md` requires position limits, a daily loss limit and a kill switch in code before the first order path is written. It does not set the numbers. The table above is what sources use, not a recommendation, and the owner has not chosen any.
+
+## Gaps
+
+- A source that explains and tests the sizing methods Alvarez names.
+- How leverage and margin change the picture. See [[leverage]].
+
+## Related
+
+- [[asset-allocation]]: sizing at the level of the whole portfolio.
+- [[mean-reversion-trading]], [[short-selling]], [[trend-following-and-breakouts]]
+- [[backtesting-pitfalls]]
+- [[llm-trading-agents]]

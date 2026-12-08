@@ -1,0 +1,62 @@
+---
+type: concept
+title: Mean reversion trading
+aliases: ["mean reversion", "buying pullbacks", "pullback trading", "short-term reversal"]
+tags: [trading, systematic, short-term]
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+# Mean reversion trading
+
+A short-term approach that buys a stock after a brief fall, on the expectation that the price returns to where it was heading, and sells on the bounce. On the short side it sells a stock after a sharp rise. Holding periods are days.
+
+Everything here comes from one interview with Cesar Alvarez, who traded little else for his first eight years and sells signals for strategies of this kind. See [[cesar-alvarez]]. He describes the family and withholds the rules, so nothing on this page can be tested as it stands.
+
+## How it works
+
+- **The setup.** A stock that has been rising falls for two or three days in a row. The trader buys, waits for it to bounce, and sells when it does ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 55:22–56:24).
+- **No confirmation.** Waiting for the price to turn up first, for instance above the previous day's high, removes "80%" or "90%" of the edge in his tests. The trader has to buy while the price is still falling, and it usually falls for another day or two ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 54:50–55:22, 56:24).
+- **Entries.** His early strategies bought at the close or the open. Later ones used limit orders, which he says opened "a whole new world" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 45:33–46:05). See [[order-types]].
+- **Which signals to take.** When there are more candidates than positions, he takes the most volatile stocks ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:41:55–1:42:25).
+- **Exits.** A bounce, or a time limit of about eight days ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 57:58).
+- **The short version.** His "Exploding Stars" strategy sells short a stock that has gone "straight up", with a high limit order during the day, and covers within a few days. The version he sells trades only when the market is below its 200-day moving average ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 49:41–50:42, 53:18). See [[short-selling]].
+
+## Stops
+
+Alvarez's most distinctive claim. Larry Connors asked him to test a 5% stop-loss. Each wider stop he tried gave better results, up to 50%, and no stop at all gave the best ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58).
+
+- He still uses a 50% stop and the eight-day time limit. They make the tested results a little worse and make it easier for him to go on trading the strategy ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 57:58–59:29).
+- Without a tight stop, risk is controlled by keeping each position small. His worst loss on a long position was about 75% ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 59:29). See [[position-sizing]].
+- He does not generalize. His breakout and trend strategies have stops, and a client who needs one should "understand what you're giving up" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:00:02–1:00:33).
+
+The conflict with sources that put a stop on every position is marked on [[order-types]].
+
+## Evidence
+
+- His account of results: from 2003 to 2008, winners of 10% to 30% were common and his account moved 5% in a day ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:20–38:51). No figures are shown.
+- The edge has shrunk since, as more people trade it ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 55:22). See [[strategy-decay]].
+- Outside the US he believes it is stronger. He has tested Canada, where the individual trades are good and there are too few stocks to fill a portfolio. For Australia he relies on what others tell him ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:07:17–1:08:52).
+- He has not seen it work in currencies, and has seen it work in futures in tests for clients ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:09:55).
+
+## Criticisms and limits
+
+- **One conflicted source.** He sells mean reversion signals and co-wrote books promoting the approach with Connors ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 47:40–48:10).
+- **Large single losses.** By his own account a long position can lose 75% and a short position can double against the trader overnight ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 39:23, 59:29).
+- **Hard to follow.** He ranks it as harder to trade than trend following, because the trader buys what is falling ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 54:50–55:22).
+- **Variants are not diversification.** He once traded four mean reversion strategies and concluded they were one, since they triggered together ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 40:56–41:26).
+- **Costs.** A strategy that trades every few days pays commissions and spreads often. The interview does not say how his tests account for them. See [[backtesting-pitfalls]].
+- **Nothing for Switzerland.** No source covers Swiss or European stocks, or how frequent trading is taxed for a Swiss resident.
+
+## Gaps
+
+- Any published test of a short-term reversal rule, with costs.
+- The books Alvarez wrote with Connors, which he says contain rules that were public and later stopped working.
+
+## Related
+
+- [[trend-following-and-breakouts]]: the opposite kind of strategy, which he added for diversification.
+- [[strategy-decay]]
+- [[backtesting-pitfalls]]
+- [[technical-analysis]]: the chart indicators that short-term traders use.
+- [[larry-connors]]

@@ -77,3 +77,15 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - `CLAUDE.md`, "Ingest": the note is now step 3. A confirmed shortlist is read one source at a time.
 - The owner chose the first three queued sources to read: [[rayner-cesar-alvarez-interview]], [[rayner-adam-grimes-interview]], [[rayner-peter-brandt-interview]]. The other ten stay queued.
 
+## [2026-12-08] ingest | Trading Strategies That Work (With Cesar Alvarez)
+
+- Source: [[rayner-cesar-alvarez-interview]], a two-hour interview by Rayner Teo, uploaded 2024-02-19. Tier 3 for the guest's own statements. First source read under the one-at-a-time process; the owner saw a takeaways note first and confirmed the tier, the emphasis and a short page on volatility funds.
+- Emphasis, as agreed: testing discipline and strategy decay. The guest's named products are recorded as descriptions only, since he withholds their rules.
+- New concepts: [[backtesting-pitfalls]], [[strategy-decay]], [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[position-sizing]], [[short-selling]], [[volatility-funds]].
+- New entities: [[cesar-alvarez]], [[larry-connors]], [[rayner-teo]].
+- New strategy page: [[strategy-rotation-by-recent-performance]], status `idea`.
+- Extended: [[systematic-investing]] (now two pictures: an asset manager and one trader), [[technical-analysis]], [[order-types]], [[llm-trading-agents]], [[time-in-the-market]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[overview]].
+- Contradictions with what the wiki said before, both marked with conflict callouts: on [[order-types]], a stop on every position (Herk) against stops that hurt mean reversion (Alvarez); on [[time-in-the-market]], "timing fails" (Fink, creators) against timing that helps if "halfway right" (Alvarez).
+- Conflicts of interest recorded: the guest sells signals for the strategies discussed and tests strategies for pay; the host is his client. No result is shown anywhere in the interview.
+- Twelve sources remain queued. Next: [[rayner-adam-grimes-interview]].
+

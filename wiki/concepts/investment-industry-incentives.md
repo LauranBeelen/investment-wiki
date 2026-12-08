@@ -4,7 +4,7 @@ title: Investment industry incentives
 aliases: ["career risk", "benchmark hugging", "research as marketing", "conflicts of interest in finance", "sponsored recommendations"]
 tags: [incentives, conflicts-of-interest, asset-management, creators]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Investment industry incentives
@@ -74,6 +74,12 @@ The ties recorded on the source pages, by video:
 The two interviews with professionals have ties too. The Wood episode carries a sponsor read for LinkedIn Jobs and links to ARK's own site and report ([[doac-cathie-wood-interview|Wood 2025]], 57:52, description). The Grantham clip has no sponsor and two requests to subscribe ([[doac-grantham-bubble-warning|Grantham 2026]], 16:34, 20:42). See [[diary-of-a-ceo]].
 
 How to spot these patterns as a viewer is on [[finance-video-red-flags]].
+
+### Sellers of trading signals and strategies
+
+- **Secret rules.** Cesar Alvarez sells signals for strategies he trades and refuses to sell the rules, arguing that published rules lose their edge within months ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 31:35–32:07, 48:40–49:10). Whether or not that is true, it leaves subscribers unable to test what they pay for. See [[strategy-decay]].
+- **Growth against results.** He says more subscribers would earn him more and would swamp the stocks his signals pick, so he keeps the service small ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 36:15–37:19). A service that chose growth would be working against its own subscribers.
+- **Published strategies.** He says several strategies that Larry Connors published in books and courses stopped working once enough readers traded them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:20:47–1:21:18). The seller is paid at publication, whatever happens to the edge afterwards. See [[larry-connors]].
 
 ## Evidence
 

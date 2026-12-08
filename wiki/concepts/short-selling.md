@@ -1,0 +1,48 @@
+---
+type: concept
+title: Short selling
+aliases: ["shorting", "short position", "going short"]
+tags: [trading, risk, short-term]
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+# Short selling
+
+Betting that a stock will go down ([[tilbury-next-recession|Tilbury 2024]], 12:59). No ingested source explains the mechanics of borrowing and selling shares. What the wiki holds is one practitioner's account of what trading short is like, and one creator's passing remark.
+
+## What sources say
+
+Cesar Alvarez trades short strategies and sells signals for one. See [[cesar-alvarez]].
+
+- **The loss has no ceiling.** A long position can lose at most all of the money in it. A short position can lose more. He has woken to find a stock he was short up 100%: "life is not good" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 39:23, 59:29).
+- **It is awkward to do.** Shares have to be found to borrow, and orders are sometimes only partly filled ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 39:23).
+- **That is why he thinks it still pays.** In his view the edges on the short side are "stickier" because few people can bring themselves to trade it. Shown the chart of one of his setups, most people would refuse the trade ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:51–39:23, 53:49). See [[strategy-decay]].
+- **Size has to be small.** After a 100% loss he found he could not decide what to do, and cut his position size until he could picture a doubling and still follow his rules ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 51:14–52:16). See [[position-sizing]].
+- **A market filter.** The short strategy he sells trades only when the market is below its 200-day moving average. Sudden doublings are less frequent then. A version that also trades in rising markets has worse drawdowns, and he keeps it to his own account ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 49:41–51:14).
+- **Not for most people.** "I do not recommend it for most people" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 53:49).
+
+Mark Tilbury mentions shorting once. He does not do it, and names Michael Burry as someone who succeeded with it ([[tilbury-next-recession|Tilbury 2024]], 12:59).
+
+## Evidence
+
+None beyond Alvarez's own account, which carries no figures. He does not say how often the large losses occurred or what the strategy returned.
+
+## Criticisms and limits
+
+- **A seller's description.** Alvarez's claim that short edges last longer is also an argument for subscribing to his short signals.
+- **Costs are missing.** Neither source mentions what it costs to borrow shares or to hold a short position.
+- **Inverse funds are a different thing.** Funds that rise when a market or a volatility index falls do not involve borrowing shares, and have risks of their own. See [[volatility-funds]].
+
+## Gaps
+
+- How short selling works at a broker: borrowing, fees, margin and forced buy-ins. Interactive Brokers' own documentation would be a tier 1 source. See [[interactive-brokers]].
+- Whether and how a Swiss resident can short US stocks, and how the results are taxed.
+- Any measured record of a short strategy.
+
+## Related
+
+- [[mean-reversion-trading]]: his short strategy is a mean reversion strategy.
+- [[leverage]]: the other way to lose more than was put in.
+- [[position-sizing]]
+- [[market-bubbles]]: the setting in which shorting is most tempting.

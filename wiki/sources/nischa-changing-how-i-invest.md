@@ -108,7 +108,7 @@ A scripted talk to camera with no references.
 
 ## Feeds into
 
-- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[compounding]], [[finance-video-red-flags]], [[global-diversification]], [[index-funds]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[stock-return-skew]], [[value-investing]]
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[compounding]], [[finance-video-red-flags]], [[global-diversification]], [[index-funds]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[position-sizing]], [[stock-return-skew]], [[value-investing]]
 - Entities: [[nischa-shah]], [[s-and-p-500]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[s-and-p-500-top-10-weight]]

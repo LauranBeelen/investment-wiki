@@ -136,7 +136,7 @@ The argument about industry incentives rests on one anecdote, the show of hands,
 
 ## Feeds into
 
-- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[bonds]], [[compounding]], [[disruptive-innovation-investing]], [[finance-video-red-flags]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]]
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[bonds]], [[compounding]], [[disruptive-innovation-investing]], [[finance-video-red-flags]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]], [[trend-following-and-breakouts]]
 - Entities: [[ark-invest]], [[cathie-wood]], [[diary-of-a-ceo]], [[jeremy-grantham]], [[s-and-p-500]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]

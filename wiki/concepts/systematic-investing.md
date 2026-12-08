@@ -1,29 +1,57 @@
 ---
 type: concept
 title: Systematic investing
-aliases: ["quantitative investing", "quant investing", "systematic strategies"]
+aliases: ["quantitative investing", "quant investing", "systematic strategies", "systematic trading", "rule-based trading"]
 tags: [systematic, approach]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Systematic investing
 
 An approach that uses large datasets, research-driven models and disciplined processes to evaluate thousands of securities consistently and at scale, instead of relying only on individual judgment ([[fink-2026-chairmans-letter|Fink 2026]], p. 5).
 
-This is one of the wiki's four approaches, and the one an automated trader would build on.
+This is one of the wiki's four approaches, and the one an automated trader would build on. The wiki holds two very different pictures of it: an asset manager describing a product line, and one individual who writes and tests trading rules for a living.
 
 ## What sources say
+
+### At the scale of an asset manager
 
 - It grew out of advances in data science and computing that were changing how investors analyze markets, manage risk and allocate capital long before generative AI ([[fink-2026-chairmans-letter|Fink 2026]], p. 5).
 - Larry Fink expects "the combination of systematic insight and human oversight" to define the next era of investing ([[fink-2026-chairmans-letter|Fink 2026]], p. 6).
 - [[blackrock|BlackRock]] says it has built these capabilities for four decades. Its systematic active equity platform raised more than $50 billion in 2025 ([[fink-2026-chairmans-letter|Fink 2026]], pp. 5, 13).
 
+### At the scale of one trader
+
+Cesar Alvarez has traded his own account by tested rules for about twenty years and tests strategies for clients. See [[cesar-alvarez]]. In his account:
+
+- **What it is.** Every trade follows rules that were written down and tested on past prices. He places the next day's orders each evening and says the trading itself "should be boring"; the research is the work ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:54:50–1:55:21).
+- **Families of rules.** He trades several kinds on stocks and funds: [[mean-reversion-trading]], [[trend-following-and-breakouts]], a strategy on [[volatility-funds]], and a switch between a stock fund, a bond fund and cash ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 40:24–40:56).
+- **Diversify across kinds.** Several variants of one idea trade together and count as one. A smoother result comes from combining kinds that are not highly correlated ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 40:56–41:57).
+- **Testing can mislead.** See [[backtesting-pitfalls]].
+- **Edges fade.** He expects each of his strategies to stop working eventually. See [[strategy-decay]] and his way of living with it, [[strategy-rotation-by-recent-performance]].
+- **Sizing is simple.** Equal positions. See [[position-sizing]].
+- **Rules do not remove emotion.** He calls that belief "the biggest lie there is". The hardest part is to keep following the rules during losses, and the moment a trader stops is usually the worst moment to stop ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 52:16–52:47, 1:47:06).
+
 ## Criticisms and limits
 
-- The only source so far is a firm describing its own product. It gives money raised and no performance.
-- Nothing has been ingested yet on the methods: factors, signals, backtesting, costs, or why strategies stop working. Those sources are the main gap on this page.
+- **Both sources sell what they describe.** BlackRock gives money raised and no performance. Alvarez sells signals, gives a few figures from memory, and withholds every rule.
+- **Nothing here can be tested.** No source in the wiki states a strategy exactly or shows a result.
+- **The two pictures barely overlap.** The letter is about models that weigh thousands of securities for institutions. Alvarez describes a handful of price-based rules on US stocks in a personal account. Neither says anything about the other.
+- **Research is missing.** Nothing has been ingested on factors, on measured returns to any rule, or on trading costs.
+- **Nothing on Switzerland**: which markets and products a Swiss resident can trade this way, or how frequent trading is taxed.
+
+## Gaps
+
+- The research literature on factors, momentum and trend following, and on how backtests mislead. Titles are suggested in [[source-suggestions-2026-12]].
+- A practitioner book that publishes its rules and tests.
+- Two queued interviews with traders may add to this page. See [[rayner-teo]].
 
 ## Related
 
+- [[backtesting-pitfalls]], [[strategy-decay]]
+- [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[short-selling]], [[volatility-funds]]
+- [[position-sizing]]
+- [[technical-analysis]]: the chart tools that many trading rules are built from.
+- [[llm-trading-agents]]: trading by a language model's judgment, the opposite of written rules.
 - [[ai-infrastructure-buildout]]: the other side of AI in the same letter.

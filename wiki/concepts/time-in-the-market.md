@@ -4,7 +4,7 @@ title: Time in the market
 aliases: ["staying invested", "market timing", "missing the best days", "missed best days", "holding period", "investing at all-time highs", "stocks always recover"]
 tags: [behaviour, long-term, market-timing]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Time in the market
@@ -88,10 +88,16 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 > **Which is stronger.** Buffett and Grantham, for the facts they state. Those facts are enough to reject the unqualified wordings: a price index that halves over 19 years or stands still for 17 is not a market that "always wins" or recovers in "at worst years", and "hold at least 3 to 5 years" is shorter than several of these stretches. They do not settle the careful wording. Buffett's two flat periods are 19 and 17 years long, just under the 20 in the claim (the wiki's arithmetic), and they exclude dividends. Grantham's 20-year loss is in Japan, while the claim is made for US stocks. Japan does show that the rule is not a law of stock markets in general.
 
 - **Timing by another name.** Tilbury uses the Fidelity figures against market timing in a video that also advises cutting risk and raising cash when the market looks euphoric ([[tilbury-next-recession|Tilbury 2024]], 05:42, 11:26). He holds more cash again in March 2026 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 17:44). See [[asset-allocation]].
+- **A trader's dissent.** See the conflict below.
 - **A horizon shorter than the example.** Call to Leap's "3 to 5 years" is shorter than the recovery in his own SPY story ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 12:56, 14:30).
 - **"Not a loss until you sell"** treats a fall in market value as nothing. It is true only if the price comes back, and the fallen companies on [[stock-return-skew]] did not.
 - **One country.** Every figure for staying invested is for the US. Tilbury himself cites Japan after 1989 as a market that "spent decades going absolutely nowhere" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:24). See [[global-diversification]].
 - **Valuation is waved through.** Yang reports that expensive markets have returned less over five years and advises buying regardless. The case that price matters in 2026 is on [[market-bubbles]].
+
+> [!warning] Conflict
+> Fink says staying invested "has mattered far more than getting the timing right" ([[fink-2026-chairmans-letter|Fink 2026]], p. 1), and the creators say timing fails. Cesar Alvarez, who trades by tested rules, says market timing "is really hard, but if you can get it halfway right" it improves returns or drawdowns. His example is a rule that switches between a stock fund, a bond fund and cash, which he says lost about 5% in 2022, a year in which both funds fell ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:18:40, 1:20:16).
+>
+> Neither side settles it. Fink's figure shows what missing the best days costs, not that a rule cannot step aside at better moments than that. Alvarez shows no record, sells the signal, and changed the rule after noticing that its backtest covered only years of rising bond prices ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:17:38–1:18:40). Both are tier 3 and both gain from their own answer. The wiki holds no tested timing rule and no independent study. See [[trend-following-and-breakouts]] and [[backtesting-pitfalls]].
 
 ## In practice
 

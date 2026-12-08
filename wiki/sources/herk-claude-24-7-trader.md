@@ -104,6 +104,6 @@ A demonstration on his own account. The 8% figure covers 30 days, one account an
 
 ## Feeds into
 
-- Concepts: [[finance-video-red-flags]], [[investment-industry-incentives]], [[llm-trading-agents]], [[order-types]], [[technical-analysis]]
+- Concepts: [[finance-video-red-flags]], [[investment-industry-incentives]], [[llm-trading-agents]], [[order-types]], [[position-sizing]], [[technical-analysis]]
 - Entities: [[interactive-brokers]]
 - Not yet on any page: the scheduling and memory-file design as a pattern for the tracker.

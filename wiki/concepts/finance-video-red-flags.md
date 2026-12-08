@@ -4,7 +4,7 @@ title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
 tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Finance video red flags
@@ -28,6 +28,7 @@ A finance video has three layers that can each say something different: the titl
 | [[tilbury-next-recession\|Tilbury 2024]] | "Use the next recession to get filthy rich" | The word "recession" is not in the captions |
 | [[fintek-buffett-advice-2026\|Fin Tek 2025]] | Buffett's advice "for 2026" | Old, general clips; the application to 2026 is the host's |
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]] | "Before it's too late" | She says it is not a view that America is doomed (08:18) |
+| [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | "Trading Strategies That Work" | The guest declines to give the rules of any strategy he trades (31:35) |
 
 ### Titles are re-dated to look current
 
@@ -84,10 +85,12 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A 30-day run that "beat the S&P by about 8%", shown as a chart; the balance at the end of the video is below the starting amount ([[herk-claude-24-7-trader|Herk 2026]], 00:00, 31:15).
 - Two winning calls recounted and no fund returns, fees or drawdowns ([[doac-cathie-wood-interview|Wood 2025]], 13:05, 40:20).
 - Workshop statistics that cannot be checked ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
+- About 50% in 2023 for a strategy the guest sells signals for, quoted from memory ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:12:59).
 
 ### The interviewer has a stake
 
 - The host of two of the interviews says he is invested in two private companies the guest's fund holds, and does not challenge her forecasts ([[doac-cathie-wood-interview|Wood 2025]], 54:08, 1:22:33). See [[diary-of-a-ceo]].
+- The host of a trading interview is a paying client of his guest, who codes his trading systems, and asks nothing sceptical ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 00:00, 03:36). See [[rayner-teo]].
 
 ### Arithmetic that does not hold
 

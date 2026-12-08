@@ -168,7 +168,7 @@ The recording has been edited. The punch-card passage at 00:00 is a copy of the 
 
 ## Feeds into
 
-- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[bonds]], [[compounding]], [[disruptive-innovation-investing]], [[finance-video-red-flags]], [[index-funds]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[margin-of-safety]], [[market-bubbles]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[bonds]], [[compounding]], [[disruptive-innovation-investing]], [[finance-video-red-flags]], [[index-funds]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[margin-of-safety]], [[market-bubbles]], [[position-sizing]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
 - Entities: [[berkshire-hathaway]], [[jeremy-grantham]], [[s-and-p-500]], [[warren-buffett]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[buffett-indicator]], [[s-and-p-500-pe-ratio]]

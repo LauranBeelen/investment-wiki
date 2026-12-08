@@ -1,0 +1,67 @@
+---
+type: concept
+title: Strategy decay
+aliases: ["edge erosion", "strategy death", "when a strategy stops working", "broken strategy", "capacity"]
+tags: [systematic, trading, risk]
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+# Strategy decay
+
+The tendency of a trading rule's advantage, its "edge", to shrink and eventually vanish as more people trade it. This page records one practitioner's account of how that happens and of how hard it is to tell, while trading, that a strategy has stopped working.
+
+The page rests on one source, an interview with Cesar Alvarez. He sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
+
+## How it works
+
+- **More traders, smaller edge.** Mean reversion on stocks "worked really really well" from 2003 to 2008, when few people traded it. Alvarez says the edges have "definitely gotten smaller over the years" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:20–38:51, 55:22). See [[mean-reversion-trading]].
+- **Publication speeds it up.** In the 2000s a strategy could be published and keep its edge for years, because there were few systematic traders. He thinks a good strategy published now would lose its edge within months ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 48:40–49:10).
+- **Capacity.** His arithmetic for a small signal service: 100 subscribers with $10,000 each, spread over five positions, send $200,000 into one stock. If that stock trades $1 million a day, the service is a fifth of the day's trading ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 36:15–37:19).
+- **Discomfort protects an edge.** He finds edges last longer where the trade is hard to make. Short selling is his example. He and the host agree that an edge is larger where the trade is more uncomfortable ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:51–39:23, 54:19). See [[short-selling]].
+- **Illiquid stocks.** Edges are larger in less liquid stocks, because large traders cannot use them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:08:20–1:08:52).
+- **Other causes.** One of his strategies ended when the Federal Reserve stopped publishing the data it used ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:21:18–1:21:49).
+
+He expects every strategy he trades to die, "whether it's tomorrow, a year from now, or 5 years from now", and so never stops researching new ones ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:54:19).
+
+## Telling that a strategy is broken
+
+By his account it cannot be seen quickly.
+
+- A strategy rarely starts losing heavily. It stops making money, and that takes one to three years to recognise ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:22:50–1:23:21, 1:28:00).
+- A drawdown deeper than the backtest's does not prove it, since the deepest drawdown is always still to come ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:38:50–1:39:21).
+- A drawdown can be normal, and the best moment to start a strategy can be during one. Nobody can know which kind it is ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:29:02).
+- His test for a single strategy: name the market conditions in which it should make money, and ask whether it failed in such conditions recently ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:39:21–1:40:23).
+- He wants six months to a year of results before judging, and says he has never had an answer to this question that satisfied him ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:40:23–1:41:25).
+
+What he does instead is avoid the question. He keeps about ten strategies and trades only the five with the best recent results, so a dying one drops out without a decision. See [[strategy-rotation-by-recent-performance]].
+
+When a strategy does stop working he does not search for new parameters, because he assumes the whole area has lost its edge ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:55:51).
+
+## Evidence
+
+His own experience, without figures. Strategies he says he has dropped: several mean reversion strategies that Larry Connors published while Alvarez was trading them, the one that lost its data, and a breakout-style strategy on S&P 500 stocks that was flat for two years ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:20:47–1:22:20). No results are shown for any of them.
+
+## Criticisms and limits
+
+- **The argument suits a signal seller.** "Published rules lose their edge" is his stated reason for selling signals without rules ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 31:35–32:07). It also means subscribers cannot test what they buy. The claim may be true and is still convenient.
+- **An alternative reading is not ruled out.** A strategy that stops working may never have had an edge, and its good backtest may have been overfitting. The interview does not say how he tells the two apart. See [[backtesting-pitfalls]].
+- **No measurement.** How fast edges shrink, and by how much, is stated as impression.
+- **It cuts against his own business.** He says the edges are shrinking and that he may one day replace his strategies with a simple moving-average rule ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:55:51–1:56:23). A seller of signals has no reason to say that unless he believes it.
+
+## In practice
+
+For the planned trader this suggests that a tested strategy is not finished work. The strategy page type already has a `retired` status. What the wiki lacks is any rule for when a `live` or `paper` strategy should be reviewed or retired.
+
+## Gaps
+
+- Research that measures how returns to published strategies change after publication.
+- Any record of a strategy with dates and returns before and after it stopped working.
+
+## Related
+
+- [[backtesting-pitfalls]]
+- [[strategy-rotation-by-recent-performance]]
+- [[mean-reversion-trading]], [[trend-following-and-breakouts]]: the strategy families he describes.
+- [[systematic-investing]]
+- [[investment-industry-incentives]]: other sellers whose advice lines up with their product.

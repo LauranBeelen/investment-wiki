@@ -4,12 +4,12 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Technical analysis
 
-The practice of deciding when to buy or sell from the history of price and volume alone: levels, chart patterns and indicators computed from past prices. It is the main toolkit of short-term traders. The wiki so far holds a glossary of its tools and several dismissals of it, and no source that tests whether any of it works.
+The practice of deciding when to buy or sell from the history of price and volume alone: levels, chart patterns and indicators computed from past prices. It is the main toolkit of short-term traders. The wiki so far holds a glossary of its tools, several dismissals of it, and one practitioner who says he tests rules built from such tools and shows no results.
 
 ## How it works
 
@@ -26,10 +26,12 @@ Mark Tilbury gives the same short list for beginners: trend, support and resista
 
 ## Evidence
 
-None of the ingested sources gives any.
+None of the ingested sources shows any.
 
 - The glossary video shows each tool on one hand-picked chart and offers no test, hit rate or sample, including for its statement that one Fibonacci level is "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). It presents moon phases in the same voice as moving averages ([[data-trader-every-trading-strategy|Data Trader 2024]], 04:04).
 - Statements that most short-term traders lose are just as unsupported. One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
+
+- A tester of trading rules says that when he began checking what he read in magazines and on websites, around 2000, a lot of it "really didn't test out" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 22:47). He goes on to describe families of price-based rules that he says do pass his tests, on [[mean-reversion-trading]] and [[trend-following-and-breakouts]]. He gives neither the rules nor the results.
 
 ## Criticisms and limits
 
@@ -44,17 +46,19 @@ None of the ingested sources gives any.
 
 ## In practice
 
-Before any of these tools could become a [[systematic-investing|systematic]] rule for the trader, the project's own rules require a strategy page with a tested record. A tool from this page would first have to be written as exact entry, exit and sizing rules and then backtested with costs. None of the ingested sources does either step.
+Before any of these tools could become a [[systematic-investing|systematic]] rule for the trader, the project's own rules require a strategy page with a tested record. A tool from this page would first have to be written as exact entry, exit and sizing rules and then backtested with costs. None of the ingested sources does either step. What such a test has to guard against is on [[backtesting-pitfalls]].
 
 ## Gaps
 
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
-- Queued sources that may help: long interviews with a system tester (Cesar Alvarez), a discretionary trader who writes about the statistics of patterns (Adam Grimes) and a veteran chart trader (Peter Brandt), plus course-style videos from three trading channels. They are listed in [[index]] and have not been read.
+- Queued sources that may help: long interviews with a discretionary trader who writes about the statistics of patterns (Adam Grimes) and a veteran chart trader (Peter Brandt), plus course-style videos from three trading channels. They are listed in [[index]] and have not been read.
 
 ## Related
 
 - [[value-investing]]: the opposite starting point.
+- [[mean-reversion-trading]], [[trend-following-and-breakouts]]: rule families described by a practitioner.
+- [[backtesting-pitfalls]]
 - [[order-types]]: how the entries and stops are placed.
 - [[llm-trading-agents]]
 - [[market-bubbles]]: momentum at the scale of the whole market.

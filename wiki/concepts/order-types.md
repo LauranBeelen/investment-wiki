@@ -4,7 +4,7 @@ title: Order types
 aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
 tags: [orders, brokers, execution]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Order types
@@ -23,6 +23,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 - Sets the highest price the buyer will pay, so that the buyer does not overpay ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:44, 21:15). It buys at that price "or lower" ([[yang-investing-2026-beginners-guide|Yang 2025]], 22:04), and triggers automatically once the price is met ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:18).
 - Nothing is bought until the price gets there. With VOO at $610.18, Yang enters a limit of $600 and the app shows zero of one share purchased ([[yang-investing-2026-beginners-guide|Yang 2025]], 22:04–23:05).
 - A limit order has a life. It can expire at the close of the session or stay good until a date; his app offers 15 February 2026. While it is open, the cash for it is set aside ([[yang-investing-2026-beginners-guide|Yang 2025]], 23:05, 24:10).
+- Short-term traders use limit orders as entries. One practitioner's mean reversion strategies first bought at the close or the open and later with limit orders, and his short strategy sells at "a very high limit intraday" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 45:33–46:05, 50:12). See [[mean-reversion-trading]].
 
 ### Fractional orders
 
@@ -42,6 +43,12 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 
 - Yang names "trailing stop orders" and "stop limit orders" and says he will not cover them ([[yang-investing-2026-beginners-guide|Yang 2025]], 21:32).
 - Herk's trading agent uses them as its exit rules. Its market-open run executes the planned trades and sets 10% trailing stops. Its midday run cuts positions that are down 7% and tightens the stops on winners ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). The orders go to the broker Alpaca through its API. The video does not say what order type the entries use, and the entries themselves follow no stated rule. See [[llm-trading-agents]].
+- Cesar Alvarez, who tests trading rules, uses a different stop for each kind of strategy: a fixed stop of 10% to 20% on breakouts, a trailing stop on trend following, and for mean reversion only a 50% stop plus a time limit that sells after about eight days whatever the price ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 57:58, 1:02:40–1:04:11). See [[trend-following-and-breakouts]].
+
+> [!warning] Conflict
+> Herk's tutorial puts a 10% trailing stop on every position and cuts at 7% down ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). Alvarez says that in his tests of mean reversion strategies each tighter stop made the results worse and no stop was best, and he counts "you always have to have stops" among the things traders wrongly believe ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:46:04).
+>
+> They are not describing the same strategy. Herk's entries are a language model's judgment. Alvarez's are tested rules of one family, and he keeps stops on his other strategies. Alvarez is the stronger source: tier 3 against tier 4, and he describes tests where Herk describes a setting. He shows no results, and he controls risk by keeping positions small instead. What the two establish together is that a stop is a rule to test for the strategy at hand, not a default. See [[mean-reversion-trading]] and [[position-sizing]].
 
 ## Evidence
 
@@ -81,6 +88,7 @@ What the sources do not cover:
 
 ## Related
 
+- [[mean-reversion-trading]], [[position-sizing]]: where a stop-loss is disputed.
 - [[dollar-cost-averaging]] and [[monthly-index-fund-investing]]: what recurring orders are used for.
 - [[index-funds]] and [[etfs-for-european-investors]]: what is being bought, and in which listing currency.
 - [[trading-212]], [[interactive-brokers]]: the brokers.

@@ -45,6 +45,8 @@ Herk's suggested guardrails ([[herk-claude-24-7-trader|Herk 2026]], 07:42, 17:55
 - No options.
 - A 10% trailing stop on each position, and a cut at 7% down.
 
+A practitioner who tests trading rules finds that a stop-loss helps some kinds of strategy and hurts others ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:00:02). See the conflict on [[order-types]]. The position limits that different sources use are compared on [[position-sizing]].
+
 His settings against this project's rules in `CLAUDE.md`. Timestamps in the middle column refer to [[herk-claude-24-7-trader|Herk 2026]]:
 
 | Topic | Herk's tutorial | This project |
@@ -77,5 +79,6 @@ The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 ## Related
 
 - [[systematic-investing]]: rule-based investing without a model in the loop.
+- [[backtesting-pitfalls]]: what a test of a strategy has to guard against.
 - [[order-types]]: the stop and trailing-stop orders the tutorial relies on.
 - [[technical-analysis]]: the chart-based timing that the cited benchmark says nothing about.

@@ -23,6 +23,7 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 | `tools/wiki_lint.py` | Mechanical health check: `uv run tools/wiki_lint.py`. |
 | `tools/check_locators.py` | Checks that every timestamp cited beside a source link exists in that source's transcript: `python3 tools/check_locators.py`. |
 | `tools/youtube_capture.py` | Captures a YouTube video's captions, chapters and description into `raw/transcripts/`. |
+| `tools/feeds_into.py` | Rebuilds the "Feeds into" list on every ingested source page from the pages that cite it: `python3 tools/feeds_into.py`. Run it before the checks. |
 | `docs/method/` | Notes on how this knowledge base is built: the LLM wiki pattern, what language models can be trusted with, prompt injection. Reference for whoever maintains the repo. Not part of the wiki: never listed in the index, counted in the overview or cited on a wiki page. |
 
 ## Scope
