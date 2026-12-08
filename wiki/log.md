@@ -188,3 +188,7 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Found on reading and not in the note: the company's letter does not mention the payment or the allegation about customers' results; its page was last modified in December 2023 and has moved to a new address; the capture's "Author" line is a tool error and is flagged on the source page.
 - Added to the suggested sources: the three studies of day traders that the company's disclaimer cites, and the SEC and FINRA documents the complaint quotes.
 - Nine videos remain queued, four of them Cameron's.
+
+## [2026-12-08] schema | video checklist asks whose results are shown
+
+- `CLAUDE.md`, under video and podcast sources: when a seller shows results, record whose they are, the seller's own or the buyers'. Approved by the owner after the ingest of [[ftc-v-warrior-trading-2022]]. The same question is now the seventh on [[finance-video-red-flags]].

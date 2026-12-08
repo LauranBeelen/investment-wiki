@@ -146,6 +146,7 @@ Questions the ingest asks of every video, now written into `CLAUDE.md`:
 4. Does the content deliver what the title promises?
 5. Does each number have a source that can be followed?
 6. Is this the same material as another video already ingested?
+7. When results are shown, whose are they: the seller's or the buyers'? Added on 2026-12-08 after the case on [[ross-cameron]], where the seller published his own results and said he did not track his students'.
 
 ## Related
 

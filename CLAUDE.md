@@ -70,6 +70,7 @@ For video and podcast sources:
 - The title, thumbnail text and description belong to the uploader and are tier 4 even when the speaker is not. Record where they promise something the content does not deliver.
 - A video that puts words in a named person's mouth without showing a recording is tier 4, and nothing in it is cited as that person's view.
 - Videos that repeat one another are one source for the purpose of corroboration.
+- When a seller shows results, record whose they are: the seller's own or the buyers'. A seller's results, even if true, say nothing about what buyers achieve.
 - Record sponsors, affiliate links and the creator's own products as conflicts of interest. See [[finance-video-red-flags]].
 
 ## Writing conventions
