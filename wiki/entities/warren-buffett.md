@@ -1,0 +1,106 @@
+---
+type: entity
+entity_kind: person
+title: Warren Buffett
+aliases: ["Buffett", "Warren E. Buffett"]
+ticker:
+isin:
+tags: [person, investor, value-investing, berkshire-hathaway]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Warren Buffett
+
+## What it is
+
+An investor and the head of [[berkshire-hathaway|Berkshire Hathaway]]. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only source in the wiki in which he speaks at length. Everything else here is other people quoting him, clipping him or writing in his name. The wiki holds none of his own writing yet.
+
+## Key facts
+
+All from the lecture, in his own words, quoted from memory and as of the early 2000s.
+
+- Born in 1930 in the United States ([[buffett-lecture-investor-center|Buffett lecture]], 42:25). He came to the talk "from Nebraska" and places his first job, selling securities, in Omaha ([[buffett-lecture-investor-center|Buffett lecture]], 01:03, 50:14).
+- He calls Ben Graham "my old boss" and says Graham taught him to buy cheap stocks on a quantitative basis. The captions give the date as "194 9 or 50" ([[buffett-lecture-investor-center|Buffett lecture]], 07:50, 22:58).
+- He "started out in 1950" and began selling securities at 21 ([[buffett-lecture-investor-center|Buffett lecture]], 49:44, 50:14).
+- At about 20 he had roughly $10,000. He put $2,000 into a half interest in a Sinclair filling station and lost it all ([[buffett-lecture-investor-center|Buffett lecture]], 26:11).
+- He went through Moody's manual page by page, twice, and found stocks at one and two times earnings ([[buffett-lecture-investor-center|Buffett lecture]], 29:48).
+- He bought Berkshire Hathaway, then a textile business, because it was cheap. He calls the purchase a mistake and says that 20 years later he was "still running a lousy business". He then added insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58–25:04).
+- He bought USAir preferred stock in 1989, which he calls a "dumb" decision that Berkshire was lucky to come out of ([[buffett-lecture-investor-center|Buffett lecture]], 25:04, 25:37).
+- He passed up Fannie Mae "20 years ago or close to it" and puts the cost at "at least $5 billion" ([[buffett-lecture-investor-center|Buffett lecture]], 27:14).
+- He wrote an article for Forbes in 1979 on investors' behaviour ([[buffett-lecture-investor-center|Buffett lecture]], 48:42).
+- He bought Nebraska Furniture Mart from its founder when she was 89, without an audit ([[buffett-lecture-investor-center|Buffett lecture]], 1:05:56).
+- He sat on a board with Alan Greenspan. The captions name it as "cap cities" ([[buffett-lecture-investor-center|Buffett lecture]], 53:22).
+- He will not say what Berkshire is buying or selling ([[buffett-lecture-investor-center|Buffett lecture]], 09:24).
+
+## What sources say
+
+### His stated principles
+
+One line each, from the lecture. The detail is on the linked pages.
+
+| Principle | Locator | Page |
+|---|---|---|
+| A share is a piece of a business. Think of buying the whole of it | 19:21 | [[value-investing]] |
+| Stay inside a circle of competence: businesses whose economics you can foresee 10 or 20 years out | 10:29, 16:12 | [[value-investing]] |
+| Value is all the cash a business will pay, discounted. Ask how much, when and how sure | 17:17, 19:21 | [[intrinsic-value]] |
+| "A wonderful business at a fair price" beats "a fair business at a wonderful price" | 24:02 | [[value-investing]] |
+| A growing industry is not the same as a good investment | 12:02–15:40 | [[stock-return-skew]] |
+| The biggest mistakes are the things understood and not bought | 26:43 | [[value-investing]] |
+| Make few decisions and make them large: the 20-punch card | 28:15 | [[value-investing]] |
+| Do not sell a good business because its price looks high | 31:23, 31:55 | [[value-investing]] |
+| He "never like[d] to borrow" | 29:48 | [[leverage]] |
+| "It doesn't take brains it takes temperament" | 49:44 | [[investor-behaviour]] |
+| A company priced at $10 billion must be able to pay out $700 to $800 million a year, and soon | 52:21, 52:52 | [[intrinsic-value]], [[market-bubbles]] |
+| Shareholders should come in with low expectations | 32:57 | [[value-investing]] |
+
+All locators are in [[buffett-lecture-investor-center|Buffett lecture]]. He opens the talk with advice on careers and character: work for someone you admire, and Berkshire hires for intelligence, energy and integrity, the last of which matters most ([[buffett-lecture-investor-center|Buffett lecture]], 02:37, 06:16).
+
+### Philanthropy and luck
+
+- "99 point something" percent of his net worth will go to a foundation after he and his wife have both died: "I got it from society, it's going to go to society" ([[buffett-lecture-investor-center|Buffett lecture]], 38:46).
+- He has few trustees and gives them no specific instructions. He wants large gifts to important problems that have no natural funding constituency, accepts that some will fail, and does not want small gifts scattered widely ([[buffett-lecture-investor-center|Buffett lecture]], 39:18–40:52).
+- He praises Bill Gates for giving away "over a billion dollars a year" with the aim of saving as many lives as possible ([[buffett-lecture-investor-center|Buffett lecture]], 37:43, 38:14).
+- He puts his wealth down to luck. He was born in the United States, against odds he gives as 50 to 1, with a knack for allocating capital that this market system happens to reward ([[buffett-lecture-investor-center|Buffett lecture]], 41:54, 42:25).
+
+### Tax
+
+These remarks are about US corporate tax, not personal tax.
+
+- Tax benefits that Congress chose to offer are legitimate. His example is the low-income housing credits Berkshire uses, which he calls a small part of its value. Tax evasion is "a whole different game", and those who commit it "ought go to jail" ([[buffett-lecture-investor-center|Buffett lecture]], 35:03, 35:36).
+- Insurers that reincorporated in Bermuda did nothing illegal or immoral. Berkshire will not do it. "The tax code is the rule book" ([[buffett-lecture-investor-center|Buffett lecture]], 36:08).
+- Shelters marketed by auditing firms "a couple years ago", some for a percentage of the gain and backed by shopped legal opinions, "got fairly dubious" ([[buffett-lecture-investor-center|Buffett lecture]], 36:40, 37:12).
+
+### The Federal Reserve and the dollar
+
+- He thinks well of Alan Greenspan. The Fed's "brake is better than its gas pedal", and Japan had rates at zero with no growth in five years ([[buffett-lecture-investor-center|Buffett lecture]], 53:22, 54:25, 55:28).
+- Foreign holders cannot "dump the dollar" as a group, since a sale only passes the asset to someone else ([[buffett-lecture-investor-center|Buffett lecture]], 56:30, 57:01).
+
+### How he is used in other sources
+
+None of the following is a statement by Buffett about the present. The comparison is on [[buffett-videos-compared]].
+
+- **Fin Tek's clips.** A creator's video titled as Buffett's advice "for 2026" plays eight short clips. None is dated in the video. The host places one "around the time of the dot[-com] bubble" and another on "an old DVD from like 2004", and two are word for word the lecture above. Every clip is old and general. The application to the market of October 2025 is the host's ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:31, 09:14, 16:30).
+- **What that host says about him**, none of it with a reference: Berkshire stock has averaged 20% a year since he took control in 1965. He warned in 1998 of a "lost decade" for US stocks. In 2001 he called the ratio of total market value to GDP "probably the best single measure of where valuations stand" and later softened it. His 1983 letter says "a hyperactive stock market is the pickpocket of enterprise". He took the Mr. Market story from Benjamin Graham ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00, 04:06, 10:47, 11:19, 17:02). The host also credits margin of safety to Charlie Munger and then illustrates it with Buffett's words. See [[margin-of-safety]] and [[buffett-indicator]].
+- **The Insider Whales script.** A 36-minute monologue written in the first person as Buffett, laying out a $10,000 portfolio of an S&P 500 fund, Berkshire, Apple and Coca-Cola. It is a script attributed to Buffett (unverified), and nothing in it is cited here as his view. The reasons are recorded on its source page: no occasion or audience, a contradiction about whether Berkshire pays a dividend, a narrator whose age does not fit the plan, staged questions addressed to "Warren", a written style with none of the lecture's false starts, and stale figures ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 07:51, 13:38, 21:56). In the lecture he refuses to name anything he is buying ([[buffett-lecture-investor-center|Buffett lecture]], 09:24).
+- **Invoked for index funds.** Call to Leap says Buffett "says that most people should be investing in index funds" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 03:07). Crosshill says he said a "no nothing investor", as captioned, can beat most professionals with an index fund ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:56). Neither gives a reference, and the lecture does not mention index funds. See [[index-funds]].
+- **Tilbury** uses him three ways. Defensive companies such as Coca-Cola are "the kinds of companies value investors like Warren Buffett love". He held $347.7 billion of cash and equivalents as of Q1 2025, which Tilbury reads as a sign of few opportunities. He "dumped all of his airline stocks when COVID hit", offered as proof that holding for ever is wrong ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 11:26, 17:44; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:02:09). No source is named for any of the three.
+- **Hormozi** lists him as the only one of the Forbes top 11 who got there by investing, and uses him to argue that the path is slow: a first stock bought as a child, little fame before 60, and most of his wealth made "from like age 80 to 95". He adds that Buffett's returns fell as his capital grew. All of it is from memory and hedged ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 00:30, 14:27–15:31).
+- **The lecture's uploader** offers "Buffett's SECRET Investment Checklist" through a sign-up link. The checklist is the uploader's product, not Buffett's ([[buffett-lecture-investor-center|Buffett lecture]], 08:52). See [[finance-video-red-flags]].
+
+## Gaps
+
+- Berkshire's annual reports and his shareholder letters, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19).
+- The 1979 Forbes article.
+- A primary source for what he has said about index funds, about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes.
+- The date and place of the lecture.
+- His present role at Berkshire. No ingested source states it.
+
+## Related
+
+- [[berkshire-hathaway]]: the company.
+- [[value-investing]], [[intrinsic-value]], [[margin-of-safety]], [[leverage]], [[investor-behaviour]]: his stated principles.
+- [[market-bubbles]], [[stock-return-skew]]: his market history and industry examples.
+- [[buffett-indicator]]: the measure named after him.
+- [[buffett-videos-compared]], [[finance-video-red-flags]]: how far each video about him can be trusted.
+- [[jeremy-grantham]], [[cathie-wood]]: two other investors in the wiki, with different views of price and value.

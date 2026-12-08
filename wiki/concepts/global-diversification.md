@@ -1,0 +1,100 @@
+---
+type: concept
+title: Global diversification
+aliases: ["US versus global funds", "home bias", "country diversification", "international diversification", "world fund", "S&P 500 only"]
+tags: [diversification, global, us-equities, home-bias]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Global diversification
+
+Global diversification means spreading the share part of a portfolio across many countries instead of holding one country's market. In the wiki's sources the question is almost always the same: an S&P 500 fund alone, or a fund of the whole world. Home bias is the habit of holding mostly one country's shares. For the UK creators here the favoured country is the United States, not their own. All the sources are tier 4 except Grantham (tier 3), who argues for something different from any of them.
+
+## How it works
+
+### The kinds of fund, as the sources describe them
+
+| Kind | Description | Source |
+|---|---|---|
+| S&P 500 | About 500 of the largest US companies | [[tilbury-68k-month-stocks\|Tilbury 2023]], 08:44 |
+| MSCI World | Developed markets "such as America and Europe and Japan and Australia"; over 1,500 stocks in 23 countries. It includes the US | [[crosshill-investing-2026-europe\|Crosshill 2025]], 17:36; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 24:19–24:51 |
+| Emerging markets | "Smaller faster growing economies"; China, Taiwan, India, Korea | [[crosshill-investing-2026-europe\|Crosshill 2025]], 18:06; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 25:22 |
+| All-world | 3,700 to 3,800 companies in more than 45 developed and emerging countries (VWRP, March 2026) | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 08:17–08:47 |
+| World outside the US | "Good broad indices" of the world ex-US, or of emerging markets | [[doac-grantham-bubble-warning\|Grantham 2026]], 09:19 |
+
+The funds and tickers behind each row are on [[index-funds]].
+
+### The argument: no country leads forever
+
+- A chart Tilbury shows puts the UK at 24% of the world stock market in 1900, when London was the financial capital and investing elsewhere "would have seemed ridiculous" ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 06:11–06:43). The chart's source is not named. Shah tells the same story without a figure ([[nischa-changing-how-i-invest|Shah Jun 2026]], 07:48).
+- In 1989 Japan's market was the biggest in the world. It then peaked and "spent decades going absolutely nowhere" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:24–1:09:54). Grantham calls Japan in 1989 "the biggest bubble in history", worth more than the US market for a moment, and says it took 35 years to recover ([[doac-grantham-bubble-warning|Grantham 2026]], 01:02–02:05, 10:21).
+- The US has "absolutely dominated" for the last 14 years, as of March 2026 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:40), or "over the last decade or so" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 07:17). Both conclude that no country is guaranteed to stay on top and that nobody knows where growth will come from.
+- A global fund does the adjusting. It keeps a large US weight while the US leads and shifts on its own if other markets grow ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:54).
+- The second argument is concentration. Because an S&P 500 fund leans so heavily on seven companies, "true diversification" may mean investing across countries as well ([[nischa-changing-how-i-invest|Shah Jun 2026]], 07:17). See [[s-and-p-500-top-10-weight]].
+
+### What the S&P 500 leaves out
+
+Companies the sources name as missing from a US-only fund: TSMC, Samsung, Toyota, Tencent, AstraZeneca and HSBC ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 07:46); Samsung, Toyota, Nestle and AstraZeneca ([[nischa-changing-how-i-invest|Shah Jun 2026]], 08:49). Tilbury calls them global businesses "excluded purely because of where their headquarters are based" ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17).
+
+### Three positions
+
+**US only.** Several creators recommend an S&P 500 fund and nothing else.
+
+- Yang's steps end with an ETF tracking the S&P 500 "or maybe the Nasdaq", which he says gives "instant diversification" ([[yang-investing-2026-beginners-guide|Yang 2025]], 09:12, 17:25). Other countries are not mentioned.
+- Call to Leap lists four S&P 500 ETFs and a Nasdaq 100 fund ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 05:11–05:42).
+- A script attributed to Buffett (unverified) puts all four of its positions in US shares and calls the result diversified ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 04:12, 17:48).
+
+**US core plus the world.** The UK creators and the European one.
+
+- Shah has "always invested globally alongside the US" and will send "a larger percentage" of new money to global stocks. She says this is risk reduction, not a forecast that America will do badly, and she still calls the S&P 500 "a very good place to start" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 06:13, 08:18). She gives no percentages and names no fund. The fund she shows a month later holds thousands of companies in about 50 countries ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
+- Tilbury puts less into the S&P 500 than before but keeps "the majority of my stock market portfolio" there, and adds an all-world fund ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40, 08:17). Six months later he is "experimenting with more and more" global investing ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:08:51). In 2023 his only non-US holding was "a little bit" of emerging markets, which he called "definitely the most risky" ([[tilbury-68k-month-stocks|Tilbury 2023]], 13:27–14:30).
+- Crosshill names S&P 500, MSCI World and emerging markets ETFs as the large choices, says the right one depends on the investor, and buys the S&P 500 fund for his demonstration ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36–18:37).
+
+**Outside the US.** Grantham alone.
+
+- "If you have to own stocks, own them outside America. Don't own US stocks." His reasons: foreign stocks are "much cheaper" and have "handsomely outperformed" the US since the beginning of "last year". He lists emerging countries, Europe, Japan, Canada and Australia, and is "sure they'll muddle through okay over the next 10 or 20 years" ([[doac-grantham-bubble-warning|Grantham 2026]], 08:49–09:50). The clip is undated beyond its upload on 25 June 2026.
+
+### Home bias
+
+- No source uses the term. Tilbury comes closest: the "domestic" fund of a three-fund portfolio is meant to capture the home economy, but "it doesn't have to actually be where you live", and many people choose America ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 22:45, 23:48).
+- Larry Fink's 2026 letter, subtitled "Growing with your country", praises families whose wealth grew with their own economies and reports the Nikkei 225 rising from 28,283 on 25 November 2022 to 54,452 on 3 March 2026, after Japan raised the contribution limits of its NISA accounts ([[fink-2026-chairmans-letter|Fink 2026]], pp. 2, 10). It does not discuss the risk of holding one country. See [[capital-market-participation]].
+- No source discusses the home market of a Swiss investor.
+
+## Evidence
+
+Thin. No source gives the returns of US and non-US shares over a stated period. "14 years" of US dominance, "much cheaper" and "since the beginning of last year" come with no figures. The 1900 market shares are read from a chart with no named source. The Japanese episode is told from memory by Tilbury and Grantham, and their accounts agree in outline.
+
+## Criticisms and limits
+
+> [!warning] Conflict
+> The sources disagree on how much of a share portfolio should be American. Yang, Call to Leap and the unverified script say all of it. Tilbury and Shah say most of it, plus a world fund. Grantham says none. Grantham is the only tier 3 source and the only one who argues from price, but he gives no valuation figures for the markets he prefers, no date, and no timing, and "don't own US stocks" sits oddly beside his own first rule, "always be diversified" ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49). The US-only creators give no argument against owning other countries; they do not raise the question. The opposite reading of the same US market is on [[grantham-versus-wood-on-valuation]].
+
+- **No source says how much of a global fund is still American.** Tilbury concedes that such funds are "still heavily dominated by US companies" and that his world fund overlaps "quite a lot" with the S&P 500 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 24:51). Neither he nor Shah gives a weight, so the videos cannot show how much concentration the shift removes.
+- **No source discusses currency risk for an investor who does not spend dollars.** The funds and figures are in dollars or pounds. Francs are mentioned once, by an anonymous video that treats them as a refuge for dollar savers ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 04:09).
+- **A US fund is described as if it were global.** Crosshill says his S&P 500 purchase spreads money over "different regions" ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:45). Call to Leap calls its S&P 500 ETF "all of the biggest companies in the world" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 04:41).
+- **Labels do not match contents.** Tilbury introduces his second fund as "companies outside the US" and then picks an MSCI World ETF ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:24–11:57). For US viewers he offers "Fidelity's international fund" as the counterpart of an all-world fund without saying what it holds ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:19).
+- **The emerging markets case rests on an anecdote about property.** Tilbury's example of growth is a Shenzhen apartment, not a share index ([[tilbury-68k-month-stocks|Tilbury 2023]], 13:59).
+
+## Synthesis
+
+The move toward world funds appears in the two UK creators' 2026 videos, three months apart, with the same structure: the S&P 500 is concentrated in a few AI spenders, the UK led in 1900, Japan led in 1989, and here are the companies you are missing (Tilbury Mar 2026, Shah Jun 2026). They overlap too closely to count as two sources. Their argument is about not having to predict which country wins. Grantham's is a different kind of claim, a call that one market is overpriced. What would let the owner weigh these, the country weights of a world fund and the relative valuations of the markets, is in none of them.
+
+## Gaps
+
+- Country weights of a world index and of the funds named, with dates, from the fund or index provider.
+- Long-run returns by country, including the source of the 1900 chart.
+- Dated valuations of US and non-US markets, to test Grantham's "much cheaper".
+- Currency risk for an investor who spends Swiss francs, and what hedged share classes do.
+- The Swiss home market: no source covers it.
+
+## Related
+
+- [[index-funds]]: the funds named, and market-cap weighting.
+- [[etfs-for-european-investors]]: which of these funds a European resident is offered.
+- [[asset-allocation]]: the domestic and international slots of the three-fund portfolio.
+- [[s-and-p-500]] and [[s-and-p-500-top-10-weight]]: what a US-only fund holds.
+- [[stock-return-skew]]: the same argument one level down, for companies instead of countries.
+- [[time-in-the-market]]: Japan after 1989 as a test of "stocks always recover".
+- [[market-bubbles]], [[jeremy-grantham]], [[grantham-versus-wood-on-valuation]]: the valuation case for leaving the US.
+- [[mark-tilbury]], [[nischa-shah]]: the two creators who changed course in 2026.

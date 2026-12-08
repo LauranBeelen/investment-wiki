@@ -1,0 +1,150 @@
+---
+type: concept
+title: Market bubbles
+aliases: ["bubbles", "asset bubble", "stock market bubble", "dot-com bubble", "AI bubble"]
+tags: [valuation, market-history, behaviour, ai]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Market bubbles
+
+A bubble is a stretch in which the price of a market, or of one kind of stock, rises far above what the businesses behind it can earn, because buyers are excited and buy what has already gone up. It ends in a large fall. The sources agree on that outline. They disagree on whether the US market of 2025–2026 is one.
+
+## How it works
+
+- Rising prices pull in buyers, which Jeremy Grantham calls momentum. Bubbles form when the economy is favourable and money is easy to obtain, and they feed on themselves ([[doac-grantham-bubble-warning|Grantham 2026]], 19:09–19:40).
+- Warren Buffett's explanation is that investors look "in the rearview mirror". After good years they pile in, sometimes with borrowed money. After flat years they stay away, whatever the businesses are doing ([[buffett-lecture-investor-center|Buffett lecture]], 48:11–48:42). See [[investor-behaviour]] and [[leverage]].
+- Buffett's own example is the internet boom that had just ended when he spoke: companies valued at many billions with "practically no prospects of making any money" ([[buffett-lecture-investor-center|Buffett lecture]], 51:50).
+- A technology can change the world and still be overpriced for a time. Nischa Shah draws this lesson from the dot-com years ([[nischa-changing-how-i-invest|Shah Jun 2026]], 04:39). Buffett makes a similar point with cars, airlines and radio: the industries grew and most of their investors made nothing ([[buffett-lecture-investor-center|Buffett lecture]], 11:29–15:07). See [[stock-return-skew]].
+
+## Evidence
+
+### Historical episodes
+
+Each row is one source's account. All figures are quoted from memory or read from a chart that the source does not name, and none has been checked against index data.
+
+| Episode | Figures as the source gives them | Source |
+|---|---|---|
+| US, 1921 to 1948 | The Dow rose from 71 to 381 by September 1929 and stood at about 180 at the end of 1948. Price only, dividends left out | [[buffett-lecture-investor-center\|Buffett lecture]], 46:06–46:37 |
+| US, 1929 | The crash ended "down about 80% or more". The Great Depression followed, which he says had many other causes too | [[doac-grantham-bubble-warning\|Grantham 2026]], 02:36–03:07 |
+| "Nifty 50", 1972 | Fifty favoured companies such as IBM and Coca-Cola peaked in 1972 and fell 65% after inflation. The recession was "just about the worst since the Depression" | [[doac-grantham-bubble-warning\|Grantham 2026]], 03:07 |
+| US, 1964 to 1981 | The Dow closed 1964 at 864 and 1981 at 865. Buffett does not call this a bubble. It is his example of a long flat stretch | [[buffett-lecture-investor-center\|Buffett lecture]], 51:17–51:50 |
+| Japan, 1989 | "The biggest bubble in history": 65 times earnings, and for a moment worth more than the US market. It fell for 20 years and took 35 to recover | [[doac-grantham-bubble-warning\|Grantham 2026]], 01:02–02:05, 10:21 |
+| Japan, 1989 | The biggest market in the world, then "decades going absolutely nowhere" | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:09:24 |
+| Japan, 1989 | Seen as the future in the 1980s and early 1990s. "And then, it wasn't" | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 07:48 |
+| Dot-com, 2000 | The US market reached 35 times earnings. The Nasdaq fell 82%. His firm forecast minus 2% a year for US equities over ten years, and the result was minus 3 | [[doac-grantham-bubble-warning\|Grantham 2026]], 01:02–01:33, 09:50–10:21 |
+| Dot-com | For the internet companies "there weren't any birds in the bush", meaning no cash to come | [[buffett-lecture-investor-center\|Buffett lecture]], 22:28 |
+| Dot-com | Investors bought almost anything linked to the internet. Some companies survived and did very well. Many collapsed | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 04:08–04:39 |
+| Dot-com | Intel bought at its 2000 high of $72 had not recovered by November 2025 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 09:43 |
+| After 2000 | The market returned "only 2%" a year from 2000 through 2012, "less than inflation" | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 11:19 |
+| 2008 | Signs he says he saw beforehand: booming consumer spending and easy mortgage credit. Things began to improve four years later | [[tilbury-next-recession\|Tilbury 2024]], 02:36–03:07, 13:30 |
+| 2008 | "The whole market" fell by 50% | [[crosshill-investing-2026-europe\|Crosshill 2025]], 15:01 |
+| 2008 | A share of the S&P 500 fund SPY bought for $154 in October 2007 fell to about $73 and was back near $150 in February 2013 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 13:57–14:30 |
+
+The rows from Tilbury, Shah, Yang, Fin Tek, Crosshill and Call to Leap are tier 4 statements. They show what creators repeat, not what happened.
+
+> [!warning] Conflict
+> Grantham says US equities lost about 3% a year from 2000 to 2010. Fin Tek says the market returned 2% a year from 2000 through 2012. The periods differ, and neither says whether dividends or inflation are counted, so both could be right. Grantham is the stronger source for his own figure: he reports his firm's forecast and its outcome, though from memory. Fin Tek names no source.
+
+### Signs that sources name
+
+| Sign | Source |
+|---|---|
+| A price the business cannot pay for. Buffett's test: a company priced at $10 billion must be able to pay its owners $700 to 800 million next year and about 10% more every year after. Few can | [[buffett-lecture-investor-center\|Buffett lecture]], 52:21–52:52 |
+| Buying because last year was good or because the neighbours made money | [[buffett-lecture-investor-center\|Buffett lecture]], 16:45, 48:11 |
+| Borrowing to buy shares | [[buffett-lecture-investor-center\|Buffett lecture]], 48:11; [[fintek-buffett-advice-2026\|Fin Tek 2025]], 01:33 |
+| A favourable economy and easy money | [[doac-grantham-bubble-warning\|Grantham 2026]], 19:09; [[tilbury-next-recession\|Tilbury 2024]], 02:36–03:07 |
+| A price-to-earnings ratio far above its past level | [[doac-grantham-bubble-warning\|Grantham 2026]], 01:33, 13:28; [[fintek-buffett-advice-2026\|Fin Tek 2025]], 07:41 |
+| Total market value high against GDP | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 12:22 |
+| A few very large companies carrying the index | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 07:11; [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 01:00 |
+| Many companies valued on excitement about one trend | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 03:38; [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 02:03–02:36 |
+| Newcomers taking up investing, and more short-term trading by private investors | [[tilbury-next-recession\|Tilbury 2024]], 06:13; [[fintek-buffett-advice-2026\|Fin Tek 2025]], 15:58 |
+
+- Fin Tek's video is built on four of these, as of 23 October 2025: debt, concentration together with a price-to-earnings ratio over 30, the ratio of market value to GDP, and retail trading. The host does not predict a crash ([[fintek-buffett-advice-2026|Fin Tek 2025]], 01:33, 07:11–08:13, 12:22, 14:25, 15:58). The measures have their own pages: [[s-and-p-500-pe-ratio]], [[buffett-indicator]] and [[s-and-p-500-top-10-weight]].
+- Tilbury's signs come from his memory of 2007–2008 and have no thresholds. The same video says nobody can predict the market ([[tilbury-next-recession|Tilbury 2024]], 07:46).
+- Only the Buffett and Grantham entries rest on something better than a tier 4 source.
+
+### How bubbles end, by the sources' accounts
+
+- The stocks that rose most fall most ([[doac-grantham-bubble-warning|Grantham 2026]], 00:31).
+- The economy suffers. Companies that flew highest lay people off. People spend about two or three percent of their stock market gains, and that reverses on the way down ([[doac-grantham-bubble-warning|Grantham 2026]], 02:05–02:36).
+- Nobody claims to know the timing. Grantham gives no date and says his firm was two and a quarter years early in 1998–99 ([[doac-grantham-bubble-warning|Grantham 2026]], 15:33). Buffett says things "can go on a long time that don't make sense" before they end ([[buffett-lecture-investor-center|Buffett lecture]], 51:50).
+- Warnings can be wrong for years. Humphrey Yang points to articles from 2012 that called the market 50% overpriced, with the S&P 500 near 1,400; by November 2025 it stood at nearly 4.5 times that ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50–13:20). Tilbury says he has seen people wait years for a drop and miss large gains ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 18:47).
+
+> [!warning] Conflict
+> Creator videos treat recovery as close to certain: "a bull market almost always follows a bear market" ([[tilbury-next-recession|Tilbury 2024]], 14:02) and "the stock market always wins" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 15:00). Grantham's Japan and Buffett's Dow from 1929 to 1948 are cases where an investor waited decades, and Tilbury cites Japan himself in a later video ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:24). Buffett (tier 2) and Grantham (tier 3) are the stronger sources, and their examples are specific. The creators speak from the US market in their own lifetimes. See [[time-in-the-market]].
+
+### The AI valuation debate, 2025–2026
+
+The statements below were made over about a year, and nobody in them answers anybody else. Cathie Wood spoke in about May 2025. Fin Tek's video is from October 2025, Tilbury's from March 2026, Shah's from 14 June 2026 and the Grantham clip from 25 June 2026 (its recording date is not given). Prices moved in between.
+
+**Those who see a bubble, or the risk of one**
+
+- Grantham says the US market is in the biggest wave of valuation "arguably, that has ever occurred", at 35 or 40 times earnings and priced higher than in 2000. He expects AI and "the more exciting stocks" to fall most and says a 70% decline "would not be unexpected". He is "not confident that US equities will be intact in 5 years, 10 years" ([[doac-grantham-bubble-warning|Grantham 2026]], 00:31, 01:33, 09:50–10:21, 15:02).
+- He also says AI is "going to change everything" ([[doac-grantham-bubble-warning|Grantham 2026]], 19:40). His claim is about prices, not about the technology.
+- Shah says the seven largest companies are all spending heavily on AI and that things can get "a little bit overheated". She expects AI to transform industries and doubts every company "can justify its current valuation". She calls her move toward global funds risk reduction, not a forecast ([[nischa-changing-how-i-invest|Shah Jun 2026]], 03:38–05:10, 08:18).
+- Tilbury speaks of a "potential AI bubble that's currently forming" and still keeps most of his equity money in the S&P 500 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 04:06, 05:08).
+- Fin Tek's host lists his four signs and adds that he is "very invested in a lot of tech stocks" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 08:13).
+
+**The other side**
+
+- Wood calls AI "the biggest technological disruption in history" and says the technologies her funds are built around "will go up more than tenfold in the next five to ten years", adding "no promises" ([[doac-cathie-wood-interview|Wood 2025]], 05:44, 1:04:41–1:05:42). Her forecasts are listed on [[disruptive-innovation-investing]].
+- She agrees with part of the cautious case. She says the market was "very narrowly focused" on six stocks and that Nvidia's price relative to earnings reached "very heady levels", which is why her firm sold it for a time ([[doac-cathie-wood-interview|Wood 2025]], 04:09–04:41, 06:16–07:19).
+- The interview records no statement from her on the price of the market as a whole.
+
+> [!warning] Conflict
+> Grantham expects the most exciting US stocks to fall hardest. Wood expects her selection of them to rise tenfold. Both sources are tier 3 and both speakers gain from being believed (see [[investment-industry-incentives]]).
+>
+> - **On history, Grantham is stronger.** His figures describe things that happened and can be checked. They are quoted from memory, with no source and no definition of the earnings measure.
+> - **On timing, neither is strong.** Grantham gives no date and says he was more than two years early last time, which cost his firm half its business.
+> - **On the future, Wood's figures weigh least.** They are forecasts about assets her firm holds and funds it sells, given without ranges, and she reports only two past calls, both winners.
+> - **They are a year apart** and do not address the same question. He talks about what the whole market costs. She talks about how large a few technologies will become.
+
+The comparison is worked through, topic by topic, in [[grantham-versus-wood-on-valuation]].
+
+## Criticisms and limits
+
+- Grantham's episodes are all bubbles that burst. Markets that stayed expensive for a long time are not discussed.
+- No source names a data series for any figure on this page.
+- The creators' signs are impressions described after the event. Agreement among the creator videos is not corroboration, because they repeat the same story of 2000 and 2008.
+- Everything here concerns the US market, with Japan as the one foreign case. No source says what a US bubble means for an investor in Switzerland or for a portfolio held in Swiss francs.
+
+## In practice
+
+What the people quoted say they do about it. None of this is a recommendation of the wiki.
+
+- Grantham: hold some bonds, some cash and perhaps a little precious metal, and own stocks outside the US if owning stocks at all ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37–04:08, 08:49–09:19). See [[asset-allocation]] and [[bonds]].
+- Shah and Tilbury: send more new money to global funds while keeping their S&P 500 holdings ([[nischa-changing-how-i-invest|Shah Jun 2026]], 08:18; [[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40, 08:17). Tilbury also holds slightly more cash and calls a crash a matter of "when, not if" ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 17:44–18:15).
+- Fin Tek's host: hold through a fall, and ask for a larger margin of safety from "a high-flying AI player" than from a utility ([[fintek-buffett-advice-2026|Fin Tek 2025]], 13:54–14:25).
+- Buffett, speaking of the earlier boom: stay out of what you cannot value. He adds that he never liked borrowing money ([[buffett-lecture-investor-center|Buffett lecture]], 16:12–16:45, 20:22, 29:48). See [[value-investing]].
+- Wood: average into her funds and "close your eyes" ([[doac-cathie-wood-interview|Wood 2025]], 1:03:38–1:04:08).
+
+## Synthesis
+
+Resting on [[buffett-lecture-investor-center|Buffett lecture]], [[doac-grantham-bubble-warning|Grantham 2026]] and [[doac-cathie-wood-interview|Wood 2025]], with the creator videos as illustration only.
+
+- The sources agree more on the mechanism (extrapolation, excitement, credit) than on how to measure it. Every measure offered comes without a definition.
+- "AI will matter" and "AI stocks are overpriced" can both be true. Grantham holds both views, and Buffett's history of cars and airlines is the precedent. Wood's case needs two things: that the technology delivers, and that today's price leaves room for a gain. Her interview argues only the first.
+- A high valuation says little about when. Grantham's own record, Buffett's remark and Yang's 2012 example all point the same way.
+
+## Gaps
+
+- Index data with stated definitions for the falls and recoveries in the table.
+- The full Grantham episode, to see what the clip cut.
+- What happened to Wood's dated forecasts.
+- Cases of expensive markets that did not crash.
+- A source on bubbles outside the US and Japan, and on the Swiss market.
+
+## Related
+
+- [[s-and-p-500-pe-ratio]], [[buffett-indicator]], [[s-and-p-500-top-10-weight]]: the measures the sources point to.
+- [[grantham-versus-wood-on-valuation]]: the two interviews side by side.
+- [[jeremy-grantham]], [[cathie-wood]], [[warren-buffett]]: the people quoted.
+- [[investor-behaviour]]: extrapolation and panic selling.
+- [[intrinsic-value]] and [[margin-of-safety]]: Buffett's way of judging a price.
+- [[leverage]]: why borrowed money makes a fall worse.
+- [[time-in-the-market]]: the case for holding through a fall.
+- [[global-diversification]]: the response Grantham, Shah and Tilbury choose.
+- [[ai-infrastructure-buildout]]: the spending behind the AI stocks.
+- [[s-and-p-500]]

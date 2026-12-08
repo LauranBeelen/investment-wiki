@@ -1,0 +1,118 @@
+---
+type: concept
+title: Investment industry incentives
+aliases: ["career risk", "benchmark hugging", "research as marketing", "conflicts of interest in finance", "sponsored recommendations"]
+tags: [incentives, conflicts-of-interest, asset-management, creators]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Investment industry incentives
+
+People who speak about markets in public are paid in ways that shape what they say. A fund manager keeps clients by not falling behind rivals. An asset manager earns fees on money that stays invested. A video creator earns from sponsors, affiliate links and courses. This page collects what the sources say about those incentives, and the ties of the sources themselves. An incentive explains why someone might say a thing. It does not show that the thing is wrong.
+
+## How it works
+
+### Career risk
+
+Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026]]:
+
+- "The stock market hinges on career risk" (18:06).
+- Investment advisers will never tell clients to leave the market, because "it is not good business" (10:52).
+- A firm that fights a bubble loses business. The timing is so uncertain that the market keeps rising for longer than clients will wait (11:23).
+- Managers are not fired for doing badly in a bear market, when "everyone freezes". They are fired "instantly" for lagging in a bull market (16:03).
+- His own firm warned in 1998–99, was two and a quarter years early, and lost half its "book of business" in that time (15:33).
+
+### Benchmark hugging
+
+- Cathie Wood says many people in the investment business will lose their jobs because they hug benchmarks such as the S&P 500, MSCI World or the Nasdaq, and "a machine can do that". Passive investing is "machines doing it" ([[doac-cathie-wood-interview|Wood 2025]], 26:34–27:06).
+- She gives it as a reason to prefer her own firm, whose stocks "are not in those benchmarks" ([[doac-cathie-wood-interview|Wood 2025]], 27:06). So the remark is also a sales argument.
+- Grantham and Wood describe the same habit of staying close to the crowd. He explains it by career risk. She treats it as a weakness that her funds avoid. They draw opposite conclusions about what to own. See [[grantham-versus-wood-on-valuation]].
+
+### Research as marketing
+
+- Wood says ARK has "a social strategy": it pushes its research out through social media and gives it away ([[doac-cathie-wood-interview|Wood 2025]], 24:29–25:02, 37:10).
+- The host says the free research "brings people to your fund", and that it did so for him ([[doac-cathie-wood-interview|Wood 2025]], 1:37:15–1:37:46).
+- ARK keeps its research site apart from its fund site, "because that's just research" ([[doac-cathie-wood-interview|Wood 2025]], 1:06:13). She says ARK has 3.3 million followers "altogether" ([[doac-cathie-wood-interview|Wood 2025]], 1:32:31).
+- The economist she cites as an authority, Art Laffer, owns 1% of her company ([[doac-cathie-wood-interview|Wood 2025]], 1:31:29).
+- See [[ark-invest]] and [[disruptive-innovation-investing]].
+
+### An asset manager arguing for more investing
+
+- Larry Fink's 2026 letter argues that more people should invest, and for longer. He concedes that his belief "is obviously shaped by my job" ([[fink-2026-chairmans-letter|Fink 2026]], p. 2).
+- The wiki's source page for the letter ([[fink-2026-chairmans-letter|Fink 2026]]) records the conflict as strong. [[blackrock|BlackRock]] earns fees on invested money, and each policy the letter favours would enlarge a market it sells into. The letter was issued as marketing material.
+- See [[capital-market-participation]] and [[time-in-the-market]].
+
+### Creators: sponsors, affiliate links and their own products
+
+- Mark Tilbury's recommended broker follows his sponsor. It is Trading 212 in 2023, 2025 and March 2026, Public in 2024 and eToro in September 2026 (locators in the table). In March 2026 he says Trading 212 is the broker he uses ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17). Six months later he recommends eToro, the sponsor of that video ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54). See [[mark-tilbury]] and [[trading-212]].
+- Tom Crosshill says a local bank asked to invest a customer's money will, in most cases, charge a big fee and choose the wrong stocks ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:24). He gives no data, and he sells a course on doing it yourself.
+
+The ties recorded on the source pages, by video:
+
+| Source | What is sold or sponsored | Where |
+|---|---|---|
+| [[tilbury-68k-month-stocks\|Tilbury 2023]] | Trading 212 sponsors a segment. Promo code and a Webull link, both paying commission | 05:38–06:09; description |
+| [[tilbury-next-recession\|Tilbury 2024]] | Public, a US broker, sponsors: a cash account and a free stock with his code. The description captured in 2026 lists Trading 212 and Webull instead | 08:18–08:48; description |
+| [[tilbury-manage-money-like-1-percent\|Tilbury 2025]] | Trading 212 sponsors, hosts the demonstration and tops his list of savings accounts | 07:15–07:47, 10:24–13:29; description |
+| [[tilbury-changing-investing-ai\|Tilbury Mar 2026]] | Trading 212 sponsors. Affiliate link and promo code. His own live event. An invitation to founders to pitch him | 09:51–10:23, 14:04, 18:15; description |
+| [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]] | eToro sponsors. A tracked link with a free £50 share. Every demonstration is in the eToro app | 14:29, repeated five times; description |
+| [[doac-nischa-shah-interview\|Shah interview 2025]] | The show's sponsors: Fiverr, Stan Store (co-owned by the host) and Intuit. The host's products. Her budget tracker | 56:37, 1:21:50, 1:22:51; description |
+| [[nischa-changing-how-i-invest\|Shah Jun 2026]] | Her free investing workshop, with a deadline. Her own products. Affiliate links to "favourite investment platforms" | 00:30–01:02, 05:10–06:13; description |
+| [[nischa-what-id-buy-2026\|Shah Jul 2026]] | The same workshop. Affiliate links | 08:44–09:46, 13:24; description |
+| [[yang-investing-2026-beginners-guide\|Yang 2025]] | Affiliate links for savings accounts and for a Vanguard brokerage account, which the video advises against. Demonstration in Robinhood, with no sponsorship stated | description; 17:56–24:41 |
+| [[call-to-leap-starting-from-zero\|Call to Leap 2025]] | His own investing class and 1:1 coaching. An affiliate network | 12:25, 16:03; description |
+| [[crosshill-investing-2026-europe\|Crosshill 2025]] | His own course, to which the video hands its hardest questions | 18:37, 23:51; description |
+| [[fintek-buffett-advice-2026\|Fin Tek 2025]] | Storyblocks, a stock footage service, sponsors. Affiliate links. The host holds "a lot of tech stocks" | 05:10–06:41, 08:13; description |
+| [[insider-whales-buffett-portfolio-2026\|Insider Whales script]] | No sponsor. The borrowed name draws the audience, and the channel links its podcast | description |
+| [[buffett-lecture-investor-center\|Buffett lecture]] (the uploader, not Buffett) | A sign-up for the uploader's "investing checklist" | 08:52; description |
+| [[hormozi-4-paths-to-wealth\|Hormozi 2026]] | A "scaling roadmap" that collects viewers' details. Skool, which he co-owns. His book | 12:22–12:53, 24:20; description |
+| [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]] | A "free course" on earning from YouTube. Commercial platforms named in the script, with no statement on payment | description |
+| [[herk-claude-24-7-trader\|Herk 2026]] | Courses, a paid community and consulting. An affiliate code | description |
+| [[data-trader-every-trading-strategy\|Data Trader 2024]] | An affiliate link to the charting software used | description |
+
+The two interviews with professionals have ties too. The Wood episode carries a sponsor read for LinkedIn Jobs and links to ARK's own site and report ([[doac-cathie-wood-interview|Wood 2025]], 57:52, description). The Grantham clip has no sponsor and two requests to subscribe ([[doac-grantham-bubble-warning|Grantham 2026]], 16:34, 20:42). See [[diary-of-a-ceo]].
+
+How to spot these patterns as a viewer is on [[finance-video-red-flags]].
+
+## Evidence
+
+- **Grantham's show of hands.** In 1998–99 he spoke at what the captions give as "the annual bash of the Society of Analysts". Of 1,200 people in the room, 400 raised a hand as full-time stock market experts. All 400 agreed that a fall from the then 31 times earnings to "a more normal 17" within ten years would guarantee a major bear market, and fewer than 1% thought the fall would not happen. The people speaking for the large firms on the same stage told him not to get excited. He calls this "a huge betrayal of trust" and says the same is happening now ([[doac-grantham-bubble-warning|Grantham 2026]], 12:26–15:02).
+- **His firm's lost clients** (15:33, above).
+- **Institutions follow the crowd as well.** Warren Buffett says pension funds put a record low 9% of their net new money into stocks in 1978, when stocks were far cheaper than earlier in the decade ([[buffett-lecture-investor-center|Buffett lecture]], 48:42–49:13). See [[investor-behaviour]].
+- **The host's own case.** Wood's interviewer says her research is how he came to her fund ([[doac-cathie-wood-interview|Wood 2025]], 1:37:46).
+- **The creator table** rests on what each video and its description show. That part can be checked by anyone who opens them.
+
+## Criticisms and limits
+
+- Grantham's evidence is one anecdote told from memory, and it flatters the teller. The event is not clearly named. The captions also have him say that "the governments of the world" never warned anyone, which may be a transcription error ([[doac-grantham-bubble-warning|Grantham 2026]], 10:52).
+- Grantham has incentives of his own. The clip is sold on his reputation for calling bubbles, and his firm manages money. The clip does not say what the firm sells today, so the link between his advice and his business cannot be judged from it.
+- The host suggests that managers invest their own money differently from what they tell clients ([[doac-grantham-bubble-warning|Grantham 2026]], 11:55–12:26). That is his speculation. Grantham does not confirm it.
+- No source measures any of this. There are no figures on how often advisers' forecasts are optimistic, on what warning early costs a firm, or on what a sponsor pays a creator. Tilbury's description does not say whether he is paid for each sign-up.
+- The sources are American and British. None describes how banks, advisers or fund sellers are paid in Switzerland.
+
+## Synthesis
+
+Resting on [[doac-grantham-bubble-warning|Grantham 2026]], [[doac-cathie-wood-interview|Wood 2025]], [[fink-2026-chairmans-letter|Fink 2026]] and the conflict notes on the creator source pages.
+
+- Every source in the wiki that takes a view on markets gains something if it is believed. Fink, Wood and the creators gain when the audience invests, and the creators gain most directly when a viewer opens an account through their link. Grantham gains attention for a warning. The wiki has no disinterested voice on market valuation yet.
+- Grantham's argument applies to the other sources. Fink's letter is the kind of standing optimism he describes, stated openly and with the conflict admitted. Wood's funds are the optimistic case in product form.
+- The creator videos agree with each other on "buy an index fund every month through this broker". That agreement is not independent evidence. The fund advice may still be sound; the case for it is on [[index-funds]], with better sources.
+
+## Gaps
+
+- Research on whether forecasts from advisers and banks lean optimistic, and on how fund managers' pay and client flows affect what they hold.
+- The event and year behind Grantham's show of hands, from a second source.
+- What GMO and ARK sell and charge, from their own documents.
+- How advice and fund distribution are paid for in Switzerland.
+
+## Related
+
+- [[finance-video-red-flags]]: the viewer's checklist for creator content.
+- [[jeremy-grantham]], [[cathie-wood]], [[ark-invest]], [[blackrock]]: the people and firms discussed.
+- [[mark-tilbury]], [[nischa-shah]], [[humphrey-yang]]: creators whose ties are in the table.
+- [[diary-of-a-ceo]]: the show behind three of the sources.
+- [[grantham-versus-wood-on-valuation]]: how the two professionals' incentives bear on their dispute.
+- [[market-bubbles]]: why warnings are rare, on Grantham's account.
+- [[index-funds]]: the evidence on active against passive funds.
+- [[beginner-investing-videos-compared]]: the creator videos side by side.

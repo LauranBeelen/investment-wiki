@@ -1,0 +1,107 @@
+---
+type: concept
+title: Tax-advantaged accounts
+aliases: ["tax-sheltered accounts", "tax wrappers", "ISA", "Roth IRA", "401(k)", "TFSA", "NISA", "retirement accounts"]
+tags: [accounts, tax, retirement, country-specific, switzerland]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Tax-advantaged accounts
+
+A tax-advantaged account is an account type defined by a country's tax law in which investments are taxed more lightly than in an ordinary brokerage account, usually in return for a yearly contribution limit or a restriction on withdrawals. The sources name such accounts for the United States and the United Kingdom in some detail and for a few other countries by name only. None describes an account for Switzerland.
+
+## How it works
+
+- **Ordinary account.** Tax is due when investments are sold at a gain ([[yang-investing-2026-beginners-guide|Yang 2025]], 06:08; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32).
+- **Two routes into a sheltered account:** one sponsored by an employer and one opened by the individual ([[doac-nischa-shah-interview|Shah interview 2025]], 18:30; [[yang-investing-2026-beginners-guide|Yang 2025]], 05:38).
+- **When the tax advantage arrives.** Some accounts take money before tax and tax it on the way out; others take money after tax and let it grow and come out untaxed ([[doac-nischa-shah-interview|Shah interview 2025]], 25:09; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:47–08:50).
+- **The trade-off** is usually that money is tied up until retirement ([[yang-investing-2026-beginners-guide|Yang 2025]], 05:38–06:08).
+- **Order of use.** Take the employer's match first, then fill the individual account ([[doac-nischa-shah-interview|Shah interview 2025]], 24:39–26:11). Use sheltered accounts before a taxable one ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:06:15). The wider sequence is on [[financial-order-of-operations]].
+
+## Evidence
+
+### Accounts named, by country
+
+Limits are as each speaker gave them on the date shown. All come from creators speaking from memory or from a script, not from an official source. Tilbury himself tells viewers to verify the current year's limits ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 17:33).
+
+| Country | Account | What the sources say | Who said it |
+|---|---|---|---|
+| US | Roth IRA | Paid in from taxed income; grows and is withdrawn in retirement tax-free. Limit $7,000 a year under age 50 as of May 2025; $7,500, or $8,600 "if you're over 50", for the 2026 tax year. Withdrawals before age 59½ carry penalties | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 08:19; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 15:32–16:03; [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 09:50–10:53 |
+| US | 401(k) | Sponsored by the employer; paid in before tax; grows untaxed; take any employer match. "Up to around $24,500 in 2026". The worker must ask to be enrolled | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 08:50; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 16:33; [[doac-nischa-shah-interview\|Shah interview 2025]], 19:02–19:32; [[yang-investing-2026-beginners-guide\|Yang 2025]], 05:38 |
+| US | IRA (traditional) | Opened by an individual. Named, not explained | [[yang-investing-2026-beginners-guide\|Yang 2025]], 05:38, 17:56 |
+| US | Emergency savings account linked to a retirement plan | Up to $2,500, with employer matching and penalty-free withdrawals | [[fink-2026-chairmans-letter\|Fink 2026]], p. 7, fn 20 |
+| US | "Trump Accounts"; 529 plans | Investment accounts seeded at birth, newly adopted; 529 plans are named beside the 401(k) as existing vehicles for education and retirement | [[fink-2026-chairmans-letter\|Fink 2026]], p. 7 |
+| UK | Stocks and shares ISA | Paid in after tax, up to £20,000 a year (stated in May 2025, July 2025 and September 2026). No capital gains tax and no dividend tax inside it. Can be withdrawn at any time without penalty, which is why Tilbury rates it above the US accounts | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 07:15; [[doac-nischa-shah-interview\|Shah interview 2025]], 25:09–26:11; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 16:33–17:03, 1:06:15 |
+| UK | Cash ISA | Named once, as a savings product paying 5.07% AER in May 2025 | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], description |
+| UK | Workplace pension | Workers are enrolled automatically. "Usually, you'll put in 5% and your employer will match with 3%". Growth is untaxed and tax is paid on withdrawal | [[doac-nischa-shah-interview\|Shah interview 2025]], 19:02; [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 07:47 |
+| Canada | TFSA | Named only | [[tilbury-68k-month-stocks\|Tilbury 2023]], 05:07–05:38 |
+| Australia | "Supers" | Named only | [[tilbury-68k-month-stocks\|Tilbury 2023]], 05:07–05:38 |
+| France | "the PA", as captioned | Named only, as a special account with reduced tax. The captions have probably garbled the name | [[crosshill-investing-2026-europe\|Crosshill 2025]], 23:19–23:51 |
+| Denmark | "the ASK", as captioned | Named only, as above | [[crosshill-investing-2026-europe\|Crosshill 2025]], 23:19–23:51 |
+| Japan | NISA | A tax-advantaged investment account. Japan decided in 2022 to double or triple its limits; nearly ten million new investors followed in three years; a children's NISA starts in 2027 | [[fink-2026-chairmans-letter\|Fink 2026]], p. 10, fn 27–30 |
+| Germany | No account named | In late 2025 the government proposed expanding tax-advantaged, state-supported private retirement saving | [[fink-2026-chairmans-letter\|Fink 2026]], p. 10, fn 34 |
+| Ireland | No account named | A national auto-enrolment retirement savings system was launched in 2026 | [[fink-2026-chairmans-letter\|Fink 2026]], p. 11, fn 36 |
+| Greece, Cyprus, Georgia | No account named | ETFs could be held tax-free "if you choose the right funds to buy". He does not say which | [[crosshill-investing-2026-europe\|Crosshill 2025]], 22:16–22:48 |
+| Other countries | Not captured | Tilbury and Yang each show a list of other countries' accounts on screen only, so the captions do not record them. Elsewhere the advice is to use "whatever your country's version of that is", or a tax-free account "if your country offers you one" | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 08:50–09:21; [[yang-investing-2026-beginners-guide\|Yang 2025]], 05:38; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:14:07; [[nischa-what-id-buy-2026\|Shah Jul 2026]], 04:37 |
+
+Tax outside the accounts, as one creator states it in September 2026: in the US, gains on holdings of a year or less are taxed as income and longer holdings at 0, 15 or 20%; in the UK there is a £3,000 yearly allowance and then "typically" 18 to 24% ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:03:41–1:04:42). The pension systems behind the employer accounts are on [[funded-pensions]].
+
+### Claims made for the accounts
+
+- Tilbury says the account type alone can leave one of two identical investors with far more money, and that the wrong account can cost "thousands in unnecessary tax" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 06:45). No worked figure is given.
+- Peter Thiel "reportedly" grew a Roth IRA to about $5 billion by holding early-stage shares in it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:19–08:50; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 16:03). No source is named, and it is an extreme case.
+- Shah says about 75% of people in the UK do not invest through a stocks and shares ISA. No source is named ([[doac-nischa-shah-interview|Shah interview 2025]], 26:11, 48:25, 52:00).
+- Fink credits the higher NISA limits with drawing new investors into Japanese shares ([[fink-2026-chairmans-letter|Fink 2026]], p. 10). The letter shows that the two happened together, not that one caused the other. See [[capital-market-participation]].
+
+## Criticisms and limits
+
+> [!warning] Conflict
+> The Roth IRA limit for 2025 is given two ways. Tilbury, in May 2025: $7,000 a year "if you're under 50" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:19). The host of the Shah interview, in July 2025, reads out "$7,000 a year if you're 50 or older", then a "standard employee contribution" of "$23,000" without naming the account ([[doac-nischa-shah-interview|Shah interview 2025]], 26:11–26:42). Tilbury's version is the clearer record: it is scripted, with captions uploaded by the channel, while the host reads from a screen in automatic captions. Neither is an official source, and the limit should be taken from the US tax authority.
+
+- **"Avoid paying taxes on your investments"** is how Tilbury first describes all four accounts ([[tilbury-68k-month-stocks|Tilbury 2023]], 05:38). His later videos say that pension and 401(k) money is taxed on withdrawal ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:47).
+- **Captions.** Call to Leap's Roth IRA sentence reads "taxed and penalty-free" where the sense is tax-free ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 10:53).
+- **Promotion.** Tilbury's ISA advice leads straight into a sponsor's sign-up: Trading 212 in 2025 and eToro in 2026, each shown offering the account ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15–07:47; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 17:33). Fink's firm gains when more people hold investment accounts.
+- **Every figure is dated and tier 4**, apart from Fink's. Limits change each year.
+
+## In practice
+
+- **Check the limit for the current year** with the tax authority; every figure above is a creator's, with its date ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 17:33).
+- **Opening is not investing.** Many people open these accounts, pay in every month and never buy anything ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 09:21).
+- **Tax should not drive the decision.** Paying tax on a profit can be better than keeping a bad investment ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:06:47).
+
+## Switzerland
+
+What the sources say about the Swiss case, in full:
+
+- Crosshill names Switzerland once, among four countries where accumulating ETFs do not shield the investor from dividend tax ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48–23:19). That is a point about funds, not accounts, and it is recorded on [[etfs-for-european-investors]].
+- In the next sentence he lists countries with special reduced-tax accounts: the UK, France and Denmark. Switzerland is not among them ([[crosshill-investing-2026-europe|Crosshill 2025]], 23:19–23:51). He does not say that Switzerland has no such account.
+- Tilbury's on-screen list of other countries' accounts is not in the transcript, so it is unknown whether Switzerland appears on it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:50–09:21).
+- No other source mentions Swiss accounts, pensions or investment taxes.
+
+Gaps, not filled in here:
+
+- Whether Switzerland has a tax-advantaged account for an individual's own investments, what may be held in it, its limits and its withdrawal rules.
+- How the Swiss workplace pension works for an employee, and whether there is an employer match in the sense the UK and US sources use.
+- How dividends, capital gains and wealth are taxed in an ordinary Swiss brokerage account.
+- Whether a Swiss resident can open or keep any of the foreign accounts in the table.
+
+## Synthesis
+
+The sources agree on a general shape (employer plan up to the match, then an individual sheltered account, then a taxable account) and fill it in only for the US and the UK. That shape comes from US and UK creators and is repeated between their videos, so it should not be assumed to carry over to another country's system. For the wiki's owner the page is mostly a record of what does not apply. Rests on [[doac-nischa-shah-interview|Shah interview 2025]], the Tilbury pages, [[yang-investing-2026-beginners-guide|Yang 2025]], [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]] and [[fink-2026-chairmans-letter|Fink 2026]].
+
+## Gaps
+
+- The Swiss case, as listed above.
+- Official sources for every limit and rule in the table.
+- The correct names and rules of the French and Danish accounts that the captions garble.
+- The two on-screen lists of other countries' accounts, which the captures do not contain.
+
+## Related
+
+- [[financial-order-of-operations]]: where the account step sits in the sequence.
+- [[etfs-for-european-investors]]: tax on funds by country, including the one Swiss statement.
+- [[funded-pensions]]: the pension systems behind employer accounts.
+- [[capital-market-participation]]: accounts as a policy tool, in Fink's letter.
+- [[monthly-index-fund-investing]]: the strategy the creators run inside these accounts.
+- [[trading-212]]: the broker in whose sponsored segments the ISA is promoted.

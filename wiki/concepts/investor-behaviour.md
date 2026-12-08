@@ -1,0 +1,141 @@
+---
+type: concept
+title: Investor behaviour
+aliases: ["investor behavior", "behavioural finance", "panic selling", "temperament", "behaviour gap", "extrapolation"]
+tags: [behaviour, psychology, market-timing, long-term]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Investor behaviour
+
+Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. The Synthesis section sorts out which parts have more behind them.
+
+## How it works
+
+### Temperament over intelligence
+
+- Warren Buffett says markets move in "huge waves" while the country does well over time. An investor who can "detach yourself temperamentally from the crowd" gets rich and need not be very bright: "it doesn't take brains it takes temperament" ([[buffett-lecture-investor-center|Buffett lecture]], 49:44).
+- People get excited when others are excited, greedy when others are greedy and fearful when others are fearful, and he expects that to continue ([[buffett-lecture-investor-center|Buffett lecture]], 49:13).
+- In an undated clip he says "If you're emotional about investments, you're not going to do well" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00).
+- A script attributed to Buffett (unverified) repeats that temperament matters more than IQ ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 26:40). It is not his statement and adds no evidence.
+
+### Looking in the rear-view mirror
+
+- Buffett's explanation for long flat and long rising markets: investors look "in the rearview mirror". After good years they expect more, the neighbour who made money draws them in, some borrow, and they "push and push" on prices. After years without gains they call stocks "a lousy place to be" and do not care what the underlying businesses are doing ([[buffett-lecture-investor-center|Buffett lecture]], 48:11, 48:42). See [[leverage]] and [[market-bubbles]].
+- Around 1950 he found sound businesses at two times earnings that nobody would buy. The local agent of Kansas City Life would not buy his own company's stock at under three times earnings ([[buffett-lecture-investor-center|Buffett lecture]], 50:14–51:17).
+- The creator videos describe the buying side under other names: following trends ([[nischa-what-id-buy-2026|Shah Jul 2026]], 11:19, 11:50), "FOMO buying at the top" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28, 1:11:59) and chasing "whatever stocks are hot" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 02:05). Past winners that later fell are on [[stock-return-skew]].
+- Tilbury counts newcomers taking up investing as a sign of a peak, because inexperienced investors panic sell at the first sign of trouble ([[tilbury-next-recession|Tilbury 2024]], 06:13). Fin Tek's host reads a rise in short-term retail trading in October 2025 the same way ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
+
+### Career risk and momentum
+
+Jeremy Grantham extends the argument to professionals. "The stock market hinges on career risk": a manager is not fired for doing badly in a bear market, when "everyone freezes", and is fired "instantly" for lagging in a bull market ([[doac-grantham-bubble-warning|Grantham 2026]], 16:03, 18:06). His own firm warned in 1998–99, was two and a quarter years early and lost half its book of business ([[doac-grantham-bubble-warning|Grantham 2026]], 15:33). People who manage money therefore have a reason to stay with the crowd, and a rising price draws in more buyers, which he calls momentum ([[doac-grantham-bubble-warning|Grantham 2026]], 19:09). He cites Keynes for the view that the market is "a behavioral jungle" ([[doac-grantham-bubble-warning|Grantham 2026]], 18:39). The clip is an edited excerpt, and he is a manager known for bubble warnings. The incentives are covered on [[investment-industry-incentives]].
+
+## Evidence
+
+### Prices that went nowhere while the economy grew
+
+- Buffett's support for the rear-view mirror is the Dow in the twentieth century. It went from 66 to 71 between 1900 and 1921, fell from 381 in September 1929 to about 180 at the end of 1948, and closed 1964 at 864 and 1981 at 865. US GDP per capita rose in every decade ([[buffett-lecture-investor-center|Buffett lecture]], 45:03–46:37, 51:17, 51:50).
+- Three bull markets lasting 43¾ years account for the whole rise from 66 to about 11,000. In the other 56¼ years the Dow fell, net, by "a couple hundred points" ([[buffett-lecture-investor-center|Buffett lecture]], 47:09, 47:41).
+- The figures are from memory and count price only. He notes "you got dividends too", and the period boundaries are his choice ([[buffett-lecture-investor-center|Buffett lecture]], 46:06). The episodes are tabulated on [[market-bubbles]].
+
+### Institutions did it too: the 1978 pension fund figure
+
+- Pension funds put a record low 9% of their net new money into stocks in 1978, when stocks were "way cheaper" than earlier in the decade ([[buffett-lecture-investor-center|Buffett lecture]], 49:13).
+- The figure he compares it with is garbled. The captions read "in 1970 put 10 and some per of their new money in stock because they were wild about stocks". The number cannot be recovered from the captions.
+- He says he wrote about this in Forbes in 1979 ([[buffett-lecture-investor-center|Buffett lecture]], 48:42). The article is not in the wiki.
+
+### Fund returns against investor returns
+
+- Nischa Shah says Fidelity research found that people invested in funds "underperformed the fund that they were in". When the market dropped they sold, and when it rose they bought ([[doac-nischa-shah-interview|Shah interview 2025]], 49:25–50:25). The stated source is Fidelity. She gives no title, year, period or size of the gap.
+- She adds that Fidelity found its best-performing group of account holders was dead people, who never touched their accounts ([[doac-nischa-shah-interview|Shah interview 2025]], 50:25, 50:56). The captions garble the second-best group.
+
+> [!warning] Conflict
+> Shah presents the dead-account-holders result as a Fidelity finding (50:25). Fin Tek's host tells the same story, with people who forgot their accounts in second place, and says "it's apocryphal as far as I can tell" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 17:02, 17:33). Both sources are tier 4 and neither names a document. The host's doubt is the stronger position, because it does not depend on a study that nobody has cited. Until a Fidelity publication is found, the story is an illustration and not evidence, and the broader claim about fund and investor returns is unverified.
+
+- The interview's host offers two anecdotes of his own. He sold his first investment after three or four months at a small loss and it then rose for years. His best investment was one whose password he lost. He adds that he had needed the money the first time, having no emergency fund ([[doac-nischa-shah-interview|Shah interview 2025]], 52:30–53:33).
+- The "missed best days" statistic is used by four sources to make the same point. It is one-sided and is covered on [[time-in-the-market]].
+
+### Panic selling, as each creator describes it
+
+All tier 4. Several of these videos follow the same outline, so their agreement is not corroboration.
+
+| Source | What it says | Support offered |
+|---|---|---|
+| [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 13:26–14:30 | "Panic selling is precisely how most people lose money in the stock market" | One recited price history: SPY at $154 in October 2007, about $73 in the 2008 crisis, about $150 by February 2013 |
+| [[nischa-changing-how-i-invest\|Shah Jun 2026]], 10:53, 11:23 | A fall of 20% or 30% in one holding is when many sell for less than they paid. Selling turns "a temporary decline into a real loss" | One Tesla purchase |
+| [[nischa-what-id-buy-2026\|Shah Jul 2026]], 12:53, 13:24 | Mistake three is "materializing your losses". The best investors stay calm or invest more | None |
+| [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:10:57, 1:11:28 | Mistake one is panic selling at the bottom, to "stop the bleeding". He adds that "some stocks never recover" | His own observation |
+| [[tilbury-next-recession\|Tilbury 2024]], 08:48–10:22 | In a crash it is "next to impossible to be unaffected". "Everyone says they're long-term investors until the market crashes." Holding requires knowing why you bought | A second-hand Peter Lynch story |
+| [[doac-nischa-shah-interview\|Shah interview 2025]], 50:56, 51:27 | The right allocation is one a person can hold through a fall | The Fidelity story |
+| [[crosshill-investing-2026-europe\|Crosshill 2025]], 15:32 | The danger is being forced to sell in a fall, after losing a job or for a house purchase | None |
+
+Forced selling is a different thing from panic. The sources' remedies for it are a cash reserve and no borrowed money. See [[financial-order-of-operations]] and [[leverage]].
+
+## Criticisms and limits
+
+### The overclaims
+
+- "You haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). Tilbury says the same and then, in the next sentence, that some stocks never recover ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28). The statement treats a fall in market value as no loss. It holds only if the price comes back.
+- "Over time, you're going to learn that the stock market always wins" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 15:00).
+
+> [!warning] Conflict
+> "The stock market always wins" (Call to Leap, 15:00) against two better sources. Buffett describes the Dow halving between 1929 and 1948 and moving one point between 1964 and 1981 ([[buffett-lecture-investor-center|Buffett lecture]], 46:37, 51:50). Grantham says a Japanese investor needed 35 years to recover after 1989, and that the US market lost money from 2000 to 2010 ([[doac-grantham-bubble-warning|Grantham 2026]], 09:50, 10:21). Buffett (tier 2) and Grantham (tier 3) are stronger: they name periods and levels, where the creator offers one recovery that took over five years by his own figures. Their numbers are from memory, and Buffett's leave out dividends, so the exact lengths need primary data. The narrower claims that US stocks have not lost money over 20 years are a separate question, covered on [[time-in-the-market]].
+
+- Holding is not always right by the same sources' account. Tilbury calls holding "no matter what" "completely stupid" and lists clinging to a dying company as a mistake ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:02:09, 1:11:59). Buffett sells when the economics of a business change in a big way ([[buffett-lecture-investor-center|Buffett lecture]], 31:23).
+
+### Other limits
+
+- **Hindsight.** Every price history offered against selling (SPY from 2007, Tesla, the Lynch stock) was chosen after it recovered.
+- **Who gains.** "Stay invested" is also what asset managers, brokers and course sellers earn from. Larry Fink concedes that his belief in long-term investing "is obviously shaped by my job" ([[fink-2026-chairmans-letter|Fink 2026]], p. 2).
+- **Country.** The price histories are American. Nothing here depends on account or tax rules.
+
+## In practice
+
+What the sources say an investor can do about it. None of it is tested in the wiki, and none is a recommendation.
+
+- Choose an allocation that can be held through a fall ([[doac-nischa-shah-interview|Shah interview 2025]], 51:27). Tilbury's test is whether you could watch a portfolio "completely halved in value" without selling ([[tilbury-next-recession|Tilbury 2024]], 04:40). See [[asset-allocation]].
+- Automate purchases and do not watch prices: "buy it, hold on to it, and forget about it" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 12:56). Yang prefers regular purchases to a lump sum for psychological reasons ([[yang-investing-2026-beginners-guide|Yang 2025]], 13:20). See [[dollar-cost-averaging]].
+- "Close your eyes." Cathie Wood's advice is to average into one of her funds and then "close your eyes", because it is a long-term investment. She adds "no promises", and the host says a viewer can lose everything ([[doac-cathie-wood-interview|Wood 2025]], 1:04:08, 1:06:13). The advice concerns a concentrated fund that she sells, which is not the broad index fund the beginner videos have in mind. See [[disruptive-innovation-investing]].
+- "The biggest risk in investing isn't actually the market, it's your own behavior" ([[nischa-what-id-buy-2026|Shah Jul 2026]], 09:46). She gives no support, and the sentence introduces a list of mistakes that ends in a pitch for her workshop (13:24).
+- Make few decisions. Buffett's 20-punch card is aimed at the urge to dabble in bull markets ([[buffett-lecture-investor-center|Buffett lecture]], 28:45). See [[value-investing]].
+
+## Synthesis
+
+Which statements rest on more than assertion. This reading draws on the Buffett lecture, Grantham 2026, Fink 2026 and the creator videos cited above.
+
+| Statement | What stands behind it |
+|---|---|
+| Share prices can go nowhere for decades while the economy grows | Dated index levels from Buffett. Specific and checkable, but from memory, price only and not yet checked against data |
+| Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
+| Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
+| Missing the best days costs most of the return | The one statistic here with a footnoted source and period, in Fink's letter. It is one-sided and comes from an asset manager. See [[time-in-the-market]] |
+| Fund investors earn less than their funds | A name (Fidelity) with no document. Unverified |
+| Panic selling is how most people lose money | Assertion, illustrated by recoveries picked afterwards |
+| Temperament matters more than brains | Buffett's judgement, backed by his anecdotes. An opinion from a strong source |
+| "The biggest risk is your own behaviour"; "close your eyes" | Assertion only. The second comes from the seller of the fund |
+| "You haven't lost anything unless you sell"; "the stock market always wins" | Assertion, and contradicted by Buffett and Grantham |
+
+- The direction of the claims is consistent across tiers 2, 3 and 4. The size of any effect is not established by anything in the wiki.
+- The tier 4 sources are not independent of each other. The dead-account-holders story appears in two of them with opposite labels.
+- Buffett and Grantham describe crowd behaviour as something an investor can stand apart from. The creator videos turn the same idea into a rule never to sell. The stronger sources do not say that.
+
+## Gaps
+
+- A published study of investor returns against fund returns. The usual references are Morningstar's "Mind the Gap" and Dalbar's annual study (unsourced). Neither is in the wiki.
+- The Fidelity study, if it exists.
+- Buffett's 1979 Forbes article, for the pension fund figures.
+- Index data with dividends for the periods Buffett and Grantham cite.
+- Academic work on extrapolation, momentum and career risk.
+
+## Related
+
+- [[time-in-the-market]]: the statistics used to argue for holding.
+- [[market-bubbles]]: what extrapolation leads to.
+- [[investment-industry-incentives]]: career risk and the business reasons for optimism.
+- [[leverage]]: borrowing after prices have risen, and forced sales.
+- [[value-investing]], [[intrinsic-value]]: Buffett's way of ignoring the crowd.
+- [[financial-order-of-operations]], [[dollar-cost-averaging]], [[asset-allocation]]: the remedies the beginner videos offer.
+- [[stock-return-skew]]: why chasing last year's winners fails.
+- [[warren-buffett]], [[jeremy-grantham]], [[cathie-wood]], [[nischa-shah]], [[mark-tilbury]].
+- [[beginner-investing-videos-compared]], [[finance-video-red-flags]]: why agreement among the creator videos counts for little.

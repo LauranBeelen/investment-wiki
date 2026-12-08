@@ -2,7 +2,7 @@
 type: meta
 title: Log
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Log
@@ -24,3 +24,37 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - [[overview]] rewritten around this first source.
 - No strategy or indicator pages: the letter states no testable rules and defines no series to track.
 - No contradictions, since this is the first source.
+
+## [2026-12-07] schema | Video sources, batch ingest, method scope
+
+- Scope now includes method and tooling: the LLM wiki pattern, what language models can be trusted with, and LLM agents.
+- Credibility rules for video and podcast sources: creator content is tier 4; titles and descriptions belong to the uploader; a script in someone's voice is never cited as that person; videos that repeat one another count once.
+- Batch ingest workflow added. Whole channels are listed, shortlisted and queued, not ingested.
+- Fetching: every route out of the container is limited to the allowed hosts. `tools/youtube_capture.py` added for YouTube captions.
+- Lint reading pass now also looks for pages that should link to each other and for claims resting on tier 4 sources alone.
+
+## [2026-12-08] ingest | First video batch: 23 YouTube videos and Karpathy's LLM wiki note
+
+- Sources: a 19-video playlist supplied by the owner, three talks from Andrej Karpathy's channel, one trading glossary video, and Karpathy's "LLM Wiki" gist. Captions and the gist text are in `raw/`.
+- Tiers: one tier 2 ([[buffett-lecture-investor-center]], for Buffett's own words), six tier 3 ([[doac-grantham-bubble-warning]], [[doac-cathie-wood-interview]], [[karpathy-llm-wiki]] and Karpathy's three talks), seventeen tier 4.
+- One video is not what its title says: [[insider-whales-buffett-portfolio-2026]] is a script in Buffett's voice, not a recording. See [[buffett-videos-compared]].
+- New concepts, foundations: [[financial-order-of-operations]], [[budget-rules]], [[inflation-and-cash]], [[compounding]], [[tax-advantaged-accounts]], [[index-funds]], [[etfs-for-european-investors]], [[dollar-cost-averaging]], [[asset-allocation]], [[bonds]], [[order-types]], [[housing-as-an-investment]].
+- New concepts, markets: [[investor-behaviour]], [[global-diversification]], [[stock-return-skew]], [[market-bubbles]], [[disruptive-innovation-investing]], [[investment-industry-incentives]].
+- New concepts, fundamental and trading: [[value-investing]], [[intrinsic-value]], [[margin-of-safety]], [[leverage]], [[technical-analysis]].
+- New concepts, method: [[llm-wiki-pattern]], [[llm-capabilities-and-limits]], [[prompt-injection]], [[llm-trading-agents]], [[finance-video-red-flags]].
+- New entities: [[warren-buffett]], [[berkshire-hathaway]], [[jeremy-grantham]], [[cathie-wood]], [[ark-invest]], [[andrej-karpathy]], [[mark-tilbury]], [[nischa-shah]], [[humphrey-yang]], [[interactive-brokers]], [[trading-212]], [[diary-of-a-ceo]].
+- First strategy page: [[monthly-index-fund-investing]], status `idea`.
+- First indicator pages: [[s-and-p-500-pe-ratio]], [[buffett-indicator]], [[s-and-p-500-top-10-weight]]. None has a data source yet.
+- Analyses: [[beginner-investing-videos-compared]], [[grantham-versus-wood-on-valuation]], [[buffett-videos-compared]].
+- Extended: [[time-in-the-market]], [[s-and-p-500]], [[ai-infrastructure-buildout]]. [[overview]] rewritten.
+- Contradictions with what the wiki said before: [[time-in-the-market]] rested on the Fink letter's "missing the best days" figure. Buffett's lecture and the Grantham interview describe long periods with no price gain, which the page now sets against it.
+- Conflicts marked between new sources: Grantham against Wood on valuation; creators against Buffett and Grantham on whether long holding periods always pay; chart tools against Buffett's method; Crosshill against Shah on property returns.
+- Crypto claims in the Wood, Tilbury and Shah videos stay on the source pages, as crypto is out of scope.
+
+## [2026-12-08] query | Which sources next, and what to take from five channels
+
+- Filed as [[source-suggestions-2026-12]].
+- Karpathy's channel: three of 17 videos are relevant; all three ingested.
+- Five channels inventoried (about 4,200 videos, 1,270 hours). Eighteen videos shortlisted; 13 captured and queued; five returned no captions.
+- A web search found a 2022 FTC settlement with Warrior Trading over earnings claims. Recorded as a pointer to a tier 1 source, not as a wiki fact.
+- Reading list of suggested sources by priority, all from general knowledge and marked as such. Switzerland first.

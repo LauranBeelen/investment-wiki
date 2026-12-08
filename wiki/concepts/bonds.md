@@ -1,0 +1,99 @@
+---
+type: concept
+title: Bonds
+aliases: ["bond", "fixed income", "government bonds", "Treasuries", "Treasury bills", "corporate bonds", "bond funds"]
+tags: [bonds, fixed-income, allocation]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Bonds
+
+A bond is a loan to a government or a company that pays a fixed rate of interest and returns the amount lent at the end of its term. The wiki's sources treat bonds as the steadier part of a portfolio. The fullest explanation is a few minutes of a tier 3 interview clip in which Jeremy Grantham corrects the host; the rest is tier 4. Every channel and yield mentioned is American.
+
+## How it works
+
+### Coupon, maturity and creditworthiness
+
+- A bond is a loan at a fixed interest rate, "let's say today 5%". It pays that rate for as long as the borrower stays creditworthy, and the US government is assumed to be ([[doac-grantham-bubble-warning|Grantham 2026]], 04:08).
+- The fixed rate is the coupon. Grantham's example: an issuer brings $10 billion of a bond to market and says "We will pay you 3 and 1/2%. That's the coupon" ([[doac-grantham-bubble-warning|Grantham 2026]], 06:12).
+- US government bonds come in many terms. Grantham lists 30-year, 10-year and 2-year bonds, and the 90-day Treasury bill ([[doac-grantham-bubble-warning|Grantham 2026]], 04:40). Tilbury gives the names: bills last a year or less, notes two to ten years, bonds 20 or 30 years ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:27–43:58).
+- Buffett's contrast with a share: a bond prints its future cash payments on the certificate, and a stock does not ([[buffett-lecture-investor-center|Buffett lecture]], 17:47). See [[intrinsic-value]].
+
+### Price against face value
+
+- After issue a bond changes hands at a market price. Bought through a broker, it comes from one of its existing owners and no longer sells "at the original 100. It's now selling at 92 or 107" ([[doac-grantham-bubble-warning|Grantham 2026]], 05:41–06:12). The host had described this as lending the company money; Grantham corrects him.
+- Held to maturity, a Treasury repays the original investment unless the government defaults. Sold earlier, it may fetch more or less. The yield is the return at the current market price, and prices and yields generally move in opposite directions: when new bonds pay higher rates, older lower-paying ones become less attractive and their price usually falls ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:58–44:29).
+
+### Government and corporate
+
+- Companies issue bonds as well as governments ([[doac-grantham-bubble-warning|Grantham 2026]], 04:40–05:10; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:27). The one comparison in the sources is the host's reading of a 10-year Apple bond at 4.7% beside a 10-year US Treasury at 4.46% ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42). No source explains the difference.
+- An anonymous video calls government securities "one of the safest ways" to invest, but only those of stable governments with investment-grade credit ratings. It says "the government of any nation is always the last to default" and then gives Greece's 2009 debt crisis as the cautionary case ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 06:13–06:46). Its own example cuts against its absolute.
+
+### Yields quoted
+
+| Yield | What | As of | Source |
+|---|---|---|---|
+| "Let's say today 5%" | An illustrative bond | Undated; clip uploaded 25 June 2026 | [[doac-grantham-bubble-warning\|Grantham 2026]], 04:08 |
+| 4.46% | 10-year US Treasury, read out by the host | Undated; same clip | [[doac-grantham-bubble-warning\|Grantham 2026]], 06:42 |
+| 4.7% | 10-year Apple corporate bond, read out by the host | Undated; same clip | [[doac-grantham-bubble-warning\|Grantham 2026]], 06:42 |
+| 8, 9 or 10% | What a bond could pay in 1974 | 1974 | [[doac-grantham-bubble-warning\|Grantham 2026]], 06:12–06:42 |
+| 2.5% | Interest rates when Buffett started out | Around 1950 | [[buffett-lecture-investor-center\|Buffett lecture]], 50:14 |
+
+The recording date of the Grantham clip is not given, so its yields cannot be dated more closely than "by June 2026". All are in US dollars.
+
+## Evidence
+
+No source shows a return series, a default rate or a price fall for any bond or bond fund. The statements that support holding bonds are assertions:
+
+- Bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33).
+- A bond fund is "generally less volatile than stocks" and smooths the ride ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:24).
+- Stocks and bonds "often move in opposite directions", though both can fall together ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 25:55).
+- Treasuries return more than a bank account and less than stocks, because their risk is low ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 07:16–07:47). Said in April 2023, with no yield quoted.
+
+## Criticisms and limits
+
+- **The host's arithmetic is wrong.** From a yield of 4.7% he works out that $1,000 "will make 475 dollars" over ten years, and Grantham agrees ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42). 4.7% of $1,000 for ten years is $470. The sum also treats the interest as simple, with no reinvestment and no tax, as the source page records.
+- **"Safe and steady" is said of a fund that can fall.** Tilbury rules long-term bonds out of the emergency fund because they are not zero risk, and in the same video offers a 7 to 10 year Treasury fund as what keeps a portfolio "safe and steady" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:57, 17:40). He explains the link between rates and prices only in a later video.
+- **Sovereign safety is overstated.** "Always the last to default" and "no strong government will let that happen" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 06:13) are absolutes from an anonymous tier 4 script. Grantham's wording is conditional: the bond pays "as long as the creditworthiness" is there ([[doac-grantham-bubble-warning|Grantham 2026]], 04:08).
+- **Who is recommending them.** Grantham advises bonds while warning of a stock market bubble, and his firm is known for bearish calls. See [[jeremy-grantham]].
+- **Inflation.** The creator videos open by saying inflation erodes cash. None says what it does to a bond's fixed payments.
+- **Currency.** Every bond and bond fund named is a US dollar instrument. No source discusses what that means for an investor who spends another currency. Buffett's remark that foreign holders cannot "dump the dollar" as a group, because a seller of US bonds passes the dollar asset to another holder, is about the dollar and not about investors ([[buffett-lecture-investor-center|Buffett lecture]], 56:30).
+
+## In practice
+
+### Where to buy, as stated
+
+All of these are US channels or US dollar funds. No source says whether a resident of Switzerland, or of any country outside the US, can use them.
+
+- **TreasuryDirect.** The host reads out that anyone can lend to the US government at treasurydirect.gov, paying face value with no commission or fee. The captions read "series one savings bonds" in the list of what is sold there ([[doac-grantham-bubble-warning|Grantham 2026]], 05:10). Wealth Rebuilds names the same portal and the secondary market ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 07:16).
+- **Brokers.** The host reads that corporate bonds are bought through brokers such as Fidelity or Vanguard, in the fixed income section of the account ([[doac-grantham-bubble-warning|Grantham 2026]], 05:41). Tilbury says bonds can be bought on the same platforms as shares ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:33).
+- **Bond funds.** Tilbury will not buy individual bonds because it "is just going to take ages" and uses an ETF of US government bonds, ticker IB01 ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 25:22–25:55). A year earlier his pick was the iShares USD Treasury Bond 7-10 Year UCITS ETF, ticker IBTM, "like lending money to the US government" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:57). Both appear in sponsored app demonstrations.
+
+### Where the sources place bonds
+
+- **By age.** Little or none in one's 20s and 30s, and "more bonds than stocks" near retirement ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:33). Tilbury's example mixes run from 10% bonds for the young to 40% or 45% for the old. The table is on [[asset-allocation]].
+- **By horizon.** For money needed within a few years, a large part in bond index funds, money market funds or term deposits ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:34). A script attributed to Buffett (unverified) says the same of money needed within five years ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 32:19).
+- **By valuation.** Grantham's first rule in 2026 is to hold "some bonds", some cash and perhaps a little precious metal, because he thinks US shares are badly overpriced ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37–04:08).
+- **As an asset class.** Crosshill names bonds with real estate and stocks as the three largest investment categories in the world, and says the best long-run returns are "a tie between real estate and stocks" ([[crosshill-investing-2026-europe|Crosshill 2025]], 04:39).
+- **Not for the emergency fund.** Tilbury excludes long-term bonds from it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 17:40). See [[financial-order-of-operations]].
+
+## Synthesis
+
+The mechanics (coupon, maturity, a market price that moves against yields) are consistent between Grantham and Tilbury and are not disputed by any source. What the wiki lacks is any measure of the thing bonds are bought for. "Stable", "safe" and "steady" are asserted by Tilbury and Wealth Rebuilds without a figure, and Tilbury himself says bonds and shares can fall together. The practical content is American throughout: Grantham's host, Tilbury and Wealth Rebuilds all point to US Treasuries.
+
+## Gaps
+
+- Returns and worst falls of government bond funds by maturity, from primary data.
+- What inflation and rising interest rates have done to bondholders.
+- Why corporate bonds yield more than government bonds, and how credit ratings work.
+- The Swiss case: bonds in francs, which bond funds a Swiss resident can buy, how bond interest is taxed, and what holding dollar bonds means for someone who spends francs.
+
+## Related
+
+- [[asset-allocation]]: how much of a portfolio the sources put in bonds, by age and horizon.
+- [[index-funds]] and [[etfs-for-european-investors]]: the bond ETFs named, and what "UCITS" in their names leaves unexplained.
+- [[inflation-and-cash]]: savings accounts and cash, the nearest alternative.
+- [[intrinsic-value]]: Buffett's use of the bond as the model for valuing any asset.
+- [[market-bubbles]] and [[jeremy-grantham]]: why Grantham says to hold bonds in 2026.
+- [[time-in-the-market]]: the long flat periods for shares that bonds are meant to cushion.

@@ -1,0 +1,77 @@
+---
+type: concept
+title: Leverage
+aliases: ["borrowing to invest", "margin", "margin call", "margin debt", "gearing"]
+tags: [risk, debt, margin, property]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Leverage
+
+Leverage is investing with borrowed money. The investor keeps all of the gain or loss on an asset bought partly with someone else's money, so both are larger in proportion to the investor's own stake. A lender can also demand repayment and force a sale at a bad moment. The sources here mention leverage in passing. None studies it.
+
+## How it works
+
+| Setting | What the source says | Support given | Source |
+|---|---|---|---|
+| Shares on margin | If a stock falls too far, the platform may issue a margin call: a limited time to repay, after which the broker may sell the shares "at the bottom of the market". Leverage is "a great way to accelerate wealth" and "very dangerous" | He has seen friends go "from millionaire status to broke" | [[tilbury-next-recession\|Tilbury 2024]], 04:40–05:42 |
+| Property with a bank loan | The buyer puts in only part of the price. If things go well the profit is much higher. If prices fall the investment can be lost "very quickly", as happened to many people in 2008 | None | [[crosshill-investing-2026-europe\|Crosshill 2025]], 06:10, 06:42 |
+| Property with a mortgage | A mortgage is a chance "to multiply returns" | None | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 48:41–49:12 |
+| Rental property bought on credit | "Your rent will take care of the expenses and mortgage payments and also bring you some profits" | None, and no caution attached | [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]], 10:53 |
+| A private equity fund | A $100 million fund, $5 million of it the manager's, borrows $200 million and buys $300 million of businesses. At 20% a year for six years the manager's stake becomes tens of millions. "This is leverage" | An invented example | [[hormozi-4-paths-to-wealth\|Hormozi 2026]], 17:06–21:13 |
+
+- Hormozi's example has no losing case. On his own numbers, $200 million of debt on $300 million of assets means a fall of one third in their value leaves nothing for the fund's investors (my arithmetic). He also calls the outside investors' capital "guaranteed" and then warns against using that word ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 19:42, 21:45).
+- Tilbury says he never uses margin and accepts that he gives up some profit by it ([[tilbury-next-recession|Tilbury 2024]], 05:12; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
+
+## Evidence
+
+### What Buffett says
+
+- Starting out with about $10,000 and more ideas than money, he sold what he liked least to buy something better, because "I never like to borrow money" ([[buffett-lecture-investor-center|Buffett lecture]], 29:48).
+- Investors borrow after prices have risen. Looking "in the rearview mirror", they say "I made money last year, I'm going to make more money this year, so this time I'll borrow" ([[buffett-lecture-investor-center|Buffett lecture]], 48:11). See [[investor-behaviour]].
+- In an undated clip inside a creator's video: "Anything can happen in markets", and that is why he does not ever "borrow money against securities". The captions read "they don't ever" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 02:04). The clip is his words but too short to carry weight alone.
+
+### Margin debt as a market signal
+
+- Fin Tek's host says a chart shows stock bought with borrowed money growing faster than the market over the past 30 years, so that "more and more of the market's current value is just built on debt". This is his first of four warning signs as of 2025-10-23. The chart is not in the captions and no source or series is named ([[fintek-buffett-advice-2026|Fin Tek 2025]], 01:33).
+- He adds that households are borrowing more to meet living costs ([[fintek-buffett-advice-2026|Fin Tek 2025]], 02:04).
+- Others link easy credit to the late stage of a rise. Tilbury recalls easy mortgage credit before 2008 ([[tilbury-next-recession|Tilbury 2024]], 02:36–03:07). Grantham says bubbles form when the economy is favourable and "money is obtainable" ([[doac-grantham-bubble-warning|Grantham 2026]], 19:09). See [[market-bubbles]].
+
+### Debt kept beside investments
+
+- Nischa Shah accepts borrowing for property used to make money, health care and education ([[doac-nischa-shah-interview|Shah interview 2025]], 12:19, 12:50).
+- In one of her sample cases she says that if a mortgage rate is not above 8%, investing should earn more than paying the mortgage down ([[doac-nischa-shah-interview|Shah interview 2025]], 1:41:25–1:43:00). Rates as of July 2025. The comparison sets a certain saving against an uncertain return. See [[financial-order-of-operations]] and [[housing-as-an-investment]].
+
+## Criticisms and limits
+
+- **No data.** Nothing here measures how leveraged investors have fared. The support is anecdote, one invented example and one chart nobody can see.
+- **Tier.** Apart from the Buffett lecture (tier 2) and one remark by Grantham (tier 3), every statement is from a tier 4 source.
+- **Self-interest.** The source most favourable to leverage presents fund management as the way to get "mega rich", and his firm raises money for such deals ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 20:43, 24:51).
+- **Country.** Margin terms and mortgage terms differ by broker and by country. Crosshill speaks of Europe in general and gives no terms. Tilbury's offers and examples are for the US and the UK. No source covers Switzerland.
+
+## Synthesis
+
+This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026 and Wealth Rebuilds 2023 as comparison.
+
+- The sources that speak of borrowing to buy shares say they do not do it: Buffett in the lecture and in the clip, and Tilbury in two videos. The reason given is the same in the clip and in Tilbury: a fall can force a sale.
+- The sources that present leverage favourably are talking about property or private equity. Of these, only Crosshill puts the loss beside the gain.
+- Buffett, Fin Tek's host, Tilbury and Grantham each tie more borrowing to the late stage of a rising market. These are statements. The wiki holds no series that would show it.
+- Keeping a mortgage while investing is leverage in effect, though Shah does not call it that.
+
+## Gaps
+
+- A margin debt series with a named source, which could become an indicator page.
+- Evidence on the outcomes of investors who borrow to invest.
+- Margin terms at the broker the trader part of this repo is planned around. See [[interactive-brokers]].
+- How borrowing against securities or property works for a Swiss resident.
+- Leverage through options and other derivatives, which are in the wiki's scope and which no source yet explains.
+
+## Related
+
+- [[investor-behaviour]]: borrowing after prices have risen, and forced selling.
+- [[market-bubbles]]: debt as one of the signs the sources list.
+- [[value-investing]]: Buffett's selling rule when he had no wish to borrow.
+- [[housing-as-an-investment]]: mortgages and property returns.
+- [[financial-order-of-operations]]: clearing expensive debt before investing.
+- [[warren-buffett]], [[mark-tilbury]].

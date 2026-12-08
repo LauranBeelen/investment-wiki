@@ -1,0 +1,59 @@
+---
+type: concept
+title: Margin of safety
+aliases: ["safety margin", "margin for error"]
+tags: [valuation, buffett, risk, thinly-sourced]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Margin of safety
+
+A margin of safety is a buffer between what something is judged to be worth and the price paid for it, kept so that a mistake in the judgement need not mean a loss. That wording follows a finance creator's gloss ([[fintek-buffett-advice-2026|Fin Tek 2025]], 13:24). The wiki has no primary source on the idea. This page records exactly how thin the support is.
+
+## How it works
+
+The idea reaches the wiki through two short clips of Warren Buffett played inside a creator's video, and through that creator's commentary. The clips carry no date and no occasion.
+
+- **First clip.** If you understood the future of a business perfectly, "you would need very little in the way of a margin of safety". The more volatile the business or its possibilities, the larger the margin needed ([[fintek-buffett-advice-2026|Fin Tek 2025]], 13:24).
+- **Second clip, the bridge.** A truck weighing 9,800 lb crosses a bridge that says it holds 10,000 lb. If the bridge is six inches above the ground below, that may feel acceptable. If it crosses the Grand Canyon, "you want a little larger margin of safety" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 13:24, 13:54).
+- **The host's commentary.** A utility calls for a smaller margin than "a high-flying AI player". He then uses the phrase in a second sense, building "a margin of safety into our portfolios" so as to hold through a market fall. He gives no way to measure either ([[fintek-buffett-advice-2026|Fin Tek 2025]], 13:54, 14:25, 14:56).
+
+The clips are Buffett's words, but they arrive through a tier 4 video that cut them to a few sentences. What he was asked and what he said next are not shown.
+
+## Evidence
+
+- **The lecture never uses the phrase.** A search of the caption text of Buffett's talk to students finds neither "margin of safety" nor "margin". What he asks there is "how sure are you", the third of his three questions about a business ([[buffett-lecture-investor-center|Buffett lecture]], 19:21, 21:26, 21:57). See [[intrinsic-value]].
+- **Nothing else.** No other ingested source defines the term or says how large a margin should be.
+
+## Criticisms and limits
+
+- **Misattribution.** The host introduces the idea as "the third rule that comes from Buffett's partner, Charlie Munger", then illustrates it entirely with Buffett's words. No statement by Munger is shown ([[fintek-buffett-advice-2026|Fin Tek 2025]], 10:47, 13:24). The term is usually credited to Benjamin Graham, Buffett's teacher (unsourced). In the same video the host does credit Graham with the Mr. Market story ([[fintek-buffett-advice-2026|Fin Tek 2025]], 04:06). See [[finance-video-red-flags]].
+- **No numbers.** Neither clip says how big a margin is, or how it is worked out.
+- **Two meanings.** The clips are about the price of one business. The host stretches the phrase to cover a whole portfolio's ability to survive a downturn, which is a different idea. See [[asset-allocation]].
+- **Carrier.** The video is sponsored, and the host says he holds many technology stocks while discussing whether they are overpriced ([[fintek-buffett-advice-2026|Fin Tek 2025]], 05:10, 08:13).
+
+## Synthesis
+
+This rests on the two Fin Tek clips and the Buffett lecture.
+
+- The first clip ties the size of the margin to how well the business is understood. That lines up with the lecture's "how sure are you": less certainty about the cash calls for a lower price. The lecture does not put it in those words.
+- The nearest the lecture comes to a price below value is Berkshire Hathaway itself, bought below its working capital per share. Buffett calls that purchase a mistake, because the business was poor ([[buffett-lecture-investor-center|Buffett lecture]], 24:02). On the lecture's evidence a cheap price was not enough for him. How he squares that with a margin of safety is a question for a primary source.
+
+## Gaps
+
+Primary sources that should replace the clips. They are listed, not summarised, because none has been read for the wiki.
+
+- Benjamin Graham, "The Intelligent Investor", in particular its chapter on margin of safety.
+- Benjamin Graham and David Dodd, "Security Analysis".
+- Berkshire Hathaway's shareholder letters and annual reports, where Buffett sets out his principles in writing ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19).
+- The full recordings the two clips were cut from, with their dates.
+- Anything in Charlie Munger's own words, to settle the host's attribution.
+
+## Related
+
+- [[intrinsic-value]]: the value the margin is measured against.
+- [[value-investing]]: the method it belongs to.
+- [[warren-buffett]]: how his words are used in other sources.
+- [[buffett-videos-compared]], [[finance-video-red-flags]]: the reliability of the video that carries the clips.
+- [[market-bubbles]]: the market setting the host applies it to.

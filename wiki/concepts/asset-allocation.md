@@ -1,0 +1,114 @@
+---
+type: concept
+title: Asset allocation
+aliases: ["stock/bond mix", "three-fund portfolio", "target-date funds", "core and satellite", "rebalancing", "portfolio allocation"]
+tags: [allocation, bonds, cash, gold, rebalancing]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Asset allocation
+
+Asset allocation is the split of a portfolio between kinds of asset (shares, bonds, cash, and smaller holdings such as gold) together with the rule for changing that split as the investor ages or as the date the money is needed comes closer. The sources that give percentages are all tier 4 creator videos. The one tier 3 voice, Jeremy Grantham, argues from valuation instead of age and reaches a different answer for 2026.
+
+## How it works
+
+### Stock and bond mix by age and by time horizon
+
+| Source | Rule | Set by |
+|---|---|---|
+| [[tilbury-68k-month-stocks\|Tilbury 2023]], 15:02–15:33 | In your 20s and 30s, don't "worry too much" about bonds. Near retirement, "more bonds than stocks" | Age |
+| [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 12:27–13:29 | 90% stocks and 10% bonds is "aggressive", 80/20 slightly less so; "the older you are, the more bonds you should have". His demonstration: 60% S&P 500, 30% world fund, 10% bond fund | Age |
+| [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 23:16 | Young and willing to take risk: 70% domestic, 20% international, 10% bonds. Older: 45%, 15%, 40% | Age, risk tolerance |
+| [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 58:00 | Young: 75% growth index funds, 5% individual stocks, 5% crypto, 15% bonds. Older: 45% bonds, 55% growth index funds | Risk tolerance, horizon, goal |
+| [[crosshill-investing-2026-europe\|Crosshill 2025]], 16:03–16:34 | Retirement ten or more years away: 100% in a stock index fund "can be a great choice". A few years from retirement or a house purchase: "a big part" in bond index funds, money market funds or term deposits. No percentages | Time horizon |
+| [[yang-investing-2026-beginners-guide\|Yang 2025]], 15:23–15:53 | Someone retiring in five years should be more conservative than someone with 20 to 30 years left. No percentages | Horizon, age |
+| [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 09:20, 12:56 | Invest only money not needed for several years. Money for a house within one to two years stays out of stocks. Hold at least three to five years | Horizon |
+| [[doac-nischa-shah-interview\|Shah interview 2025]], 15:55, 1:42:29 | Cash for goals within five years. A beginner holds 100% index funds and target date funds | Horizon |
+| [[insider-whales-buffett-portfolio-2026\|Insider Whales script]], 32:19 | Money needed within five years belongs in "high quality bonds or CDs or money market funds" (a script attributed to Buffett, unverified) | Horizon |
+| [[doac-grantham-bubble-warning\|Grantham 2026]], 03:37–04:08, 08:49 | "Always be diversified": some bonds, some cash, perhaps a little precious metal. Stocks, if any, outside the US | Valuation in 2026 |
+
+Tilbury names three inputs: risk tolerance (could you sit through a 30% drop), time horizon and goal ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 56:26–57:29). Shah says the right allocation is the one a person can hold through a fall, not only the one with the highest expected return ([[doac-nischa-shah-interview|Shah interview 2025]], 50:56). The reason given for more risk when young is that losses can be made up from wages and time ([[yang-investing-2026-beginners-guide|Yang 2025]], 15:53; [[tilbury-68k-month-stocks|Tilbury 2023]], 15:33).
+
+### The three-fund portfolio
+
+- Tilbury attributes it to the Bogleheads: a domestic equity fund, an international fund and a bond fund ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 22:45). In 2025 he describes the three as a US stock fund, a fund of companies outside the US, and a bond fund for stability ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 09:53–10:24).
+- "Domestic" need not be where the investor lives. Many people choose the US ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 23:48).
+- The funds he fills it with are listed on [[index-funds]]. His "international" fund is a world fund that also holds US stocks, so the mix is more American than its labels suggest. See [[global-diversification]].
+- Stocks and bonds "often move in opposite directions", but both can fall together ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 25:55). See [[bonds]].
+
+### Target-date funds
+
+Only Shah covers them. A target date fund carries a year in its name. The investor picks the year nearest to planned retirement, for example 2050, and the fund shifts toward more conservative holdings as that year approaches. She holds them alongside index funds and names none ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36–55:36).
+
+### A diversified core and a small share of single stocks
+
+- Shah keeps about 80% in diversified funds, the "foundation", and about 20% in individual stocks. For a newer investor she suggests "closer to 5% if that" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 09:52, 10:22).
+- She calls the stock share "fun money": a "tiny portion" whose loss would not cost any sleep ([[nischa-what-id-buy-2026|Shah Jul 2026]], 12:53).
+- Tilbury calls individual stocks "a small, optional, and higher risk portion" and chases hype only with "fun money" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 27:58, 1:11:59). Earlier: keep it small and "treat it like a hobby" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 05:44).
+- A script attributed to Buffett (unverified) reverses the proportions: 35% in an S&P 500 fund as a "core holding" and 65% in three US companies ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 04:12, 05:14). It is not evidence of what Buffett recommends.
+- Shah's own portfolio is not the one she recommends to beginners: 40% funds, 30% UK property, about 25% in her business, the rest crypto and cash ([[doac-nischa-shah-interview|Shah interview 2025]], 54:03–56:07; self-reported, July 2025).
+- The opposite case, few and large positions, is on [[value-investing]].
+
+### Cash beyond the emergency fund
+
+The emergency fund comes first and is covered on [[financial-order-of-operations]]. Beyond it:
+
+- Cash is for goals within five years ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55). Money market funds and term deposits serve the same purpose ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:34).
+- Tilbury says he held extra cash on top of his emergency fund when he judged the market euphoric in 2007–2008 ([[tilbury-next-recession|Tilbury 2024]], 05:42). In March 2026 he holds "slightly more cash", both to protect himself in a crash and to buy during one, and points to Berkshire Hathaway's $347.7 billion of cash as of Q1 2025. He adds that he has seen many people wait years for a drop and miss large gains ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 17:44–18:47).
+- Grantham's advice in 2026 includes "hold some cash" ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37–04:08).
+- The opposite pull, that cash loses to inflation, is on [[inflation-and-cash]]. Holding cash to wait for a fall is market timing. See [[time-in-the-market]].
+
+### Gold and commodities
+
+- **Grantham:** "perhaps a small amount of precious metals", meaning gold and silver ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37–04:08). No percentage.
+- **Tilbury, September 2026:** gold is "chaos insurance". It produces nothing, so a gain needs a later buyer who pays more. A small allocation "can make sense"; it is "the seasoning, not the main meal". He contrasts a physical bar, with its storage and resale problems, with the ETF GLD ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 45:01–47:08). No percentage.
+- **Tilbury, March 2026:** he is increasing his gold. His reasons are central bank buying, a change in bank capital rules and a Bank of America publication, and he says "some people" expect the price to double in five years ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 14:04–17:14). None of this is sourced, and the gold ETF is shown on the sponsor's platform.
+- **Tilbury, May 2025:** gold sits in his list of "alternative investments" with wine and sneakers, described as "moon shots" and "not where you'd build long-term wealth" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 06:14). He does not explain the change of tone a year later.
+- **Wealth Rebuilds:** precious metals "will always rise in value when inflation rips through the ceiling", and gold is "supposed to go up to ten thousand dollars by 2032". It also recommends mining shares, futures and options as "great ways" into industrial commodities ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 01:02–03:37). Flagged: the channel is anonymous, the statements are absolutes, its gold price history is wrong on its own dates, and no risk is mentioned.
+- Yang lists gold and silver among the alternatives and chooses stocks ([[yang-investing-2026-beginners-guide|Yang 2025]], 03:06).
+
+### Rebalancing
+
+- A portfolio drifts. An 80% stock, 20% bond mix becomes 90% stocks after a strong year, which is more risk than the investor chose ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 59:35).
+- Tilbury gives two remedies: sell some of what has grown and buy what lags, or send new monthly contributions to the laggards. He prefers the second, because it avoids selling winners and a possible capital gains tax bill. Checking once or twice a year is "more than enough" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:00:06–1:00:38).
+- Some funds do it internally: a target date fund ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36), and a global fund between countries ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47).
+- A script attributed to Buffett (unverified) says the opposite: do not rebalance, let winners run, sell only if the business changes, and let the allocation drift. Its reason is a US capital gains tax of "20% or more" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 25:06–26:08). Both sources agree on steering new money instead of selling. They disagree on whether the original mix should be restored. Both are tier 4, and the script's attribution is false on the evidence of its source page, so neither settles it.
+
+## Evidence
+
+No source shows the return or the worst fall of any mix it proposes. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
+
+## Criticisms and limits
+
+> [!warning] Conflict
+> Crosshill says 100% in a stock index fund "can be a great choice" for money needed in ten or more years ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:03), and the fund he buys is the S&P 500. Grantham says in 2026 that he is "not confident that US equities will be intact in 5 years, 10 years", that an investor in the US market lost money from 2000 to 2010, and that Japan took 35 years to recover ([[doac-grantham-bubble-warning|Grantham 2026]], 09:50–10:21). Buffett's lecture records the Dow at the same level in 1981 as in 1964, before dividends ([[buffett-lecture-investor-center|Buffett lecture]], 51:17). Grantham (tier 3) and Buffett (tier 2) are the stronger sources on the history. Grantham's forecast is weaker than his history: he gives no timing, was more than two years early in 1998–99, and runs a firm known for bearish calls. Crosshill's rule is general and says nothing about valuation. The creators' reply, that 20-year periods have not lost money, is on [[time-in-the-market]].
+
+- **Tilbury's numbers do not agree with each other.** Bonds for a young investor are 10% at one point of the September 2026 video and 15% at another; for an older one 40% and 45% ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 23:16, 58:00). Gold and property get sections of their own and appear in neither allocation.
+- **Grantham's advice pulls two ways.** "Don't own US stocks" is absolute, while his first rule is to be diversified ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49).
+- **Country and currency.** The bond funds named hold US Treasuries in dollars. No source discusses what that means for an investor who spends another currency, and none mentions Swiss francs. The tax point in the rebalancing advice is UK and US only.
+- **The age rules ignore price, and the valuation view ignores age.** No source combines them.
+
+## Synthesis
+
+Two logics are in play. The creator videos set the mix by age and by when the money is needed (Tilbury, Crosshill, Yang, Call to Leap, Shah). Grantham sets it by how expensive the market is. The most consistent rule across the creator sources is that money needed within a few years, most often put at five, does not belong in shares; they follow one another's scripts, so this is repetition, not confirmation. Everything else, including each percentage and the small place given to gold, is one person's illustration with no data behind it.
+
+## Gaps
+
+- Historical returns and drawdowns of stock and bond mixes, from primary data, including periods such as 1964–1981 and 2000–2010.
+- How target date funds change their mix, from fund documents.
+- Evidence on whether and how often to rebalance.
+- Gold's record against inflation.
+- The Swiss case: what the bond and cash parts of a portfolio should be held in for someone who spends francs.
+
+## Related
+
+- [[index-funds]]: the building blocks, with the funds each source names.
+- [[bonds]]: how the bond part works.
+- [[global-diversification]]: the split between US and other shares.
+- [[financial-order-of-operations]] and [[inflation-and-cash]]: the emergency fund and the cost of holding cash.
+- [[housing-as-an-investment]]: property and REITs as part of a portfolio.
+- [[monthly-index-fund-investing]] and [[dollar-cost-averaging]]: how the allocation is funded.
+- [[time-in-the-market]], [[market-bubbles]], [[jeremy-grantham]]: the dispute about holding shares at high valuations.
+- [[investor-behaviour]]: why the mix has to be one the investor can hold.
+- [[value-investing]]: concentration instead of allocation.

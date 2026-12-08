@@ -2,30 +2,61 @@
 type: meta
 title: Overview
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Overview
 
-The wiki rests on one source so far: [[fink-2026-chairmans-letter|Larry Fink's 2026 chairman's letter]] for [[blackrock|BlackRock]]. It is commentary from an asset manager with a commercial interest in its own conclusions, so what follows is one firm's view, not a settled picture.
+The wiki rests on 25 sources: one chairman's letter, one method note and 23 YouTube videos. Another 13 videos are captured and queued. The catalog is in [[index]].
+
+## How solid it is
+
+| Tier | Sources | Which |
+|---|---|---|
+| 1, primary records | 0 | |
+| 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
+| 3, informed commentary | 7 | The Fink letter, the Grantham and Wood interviews, Karpathy's note and three talks |
+| 4, unverified or promotional | 17 | Creator videos |
+
+Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
 
 ## What the wiki holds
 
-- **A case for staying invested.** Long-run index returns, and the claim that missing a few strong days costs most of the gain. See [[time-in-the-market]] and [[s-and-p-500]].
-- **A case for wider share ownership.** Wealth went to asset owners while wages grew slowly, and many households own no financial assets. See [[capital-market-participation]].
-- **Pension reform as a source of market flows.** The US, Germany and other European countries are debating a move from pay-as-you-go toward invested pensions. See [[funded-pensions]].
-- **Two macro themes.** Countries paying to depend less on each other, and the power and data center spending behind AI. See [[economic-self-reliance]] and [[ai-infrastructure-buildout]].
-- **Market plumbing.** Traditional assets moving onto digital ledgers. See [[tokenization]].
-- **A first look at systematic investing**, as an asset manager describes it. See [[systematic-investing]].
-- **A profile of BlackRock**, from its own figures. See [[blackrock]].
+**Getting started and passive investing.** The checklist the creators share: cash buffer, expensive debt, employer match, tax-sheltered account, then a low-cost index fund bought on a schedule and held. See [[financial-order-of-operations]], [[budget-rules]], [[inflation-and-cash]], [[compounding]], [[index-funds]], [[dollar-cost-averaging]], [[asset-allocation]], [[bonds]], [[order-types]] and the strategy page [[monthly-index-fund-investing]]. The videos are compared in [[beginner-investing-videos-compared]].
+
+**Staying invested and behaviour.** The "missing the best days" figures and the claim that long holding periods never lose, set against Buffett's and Grantham's accounts of decades in which prices went nowhere. See [[time-in-the-market]] and [[investor-behaviour]].
+
+**Diversification and concentration.** How much of the S&P 500 sits in a few companies, the case for global funds, and the claim that a small number of stocks produce most of the market's gain. See [[s-and-p-500]], [[s-and-p-500-top-10-weight]], [[global-diversification]] and [[stock-return-skew]].
+
+**Value investing.** Buffett's method in his own words: value a business by the cash it will pay, stay inside what you understand, make few decisions. See [[value-investing]], [[intrinsic-value]], [[margin-of-safety]], [[leverage]], [[warren-buffett]] and [[berkshire-hathaway]]. Which "Buffett" videos are really him is settled in [[buffett-videos-compared]].
+
+**Valuation and bubbles.** Past bubbles as the sources recount them, the valuation measures they quote, and the 2025 to 2026 argument over AI stocks. See [[market-bubbles]], [[s-and-p-500-pe-ratio]], [[buffett-indicator]], [[ai-infrastructure-buildout]], [[disruptive-innovation-investing]], [[jeremy-grantham]], [[cathie-wood]] and [[ark-invest]].
+
+**Who is talking and why.** See [[investment-industry-incentives]], [[blackrock]], [[diary-of-a-ceo]], [[mark-tilbury]], [[nischa-shah]], [[humphrey-yang]] and [[trading-212]].
+
+**Short-term trading.** So far only a glossary of chart tools and several dismissals of them, with no test of either. See [[technical-analysis]].
+
+**Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
+
+**Method: the wiki, the tracker and the trader.** The pattern this wiki follows, what language models can be trusted with, and what an LLM-driven trader looks like in practice. See [[llm-wiki-pattern]], [[llm-capabilities-and-limits]], [[prompt-injection]], [[llm-trading-agents]] and [[andrej-karpathy]].
+
+**From the first source.** [[capital-market-participation]], [[funded-pensions]], [[economic-self-reliance]], [[tokenization]] and [[systematic-investing]] still rest on the Fink letter alone.
+
+## Where the sources disagree
+
+- **Is the US market dangerously expensive?** Grantham says it is priced above 2000; Wood expects her holdings to rise more than tenfold. Both are conflicted. See [[grantham-versus-wood-on-valuation]].
+- **Do stocks always come back?** Creators say holding 20 years has never lost money. Buffett and Grantham describe 17-year and decade-long stretches with no gain, on a different basis. See [[time-in-the-market]].
+- **Which index?** Several creators recommend the S&P 500 alone; others, and Grantham, argue for funds that reach beyond the US. See [[global-diversification]].
+- **Does price history tell you anything?** Chart traders build on it; Buffett leaves it out. See [[technical-analysis]].
+- **Property or shares?** One creator says they returned about the same, another that her property did far worse. See [[housing-as-an-investment]].
+- **Passive or active?** Most sources favour index funds; Wood says passive work will be replaced. See [[index-funds]].
 
 ## What is missing
 
-- Any independent or academic source. Every claim above has one supporter, and that supporter has a stake.
-- Evidence on market timing that would test the "missing the best days" figure.
-- Anything on how to value a company, build a portfolio, or use options.
-- The methods behind systematic investing.
-- Home bias and international diversification.
-- Switzerland: pension pillars, taxes, and which products a Swiss resident can buy.
+- **Evidence.** No primary data, no research papers, no books. Nearly every number in the wiki is quoted from memory by a speaker with something to sell.
+- **Switzerland.** One sentence on ETF taxation. Nothing on pension pillars, tax, fund domicile, brokers or the franc.
+- **Systematic investing and options.** Both are in scope and both are empty.
+- **Any tested strategy.** The one strategy page has status `idea`.
+- **Indicator data.** The three indicator pages have no data source yet, so the tracker has nothing to collect.
 
-The full catalog is in [[index]].
+What to ingest to repair this, in order, is in [[source-suggestions-2026-12]].

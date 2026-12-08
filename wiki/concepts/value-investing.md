@@ -1,0 +1,137 @@
+---
+type: concept
+title: Value investing
+aliases: ["Buffett's method", "circle of competence", "quality at a fair price", "cigar butt investing", "20-punch card"]
+tags: [buffett, stock-selection, fundamental-analysis, long-term]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Value investing
+
+Value investing means buying a share as a part of a business, at a price justified by what the business will pay its owners, and only when the buyer can judge that. This page records the method as Warren Buffett states it in one talk to business students in the early 2000s, which is the wiki's only higher-tier source on the subject, and then what lower-tier sources add. Buffett does not use the words "value investing" in the talk. The label is the wiki's.
+
+## How it works
+
+Every point in this section is from the lecture, with its timestamp.
+
+### A share is a piece of a business
+
+- Investing is laying out money now to get more money back later. That holds for a share, a farm, an apartment house or oil in the ground ([[buffett-lecture-investor-center|Buffett lecture]], 17:17, 18:50).
+- Whether Berkshire buys all of a business or a small piece, he thinks of it as buying the whole business, and asks what will come out of it and when ([[buffett-lecture-investor-center|Buffett lecture]], 19:21).
+- What counts is the cash the business will pay. How many analysts recommend the stock, its trading volume and its chart do not ([[buffett-lecture-investor-center|Buffett lecture]], 18:50). The valuation itself is on [[intrinsic-value]]. For the opposite starting point see [[technical-analysis]].
+- The business he likes best can reinvest what it earns and earn higher returns on it as it goes ([[buffett-lecture-investor-center|Buffett lecture]], 19:21).
+
+### Circle of competence
+
+- He expects to make money only in things he understands. To understand a business is to know roughly what its economics will look like in 10 or 20 years. Knowing what the product does is not enough ([[buffett-lecture-investor-center|Buffett lecture]], 10:29).
+- His example is Wrigley. The internet will not change which gum people chew, so his forecast will not be "way off" ([[buffett-lecture-investor-center|Buffett lecture]], 10:29, 10:59).
+- "Defining your circle of competence is the most important aspect of investing." The size of the circle matters less than knowing where its edge is and staying inside it. He quotes Tom Watson Sr. of IBM: "I'm smart in spots and I stay around those spots" ([[buffett-lecture-investor-center|Buffett lecture]], 16:12, 16:45).
+- He stays out of internet and technology businesses because he cannot tell who will win, though he is their customer ([[buffett-lecture-investor-center|Buffett lecture]], 15:40, 16:12). Where he cannot work out what a business will pay, "you can't buy the stock", though "you can gamble" ([[buffett-lecture-investor-center|Buffett lecture]], 20:22).
+- His reason for caution about exciting industries: cars, aircraft, television and radio all grew enormously and made little or nothing for their investors as a group. Of about 2,000 US auto companies, "three basically survive" ([[buffett-lecture-investor-center|Buffett lecture]], 11:29, 12:02, 14:06, 15:07). The detail is on [[stock-return-skew]].
+- An investor who buys what he does not understand because the neighbours are making money will "eventually ... get creamed" ([[buffett-lecture-investor-center|Buffett lecture]], 16:45).
+
+### A wonderful business at a fair price, not a "cigar butt"
+
+- He learned from Ben Graham to buy on a "quantitative basis", which meant looking for whatever was cheap. The captions give the date as "194 9 or 50" ([[buffett-lecture-investor-center|Buffett lecture]], 22:58).
+- He calls such stocks "cigar butts": a discarded cigar with one puff left in it, which costs nothing ([[buffett-lecture-investor-center|Buffett lecture]], 23:30).
+- Berkshire Hathaway was one. It sold below its working capital per share, so the plants and machinery came free. It was also "a lousy textile business", and "20 years later I was still running a lousy business" ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:02).
+- Why he moved: cigar butts can make money, "but you can't make it with big money", and the money in a poor business "did not compound". "I rather buy a wonderful business at a fair price than a fair business at a wonderful price" ([[buffett-lecture-investor-center|Buffett lecture]], 24:02).
+- "Time is the friend of the wonderful business" and "the enemy of the lousy business" ([[buffett-lecture-investor-center|Buffett lecture]], 24:33).
+
+### Errors of omission
+
+- His biggest mistakes, he says, are things inside his circle that he understood and did not buy. They "don't show up any place" in the accounts ([[buffett-lecture-investor-center|Buffett lecture]], 26:43, 27:45).
+- Not buying Fannie Mae "20 years ago or close to it" cost Berkshire "at least $5 billion", by his estimate. Missing Microsoft does not count, because it was outside his circle ([[buffett-lecture-investor-center|Buffett lecture]], 27:14).
+- The mistakes of commission he lists are buying Berkshire itself, USAir preferred stock in 1989 and a filling station at about age 20 ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 25:04, 26:11).
+
+### Few decisions, made large
+
+- An investor would do better with a punch card allowing 20 financial decisions in a lifetime. Each would be thought through, and "you'd make good ones and you'd make big ones" ([[buffett-lecture-investor-center|Buffett lecture]], 28:15, 29:17). The upload also plays this passage at 00:00 as a teaser.
+- "You're not going to get 500 great opportunities." When a large and right one comes, doing it on a small scale is "almost" as big a mistake as not doing it ([[buffett-lecture-investor-center|Buffett lecture]], 28:15).
+- Dabbling in stocks during bull markets, made easier by online trading: "you can't make any money over time doing that" ([[buffett-lecture-investor-center|Buffett lecture]], 28:45).
+
+### When he sells and when he does not
+
+- Starting out, he had more ideas than money: about $10,000, and he "never like[d] to borrow". So he sold whatever he liked least to buy something more compelling ([[buffett-lecture-investor-center|Buffett lecture]], 29:48). See [[leverage]].
+- By the time of the talk Berkshire had "more money than ideas" and generated at least $5 billion of cash a year ([[buffett-lecture-investor-center|Buffett lecture]], 30:19, 31:55).
+- Wholly owned businesses are not for sale whatever is offered, even three times their worth. He says he "may be wrong" in this and that it is how he wants to live ([[buffett-lecture-investor-center|Buffett lecture]], 30:51, 31:23).
+- With stocks the inclination is not to sell unless he becomes discouraged with the management or the economics of the business change "in a big way". He does not sell because the price looks too high, though "you can't make that 100%". It might be different, he adds, if Berkshire were short of funds ([[buffett-lecture-investor-center|Buffett lecture]], 31:23, 31:55).
+
+### Expectations
+
+- He publishes his principles in Berkshire's annual report so that shareholders, whom he calls partners, know how he thinks before they come in ([[buffett-lecture-investor-center|Buffett lecture]], 30:19, 32:26).
+- A marriage lasts when both sides have low expectations, and he wants shareholders "on the low side on expectations coming in" ([[buffett-lecture-investor-center|Buffett lecture]], 32:57, 33:27).
+
+## Evidence
+
+The lecture is a talk, not a study. Its support is Buffett's account of his own purchases and mistakes, counts of failed companies quoted from memory, and stories about businesses Berkshire owns ([[buffett-lecture-investor-center|Buffett lecture]], 11:29, 22:58, 1:02:46). It gives no return figure for the method. The only such figure in the wiki is a creator's unsourced statement that Berkshire stock averaged 20% a year from 1965 ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). See [[berkshire-hathaway]].
+
+### What lower-tier sources add or repeat
+
+All of the following are tier 4. They pass on Buffett's ideas at second hand, so their agreement with the lecture is not independent support.
+
+- **Fin Tek's clips.** The video sets four "rules" against the market of October 2025: treat a stock as a business, stay inside the circle of competence, demand a margin of safety, trade rarely. Two clips are word for word the lecture's passages on the auto companies and the circle of competence ([[fintek-buffett-advice-2026|Fin Tek 2025]], 08:43, 09:14). Three more come from other recordings and carry no date: "I look to the business to determine whether I made a good investment"; there are no called strikes in investing, so he need not be right about every company he looks at; and a second telling of the punch card, which adds that five good ideas in a lifetime are enough and that "20 punches is plenty" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 02:35, 00:00, 16:30). The host retells the Mr. Market story and credits it to Benjamin Graham ([[fintek-buffett-advice-2026|Fin Tek 2025]], 04:06, 04:38). Applying any of this to 2025 is the host's doing.
+- **Margin of safety** reaches the wiki only through those clips. See [[margin-of-safety]].
+- **Tilbury on fundamental analysis.** Five steps: understand how the business makes money, read the financials (revenue, profit, margins, debt), look for a moat, judge the management, check the valuation. "If you can't explain how a company makes money in simple terms, then you probably shouldn't be investing in it" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 31:34–33:38, 32:04).
+- **Tilbury on moats.** A moat is a competitive advantage that stops others copying a profitable business: a brand, patents, a large cost advantage, or customers who find it costly to switch. He puts most weight on patents, because a cost advantage "can eventually be beaten" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 32:35, 33:06). He gives no evidence for the ranking.
+- **Tilbury on price.** A great company can be a bad investment at the wrong price ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38). The multiples he lists are on [[intrinsic-value]].
+- **Tilbury on selling.** In 2026 his three reasons to sell are that momentum has died in a hype-driven asset, that a clearly better use for the money has appeared, or that the reason for investing has changed. He says Buffett "dumped all of his airline stocks when COVID hit", and calls holding "no matter what" "completely stupid" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:01:39–1:02:09). In 2023 his three reasons were an emergency, a bad investment or a goal reached ([[tilbury-68k-month-stocks|Tilbury 2023]], 16:03–17:07). The two lists share one item.
+- **Concentration.** Hormozi says "the most successful investors" make "five, seven, eight significant bets" where they believe they have an edge ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 13:25–13:56). No data is given.
+- **A script attributed to Buffett (unverified)** lists five principles: businesses and not tickers, stay with what you understand, look for a moat, pay a reasonable price, hold "forever". It credits the "wonderful business at a fair price" line to Charlie Munger ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 01:34–03:40). It is not a statement by Buffett and adds nothing the lecture lacks except the word "moat".
+
+### What the lecture does not contain
+
+Checked against the caption text of the lecture:
+
+- The word "moat". He speaks of the "economic characteristics" of a business and its "competitive aspects" ([[buffett-lecture-investor-center|Buffett lecture]], 10:59, 15:40).
+- Index funds, or any advice for someone who does not pick stocks. Two creators cite him for index funds (see [[warren-buffett]] and [[index-funds]]). The lecture cannot confirm it.
+- "Margin of safety" as a phrase. He asks "how sure are you" ([[buffett-lecture-investor-center|Buffett lecture]], 19:21).
+- The Mr. Market story, the word "diversification", and any recommended holding. He refuses to say what Berkshire is buying or selling ([[buffett-lecture-investor-center|Buffett lecture]], 09:24).
+
+## Criticisms and limits
+
+- **One talk, edited and undated.** The upload is a third party's, with cuts, a passage moved to the front and a promotional insert. The date is inferred as the early 2000s. Every figure is quoted from memory and passed through automatic captions.
+- **His examples are his own.** The good businesses he describes are mostly Berkshire's (See's Candy, the Buffalo News, Nebraska Furniture Mart, Shaw, Geico), and all are survivors. He gives no count of good-looking businesses that disappointed.
+- **Of its time.** Staying out of technology is a statement about the early 2000s. The uploader's description, dated 2024-08-05, lists Apple among his holdings. The talk cannot say how or why that changed.
+- **Scale.** By his own account the rules changed as the money grew. Cigar butts "can make money" with small sums, and with $10,000 he sold freely to buy something better ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 29:48). The no-sale rules are those of a company generating $5 billion a year.
+- **No test in advance.** The method depends on judging the economics of a business 10 or 20 years out. The lecture offers no way to check that judgement beforehand, and his own list of mistakes shows it failing.
+- **Similar facts, opposite conclusion.** Crosshill uses figures on how few stocks produce most of the market's gains to argue that picking winners is "pretty much impossible" for an amateur, and that an index fund is the answer ([[crosshill-investing-2026-europe|Crosshill 2025]], 10:21, 11:24). See [[stock-return-skew]] and [[index-funds]].
+
+## In practice
+
+How the sources describe using it. None of this is a recommendation.
+
+- The whole-business test: multiply the number of shares by the price and ask "would I buy this whole business" for that sum ([[buffett-lecture-investor-center|Buffett lecture]], 52:21). It is worked through on [[intrinsic-value]].
+- The beginner videos place stock picking beside an index fund core and keep it small. Tilbury calls individual stocks "a small, optional, and higher risk portion" and shows 5% in an example allocation ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 27:58, 58:00). Shah holds about 20% herself and suggests about 5% or less for a newer investor ([[nischa-changing-how-i-invest|Shah Jun 2026]], 09:52, 10:22). Yang says picking stocks "could be a fine strategy if you know what you are doing" ([[yang-investing-2026-beginners-guide|Yang 2025]], 07:09). See [[asset-allocation]].
+
+## Synthesis
+
+This reading rests on the Buffett lecture, compared with Fin Tek 2025, Tilbury Sep 2026, Crosshill 2025 and the Insider Whales script.
+
+- The lecture's points form one chain. Value is future cash. Cash can be estimated only for a business whose economics can be foreseen. Among those, a business that compounds is worth more than a cheap one that does not. Such chances are rare, so decisions are few and large, and a holding is kept while its economics hold. The selling rule makes sense only with the earlier steps in place.
+- The lower-tier sources repeat the headings without the chain, and they lower the bar. "Can you explain how it makes money" (Tilbury, and the script) is an easier test than knowing the economics 10 or 20 years out (the lecture).
+- The same observation supports two strategies. Buffett uses the wreckage of the car and airline industries to argue for staying inside a circle of competence. Crosshill uses the skew of stock returns to argue for owning every stock through an index fund. No source in the wiki tests one against the other.
+- Nothing in the wiki measures whether the method beats an index. The lecture is evidence of what Buffett thought, not of what the method returns.
+
+## Gaps
+
+- Berkshire's annual reports and shareholder letters, including the "economic principles" he points to (30:19) and the report with the Aesop passage (20:53).
+- Benjamin Graham's own writing, for the cheap-stock method Buffett says he started with.
+- Returns: Berkshire's audited record, and studies of value strategies against an index.
+- Buffett's statements on index funds, from a primary source.
+- An official recording or transcript of this talk, to fix its date and the garbled figures.
+- How and why Berkshire came to hold Apple.
+
+## Related
+
+- [[intrinsic-value]]: the valuation the method depends on.
+- [[margin-of-safety]]: the allowance for error, thinly sourced here.
+- [[investor-behaviour]]: temperament, which Buffett puts above intelligence.
+- [[leverage]]: he says he never liked to borrow.
+- [[warren-buffett]], [[berkshire-hathaway]]: the person and the company.
+- [[stock-return-skew]]: his industry examples, and the figures used against stock picking.
+- [[index-funds]]: the other answer to the same problem.
+- [[market-bubbles]]: what he says about internet company prices.
+- [[disruptive-innovation-investing]]: Cathie Wood's method, which buys into new technologies before the winners are known, the area Buffett says he stays out of.
+- [[buffett-videos-compared]], [[finance-video-red-flags]]: how the three Buffett videos differ in reliability.

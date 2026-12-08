@@ -2,7 +2,7 @@
 type: meta
 title: Index
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Index
@@ -11,31 +11,151 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 ## Sources
 
-- [[fink-2026-chairmans-letter]]: Larry Fink's 2026 chairman's letter for BlackRock. Tier 3, strong conflict of interest. Argues for wider long-term investing; reports BlackRock's 2025 results.
+### Tier 2
+
+- [[buffett-lecture-investor-center]]: Warren Buffett speaking to business students in the early 2000s, re-uploaded by a third party. Tier 2 for his own words. His method, his mistakes, a century of Dow history.
+
+### Tier 3
+
+- [[fink-2026-chairmans-letter]]: Larry Fink's 2026 chairman's letter for BlackRock. Strong conflict of interest. Argues for wider long-term investing; reports BlackRock's 2025 results.
+- [[doac-grantham-bubble-warning]]: Jeremy Grantham, 21-minute interview excerpt, June 2026. The US market as a bubble; bonds, cash and non-US shares; why the industry never warns.
+- [[doac-cathie-wood-interview]]: Cathie Wood, long interview, about May 2025. Five technology platforms and very large forecasts for assets her firm holds.
+- [[karpathy-llm-wiki]]: Andrej Karpathy's note on LLM-maintained wikis, April 2026. The method this wiki follows.
+- [[karpathy-intro-to-llms]]: Karpathy's one-hour talk, November 2023. What a model is, tool use, jailbreaks, prompt injection, data poisoning.
+- [[karpathy-deep-dive-into-llms]]: Karpathy's lecture, February 2025. How assistants are trained and why they hallucinate; give the model the source and check its work.
+- [[karpathy-how-i-use-llms]]: Karpathy's working habits, February 2025. Context, search, deep research, code execution, and where each went wrong on camera.
+
+### Tier 4
+
+- [[fintek-buffett-advice-2026]]: A creator's reading of the US market in October 2025 around short old Buffett clips.
+- [[insider-whales-buffett-portfolio-2026]]: A script written in Buffett's voice, not shown to be him. Kept as an example of false attribution.
+- [[doac-nischa-shah-interview]]: Two-hour interview with creator Nischa Shah, July 2025. Emergency fund, debt order, index funds, renting against buying. UK and US.
+- [[nischa-what-id-buy-2026]]: Nischa Shah's beginner checklist and three behavioural mistakes, July 2026.
+- [[nischa-changing-how-i-invest]]: Nischa Shah on S&P 500 concentration in AI companies and moving toward global funds, June 2026.
+- [[tilbury-68k-month-stocks]]: Mark Tilbury's index fund basics, July 2023. Income-claim title; Trading 212 sponsorship.
+- [[tilbury-next-recession]]: Mark Tilbury on crashes, cash reserves and not selling, August 2024. Sponsored by Public.
+- [[tilbury-manage-money-like-1-percent]]: Mark Tilbury's 25/15/50/10 budget rule and a three-fund portfolio, May 2025.
+- [[tilbury-changing-investing-ai]]: Mark Tilbury on index concentration, global funds, small caps and gold, March 2026.
+- [[tilbury-40-years-investing-knowledge]]: Mark Tilbury's 75-minute beginner course, September 2026. Sponsored by eToro.
+- [[yang-investing-2026-beginners-guide]]: Humphrey Yang's US beginner guide, November 2025. S&P 500 ETF, lump sum against regular investing, order types.
+- [[call-to-leap-starting-from-zero]]: Call to Leap's US beginner checklist, April 2025. Debt, cash, S&P 500 ETF, hold.
+- [[crosshill-investing-2026-europe]]: Tom Crosshill's guide for European investors, October 2025. ETF selection, brokers, tax by country, one sentence on Switzerland.
+- [[hormozi-4-paths-to-wealth]]: Alex Hormozi on business ownership and private equity fund economics, June 2026. Little on securities.
+- [[wealth-rebuilds-6-assets-better-than-cash]]: Anonymous channel on gold, currencies, bonds and property as alternatives to cash, April 2023. Many unsupported absolutes.
+- [[herk-claude-24-7-trader]]: Nate Herk's tutorial for an LLM agent that trades a live account on a schedule, April 2026.
+- [[data-trader-every-trading-strategy]]: A 12-minute glossary of 22 chart-trading tools, June 2024. No evidence for any.
+
+### Queued
+
+Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
+
+- [[rayner-cesar-alvarez-interview]]: Rayner Teo with system tester Cesar Alvarez, 2024.
+- [[rayner-adam-grimes-interview]]: Rayner Teo with Adam Grimes on technical analysis, 2023.
+- [[rayner-peter-brandt-interview]]: Rayner Teo with Peter Brandt, 2024.
+- [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
+- [[trading-channel-day-trading-strategy]]: The Trading Channel's day-trading tutorial, 2021.
+- [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book, read in full, 2024.
+- [[cameron-level-2-market-data]]: Ross Cameron on order-book data, 2016.
+- [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, 2021.
+- [[cameron-why-i-make-youtube-videos]]: Ross Cameron on why he makes videos, 2024.
+- [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
+- [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
+- [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
+- [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
 
 ## Concepts
 
-- [[ai-infrastructure-buildout]]: Spending on data centers, power and grids for AI, and who captures the value.
+### Foundations and passive investing
+
+- [[financial-order-of-operations]]: The steps creators put before investing: cash buffer, expensive debt, employer match, tax-sheltered account.
+- [[budget-rules]]: Rule-of-thumb income splits by source, and how they changed between videos.
+- [[inflation-and-cash]]: What the sources say inflation does to cash, and where they say to hold it.
+- [[compounding]]: Compounding illustrations and the return assumptions behind them.
+- [[tax-advantaged-accounts]]: Account types by country as the sources name them. Switzerland is a gap.
+- [[index-funds]]: What they are, costs, active against passive, market-cap against equal weight, funds named by source.
+- [[etfs-for-european-investors]]: UCITS funds, accumulating against distributing, selection, brokers, tax by country. The Swiss case and its gaps.
+- [[dollar-cost-averaging]]: Investing on a schedule against a lump sum.
+- [[asset-allocation]]: Stock and bond mix by age and horizon, three-fund and target-date portfolios, core and satellite, cash, gold.
+- [[bonds]]: How a bond works and where the sources place bonds.
+- [[order-types]]: Market, limit, recurring, fractional and stop orders as the sources demonstrate them.
+- [[housing-as-an-investment]]: Rent against buy, property against shares, price to income.
+
+### Markets, valuation and behaviour
+
+- [[time-in-the-market]]: The claim that staying invested beats timing; "missing the best days"; long flat periods as the counter-evidence.
+- [[investor-behaviour]]: Temperament, panic selling, extrapolation, the gap between fund and investor returns.
+- [[global-diversification]]: US-only against global funds, country leadership over time, home bias.
+- [[stock-return-skew]]: Few stocks make most of the gain; fallen giants; growing industries that paid investors little.
+- [[market-bubbles]]: Historical bubbles, signs of one, and the 2025 to 2026 AI valuation debate.
+- [[disruptive-innovation-investing]]: Cathie Wood's method and her forecasts, tabled so they can be checked.
+- [[investment-industry-incentives]]: Career risk, benchmark hugging, research as marketing, sponsors and affiliates.
+- [[ai-infrastructure-buildout]]: Spending on data centers, chips, power and grids for AI, and who captures the value.
+
+### Fundamental investing
+
+- [[value-investing]]: Buffett's method in his own words: a business not a ticker, circle of competence, quality at a fair price, few decisions.
+- [[intrinsic-value]]: Value as discounted future cash; Buffett's three questions; Grantham's objection.
+- [[margin-of-safety]]: Known to the wiki only second-hand. A gap to fill from Graham.
+- [[leverage]]: Borrowing to invest and margin calls.
+
+### Trading
+
+- [[technical-analysis]]: Chart levels, patterns and indicators. A glossary and several dismissals; no test yet.
+- [[systematic-investing]]: Model-driven investing across thousands of securities. Thin: one source, no methods yet.
+
+### Macro and structure
+
 - [[capital-market-participation]]: How many households own financial assets, why it matters, and what countries do to raise it.
 - [[economic-self-reliance]]: Countries paying to depend less on each other, financed more and more through markets.
 - [[funded-pensions]]: Pay-as-you-go against invested pension systems, and the reforms under debate.
-- [[systematic-investing]]: Model-driven investing across thousands of securities. Thin: one source, no methods yet.
-- [[time-in-the-market]]: The claim that staying invested beats timing, and the "missing the best days" figure.
 - [[tokenization]]: Recording ownership of traditional assets on digital ledgers.
+
+### Method
+
+- [[llm-wiki-pattern]]: The method behind this wiki, and how this wiki follows and extends it.
+- [[llm-capabilities-and-limits]]: What a language model can be trusted with; failure modes shown on camera; rules for the wiki, tracker and trader.
+- [[prompt-injection]]: Attacks through the text a model reads, and the project rules that answer them.
+- [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
+- [[finance-video-red-flags]]: Patterns that lower trust in a finance video, each with the place it was seen.
 
 ## Entities
 
+### People
+
+- [[warren-buffett]]: What he says in the lecture, and how other videos use his name.
+- [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
+- [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
+- [[andrej-karpathy]]: AI researcher; the four method sources and their limits.
+- [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
+- [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
+- [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.
+
+### Companies and institutions
+
+- [[berkshire-hathaway]]: Facts Buffett states in the lecture, dated early 2000s, and later unverified figures.
 - [[blackrock]]: Asset manager behind iShares and Aladdin. Company-reported figures for 2025 and targets for 2030.
-- [[s-and-p-500]]: US equity index. Long-run return figures by period.
+- [[ark-invest]]: Cathie Wood's firm: funds, holdings and conflicts as stated in the interview. No performance data.
+- [[interactive-brokers]]: The broker planned for the trader. What two videos say; fees, API and Swiss access are gaps.
+- [[trading-212]]: Broker named or demonstrated in several videos and sponsor of some of them.
+- [[diary-of-a-ceo]]: The interview show behind three sources; its sponsors and the host's stakes.
+
+### Indices
+
+- [[s-and-p-500]]: US equity index. Return figures by period and source, concentration, valuation, what it leaves out.
 
 ## Strategies
 
-None yet.
+- [[monthly-index-fund-investing]]: The rule set the beginner videos share. Status `idea`; not specified tightly enough to test.
 
 ## Indicators
 
-None yet.
+- [[s-and-p-500-pe-ratio]]: Price to earnings of the US market as the sources quote it. No data source chosen yet.
+- [[buffett-indicator]]: Total market value to GDP, as one creator presents it.
+- [[s-and-p-500-top-10-weight]]: Weight of the largest holdings in the index.
 
 ## Analyses
 
-None yet.
+- [[beginner-investing-videos-compared]]: Where five beginner guides agree and differ, and why their agreement counts for little.
+- [[grantham-versus-wood-on-valuation]]: Two investors, opposite conclusions about the same market; how to weigh them.
+- [[buffett-videos-compared]]: Which of three "Buffett" videos is really him, and what the other two share with his own words.
+- [[source-suggestions-2026-12]]: Karpathy's relevant videos, people with related ideas, the channel shortlists, and what to ingest next.
