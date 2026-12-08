@@ -119,7 +119,7 @@ Figures are as of the talk (early 2000s), not as of the 2024 upload.
 - Pension funds put a record low 9% of net new money into stocks in 1978, when stocks were much cheaper than earlier in the decade. The earlier figure is garbled in the captions ("in 1970 put 10 and some per of their new money in stock"). He wrote about this in Forbes in 1979 (48:42, 49:13).
 - "The country will do very well over time" but markets will move in "huge waves". An investor who can "detach yourself temperamentally from the crowd" gets rich: "it doesn't take brains it takes temperament" (49:44).
 - Around 1950 he found decent businesses at two times earnings when interest rates were 2.5%. Kansas City Life sold at less than three times earnings, an earnings yield he gives as 35%, while its policies assumed 2% interest. He could not persuade the company's own agent to buy the stock (50:14, 50:46, 51:17).
-- Internet companies were valued at many billions with "practically no prospects of making any money", which he calls a bubble. His test: a company with 100 million shares at $100 is priced at $10 billion and must be able to pay out "7 or 800 million" next year and about 10% more each year after. Few businesses can (51:50, 52:21, 52:52).
+- Internet companies were valued at many billions with "practically no prospects of making any money", which he calls a bubble. His test: a company with 100 million shares at $100 is priced at $10 billion and must be able to pay out "7 or 800 million" next year, and if it does not, "maybe 10% more than that the year after", and so on. Few businesses can (51:50, 52:21, 52:52).
 
 ### The Federal Reserve, Japan and the dollar
 

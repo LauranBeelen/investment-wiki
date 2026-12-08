@@ -51,7 +51,7 @@ The rows from Tilbury, Shah, Yang, Fin Tek, Crosshill and Call to Leap are tier 
 
 | Sign | Source |
 |---|---|
-| A price the business cannot pay for. Buffett's test: a company priced at $10 billion must be able to pay its owners $700 to 800 million next year and about 10% more every year after. Few can | [[buffett-lecture-investor-center\|Buffett lecture]], 52:21–52:52 |
+| A price the business cannot pay for. Buffett's test: a company priced at $10 billion must be able to pay its owners $700 to 800 million next year, or about 10% more the year after if it does not, and keep that up. Few can. See [[intrinsic-value]] for the exact wording | [[buffett-lecture-investor-center\|Buffett lecture]], 52:21–52:52 |
 | Buying because last year was good or because the neighbours made money | [[buffett-lecture-investor-center\|Buffett lecture]], 16:45, 48:11 |
 | Borrowing to buy shares | [[buffett-lecture-investor-center\|Buffett lecture]], 48:11; [[fintek-buffett-advice-2026\|Fin Tek 2025]], 01:33 |
 | A favourable economy and easy money | [[doac-grantham-bubble-warning\|Grantham 2026]], 19:09; [[tilbury-next-recession\|Tilbury 2024]], 02:36–03:07 |
