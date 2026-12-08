@@ -139,6 +139,6 @@ The FTC sued Warrior Trading, Inc., Warrior Operating Inc. and Ross Cameron on 1
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[leverage]]
 - Entities: [[ross-cameron]]
 - Analyses: [[source-suggestions-2026-12]]

@@ -71,6 +71,7 @@ The ties recorded on the source pages, by video:
 | [[herk-claude-24-7-trader\|Herk 2026]] | Courses, a paid community and consulting. An affiliate code | description |
 | [[data-trader-every-trading-strategy\|Data Trader 2024]] | An affiliate link to the charting software used | description |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | His own mentorship programme with trade alerts and a refund offer. A discount link, a free currency-trading course and a paid report | 43:12–44:14; description |
+| [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]] | His own company's courses, software and membership. A two-week trial, offered twice and priced at $19 in the description | 22:55, 59:07; description |
 
 The two interviews with professionals have ties too. The Wood episode carries a sponsor read for LinkedIn Jobs and links to ARK's own site and report ([[doac-cathie-wood-interview|Wood 2025]], 57:52, description). The Grantham clip has no sponsor and two requests to subscribe ([[doac-grantham-bubble-warning|Grantham 2026]], 16:34, 20:42). See [[diary-of-a-ceo]].
 
@@ -94,6 +95,19 @@ The US Federal Trade Commission's case of 2022 against Warrior Trading gives the
 - **Broker partners.** Customers were steered to brokers in a rebate programme. The company also negotiated lower commissions with foreign brokers for customers who wanted to avoid a US limit on day trading in small accounts ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 49 and 84). The complaint does not say whether any broker paid the company.
 - **After the order.** The company may make no earnings claim without written substantiation that a buyer can ask to see ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. I).
 
+The founder's own account of the business comes from a video of September 2024. It is tier 4 and gives no revenue figure.
+
+- **How it began.** A free chat room that he put behind a paywall in 2014, which he calls "the beginning of a business" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 10:58–12:30).
+- **Advertising against memberships.** He says YouTube advertising pays him little, because his subject is too narrow, and that affiliate links did not cover his costs. So he "had to create" a membership platform ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 14:35–15:39).
+- **Where the fees went.** Into a development team and the company's own software, he says ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 21:23–21:53).
+- **What he leaves out.** What members pay in total, what the company earns, and the case of 2022.
+
+**Revenue beside trading profit.** This is the page's own reading, set side by side as the owner chose. The regulator alleged "tens of millions of dollars in revenue" for the company from January 2018 to March 2021 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 25). Cameron says his own trading profit passed $1 million in 2019, a little over three years after he opened the account in January 2017 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 25:03–25:33). Taken together, the two statements say that selling courses brought in far more than his trading made up to 2019. Three caveats:
+
+- Revenue is not profit. The same complaint has more than $12.8 million going to advertising alone ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 28).
+- The revenue figure is an allegation, and the profit figure is his own and unverified.
+- The periods overlap only in part. He states $5 million of trading profit for 2020 and nearly $5 million for 2021 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 31:50, 32:53–33:26). All of 2020 and the first quarter of 2021 lie inside the revenue period. The comparison says nothing about which earned more from 2020 on.
+
 ### Brokers paid per trade
 
 Grimes's first broker, in 1995, charged $100 for each completed trade on a $3,000 account. When a few hundred dollars were left, the broker called to recommend a call option; when Grimes said his chart pointed down, the broker recommended a put instead. Grimes took from it that the business was "sales-driven" and that nobody advising him knew more than he did ([[rayner-adam-grimes-interview|Grimes 2023]], 22:03, 26:11–27:14). He adds that commissions are now zero in many markets ([[rayner-adam-grimes-interview|Grimes 2023]], 1:55:07). The wiki has no source on how brokers that charge no commission are paid.
@@ -116,7 +130,7 @@ He also recalls what a trade cost a customer when he began: $50 a contract for a
 - **Institutions follow the crowd as well.** Warren Buffett says pension funds put a record low 9% of their net new money into stocks in 1978, when stocks were far cheaper than earlier in the decade ([[buffett-lecture-investor-center|Buffett lecture]], 48:42–49:13). See [[investor-behaviour]].
 - **The host's own case.** Wood's interviewer says her research is how he came to her fund ([[doac-cathie-wood-interview|Wood 2025]], 1:37:46).
 - **The creator table** rests on what each video and its description show. That part can be checked by anyone who opens them.
-- **The course seller's figures** come from a regulator's complaint and are allegations ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 25, 28 and 72–73).
+- **The course seller's figures** come from a regulator's complaint and are allegations ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 25, 28 and 72–73). The founder's own account of the business is tier 4 and puts no figure on it ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 14:35–15:39).
 
 ## Criticisms and limits
 

@@ -192,3 +192,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 ## [2026-12-08] schema | video checklist asks whose results are shown
 
 - `CLAUDE.md`, under video and podcast sources: when a seller shows results, record whose they are, the seller's own or the buyers'. Approved by the owner after the ingest of [[ftc-v-warrior-trading-2022]]. The same question is now the seventh on [[finance-video-red-flags]].
+
+## [2026-12-08] ingest | If I'm REALLY a Profitable Day Trader...Why do I Make YouTube Videos? (Ross Cameron)
+
+- Source: [[cameron-why-i-make-youtube-videos]], a 60-minute video of 11 September 2024. Tier 4, as the owner confirmed after a takeaways note. Every result in it is the seller's own.
+- Extended: [[ross-cameron]] (his account of how the business began and what pays, his results as he states them, what the video shows against the order of 2022), [[day-trading]], [[position-sizing]], [[investment-industry-incentives]], [[finance-video-red-flags]], [[investor-behaviour]], [[leverage]], [[source-suggestions-2026-12]], [[index]], [[overview]].
+- His sizing rule of 2024 is on [[position-sizing]] as one trader's untested rule, with no strategy page, as the owner chose.
+- On [[investment-industry-incentives]] the regulator's alleged course revenue stands beside his stated trading profit, as the owner chose. It is labelled as the page's own reading, with three caveats: revenue is not profit, both figures are unverified, and the periods overlap only in part.
+- Contradiction marked on [[ross-cameron]]: the first million took "almost two years" in a webinar of December 2020 and "a little over 3 years" in this video. Both are his own statements and neither is stronger. On [[day-trading]] the conflict over why day traders lose gained his second reason, lack of discipline.
+- Found on filing and not in the note: the description's sentence that customers perform no "better or worse than traders as a whole", read beside its statement that most traders lose; the synthesis on [[leverage]] had to change, because he is the first source there who describes borrowing to buy shares.
+- Eight videos remain queued, three of them Cameron's.

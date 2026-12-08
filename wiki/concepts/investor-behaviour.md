@@ -4,7 +4,7 @@ title: Investor behaviour
 aliases: ["investor behavior", "behavioural finance", "panic selling", "temperament", "behaviour gap", "extrapolation"]
 tags: [behaviour, psychology, market-timing, long-term]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Investor behaviour
@@ -72,6 +72,12 @@ All tier 4. Several of these videos follow the same outline, so their agreement 
 
 Forced selling is a different thing from panic. The sources' remedies for it are a cash reserve and no borrowed money. See [[financial-order-of-operations]] and [[leverage]].
 
+### Chasing a loss within a day
+
+One day trader's account of himself, at tier 4. Ross Cameron says that when he is behind on the day "I start to get desperate", looks for anything that will bring him back to even, and ties his sense of his own worth to whether the day ends up or down ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:03). On his figures the damage is in the size of the losses: on losing days his average loss is $2,600, against $900 on winning days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06). His remedy is a rule about size, on [[position-sizing]].
+
+The figures are read from his own screen and cannot be checked, and he sells courses on the trading he describes. See [[ross-cameron]].
+
 ## Criticisms and limits
 
 ### The overclaims
@@ -134,6 +140,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 - [[market-bubbles]]: what extrapolation leads to.
 - [[investment-industry-incentives]]: career risk and the business reasons for optimism.
 - [[leverage]]: borrowing after prices have risen, and forced sales.
+- [[position-sizing]]: a rule one day trader adopted against chasing losses.
 - [[value-investing]], [[intrinsic-value]]: Buffett's way of ignoring the crowd.
 - [[financial-order-of-operations]], [[dollar-cost-averaging]], [[asset-allocation]]: the remedies the beginner videos offer.
 - [[stock-return-skew]]: why chasing last year's winners fails.

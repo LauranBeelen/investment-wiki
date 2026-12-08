@@ -30,6 +30,7 @@ A finance video has three layers that can each say something different: the titl
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]] | "Before it's too late" | She says it is not a view that America is doomed (08:18) |
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | "Trading Strategies That Work" | The guest declines to give the rules of any strategy he trades (31:35) |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | "The Only Day Trading Strategy You Will Ever Need"; the description calls it "rules-based and profitable" | He says repeatedly that the trend step cannot be made objective (04:13, 08:21, 18:13, 33:22), and no result is shown |
+| [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]] | "If I'm REALLY a Profitable Day Trader...Why do I Make YouTube Videos?" | He says why he uploads, and that advertising pays him little (14:35). What the courses and memberships earn, which the question implies, is not said |
 
 ### Titles are re-dated to look current
 
@@ -55,6 +56,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - The guest's own funds as the answer to "where should I put $1,000?" ([[doac-cathie-wood-interview|Wood 2025]], 59:24).
 - A mentorship programme with weekly trade alerts, pitched at the end of a strategy tutorial and placed first in its description, which also seeks "500 new or struggling traders" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 43:12–44:14).
 - Advertisements and videos that lead to a free two-hour webinar, which ends in an offer of programmes at $997 and $4,297 that renew automatically ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 50, 55, 69, 72–73).
+- A two-week trial of the seller's broadcast, software and course chapters, offered in the middle and at the end of a video about why he makes videos, and placed first in its description at $19 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 22:55, 59:07).
 
 ### Words are put in someone's mouth
 
@@ -96,22 +98,27 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - The same guest says it of his own field: there are "a lot of people who are claiming to make money who don't actually make money" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:54:36). The mail-order course that started him promised millions from a few hundred dollars, which he calls "essentially scam marketing" ([[rayner-adam-grimes-interview|Grimes 2023]], 21:02).
 - A trade presented as live whose outcome appears after an edit, said to have made "over a couple of thousand dollars", and a win rate near 50% at two to one quoted from the author's own trading ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:35, 40:37).
 - The seller's results shown and the buyers' unknown. Advertising cited "Verified Profits" and the founder's broker statements, while the company's small print said "We do not track the typical results of our current or past students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32, 37 and 53). The regulator alleged that most of those students lost money ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 82 and 85).
+- Seven years of a seller's own profits recited year by year and called "audited". The captions name no auditor, and the statements are shown only on screen ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31, 30:49–31:20). Nothing is said about buyers' results.
+- A winning streak offered as the result of a rule: more than 40 winning days in a row, with no figure for what the days made ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41).
 
 ### A disclaimer that works as part of the pitch
 
-All from the regulator's complaint against Warrior Trading, and so allegation. See [[ross-cameron]].
+From the regulator's complaint against Warrior Trading, and so allegation, unless marked. See [[ross-cameron]].
 
 - **Out of sight.** The sign-up page for a free webinar carried its disclaimer at the bottom, and a visitor could register without scrolling to it ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 53).
 - **In the same breath.** A video advertisement reports over $300,000 made in four days and then says the results "are not typical" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 37). A webinar warns that most people lose money and moves straight on to "$583.15 into over 100,000 dollars in 45 days, results not typical" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60).
+- **Still in the same breath in 2024.** Two years after the order, the founder's own video has "in less than 45 days I turned $583 into 100 Grand my results are not typical", and then "it is real it is audited" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 24:31). This is from the recording, not from the complaint.
 - **The contrast does the selling.** The FTC argues that telling viewers most day traders lose, while presenting the seller and his best students as "not typical", implies that the seller's strategy is what separates the two groups. On that reading the warning reinforces the claim ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 63).
 - **A regulator's standard.** The order defines a "clear and conspicuous" disclosure as one that is "difficult to miss", that is "unavoidable" online, and that is not "contradicted or mitigated by" anything else in the communication ([[ftc-v-warrior-trading-2022|FTC order 2022]], order definition C). The order defines the term, and no section of it then requires a disclaimer.
 - **The seller's account.** The company described the whole settlement to its customers as "regarding consumer disclaimers" ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], para. 3). See the conflict note on [[ross-cameron]].
+- **The small print in 2024.** The video's description says the company does not track customers' results and has "no reason to believe our customers perform better or worse than traders as a whole". It also says most traders lose money ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], description).
 
 ### Challenges, clubs and "verified" profits
 
-From the same complaint.
+From the same complaint, unless marked.
 
 - **The small-account challenge.** $583 grown "to over $1,000,000", and a later series in which $500 earned as an Uber driver became "$53k in 17 days" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 34 and 47). The regulator says the company promoted its strategies to people with limited resources ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 46).
+- **The challenge, in the seller's telling.** He says he ran it to answer viewers who said his method would not work with $2,000, and that he funded it at an offshore broker with six times leverage ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 18:14–18:46, 19:48).
 - **The day's profit in the thumbnail.** The channel's library of live sessions showed a profit figure on its thumbnails ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 45).
 - **A club of winners.** Students who sent broker statements showing $100,000 of profit received a badge. The founder said of the rest, "I'm sure there's people obviously who have lost money. We don't know the success of all of our students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 66). This page's reading: only those who volunteer are counted, and only winners have a reason to.
 - **A broker tie-in.** Buyers were steered to brokers in a rebate programme, advertised as an "opportunity to earn back the money spent" on the courses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 84).
@@ -127,6 +134,8 @@ From the same complaint.
 - $1,000 at 4.7% for ten years stated as $475 of interest ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42).
 - A return from a price-to-earnings ratio "over 30" to "16 to 20" called "a 50% drop" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41, 08:13).
 - A $60 dividend growing 6% a year said to reach "$17" in ten years, as captioned ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 16:15).
+- "Over the next 10 trades statistically I'll be able to finish the day green", argued from an accuracy of 60% to 70% alone. A day's result also depends on the size of wins and losses, and on his own figures his losing days have losses more than twice the wins ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06, 48:48). See [[position-sizing]].
+- "$583 into 100 Grand" in "less than 45 days", beside monthly figures of $16,000, $60,000 and $28,000 that pass $100,000 only in the third month. It fits only as trading days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31).
 
 ## Criticisms and limits
 

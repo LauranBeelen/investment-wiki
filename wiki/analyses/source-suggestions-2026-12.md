@@ -59,7 +59,7 @@ Queued, with transcripts captured:
 | [[cameron-how-to-day-trade-audiobook]] | 4:31 | His whole method in one place, as a book reading |
 | [[cameron-level-2-market-data]] | 0:55 | Order-book mechanics; relevant to how orders fill |
 | [[cameron-biggest-red-day]] | 1:02 | A loss, described by the trader; rare in this genre |
-| [[cameron-why-i-make-youtube-videos]] | 1:00 | His own account of the conflict of interest |
+| [[cameron-why-i-make-youtube-videos]] | 1:00 | His own account of the conflict of interest. Read on 2026-12-08: he says advertising pays little and memberships fund the company, and gives no figure for what they earn |
 | [[yang-stock-market-for-beginners]] | 0:52 | The channel's main guide; probably repeats what is already here |
 | [[yang-renting-vs-buying]] | 0:15 | One explicit rule for [[housing-as-an-investment]] |
 | [[nischa-financial-literacy-54-minutes]] | 0:55 | Her summary of the checklist; probably repeats what is already here |
