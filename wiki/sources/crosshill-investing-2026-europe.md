@@ -158,15 +158,7 @@ A scripted monologue with no references in the video or the description. Support
 
 ## Feeds into
 
-- Index investing and the case against stock picking
-- Skew of individual stock returns and concentration of wealth creation in a few stocks
-- Active versus passive fund performance (Morningstar Active/Passive Barometer)
-- ETF selection for European investors: accumulating versus distributing, physical versus synthetic, UCITS
-- Taxation of ETFs by country of residence; the Swiss case is stated in one line and otherwise a gap
-- Tax-advantaged accounts by country: UK ISA, France "PA" as captioned, Denmark "ASK" as captioned
-- Broker choice in Europe: Interactive Brokers, Saxo, Trading 212, Trade Republic, Lightyear
-- Emergency fund and matching asset risk to time horizon
-- Real estate versus stocks as long-term investments
-- Order types (market and limit) and fractional shares
-- Long-run stock return figures quoted by creators
-- Entities: Tom Crosshill, justETF, iShares Core S&P 500 ETF, iShares Core MSCI World ETF, iShares Core MSCI Emerging Markets ETF, Jack Bogle
+- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[interactive-brokers]], [[s-and-p-500]], [[trading-212]], [[warren-buffett]]
+- Strategies: [[monthly-index-fund-investing]]
+- Analyses: [[beginner-investing-videos-compared]]

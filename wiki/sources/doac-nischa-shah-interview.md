@@ -197,18 +197,7 @@ The host's S&P 500 figures are read aloud during the recording from a source he 
 
 ## Feeds into
 
-- Emergency fund sizing (one month, then three to six months)
-- Order of paying debt against investing, and the 8% threshold
-- Renting versus buying a home, and investing the difference
-- Index funds and target date funds
-- Long-run S&P 500 return figures quoted by creators
-- Investor behaviour and the gap between fund returns and investor returns
-- Opportunity cost and compounding examples
-- Budget rules of thumb (65/20/15, save at least 10%)
-- Tax-advantaged accounts by country: UK ISA and workplace pension, US Roth IRA and employer match; the Swiss case is a gap
-- Lifestyle inflation and car buying
-- Money in couples
-- Passive income claims and creator income
-- AI tools as money advisers
-- UK credit scores
-- People and organisations: Nischa Shah, Steven Bartlett and The Diary Of A CEO, Stan Store, Trading 212, Fidelity and Vanguard as cited
+- Concepts: [[asset-allocation]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[tax-advantaged-accounts]], [[time-in-the-market]]
+- Entities: [[diary-of-a-ceo]], [[nischa-shah]], [[s-and-p-500]], [[trading-212]]
+- Strategies: [[monthly-index-fund-investing]]
+- Not yet on any page: money in couples; car buying; AI tools as money advisers. Crypto is out of scope.

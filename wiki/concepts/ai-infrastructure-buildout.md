@@ -4,7 +4,7 @@ title: AI infrastructure buildout
 aliases: ["AI capex", "data center buildout", "AI and energy demand", "AI capital spending", "GPU demand"]
 tags: [theme, ai, energy, infrastructure, semiconductors]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # AI infrastructure buildout
@@ -14,7 +14,6 @@ The investment in data centers, power generation and electricity grids needed to
 ## Who is spending
 
 - The largest listed US companies. Nischa Shah says all seven of the biggest companies in the S&P 500 are "investing heavily" in AI, that it may pay off, and that not investing carries its own risk ([[nischa-changing-how-i-invest|Shah Jun 2026]], 03:38). Mark Tilbury says the same of eight of the ten largest ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 01:32–02:03). Their weight in the index is on [[s-and-p-500-top-10-weight]].
-- Andrej Karpathy, an AI researcher, says in passing that "all the big tech companies really desire these GPUs" ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 41:12).
 - Tilbury says "all these AI companies" would need about $2 trillion of revenue to justify their valuations, more than Nvidia, Microsoft, Apple, Alphabet, Amazon and Meta earned together in 2024 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 02:03). He gives no source or method.
 - He also says that "data from Deutsche Bank actually argues" the US would already be in recession without AI spending ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 03:36). No report is named.
 - Shah and Tilbury are tier 4 sources, and no source gives a figure for the total spent.
@@ -28,21 +27,12 @@ Even the Magnificent 7 (Alphabet, Amazon, Apple, Meta Platforms, Microsoft, Nvid
 
 ## Chips and computing power
 
-Why demand is high:
+Training cost:
 
-- A larger model trained on more data predictably does better, and in November 2023 the trend showed no sign of levelling off. Karpathy says this is what drives the "Gold Rush" for GPUs and data ([[karpathy-intro-to-llms|Karpathy 2023]], 25:33–27:35).
-- Training the open model Llama 2 70B took about 6,000 GPUs for about 12 days, at about $2 million. He calls these "rookie numbers": the leading models of the time cost ten times that or more, "tens or even potentially hundreds of millions of dollars" ([[karpathy-intro-to-llms|Karpathy 2023]], 04:39–06:12).
-- By early 2025, pretraining a current model took roughly three months on many thousands of computers ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 1:04:10).
-- He rented a machine with eight Nvidia H100 GPUs at $3 per GPU per hour, as of early February 2025 ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 39:06–40:10).
-
-The cost of a given result falls at the same time:
-
-- Training GPT-2 cost an estimated $40,000 in 2019. Karpathy reproduced it in about a day for about $600 and thinks $100 is within reach ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 33:23).
 - DeepSeek, a model developer, said it trained its model for $6 million. Cathie Wood says the news took about $1 trillion off the US market, with Nvidia among the hardest hit. Her own account is that the earlier training ran on 50,000 GPUs owned by a hedge fund and only the last step cost $6 million ([[doac-cathie-wood-interview|Wood 2025]], 1:23:34–1:24:39).
 
 Nvidia:
 
-- Karpathy says demand from big technology companies "has driven the stock price of Nvidia to be $3.4 trillion", as of early February 2025. He says "stock price"; a figure of that size is the value of the whole company ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 41:12).
 - In October 2025 a creator said Nvidia alone was worth more than all the major banks of the US and Canada combined ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:31). In early 2026 another put it at 7 to 8% of the S&P 500 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 01:32). Neither gives a source.
 - Wood calls Nvidia "the most important chip manufacturer in the AI age" and the one stock people used to own AI. Her firm sold it when its price relative to earnings reached "very heady levels" and bought some back after it had fallen more than 50%. She expects "many more competitors" and still ranks it first ([[doac-cathie-wood-interview|Wood 2025]], 06:16–07:19, 53:04–53:36). This is as of about May 2025.
 
@@ -76,7 +66,6 @@ All from [[fink-2026-chairmans-letter|Fink 2026]], p. 4:
 - AI is central to strategic competition between the US and China ([[fink-2026-chairmans-letter|Fink 2026]], p. 5).
 - Wood treats AI as one of five technology "platforms" and "the biggest technological disruption in history". She expects the gains to go to challengers: Tesla, which she calls "the largest AI project on Earth", and Palantir, which builds on top of a customer's existing systems. She expects Apple to be disrupted. Robotaxis are the largest near-term use of AI by revenue, in her view, and health care the "most profound" ([[doac-cathie-wood-interview|Wood 2025]], 02:33, 04:09–05:44, 07:19, 10:29, 52:32–53:04). All the companies she favours are her firm's holdings. See [[disruptive-innovation-investing]].
 - Tilbury argues that AI models are "getting pretty close in abilities", that software now lets users choose between Claude, ChatGPT and Gemini, and that a price war would follow. The value would then flow "to the companies that use it in the smartest way", not to those that spent most building it ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 12:30–13:33). The passage is followed by his invitation to founders to pitch him for investment.
-- Karpathy predicts "a huge amount of wealth creation" from the technology and gives no figure ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 3:30:10).
 - A growing industry does not have to reward its investors. Warren Buffett's cases are cars, airlines, radio and television ([[buffett-lecture-investor-center|Buffett lecture]], 11:29–15:07), and Shah's is the dot-com years ([[nischa-changing-how-i-invest|Shah Jun 2026]], 04:08–04:39). See [[stock-return-skew]].
 
 > [!warning] Conflict
@@ -104,17 +93,16 @@ From [[fink-2026-chairmans-letter|Fink 2026]], p. 13. See [[blackrock]].
 - The letter gives no figures for the size of the spending, the returns on it, or the risk of building too much.
 - Its author's firm raises infrastructure funds and gains from demand for them.
 - The other sources do not fill that gap. Tilbury's figures ($2 trillion of revenue needed, $1.4 trillion committed, the Deutsche Bank argument) come with no reference.
-- Karpathy's remarks are asides in lectures about how language models work, from November 2023 and February 2025. He works in the field and is not analysing companies.
 - Everything Wood says about chip makers concerns stocks her firm holds or has held.
-- The sources span November 2023 to September 2026. Chip rental prices, company values and training costs moved a great deal in that time, so each figure holds only for its date.
+- The sources span 2025 and 2026. Company values and training costs moved a great deal in that time, so each figure holds only for its date.
 - All of it is about US companies, plus one in Taiwan. No source discusses European or Swiss companies in this chain.
 
 ## Synthesis
 
-Resting on [[karpathy-intro-to-llms|Karpathy 2023]], [[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], [[doac-cathie-wood-interview|Wood 2025]], [[fink-2026-chairmans-letter|Fink 2026]] and [[doac-grantham-bubble-warning|Grantham 2026]], with [[tilbury-changing-investing-ai|Tilbury Mar 2026]] as illustration.
+Resting on [[doac-cathie-wood-interview|Wood 2025]], [[fink-2026-chairmans-letter|Fink 2026]] and [[doac-grantham-bubble-warning|Grantham 2026]], with [[tilbury-changing-investing-ai|Tilbury Mar 2026]] as illustration.
 
-- Two cost trends run against each other in these sources. The bill for training a leading model keeps rising, which feeds demand for chips, data centers and power. The cost of reaching a fixed level of ability falls fast, as the GPT-2 and DeepSeek examples show. The first supports the buildout. The second is what Wood calls deflationary technology and what Tilbury calls models becoming interchangeable. No source shows which of the two decides what shareholders earn.
-- The sources agree that AI matters. Fink, Wood, Grantham, Shah, Tilbury and Karpathy all say so. They part over whether the companies paying for it are priced sensibly and over who will keep the profit.
+- Two trends run against each other in these sources. Spending on data centers, chips and power keeps rising, on Fink's, Shah's and Tilbury's accounts. The cost of reaching a given level of ability falls, if Wood's account of DeepSeek is right. She calls that deflationary technology, and Tilbury calls it models becoming interchangeable. No source shows which of the two decides what shareholders earn.
+- The sources agree that AI matters. Fink, Wood, Grantham, Shah and Tilbury all say so. They part over whether the companies paying for it are priced sensibly and over who will keep the profit.
 
 ## Gaps
 
@@ -122,6 +110,7 @@ Resting on [[karpathy-intro-to-llms|Karpathy 2023]], [[karpathy-deep-dive-into-l
 - The Deutsche Bank analysis that Tilbury cites.
 - An independent source on the chip supply chain and its dependence on Taiwan.
 - Any evidence on the returns this spending has earned so far.
+- What it costs to train and run a model, and how fast that cost falls, from a source that can be cited. Wood's DeepSeek account is the only figure here.
 
 ## Related
 
@@ -131,5 +120,4 @@ Resting on [[karpathy-intro-to-llms|Karpathy 2023]], [[karpathy-deep-dive-into-l
 - [[disruptive-innovation-investing]]: Wood's method, with AI as one of its five platforms.
 - [[grantham-versus-wood-on-valuation]]: the two professional views compared.
 - [[economic-self-reliance]]: chip making in Taiwan and solar manufacturing in China as dependencies.
-- [[llm-capabilities-and-limits]] and [[andrej-karpathy]]: what the models themselves can do, from the same lectures.
 - [[stock-return-skew]]: growing industries that paid investors little.

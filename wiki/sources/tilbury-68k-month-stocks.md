@@ -115,16 +115,7 @@ Personal experience, one compound-interest calculation, and statistics quoted wi
 
 ## Feeds into
 
-- Index funds and passive investing
-- Active funds against index funds (the 2% shortfall claim, to be checked)
-- Compounding and time in the market
-- Inflation and the cost of holding cash
-- Emergency fund and the order of debt payoff before investing
-- Budget splits (the 70/20/10 rule)
-- Stock and bond mix by age
-- Emerging markets allocation
-- When to sell
-- Tax-sheltered accounts by country (US, UK, Canada, Australia; no Swiss case)
-- Brokers: Trading 212, Webull
-- Funds: VFIAX, VOO, VUSA, VTSAX, VTI, VWRL, VEIEX, VFEM
-- Income claims in finance-influencer content
+- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[leverage]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[mark-tilbury]], [[s-and-p-500]], [[trading-212]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-top-10-weight]]

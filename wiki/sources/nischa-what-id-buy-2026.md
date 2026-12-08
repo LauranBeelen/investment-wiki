@@ -121,15 +121,8 @@ A scripted talk to camera. Nothing is referenced.
 
 ## Feeds into
 
-- Order of steps before investing: high-interest debt, emergency fund, employer match, tax-advantaged account
-- Emergency fund sizing (3, 6 or 9 months)
-- Index funds for beginners, and global funds versus the S&P 500
-- Compounding illustrations and the "first 100,000" milestone
-- Turnover among the largest companies, and why past winners are a poor guide (Nokia)
-- Investor behaviour: procrastination, trend following, panic selling
-- Limits on individual stocks ("fun money")
-- Time in the market and 20-year holding periods
-- Property versus stocks
-- Tax-advantaged accounts by country; the Swiss case is a gap
-- Creator conflicts of interest: workshops and affiliate links
-- Entities: Nischa Shah, S&P 500
+- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[time-in-the-market]]
+- Entities: [[nischa-shah]], [[s-and-p-500]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-top-10-weight]]
+- Analyses: [[beginner-investing-videos-compared]]

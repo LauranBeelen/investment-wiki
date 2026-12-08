@@ -168,17 +168,9 @@ The recording has been edited. The punch-card passage at 00:00 is a copy of the 
 
 ## Feeds into
 
-- Circle of competence
-- Intrinsic value and discounted cash flow
-- Quality at a fair price versus cheap "cigar butt" stocks
-- Industry growth versus investor returns (cars, airlines, television, radio)
-- Errors of omission and opportunity cost
-- Concentration and low turnover (the 20-punch card)
-- When to sell
-- Long periods of flat stock prices and investor extrapolation
-- Temperament and crowd behaviour
-- The dot-com bubble
-- Central bank limits, Japan, trade deficits and the dollar
-- Corporate tax avoidance versus evasion
-- Warren Buffett, Berkshire Hathaway, Benjamin Graham, Coca-Cola, Nebraska Furniture Mart
-- Dow Jones Industrial Average, US GDP per capita
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[bonds]], [[compounding]], [[disruptive-innovation-investing]], [[finance-video-red-flags]], [[index-funds]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[margin-of-safety]], [[market-bubbles]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[jeremy-grantham]], [[s-and-p-500]], [[warren-buffett]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[buffett-indicator]], [[s-and-p-500-pe-ratio]]
+- Analyses: [[buffett-videos-compared]]
+- Not yet on any page: central banks, Japan and the dollar; corporate tax avoidance against evasion; philanthropy.

@@ -1,5 +1,5 @@
 ---
-type: source
+type: method-note
 title: "Deep Dive into LLMs like ChatGPT"
 aliases: ["Karpathy 2025 deep dive", "Deep Dive into LLMs"]
 kind: transcript
@@ -8,20 +8,18 @@ publisher: "Andrej Karpathy (YouTube)"
 published: 2025-02-05
 url: https://www.youtube.com/watch?v=7xTGNNLPyMI
 drive_id:
-raw: raw/transcripts/karpathy-deep-dive-into-llms-raw.md
-status: ingested
-tier: 3
-ingested: 2026-12-07
+raw: docs/method/raw/karpathy-deep-dive-into-llms-raw.md
+read: 2026-12-07
 tags: [transcript, method, llm, hallucination, tool-use, llm-agents]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Deep Dive into LLMs like ChatGPT
 
 A screen-recorded lecture of 3 hours 31 minutes, uploaded on 5 February 2025, in which Andrej Karpathy explains to a general audience how large language models (LLMs) such as ChatGPT are built and how they behave. He is the only speaker. The text is YouTube's automatic captions, in [[karpathy-deep-dive-into-llms-raw]]. The captions garble names: "Chachi PT" is ChatGPT, "GPT 40" is GPT-4o, "DC car1" is DeepSeek R1, "El Marina" is LM Arena, "rhf" and "our LF" are RLHF, "medications" are mitigations, "nent" is nascent. What he shows on screen without reading aloud is not captured.
 
-The lecture is not about investing. It is ingested as a method source: what someone who relies on an LLM for research and automation needs to know about where the model's answers come from and where they fail.
+The lecture is not about investing. It is kept as a method source: what someone who relies on an LLM for research and automation needs to know about where the model's answers come from and where they fail.
 
 **Tier 3 because:** it is an unreviewed video lecture by an identifiable expert teaching his own field. The uploader's description says he was a founding member of OpenAI (2015) and Senior Director of AI at Tesla (2017–2022), and he points to the published papers behind most sections. It is not tier 2: nothing is referenced in a checkable form inside the talk, several explanations are labelled as his own guesses, and the demonstrations are single runs.
 
@@ -196,17 +194,10 @@ He marks several statements as guesses or second-hand: why RLHF helps ("my best 
 - **Captions.** Names and numbers are garbled in places (GPT-2's context length, Llama's parameter count), and everything shown only on screen is missing. The Nvidia figure is called a "stock price" while its size suggests the value of the whole company.
 - **Credentials** are taken from the uploader's own description.
 
-## Feeds into
+## Used for
 
-- How LLMs store knowledge: lossy recall, sampling, knowledge cutoff
-- Hallucination: causes and mitigations
-- The context window as working memory, and supplying sources instead of relying on recall
-- Tool use: search for facts, code for arithmetic and counting
-- Uneven ("Swiss cheese") capabilities of LLMs
-- Thinking models and reinforcement learning
-- Evaluating models: leaderboards, LLM judges, scores that can be gamed
-- Human supervision of LLM agents
-- The LLM training pipeline
-- Working rules for an LLM-maintained wiki, an LLM-driven research tracker and an automated trader
-- Demand for AI hardware (a passing remark on GPUs and Nvidia)
-- Andrej Karpathy as a person the wiki draws on
+- [[llm-capabilities-and-limits]]: lossy recall, hallucination, working memory against recollection, tools for facts and arithmetic, uneven abilities.
+- [[llm-wiki-pattern]]: why claims rest on captured source text and not on what the model remembers.
+- The checking rules in `CLAUDE.md`: mechanical checks, `(unsourced)` marks, human supervision of anything that acts.
+
+The lecture also holds asides on GPU demand, training costs and Nvidia's value in early 2025 (33:23, 39:06–41:12, 1:04:10). They are not used in the wiki, because the lecture is not one of its sources.

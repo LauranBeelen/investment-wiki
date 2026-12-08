@@ -133,16 +133,6 @@ Personal anecdotes, one compound-growth calculation, an on-screen demonstration 
 
 ## Feeds into
 
-- Budget splits and savings rate (the 25-15-50-10 rule)
-- Emergency fund: size, where to hold it, what not to hold it in
-- Cash and savings account yields (as of May 2025)
-- Compounding and starting early
-- Index funds and the three-fund portfolio
-- Accumulating against distributing share classes
-- Stock and bond mix by age
-- Tax-sheltered accounts by country (UK, US; no Swiss case)
-- Lifestyle creep and spending rules
-- Risk ranking of asset types, including alternatives
-- Brokers and banks: Trading 212, Webull, Vanguard, SoFi, Ally, Marcus by Goldman Sachs, Axos Bank, Openbank, Bread Savings, Sidekick, Revolut
-- Funds: iShares MSCI World UCITS ETF (IWDA), iShares USD Treasury Bond 7-10 Year UCITS ETF (IBTM), Vanguard S&P 500 fund (ticker not given), Vanguard Total Stock Market Index Fund
-- Income and statistics claims in finance-influencer content
+- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[tax-advantaged-accounts]]
+- Entities: [[mark-tilbury]], [[s-and-p-500]], [[trading-212]]
+- Strategies: [[monthly-index-fund-investing]]

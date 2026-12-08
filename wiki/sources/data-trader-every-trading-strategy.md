@@ -83,4 +83,4 @@ None. Each tool is shown on one hand-picked chart. No test, hit rate, sample or 
 
 ## Feeds into
 
-- [[technical-analysis]]
+- Concepts: [[finance-video-red-flags]], [[investment-industry-incentives]], [[technical-analysis]]

@@ -92,7 +92,7 @@ None. No backtest or paper result exists for this page. The figures under "Evide
 
 ## Switzerland
 
-The sources' funds, accounts and brokers are American or British. The one Europe-specific source says the choice of ETF and broker depends on the country and leaves the answer to its paid course, and states only that accumulating ETFs do not shield a Swiss resident from dividend tax ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:06–18:37, 22:48–23:19). Which funds, account and broker a Swiss resident would use is a gap. See [[etfs-for-european-investors]] and [[interactive-brokers]].
+The sources' funds, accounts and brokers are American or British. The one Europe-specific source says the choice of ETF and broker depends on the country and leaves the answer to its own training, and states only that accumulating ETFs do not shield a Swiss resident from dividend tax ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:06–18:37, 22:48–23:19). Which funds, account and broker a Swiss resident would use is a gap. See [[etfs-for-european-investors]] and [[interactive-brokers]].
 
 ## Related
 

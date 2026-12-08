@@ -1,10 +1,10 @@
 ---
-type: concept
+type: method-note
 title: LLM capabilities and limits
 aliases: ["hallucination", "knowledge cutoff", "context window", "what language models can be trusted with"]
 tags: [method, llm, verification]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # LLM capabilities and limits
@@ -63,7 +63,7 @@ What he says works:
 
 ## Synthesis
 
-What follows for this project. This is the wiki's own reading of the three talks; the talks never mention investing.
+What follows for this project. This is Claude's own reading of the three talks; the talks never mention investing.
 
 - **Wiki.** Claims rest on captured source text with a locator, never on what the model remembers. Anything from memory is marked `(unsourced)`. This is the "give it the source" advice turned into a rule, and it is why raw captures are kept.
 - **Tracker.** Prices, rates, holdings and dates come from fetched data with an as-of date. Returns, sizes and counts are computed by code that can be read, not stated by the model. The two data-analysis failures in the table are the ones an indicator pipeline must guard against: a missing value silently filled in, and a written figure that disagrees with the computed one.
@@ -79,5 +79,4 @@ What follows for this project. This is the wiki's own reading of the three talks
 
 - [[llm-wiki-pattern]]: the method that these limits shape.
 - [[prompt-injection]]: attacks through the text a model reads.
-- [[llm-trading-agents]]: what the limits mean when a model can place orders.
-- [[ai-infrastructure-buildout]]: the hardware side of the same technology.
+- [[llm-trading-agents]]: a wiki page on a model that can place orders.

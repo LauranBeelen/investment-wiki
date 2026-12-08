@@ -1,5 +1,5 @@
 ---
-type: source
+type: method-note
 title: "[1hr Talk] Intro to Large Language Models"
 aliases: ["Karpathy 2023", "Karpathy, Intro to LLMs"]
 kind: transcript
@@ -8,18 +8,16 @@ publisher: "Andrej Karpathy (YouTube)"
 published: 2023-11-23
 url: https://www.youtube.com/watch?v=zjkBMFhNj_g
 drive_id:
-raw: raw/transcripts/karpathy-intro-to-llms-raw.md
-status: ingested
-tier: 3
-ingested: 2026-12-07
+raw: docs/method/raw/karpathy-intro-to-llms-raw.md
+read: 2026-12-07
 tags: [transcript, method, llm, llm-security, prompt-injection]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # [1hr Talk] Intro to Large Language Models
 
-A one-hour slide talk (59:48) by Andrej Karpathy, an AI researcher, speaking alone. It is a re-recording of a talk he gave at the AI Security Summit, an event he says was run by Scale AI (03:06, description). It has three parts: what a large language model is, where the models were heading, and their security problems. The transcript is in [[karpathy-intro-to-llms-raw]]. It is not a finance video. It is ingested as a method source, above all for its security section. The uploader's description adds a list of "things I wish I said", cited below as (description). The captions garble names: "chpt" and "Chachi PT" are ChatGPT, "Claud" and "Cloud" are Claude, "Bart" and "B series" are Bard, "di" is DALL-E.
+A one-hour slide talk (59:48) by Andrej Karpathy, an AI researcher, speaking alone. It is a re-recording of a talk he gave at the AI Security Summit, an event he says was run by Scale AI (03:06, description). It has three parts: what a large language model is, where the models were heading, and their security problems. The transcript is in [[karpathy-intro-to-llms-raw]]. It is not a finance video. It is kept as a method source, above all for its security section. The uploader's description adds a list of "things I wish I said", cited below as (description). The captions garble names: "chpt" and "Chachi PT" are ChatGPT, "Claud" and "Cloud" are Claude, "Bart" and "B series" are Bard, "di" is DALL-E.
 
 **Tier 3 because:** it is informed commentary by an identifiable expert on his own field, in his own words on his own channel. It is a general-audience talk. The papers behind its examples are shown on slides and mostly not named in the captions, so they cannot be checked from the transcript, and it is not tier 2.
 
@@ -138,13 +136,8 @@ A slide talk. Its support is of three kinds: Meta's published figures for Llama 
 - **Scaling.** That the trend shows no sign of topping out is a 2023 statement by someone inside the industry, with no data shown in the transcript.
 - **Analogies.** The zip file, the dreams and the operating system are teaching devices. They are not findings.
 
-## Feeds into
+## Used for
 
-- What a large language model is and how it is trained
-- Hallucination and the limits of a model's memory
-- Tool use: search, calculator and code execution
-- The context window as working memory
-- Prompt injection and other attacks on LLM agents
-- Jailbreaks and data poisoning
-- Design of the LLM-driven tracker and trader
-- Evaluating models by testing
+- [[prompt-injection]]: the attack types, and the reasoning behind the rule that a source is data.
+- [[llm-capabilities-and-limits]]: what a model is and why its recall cannot be taken on trust.
+- The design of the tracker and the trader, when they are built.

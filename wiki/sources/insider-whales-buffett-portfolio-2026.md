@@ -114,13 +114,6 @@ Conclusion: no evidence that it is, and strong evidence that it is a script writ
 
 ## Feeds into
 
-- Fabricated or unverified attribution in finance videos
-- Core and satellite allocation with an index fund
-- Compounding and long-horizon return projections
-- Dollar cost averaging and dividend reinvestment
-- Rebalancing versus letting positions drift
-- Rolling 20-year returns of the S&P 500
-- Home-country and single-currency concentration
-- Economic moats
-- US tax-advantaged accounts (IRA, 401(k)) as a country-specific topic
-- Berkshire Hathaway, Apple, Coca-Cola, S&P 500 index funds
+- Concepts: [[asset-allocation]], [[bonds]], [[compounding]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[global-diversification]], [[index-funds]], [[investment-industry-incentives]], [[investor-behaviour]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[s-and-p-500]], [[warren-buffett]]
+- Analyses: [[buffett-videos-compared]]

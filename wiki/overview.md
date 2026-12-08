@@ -7,7 +7,7 @@ updated: 2026-12-08
 
 # Overview
 
-The wiki rests on 25 sources: one chairman's letter, one method note and 23 YouTube videos. Another 13 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 21 sources: one chairman's letter and 20 YouTube videos. Another 13 videos are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
@@ -15,7 +15,7 @@ The wiki rests on 25 sources: one chairman's letter, one method note and 23 YouT
 |---|---|---|
 | 1, primary records | 0 | |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
-| 3, informed commentary | 7 | The Fink letter, the Grantham and Wood interviews, Karpathy's note and three talks |
+| 3, informed commentary | 3 | The Fink letter, the Grantham and Wood interviews |
 | 4, unverified or promotional | 17 | Creator videos |
 
 Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
@@ -34,11 +34,9 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Who is talking and why.** See [[investment-industry-incentives]], [[blackrock]], [[diary-of-a-ceo]], [[mark-tilbury]], [[nischa-shah]], [[humphrey-yang]] and [[trading-212]].
 
-**Short-term trading.** So far only a glossary of chart tools and several dismissals of them, with no test of either. See [[technical-analysis]].
+**Short-term trading and automation.** So far only a glossary of chart tools and several dismissals of them, with no test of either, and one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]] and [[llm-trading-agents]].
 
 **Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
-
-**Method: the wiki, the tracker and the trader.** The pattern this wiki follows, what language models can be trusted with, and what an LLM-driven trader looks like in practice. See [[llm-wiki-pattern]], [[llm-capabilities-and-limits]], [[prompt-injection]], [[llm-trading-agents]] and [[andrej-karpathy]].
 
 **From the first source.** [[capital-market-participation]], [[funded-pensions]], [[economic-self-reliance]], [[tokenization]] and [[systematic-investing]] still rest on the Fink letter alone.
 

@@ -1,15 +1,15 @@
 ---
-type: concept
+type: method-note
 title: LLM wiki pattern
 aliases: ["LLM wiki", "Karpathy's wiki method", "compiled knowledge base"]
 tags: [method, knowledge-base, llm-agents]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # LLM wiki pattern
 
-A way of building a personal knowledge base in which a language model reads each source once and works it into a standing set of interlinked Markdown pages, instead of searching the raw documents again for every question. This wiki is built on it.
+A way of building a personal knowledge base in which a language model reads each source once and works it into a standing set of interlinked Markdown pages, instead of searching the raw documents again for every question. The investment wiki in this repo is built on it.
 
 ## How it works
 
@@ -37,7 +37,7 @@ His argument for it is that the bookkeeping is what makes people abandon wikis, 
 
 ## In practice
 
-How this wiki follows the note, and where it differs:
+How this repo follows the note, and where it differs:
 
 | Element of the note | Here |
 |---|---|
@@ -60,11 +60,12 @@ Added here because the subject is money and the note is silent on them:
 
 Not yet used: a search tool over the pages (he suggests qmd once the index stops being enough), the Obsidian Web Clipper, Marp slide decks and Dataview queries ([[karpathy-llm-wiki|Karpathy gist 2026]], sections "Optional: CLI tools" and "Tips and tricks").
 
-Ideas by other people that resemble or feed this pattern are listed, from general knowledge and not from ingested sources, in [[source-suggestions-2026-12]].
+Ideas by other people that resemble or feed this pattern are listed, from general knowledge and not from anything read here, in [[method-notes]].
 
 ## Related
 
 - [[llm-capabilities-and-limits]]: why the model needs the source in front of it, and why its output needs checking.
 - [[prompt-injection]]: the risk in letting a model read arbitrary documents.
-- [[finance-video-red-flags]]: the source-criticism side, which the note leaves out.
+- [[finance-video-red-flags]]: a wiki page on the source-criticism side, which the note leaves out.
 - [[andrej-karpathy]]
+- [[method-notes]]: the list of notes in this folder.

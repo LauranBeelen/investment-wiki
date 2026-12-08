@@ -149,15 +149,8 @@ On timing he says to start as soon as possible, even at all-time highs. He leans
 
 ## Feeds into
 
-- Index funds and ETFs versus individual stocks
-- Lump-sum investing versus dollar cost averaging
-- Investing at all-time highs and time in the market; the missed-best-days statistic
-- Valuation and future returns (price-to-earnings ratio and holding period)
-- Order types: market, limit, recurring and fractional orders
-- Account types by country: US 401(k), IRA and Roth IRA; the Swiss case is a gap
-- Risk tolerance, time horizon and age
-- Inflation and compounding illustrations
-- Long-run S&P 500 return figures quoted by creators
-- Liquidity of stocks against real estate
-- Creator conflicts of interest: affiliate links
-- Entities: Humphrey Yang, Nick Maggiulli and "Just Keep Buying", VOO (Vanguard S&P 500 ETF), SPY, S&P 500, Robinhood, Fidelity, Charles Schwab, Vanguard, Intel
+- Concepts: [[asset-allocation]], [[budget-rules]], [[compounding]], [[disruptive-innovation-investing]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[humphrey-yang]], [[s-and-p-500]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]
+- Analyses: [[beginner-investing-videos-compared]]

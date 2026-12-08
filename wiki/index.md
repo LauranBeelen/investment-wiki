@@ -20,10 +20,6 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[fink-2026-chairmans-letter]]: Larry Fink's 2026 chairman's letter for BlackRock. Strong conflict of interest. Argues for wider long-term investing; reports BlackRock's 2025 results.
 - [[doac-grantham-bubble-warning]]: Jeremy Grantham, 21-minute interview excerpt, June 2026. The US market as a bubble; bonds, cash and non-US shares; why the industry never warns.
 - [[doac-cathie-wood-interview]]: Cathie Wood, long interview, about May 2025. Five technology platforms and very large forecasts for assets her firm holds.
-- [[karpathy-llm-wiki]]: Andrej Karpathy's note on LLM-maintained wikis, April 2026. The method this wiki follows.
-- [[karpathy-intro-to-llms]]: Karpathy's one-hour talk, November 2023. What a model is, tool use, jailbreaks, prompt injection, data poisoning.
-- [[karpathy-deep-dive-into-llms]]: Karpathy's lecture, February 2025. How assistants are trained and why they hallucinate; give the model the source and check its work.
-- [[karpathy-how-i-use-llms]]: Karpathy's working habits, February 2025. Context, search, deep research, code execution, and where each went wrong on camera.
 
 ### Tier 4
 
@@ -102,6 +98,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 - [[technical-analysis]]: Chart levels, patterns and indicators. A glossary and several dismissals; no test yet.
 - [[systematic-investing]]: Model-driven investing across thousands of securities. Thin: one source, no methods yet.
+- [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
 
 ### Macro and structure
 
@@ -110,12 +107,8 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[funded-pensions]]: Pay-as-you-go against invested pension systems, and the reforms under debate.
 - [[tokenization]]: Recording ownership of traditional assets on digital ledgers.
 
-### Method
+### Reading sources
 
-- [[llm-wiki-pattern]]: The method behind this wiki, and how this wiki follows and extends it.
-- [[llm-capabilities-and-limits]]: What a language model can be trusted with; failure modes shown on camera; rules for the wiki, tracker and trader.
-- [[prompt-injection]]: Attacks through the text a model reads, and the project rules that answer them.
-- [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
 - [[finance-video-red-flags]]: Patterns that lower trust in a finance video, each with the place it was seen.
 
 ## Entities
@@ -125,7 +118,6 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[warren-buffett]]: What he says in the lecture, and how other videos use his name.
 - [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
-- [[andrej-karpathy]]: AI researcher; the four method sources and their limits.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
 - [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
 - [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.
@@ -158,4 +150,4 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[beginner-investing-videos-compared]]: Where five beginner guides agree and differ, and why their agreement counts for little.
 - [[grantham-versus-wood-on-valuation]]: Two investors, opposite conclusions about the same market; how to weigh them.
 - [[buffett-videos-compared]]: Which of three "Buffett" videos is really him, and what the other two share with his own words.
-- [[source-suggestions-2026-12]]: Karpathy's relevant videos, people with related ideas, the channel shortlists, and what to ingest next.
+- [[source-suggestions-2026-12]]: Where the wiki stands after the first batch, the channel shortlists, and what to ingest next.

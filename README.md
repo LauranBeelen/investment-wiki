@@ -25,4 +25,4 @@ Then ask Claude to ingest it.
 | Any question | Answers from the wiki with citations, and files answers worth keeping |
 | "Lint the wiki" | Finds broken links, orphans, contradictions, stale facts and gaps |
 
-The rules Claude follows are in `CLAUDE.md`.
+The rules Claude follows are in `CLAUDE.md`. Notes on how the knowledge base is built, including Andrej Karpathy's LLM wiki note, are in `docs/method/`. They are not part of the wiki.

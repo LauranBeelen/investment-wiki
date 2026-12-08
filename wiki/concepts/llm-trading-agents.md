@@ -4,7 +4,7 @@ title: LLM trading agents
 aliases: ["AI trading bot", "agentic trading", "trader rules"]
 tags: [trader, llm-agents, automation, risk]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # LLM trading agents
@@ -20,19 +20,18 @@ The one worked example in the wiki is a 2026 tutorial by Nate Herk, a creator wh
 - **Parts.** A scheduler, a broker API (Alpaca), a research API and a notification tool ([[herk-claude-24-7-trader|Herk 2026]], 02:04).
 - **Judgment per run.** He prefers an agent to a fixed script because he wants the model to reason through each situation ([[herk-claude-24-7-trader|Herk 2026]], 06:41).
 
-The structure is the [[llm-wiki-pattern]] applied to trading: the model keeps no state, and the files are its memory.
+The model keeps no state, and the files are its memory. This knowledge base is built the same way.
 
 ## Evidence
 
 - **Performance.** Herk says an earlier 30-day run with $10,000 "beat the S&P by about 8%", shown as a chart on screen. At the end of the video the live balance reads 9859 and is not reconciled with the starting amount ([[herk-claude-24-7-trader|Herk 2026]], 00:00, 31:15). One account, one month, no trade list and no risk measure: this is not evidence that the approach works.
 - **What the model is good at.** He cites a published benchmark score for agentic financial analysis, and reads it as showing strength in digesting filings and writing theses, not in timing trades from charts ([[herk-claude-24-7-trader|Herk 2026]], 09:44).
-- **State of agents in general.** In February 2025 Karpathy said models were "not yet at the capability required" to chain tasks coherently over long periods, expected agents that work for minutes or hours and report back, and said they "will require supervision" ([[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]], 3:11:29). That statement is older than the tutorial, and the field moves fast.
 
 ## Criticisms and limits
 
 - **Nothing to test.** The tutorial's entries come from the model's judgment after reading news. Only the exits are rules. It cannot be backtested or reproduced ([[herk-claude-24-7-trader|Herk 2026]], 21:02).
-- **News flows straight to orders.** The run that reads the web is the run that trades, which is the arrangement [[prompt-injection]] exploits.
-- **Known model failures apply.** Arithmetic done without code, figures recalled instead of fetched, explanations written after the decision. See [[llm-capabilities-and-limits]].
+- **News flows straight to orders.** The run that reads the web is the run that trades. Text on a web page that is written to look like an instruction can then steer an order (unsourced).
+- **Known model failures apply.** Arithmetic done without code, figures recalled instead of fetched, explanations written after the decision (unsourced).
 - **The source is tier 4** and promotes the author's paid community.
 
 ## In practice
@@ -62,22 +61,21 @@ What he reports going wrong during setup is useful as a checklist: a leaked key,
 
 ## Synthesis
 
-The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]], [[karpathy-deep-dive-into-llms|Karpathy Deep Dive 2025]] and [[karpathy-intro-to-llms|Karpathy 2023]]:
+The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 
 - The tutorial shows that the plumbing is easy. It shows nothing about whether a model's trading judgment has value, and no ingested source does.
-- The sources point toward using the model where its output can be checked: reading filings, drafting a thesis, keeping the log, flagging what changed. Entry and exit rules that are written down and tested do not need a model to execute them.
+- Herk's own reading of the benchmark points toward using the model where its output can be checked: reading filings, drafting a thesis, keeping the log, flagging what changed. Entry and exit rules that are written down and tested do not need a model to execute them.
 - Where a model does act, the limits that matter are the ones it cannot talk its way past: checks in code, separate credentials, and a human approval step.
 
 ## Gaps
 
 - Any independent, long-run record of an LLM-driven strategy.
+- A citable source on how language models fail and on attacks through the text they read. The two points marked unsourced above rest on the project's method notes in `docs/method/`, which are not wiki sources.
 - Interactive Brokers' API, paper-trading accounts and order types, from its own documentation.
 - Rules that apply to a Swiss resident running automated orders.
 
 ## Related
 
-- [[prompt-injection]]
-- [[llm-capabilities-and-limits]]
 - [[systematic-investing]]: rule-based investing without a model in the loop.
 - [[order-types]]: the stop and trailing-stop orders the tutorial relies on.
 - [[technical-analysis]]: the chart-based timing that the cited benchmark says nothing about.

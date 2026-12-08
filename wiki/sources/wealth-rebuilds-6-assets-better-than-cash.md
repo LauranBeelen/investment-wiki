@@ -121,13 +121,5 @@ Assertion, with a handful of numbers. Three outside names are mentioned as sourc
 
 ## Feeds into
 
-- Inflation and the real return on cash
-- Gold and precious metals as a store of value (including the $10,000 forecast, to be treated as unverified)
-- Industrial commodities and mining shares
-- Safe-haven currencies and the Swiss franc
-- Government bonds and sovereign credit risk
-- Value against growth stocks; dividend funds
-- Real estate and REITs as inflation hedges
-- Collectibles and fractional ownership platforms
-- Named products and companies: Rio Tinto, forex.com, TreasuryDirect, Vanguard High Dividend Yield Index Fund Admiral Shares, Ventas (VTR), Whatnot, Masterworks
-- Safety claims and promotional framing in creator content
+- Concepts: [[asset-allocation]], [[bonds]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[leverage]]
+- Not yet on any page: commodities and mining shares; safe-haven currencies; collectibles.

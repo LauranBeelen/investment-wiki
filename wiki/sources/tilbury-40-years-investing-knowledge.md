@@ -179,7 +179,7 @@ The middle of the video tours other assets: individual stocks and how to researc
 
 ## Evidence and method
 
-None in the usual sense. The video names no study, dataset or index provider. Its numbers come from three places: round-number illustrations (the $1 million example, Billy and Jack), figures read off the eToro app during filming (the ETF price, the 0.03% expense ratio, the Coca-Cola yield, the Nvidia and Nike outcomes), and tax and investor-protection limits stated without a source, with a reminder to verify the contribution limits. The Billy and Jack totals are consistent with 10% a year compounded monthly on the contributions stated (my arithmetic). The rest of the support is his own experience and two anecdotes (the car loan, the Costco gold purchase). The description carries a standard disclaimer that the video is not financial advice and that past performance does not guarantee future results.
+None in the usual sense. The video names no study, dataset or index provider. Its numbers come from three places: round-number illustrations (the $1 million example, Billy and Jack), figures read off the eToro app during filming (the ETF price, the 0.03% expense ratio, the Coca-Cola yield, the Nvidia and Nike outcomes), and tax and investor-protection limits stated without a source, with a reminder to verify the contribution limits. The Billy and Jack totals are consistent with 10% a year compounded monthly on the contributions stated (the wiki's arithmetic). The rest of the support is his own experience and two anecdotes (the car loan, the Costco gold purchase). The description carries a standard disclaimer that the video is not financial advice and that past performance does not guarantee future results.
 
 ## Limits and open questions
 
@@ -198,19 +198,8 @@ None in the usual sense. The video names no study, dataset or index provider. It
 
 ## Feeds into
 
-- Compounding and the cost of starting late
-- Inflation and holding cash
-- Emergency fund and budget rules of thumb (25/15/50/10)
-- Choosing a broker: investor protection, fees, sponsored recommendations
-- Tax-advantaged accounts by country (Roth IRA, 401(k), ISA); no Swiss coverage
-- Index funds and ETFs; expense ratios
-- Three-fund portfolio and age-based allocation
-- Market-cap weighting, S&P 500 concentration, equal-weight funds
-- Home bias and global equity funds
-- Stock research: technical analysis, fundamental analysis, moats, valuation multiples
-- Order types and dollar cost averaging
-- Bonds, gold and commodities, REITs, dividend investing
-- Rebalancing and sell discipline
-- Capital gains tax and tax-loss harvesting (US and UK)
-- Behavioural mistakes: panic selling, FOMO, fees
-- Entities: Mark Tilbury, eToro, S&P 500, the funds named (VOO, SWDA, EIMI, IB01, GLD, USRT, REET, VWRP, VT, ACWI)
+- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[mark-tilbury]], [[trading-212]], [[warren-buffett]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]
+- Not yet on any page: REITs, dividend investing and commodities. Crypto is out of scope.

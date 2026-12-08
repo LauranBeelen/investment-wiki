@@ -21,7 +21,7 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 | Rental property bought on credit | "Your rent will take care of the expenses and mortgage payments and also bring you some profits" | None, and no caution attached | [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]], 10:53 |
 | A private equity fund | A $100 million fund, $5 million of it the manager's, borrows $200 million and buys $300 million of businesses. At 20% a year for six years the manager's stake becomes tens of millions. "This is leverage" | An invented example | [[hormozi-4-paths-to-wealth\|Hormozi 2026]], 17:06–21:13 |
 
-- Hormozi's example has no losing case. On his own numbers, $200 million of debt on $300 million of assets means a fall of one third in their value leaves nothing for the fund's investors (my arithmetic). He also calls the outside investors' capital "guaranteed" and then warns against using that word ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 19:42, 21:45).
+- Hormozi's example has no losing case. On his own numbers, $200 million of debt on $300 million of assets means a fall of one third in their value leaves nothing for the fund's investors (the wiki's arithmetic). He also calls the outside investors' capital "guaranteed" and then warns against using that word ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 19:42, 21:45).
 - Tilbury says he never uses margin and accepts that he gives up some profit by it ([[tilbury-next-recession|Tilbury 2024]], 05:12; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
 
 ## Evidence

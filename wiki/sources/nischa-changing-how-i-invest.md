@@ -36,7 +36,7 @@ A solo video of 12 minutes, uploaded on 14 June 2026 by Nischa on her own channe
 
 Nischa starts from the S&P 500 at record highs and its long record of about 10% a year, and says she is changing course anyway. An S&P 500 fund is not spread evenly over 500 companies: a "surprisingly large" share sits in seven (Apple, Microsoft, Nvidia, Amazon, Alphabet, Meta and Tesla), and all seven are spending heavily on AI. She compares the mood to the dot-com bubble, when a technology that did change the world was still overpriced for a time. She expects AI to matter and doubts that every company can justify its valuation.
 
-Her response is to send a larger share of new money to global stock funds, on the argument that no country has stayed on top of world markets for ever (the UK in the early 1900s, Japan around 1990). She says this is risk reduction and not a forecast. She then gives her own split, about 80% diversified funds and 20% individual stocks, suggests about 5% or less in individual stocks for newer investors, and ends with a warning against panic selling. The title's "before it's too late" has no counterpart in the talk.
+Her response is to direct "a larger percentage of my investments" to global stocks, on the argument that no country has stayed on top of world markets for ever (the UK in the early 1900s, Japan around 1990). She says this is risk reduction and not a forecast. She then gives her own split, about 80% diversified funds and 20% individual stocks, suggests about 5% or less in individual stocks for newer investors, and ends with a warning against panic selling. The title's "before it's too late" has no counterpart in the talk.
 
 ## Key claims
 
@@ -108,13 +108,8 @@ A scripted talk to camera with no references.
 
 ## Feeds into
 
-- Concentration of the S&P 500 in its largest companies (the "Magnificent Seven")
-- Global diversification versus a US-only index fund; home and single-country bias
-- Historical changes in which country leads world stock markets (UK, Japan, US)
-- AI investment and bubble comparisons with the dot-com period
-- Core and satellite split between diversified funds and individual stocks (80/20; 5% for beginners)
-- Panic selling and investor behaviour
-- Long-run S&P 500 return figures quoted by creators
-- Volatility of single stocks (Tesla example)
-- Creator conflicts of interest: workshops and affiliate links
-- Entities: Nischa Shah, S&P 500, Apple, Microsoft, Nvidia, Amazon, Alphabet, Meta, Tesla
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[compounding]], [[finance-video-red-flags]], [[global-diversification]], [[index-funds]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[stock-return-skew]], [[value-investing]]
+- Entities: [[nischa-shah]], [[s-and-p-500]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-top-10-weight]]
+- Analyses: [[beginner-investing-videos-compared]]

@@ -178,15 +178,9 @@ The rest is reasoning from falling technology costs, two past calls (Tesla and B
 
 ## Feeds into
 
-- Thematic and disruptive-innovation investing
-- Wright's Law and technology cost curves
-- Active management versus passive indexing
-- Averaging in (regular investing)
-- AI as an investment theme, and concentration in a few AI stocks
-- Tesla, robotaxis and humanoid robots
-- ARK Invest and its funds (ARKK, ARKG)
-- Price targets and how forecasts hold up
-- Conflicts of interest of fund managers who appear in the media
-- The market valuation debate of 2025 and 2026
-- US tariffs in 2025
-- Bitcoin and digital assets (outside the wiki's scope for now)
+- Concepts: [[ai-infrastructure-buildout]], [[disruptive-innovation-investing]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[index-funds]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[stock-return-skew]]
+- Entities: [[ark-invest]], [[cathie-wood]], [[diary-of-a-ceo]], [[s-and-p-500]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]
+- Analyses: [[grantham-versus-wood-on-valuation]]
+- Not yet on any page: Tesla, robotaxis and humanoid robots as company topics; US tariffs in 2025. Bitcoin and other digital assets are out of scope.

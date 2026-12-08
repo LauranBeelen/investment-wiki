@@ -95,16 +95,8 @@ The Buffett clips come from at least two recordings, none identified by name or 
 
 ## Feeds into
 
-- Buffett indicator (total market value to GDP)
-- Market concentration in the S&P 500
-- Price-to-earnings ratio of the S&P 500
-- Margin debt and leverage
-- VIX and expected volatility
-- Margin of safety
-- Circle of competence
-- Mr. Market
-- Market timing versus holding
-- Retail trading and options
-- Defensive stocks
-- Low turnover (the 20-punch card)
-- Warren Buffett, Berkshire Hathaway, Benjamin Graham, Charlie Munger
+- Concepts: [[ai-infrastructure-buildout]], [[finance-video-red-flags]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[margin-of-safety]], [[market-bubbles]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[s-and-p-500]], [[warren-buffett]]
+- Indicators: [[buffett-indicator]], [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]
+- Analyses: [[buffett-videos-compared]]
+- Not yet on any page: Mr. Market; the VIX and margin debt as series; defensive stocks.

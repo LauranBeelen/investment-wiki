@@ -1,10 +1,10 @@
 ---
-type: concept
+type: method-note
 title: Prompt injection
 aliases: ["LLM security", "jailbreak", "data poisoning", "indirect prompt injection"]
 tags: [method, llm, security, trader]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # Prompt injection
@@ -67,6 +67,6 @@ The wiki's own reading, resting on [[karpathy-intro-to-llms|Karpathy 2023]] and 
 
 ## Related
 
-- [[llm-trading-agents]]: where this risk is largest.
+- [[llm-trading-agents]]: a wiki page; the trader is where this risk is largest.
 - [[llm-capabilities-and-limits]]: honest mistakes, as opposed to induced ones.
 - [[llm-wiki-pattern]]

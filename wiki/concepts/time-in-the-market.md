@@ -40,7 +40,7 @@ All four versions are for the S&P 500 or "the stock market" in the US.
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 11:17 | "The past 30 years", said in November 2025 | Not given | 10 best days: gains cut by 54%. 20 days: 73%. 30 days: 83% | A chart; source not read out |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 15:31–16:03 | Not given | $100,000 grows to "over $200,000" | 10 best days: "around $144,000", returns "cut by over half" | "Studies have shown" |
 
-The figures differ because the periods differ. They agree in direction. Call to Leap's numbers fit "cut by over half" only if "returns" means the gain and not the final sum (my arithmetic).
+The figures differ because the periods differ. They agree in direction. Call to Leap's numbers fit "cut by over half" only if "returns" means the gain and not the final sum (the wiki's arithmetic).
 
 ### Holding-period claims
 
@@ -85,7 +85,7 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 >
 > **Basis.** The claims are not measured the same way. Buffett quotes index levels; he remarks "you got dividends too" and leaves them out ([[buffett-lecture-investor-center|Buffett lecture]], 46:06), and says nothing about inflation. Grantham does not say whether his figures include dividends or inflation. Maggiulli's sentence, as Yang quotes it, is for "real" returns with dividends. Fink's 1989 figure is after inflation with dividends reinvested. Tilbury, Shah and the script state no basis at all. No source in the wiki puts the two sides on one basis.
 >
-> **Which is stronger.** Buffett and Grantham, for the facts they state. Those facts are enough to reject the unqualified wordings: a price index that halves over 19 years or stands still for 17 is not a market that "always wins" or recovers in "at worst years", and "hold at least 3 to 5 years" is shorter than several of these stretches. They do not settle the careful wording. Buffett's two flat periods are 19 and 17 years long, just under the 20 in the claim (my arithmetic), and they exclude dividends. Grantham's 20-year loss is in Japan, while the claim is made for US stocks. Japan does show that the rule is not a law of stock markets in general.
+> **Which is stronger.** Buffett and Grantham, for the facts they state. Those facts are enough to reject the unqualified wordings: a price index that halves over 19 years or stands still for 17 is not a market that "always wins" or recovers in "at worst years", and "hold at least 3 to 5 years" is shorter than several of these stretches. They do not settle the careful wording. Buffett's two flat periods are 19 and 17 years long, just under the 20 in the claim (the wiki's arithmetic), and they exclude dividends. Grantham's 20-year loss is in Japan, while the claim is made for US stocks. Japan does show that the rule is not a law of stock markets in general.
 
 - **Timing by another name.** Tilbury uses the Fidelity figures against market timing in a video that also advises cutting risk and raising cash when the market looks euphoric ([[tilbury-next-recession|Tilbury 2024]], 05:42, 11:26). He holds more cash again in March 2026 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 17:44). See [[asset-allocation]].
 - **A horizon shorter than the example.** Call to Leap's "3 to 5 years" is shorter than the recovery in his own SPY story ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 12:56, 14:30).

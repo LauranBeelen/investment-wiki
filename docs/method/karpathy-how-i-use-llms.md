@@ -1,5 +1,5 @@
 ---
-type: source
+type: method-note
 title: "How I use LLMs"
 aliases: ["Karpathy 2025", "Karpathy, How I use LLMs"]
 kind: transcript
@@ -8,18 +8,16 @@ publisher: "Andrej Karpathy (YouTube)"
 published: 2025-02-27
 url: https://www.youtube.com/watch?v=EWvNQjAaOHw
 drive_id:
-raw: raw/transcripts/karpathy-how-i-use-llms-raw.md
-status: ingested
-tier: 3
-ingested: 2026-12-07
+raw: docs/method/raw/karpathy-how-i-use-llms-raw.md
+read: 2026-12-07
 tags: [transcript, method, llm, research-workflow, verification]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # How I use LLMs
 
-A 2 hour 11 minute screen-recorded walkthrough in which Andrej Karpathy, an AI researcher, shows how he uses chat assistants in his own work and life. He is the only speaker, apart from short voice demos in which the assistants answer him. The transcript is in [[karpathy-how-i-use-llms-raw]]. It is not a finance video. It is ingested as a method source, for what it says about using these models well and about where they fail. The automatic captions garble most product names: "chpt" and "Chachi PT" are ChatGPT, "Claud" and "Cloud" are Claude, "Gro" and "grock" are Grok, "GPT 40" is GPT-4o, "01 Pro" is o1 pro, "deep seek" is DeepSeek.
+A 2 hour 11 minute screen-recorded walkthrough in which Andrej Karpathy, an AI researcher, shows how he uses chat assistants in his own work and life. He is the only speaker, apart from short voice demos in which the assistants answer him. The transcript is in [[karpathy-how-i-use-llms-raw]]. It is not a finance video. It is kept as a method source, for what it says about using these models well and about where they fail. The automatic captions garble most product names: "chpt" and "Chachi PT" are ChatGPT, "Claud" and "Cloud" are Claude, "Gro" and "grock" are Grok, "GPT 40" is GPT-4o, "01 Pro" is o1 pro, "deep seek" is DeepSeek.
 
 **Tier 3 because:** it is informed commentary by an identifiable expert on his own field, in his own words on his own channel. It is a demonstration for a general audience, built on single runs and personal habit, with no written references and no systematic tests, so it is not tier 2.
 
@@ -165,14 +163,7 @@ Live demonstrations on his own accounts, mostly single runs, plus conversations 
 - **Opinion stated as fact.** That ChatGPT is "significantly better" at translation than anything else (2:02:48), and that most ingredients in his toothpaste "shouldn't be there", which rests on the model's own answer (1:46:12).
 - **Security is absent.** Nothing is said about hostile content in pages or files that the model reads.
 
-## Feeds into
+## Used for
 
-- Working with an LLM for research: context windows, and when to start a new chat
-- Choosing a model, and when to use a thinking model
-- Web search and deep research with an LLM, and how to verify the result
-- Reading papers, books and filings alongside a model
-- Code execution for calculation and data analysis, and checking the code
-- Hallucination and the limits of a model's memory
-- Prompting: examples, custom instructions, memory
-- LLM tools as of February 2025
-- Design of the LLM-driven tracker and trader
+- [[llm-capabilities-and-limits]]: context management, search and deep research, code for calculation, and how far he trusts each.
+- Working habits for the research side of this project: give the model the source, verify what it returns, compute with code.

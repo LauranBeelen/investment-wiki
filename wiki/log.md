@@ -58,3 +58,16 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Five channels inventoried (about 4,200 videos, 1,270 hours). Eighteen videos shortlisted; 13 captured and queued; five returned no captions.
 - A web search found a 2022 FTC settlement with Warrior Trading over earnings claims. Recorded as a pointer to a tier 1 source, not as a wiki fact.
 - Reading list of suggested sources by priority, all from general knowledge and marked as such. Switzerland first.
+
+## [2026-12-08] schema | Method notes moved out of the wiki
+
+- The owner pointed out that Karpathy's note and talks were meant to guide how the wiki is built, not to be filed in it. The first batch had filed them as four source pages, three concept pages and an entity page, and had added "method and tooling" to the scope without proposing it.
+- Moved to `docs/method/`, with their raw captures: the notes on Karpathy's gist and three talks, `llm-wiki-pattern`, `llm-capabilities-and-limits`, `prompt-injection` and `andrej-karpathy`. A new `method-notes` page lists them and holds the list of Karpathy's videos and of people with related ideas. Links to those pages in earlier log entries now lead there.
+- `CLAUDE.md`: the "method and tooling" scope line is removed. Material about building the knowledge base is stated to be outside the wiki, and `docs/method/` is in the layout table.
+- `tools/wiki_lint.py` now reports any wiki page that links to a docs note, and checks docs notes for broken links only.
+- The wiki now rests on 21 sources: one tier 2, three tier 3, seventeen tier 4.
+- [[ai-infrastructure-buildout]]: Karpathy's asides on GPU demand, training costs and Nvidia's value are removed, since his lectures are no longer wiki sources. The page lists training cost as a gap.
+- [[llm-trading-agents]] stays in the wiki, resting on its one creator tutorial. Two points that came from the method notes are now marked `(unsourced)`. It is listed under Trading in [[index]].
+- [[finance-video-red-flags]] stays in the wiki. [[source-suggestions-2026-12]] keeps only the questions about investing sources.
+- Closing the first batch: every ingested source page's "Feeds into" list is rebuilt from the pages that cite it. Two wordings the transcripts do not support are corrected, on [[nischa-changing-how-i-invest]] and [[monthly-index-fund-investing]].
+

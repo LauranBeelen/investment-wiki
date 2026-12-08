@@ -86,7 +86,7 @@ The support is personal anecdote from his retail businesses in 2008, a second-ha
 
 ## Evidence and method
 
-Mostly personal recollection: what he saw in his own shops in 2008 and what he says he did with his money in 2007–2008 and the couple of years after. No account statements, dates or amounts are given. The frequency statistics for corrections, bear markets and bull markets have no source, no index and two different start years (1980 and 1932). The only named study is Fidelity's, quoted with exact dollar figures but no title or link. The Peter Lynch episode is retold second-hand. The savings example is an illustration built on the sponsor's advertised rate, and the $3,493 figure is consistent with the inputs he states (my arithmetic). The description says the video is not financial advice.
+Mostly personal recollection: what he saw in his own shops in 2008 and what he says he did with his money in 2007–2008 and the couple of years after. No account statements, dates or amounts are given. The frequency statistics for corrections, bear markets and bull markets have no source, no index and two different start years (1980 and 1932). The only named study is Fidelity's, quoted with exact dollar figures but no title or link. The Peter Lynch episode is retold second-hand. The savings example is an illustration built on the sponsor's advertised rate, and the $3,493 figure is consistent with the inputs he states (the wiki's arithmetic). The description says the video is not financial advice.
 
 ## Limits and open questions
 
@@ -104,14 +104,7 @@ Mostly personal recollection: what he saw in his own shops in 2008 and what he s
 
 ## Feeds into
 
-- Market corrections and bear markets: definitions and base rates (figures need a primary source)
-- Market timing and the "missing the best days" statistic
-- Signs of a bubble: retail participation, easy credit, speculative manias
-- Cash reserves beyond an emergency fund
-- Leverage and margin calls
-- Diversification against single-stock risk
-- Dollar cost averaging during a drawdown
-- Behaviour in a crash: panic selling, conviction, knowing what you own
-- Short selling (mentioned only)
-- Sponsored broker and savings offers in influencer content
-- Entities: Mark Tilbury, Public, Trading 212, Webull, Fidelity, Peter Lynch, Michael Burry, S&P 500
+- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[stock-return-skew]], [[time-in-the-market]]
+- Entities: [[mark-tilbury]], [[s-and-p-500]], [[trading-212]]
+- Strategies: [[monthly-index-fund-investing]]
+- Not yet on any page: short selling.

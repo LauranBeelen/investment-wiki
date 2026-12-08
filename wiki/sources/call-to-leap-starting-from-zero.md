@@ -128,15 +128,9 @@ Before investing he wants high-interest debt cleared and three to six months of 
 
 ## Feeds into
 
-- Order of steps before investing: high-interest debt, then emergency fund
-- Emergency fund sizing (three to six months)
-- Index funds for beginners, and S&P 500 ETFs from different providers
-- Expense ratios and how to compare ETFs
-- Panic selling, recovery after the 2008 crisis, and the missed-best-days statistic
-- Time horizon for stock investments
-- Account types by country: US 401(k), Roth IRA and taxable accounts; the Swiss case is a gap
-- Concentration of the S&P 500 in its largest holdings
-- Covered calls on index ETFs (mentioned, not explained)
-- Compounding illustrations and long-run S&P 500 return figures quoted by creators
-- Creator conflicts of interest: coaching, classes and affiliate networks
-- Entities: Call to Leap, SPLG, SPY, QQQ, SCHD, S&P 500, Nasdaq 100, Fidelity, Charles Schwab, Vanguard, Interactive Brokers, Warren Buffett, Jack Bogle
+- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[time-in-the-market]]
+- Entities: [[interactive-brokers]], [[s-and-p-500]], [[warren-buffett]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-top-10-weight]]
+- Analyses: [[beginner-investing-videos-compared]]
+- Not yet on any page: covered calls.

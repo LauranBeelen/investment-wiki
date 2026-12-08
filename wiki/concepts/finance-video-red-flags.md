@@ -2,7 +2,7 @@
 type: concept
 title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
-tags: [method, credibility, creators, conflicts-of-interest]
+tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
 updated: 2026-12-07
 ---
@@ -117,4 +117,3 @@ Questions the ingest asks of every video, now written into `CLAUDE.md`:
 
 - [[investment-industry-incentives]]: why the incentives exist.
 - [[beginner-investing-videos-compared]], [[buffett-videos-compared]], [[grantham-versus-wood-on-valuation]]: the comparisons these observations came from.
-- [[llm-wiki-pattern]]: the method, which is silent on source criticism.

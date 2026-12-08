@@ -87,6 +87,6 @@ This is an essay, not a study. Its footnotes cite official data (SEC, Bureau of 
 
 ## Feeds into
 
-- Concepts: [[time-in-the-market]], [[capital-market-participation]], [[funded-pensions]], [[tokenization]], [[systematic-investing]], [[ai-infrastructure-buildout]], [[economic-self-reliance]]
+- Concepts: [[ai-infrastructure-buildout]], [[capital-market-participation]], [[compounding]], [[dollar-cost-averaging]], [[economic-self-reliance]], [[etfs-for-european-investors]], [[financial-order-of-operations]], [[funded-pensions]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[stock-return-skew]], [[systematic-investing]], [[tax-advantaged-accounts]], [[time-in-the-market]], [[tokenization]]
 - Entities: [[blackrock]], [[s-and-p-500]]
-- [[overview]]
+- Strategies: [[monthly-index-fund-investing]]

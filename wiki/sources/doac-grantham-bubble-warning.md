@@ -136,14 +136,9 @@ The argument about industry incentives rests on one anecdote, the show of hands,
 
 ## Feeds into
 
-- Market bubbles and how they have ended
-- Valuation by price-to-earnings ratio and reversion to a historical average
-- US versus non-US equity allocation
-- Diversification across stocks, bonds, cash and precious metals
-- How bonds work: coupon, price and yield
-- Career risk and the incentives of advisers and fund managers
-- Market efficiency versus behavioural explanations of prices
-- Housing affordability measured as price to income
-- AI as an investment theme, and concentration in a few AI stocks
-- The market valuation debate of 2025 and 2026
-- GMO and Jeremy Grantham
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[bonds]], [[compounding]], [[disruptive-innovation-investing]], [[finance-video-red-flags]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[stock-return-skew]], [[technical-analysis]], [[time-in-the-market]]
+- Entities: [[ark-invest]], [[cathie-wood]], [[diary-of-a-ceo]], [[jeremy-grantham]], [[s-and-p-500]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]
+- Analyses: [[grantham-versus-wood-on-valuation]]
+- Not yet on any page: market efficiency against behavioural pricing as a topic of its own.

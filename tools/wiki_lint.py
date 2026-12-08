@@ -8,6 +8,9 @@
 
 Reports broken links, orphan pages, pages missing from the index, duplicate
 file names and frontmatter problems. Exits 1 if it finds any.
+
+Notes under docs/ are not wiki pages. Only their links are checked, and a wiki
+page must not link to them.
 """
 
 import re
@@ -19,7 +22,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 WIKI = ROOT / "wiki"
-LINKABLE_DIRS = [WIKI, ROOT / "raw"]
+DOCS = ROOT / "docs"
+LINKABLE_DIRS = [WIKI, ROOT / "raw", DOCS]
 
 REQUIRED = {
     "meta": [],
@@ -122,6 +126,11 @@ def main():
             if not hits:
                 problems.append(f"{rel}: broken link [[{target}]]")
                 continue
+            # The log is a record of what happened, so its old entries may
+            # name pages that have since moved out of the wiki.
+            if page.name != "log.md" and any(DOCS in hit.parents for hit in hits):
+                problems.append(f"{rel}: links to [[{target}]], which is a docs note, not a wiki page")
+                continue
             for hit in hits:
                 if page.name == "index.md":
                     index_links.add(hit)
@@ -138,8 +147,20 @@ def main():
         if not inbound[page] and page not in queued:
             problems.append(f"{rel}: orphan, no other page links to it")
 
+    # Notes under docs/ only need links that resolve.
+    doc_notes = sorted(DOCS.rglob("*.md")) if DOCS.exists() else []
+    doc_notes = [p for p in doc_notes if not p.name.endswith("-raw.md")]
+    for note_path in doc_notes:
+        _, body = split_frontmatter(note_path.read_text(encoding="utf-8"))
+        for target in link_targets(body):
+            name = target.split("/")[-1]
+            if not (by_name.get(name) or by_name.get(name + ".md")):
+                problems.append(f"{note_path.relative_to(ROOT)}: broken link [[{target}]]")
+
     if queued:
         notes.append(f"{len(queued)} source(s) queued and not yet ingested")
+    if doc_notes:
+        notes.append(f"{len(doc_notes)} docs note(s) checked for broken links only")
 
     print(f"Checked {len(pages)} wiki page(s).")
     for note in notes:

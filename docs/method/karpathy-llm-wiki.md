@@ -1,5 +1,5 @@
 ---
-type: source
+type: method-note
 title: "LLM Wiki"
 aliases: ["Karpathy 2026", "Karpathy's LLM wiki gist", "llm-wiki.md"]
 kind: article
@@ -8,13 +8,11 @@ publisher: "GitHub Gist"
 published: 2026-04-04
 url: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
 drive_id:
-raw: raw/articles/karpathy-llm-wiki-raw.md
-status: ingested
-tier: 3
-ingested: 2026-12-07
+raw: docs/method/raw/karpathy-llm-wiki-raw.md
+read: 2026-12-07
 tags: [method, knowledge-base, llm-agents]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-08
 ---
 
 # LLM Wiki
@@ -25,7 +23,7 @@ A short note (about 1,900 words) that Andrej Karpathy published as a GitHub gist
 
 **Conflicts of interest:** none found. He names tools (Obsidian, qmd, Marp, Dataview) without any stated tie to them.
 
-**How to use it:** as the reference for how this wiki is meant to work. It is a method source and says nothing about investing.
+**How to use it:** as the reference for how the wiki in this repo is meant to work. It is a method source and says nothing about investing.
 
 ## Summary
 
@@ -82,6 +80,7 @@ His own experience. No measurements, no comparison with retrieval, and no exampl
 - It assumes one curator and moderate scale. It gives no guidance beyond roughly 100 sources other than adding search.
 - It is silent on copyright in stored sources and on sources that change after capture.
 
-## Feeds into
+## Used for
 
-- [[llm-wiki-pattern]]
+- The structure of this repo: raw captures, the wiki, the schema file, the index and the log. See [[llm-wiki-pattern]].
+- The ingest, query and lint operations in `CLAUDE.md`.

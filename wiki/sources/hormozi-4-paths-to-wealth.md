@@ -126,13 +126,6 @@ An argument made at a drawing board. The support consists of his own sorting of 
 
 ## Feeds into
 
-- Sources of wealth: business ownership against investing
-- Concentration against diversification
-- Private equity fund structure: sponsor commitment, hurdle rate, preferred return, profit split, leverage
-- Venture capital: dilution, liquidation preferences, ratchets, board control
-- Leverage and its effect on returns
-- Warren Buffett and the role of time in compounding
-- Real estate as a route to wealth
-- Survivorship bias in success stories
-- Entities: Alex Hormozi, Acquisition.com, Skool
-- Promotional framing in creator content
+- Concepts: [[compounding]], [[housing-as-an-investment]], [[index-funds]], [[investment-industry-incentives]], [[leverage]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[warren-buffett]]
+- Not yet on any page: private equity and venture capital fund terms; business ownership as a route to wealth.

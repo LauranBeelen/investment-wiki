@@ -23,13 +23,14 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 | `tools/wiki_lint.py` | Mechanical health check: `uv run tools/wiki_lint.py`. |
 | `tools/check_locators.py` | Checks that every timestamp cited beside a source link exists in that source's transcript: `python3 tools/check_locators.py`. |
 | `tools/youtube_capture.py` | Captures a YouTube video's captions, chapters and description into `raw/transcripts/`. |
+| `docs/method/` | Notes on how this knowledge base is built: the LLM wiki pattern, what language models can be trusted with, prompt injection. Reference for whoever maintains the repo. Not part of the wiki: never listed in the index, counted in the overview or cited on a wiki page. |
 
 ## Scope
 
 - **Assets:** individual stocks, ETFs and index funds, options and derivatives.
 - **Approaches:** long-term fundamental, passive allocation, systematic/quant, short-term trading.
-- **Method and tooling:** how this wiki, the tracker and the trader are built. That covers the LLM wiki pattern, what language models can and cannot be trusted with, and LLM agents that research or trade. Kept to what bears on these three parts.
 - Not covered for now: crypto. Ingest a source on it only when the owner asks. When an ingested source also covers crypto, its claims stay on the source page.
+- Not wiki content: material about how to build the knowledge base itself. Use it to shape this file and the tools, and keep any notes on it in `docs/method/`.
 - **The owner is tax resident in Switzerland.** Where a topic differs by country (account types, pension systems, fund domicile, taxes on dividends, gains and wealth, which products a resident can buy), record the Swiss case when a source covers it, and say so on the page when a source assumes another country, most often the US. Do not fill in Swiss rules from general knowledge; list them as gaps.
 
 ## Where sources come from

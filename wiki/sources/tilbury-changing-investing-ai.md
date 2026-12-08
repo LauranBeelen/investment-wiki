@@ -122,15 +122,8 @@ Assertion, on-screen charts that the captions do not capture, and his own accoun
 
 ## Feeds into
 
-- S&P 500 concentration and market-cap weighting
-- Equal-weight indexing: turnover and cost
-- AI capital spending and the AI bubble debate
-- Passive investing feedback loop
-- Country leadership over time; global equity funds; home bias
-- Small and mid-cap equities
-- Commoditization of AI models as an investment thesis
-- Gold: central bank buying, Basel III treatment, de-dollarization narrative
-- Cash reserves and forced selling
-- Market timing (waiting for a crash)
-- Sponsored broker recommendations in influencer content
-- Entities: Mark Tilbury, Trading 212, S&P 500, VWRP, FSPSX, iShares Physical Gold ETF, Berkshire Hathaway, Warren Buffett, OpenAI, Nvidia, Deutsche Bank, Bank of America
+- Concepts: [[ai-infrastructure-buildout]], [[asset-allocation]], [[disruptive-innovation-investing]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[market-bubbles]], [[time-in-the-market]]
+- Entities: [[berkshire-hathaway]], [[mark-tilbury]], [[s-and-p-500]], [[trading-212]], [[warren-buffett]]
+- Strategies: [[monthly-index-fund-investing]]
+- Indicators: [[s-and-p-500-top-10-weight]]
+- Not yet on any page: small and mid-cap equities; central bank gold buying.

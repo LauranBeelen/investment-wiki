@@ -1,8 +1,8 @@
 ---
 type: analysis
 title: Source suggestions, December 2026
-question: "Which of Karpathy's videos are relevant, who else has ideas like his, which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
-tags: [sources, reading-list, method, gaps]
+question: "Which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
+tags: [sources, reading-list, gaps]
 created: 2026-12-08
 updated: 2026-12-08
 ---
@@ -11,13 +11,12 @@ updated: 2026-12-08
 
 ## Question
 
-The owner asked four things while the first batch was being ingested: which videos on Andrej Karpathy's channel matter for this wiki, who else works with similar ideas, what to take from five trading and finance channels, and which sources Claude would suggest ingesting.
+The owner asked two things while the first batch was being ingested: what to take from five trading and finance channels, and which sources Claude would suggest ingesting. A third question, about Andrej Karpathy's channel and people with related ideas, concerns how the knowledge base is built and is answered in `docs/method/`, outside the wiki.
 
 ## Answer
 
-- **Karpathy.** Three of his 17 videos are relevant and all three are ingested. The method itself is in his written note, not in any video.
 - **Channels.** The five channels hold about 4,200 videos and 1,270 hours. Ingesting them whole would fill the wiki with tier 4 material. Eighteen videos were shortlisted; 13 have transcripts and are queued, waiting for the owner to confirm or trim the list.
-- **What to ingest next.** The first batch gave the wiki its vocabulary and almost no evidence: 17 of its 23 videos are tier 4. The most useful additions are primary and tier 2 sources for the claims the videos repeat, and Swiss sources, where the wiki is empty.
+- **What to ingest next.** The first batch gave the wiki its vocabulary and almost no evidence: 17 of its 20 videos are tier 4. The most useful additions are primary and tier 2 sources for the claims the videos repeat, and Swiss sources, where the wiki is empty.
 
 Everything in the lists below that is not an ingested source comes from Claude's general knowledge and is marked as such. A title on this page is a suggestion to read it, not a claim about what it says.
 
@@ -34,40 +33,7 @@ Everything in the lists below that is not an ingested source comes from Claude's
 | Options and derivatives | Nothing | none | Everything |
 | Short-term trading | A glossary of chart tools. See [[technical-analysis]] | 4 | Any test of any tool; outcomes for retail traders |
 | Switzerland | One sentence. See [[etfs-for-european-investors]] | 4 | Tax, pensions, fund domicile, brokers, currency |
-| Method | Karpathy's note and three talks. See [[llm-wiki-pattern]] | 3 | Current security guidance; measured error rates |
-
-### Karpathy's channel
-
-Listed on 2026-12-07: 17 videos.
-
-| Video | Length | Status |
-|---|---|---|
-| "[1hr Talk] Intro to Large Language Models" (2023-11-23) | 0:59 | Ingested: [[karpathy-intro-to-llms]] |
-| "Deep Dive into LLMs like ChatGPT" (2025-02-05) | 3:31 | Ingested: [[karpathy-deep-dive-into-llms]] |
-| "How I use LLMs" (2025-02-27) | 2:11 | Ingested: [[karpathy-how-i-use-llms]] |
-| The other 14: code-along lessons on building neural networks and language models, and a few image-generation clips | | Not relevant: they teach how to build models, not how to use one for research |
-
-His recommendations for a wiki like this one are in the note [[karpathy-llm-wiki]]. How this wiki follows it, and what it adds, is on [[llm-wiki-pattern]].
-
-### People with related ideas (unsourced)
-
-None of these is ingested. They are pointers from general knowledge, for the owner to pick from.
-
-| Who or what | The idea | Why it is relevant here |
-|---|---|---|
-| Vannevar Bush, "As We May Think" (1945) | The Memex: a private store of documents joined by trails of links | Karpathy names it as the ancestor of his pattern |
-| Niklas Luhmann's Zettelkasten; Sönke Ahrens, "How to Take Smart Notes" | Small notes, each on one idea, densely linked | The human-maintained version of concept pages |
-| Andy Matuschak, "evergreen notes" | Notes written to be revised and reused over years | The standard for a page that improves with each source |
-| Tiago Forte, "Building a Second Brain" | Capture, organize, distill, express | A popular workflow for the same goal, without a model |
-| Steph Ango, "File over app" | Keep knowledge in plain files you own | Why the wiki is Markdown in git and not a hosted tool |
-| Simon Willison's blog | Working notes in public; much of the plain-language writing on prompt injection | Directly relevant to [[prompt-injection]] and the trader |
-| qmd by Tobi Lütke | Local search over Markdown | The search tool Karpathy suggests once the index is not enough |
-| Microsoft's GraphRAG | A model builds a knowledge graph from documents and answers from it | The "knowledge graph" variant; heavier machinery for larger collections |
-| Google's NotebookLM | Upload sources and question them | The retrieval approach that Karpathy contrasts his pattern with |
-| Wikipedia's content policies (verifiability, no original research) | Every claim traceable; synthesis kept apart | The discipline behind this wiki's citation and "three voices" rules |
-| Gwern Branwen's site | Long-lived essays with stated confidence and dated revisions | A model for marking how sure a page is |
-
-Community write-ups of Karpathy's note that a web search turned up, not read: a tooling collection at github.com/ScrapingArt/Karpathy-LLM-Wiki-Stack, notes at ronancodes.github.io/llm-wiki, and an article on dev.to.
+| Automated trading | One creator tutorial. See [[llm-trading-agents]] | 4 | Any track record; broker documentation |
 
 ### The five channels
 
@@ -178,13 +144,12 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | European regulators' required disclosures of the share of retail accounts that lose money on leveraged products | 1 | Retail outcomes |
 | FTC v. Warrior Trading: complaint and order (2022) | 1 | How trading courses are sold. See [[finance-video-red-flags]] |
 
-**Seventh: data for the tracker and method sources.**
+**Seventh: data for the tracker.**
 
 | Source | Tier | Fills |
 |---|---|---|
 | FRED, the ECB data portal, the SNB data portal, the BIS | 1 | Rates, inflation, credit: the tracker's macro series |
 | S&P index methodology and factsheets; Cboe's VIX methodology; FINRA margin statistics | 1 | [[s-and-p-500-top-10-weight]], [[buffett-indicator]], [[leverage]] |
-| Vendor documentation on agent security and prompt injection; the OWASP list of risks for LLM applications | 1–2 | [[prompt-injection]], [[llm-trading-agents]] |
 
 ## Gaps
 

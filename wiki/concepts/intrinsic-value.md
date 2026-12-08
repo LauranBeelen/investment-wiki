@@ -30,7 +30,7 @@ The intrinsic value of a business is what all the cash it will ever pay its owne
 
 - "A bird in the hand is worth two in the bush", which Buffett dates to 600 BC, is the whole of investing once three things are added: how many birds are in the bush, when you get them out, and how sure you are ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 21:26, 21:57).
 - The interest rate sets the exchange between now and later. At 15%, two birds must come out of the bush within five years to equal the one in the hand. At 3%, two birds in 20 years are still worth giving up the one in the hand. "It all gets back to discounting against an interest rate" ([[buffett-lecture-investor-center|Buffett lecture]], 21:57).
-- The figures fit compound discounting. At 15% a year money doubles in about five years. At 3% it takes about 23 years, so two birds after 20 years are worth slightly more than one today (my arithmetic).
+- The figures fit compound discounting. At 15% a year money doubles in about five years. At 3% it takes about 23 years, so two birds after 20 years are worth slightly more than one today (the wiki's arithmetic).
 - By this example, the same future cash is worth more today when interest rates are low. He puts the Berkshire question as whether it can pay out enough, soon enough, "to make it sensible at present interest rates" ([[buffett-lecture-investor-center|Buffett lecture]], 19:51, 20:22).
 
 ### Valuing the whole company
@@ -50,7 +50,7 @@ All the figures are from memory. In the 1950 examples he speaks in multiples of 
 ### His test for a bubble price
 
 - Take an internet company with 100 million shares at $100. It is priced at $10 billion. To be worth that, it has to be able to pay its owners "7 or 800 million" next year. If it does not, it has to pay about 10% more than that the year after, and so on. "There aren't a lot of businesses that can do that" ([[buffett-lecture-investor-center|Buffett lecture]], 52:21, 52:52).
-- $700 to $800 million on $10 billion is 7% to 8% of the price (my arithmetic). He does not say where the 7% to 8% or the 10% comes from.
+- $700 to $800 million on $10 billion is 7% to 8% of the price (the wiki's arithmetic). He does not say where the 7% to 8% or the 10% comes from.
 - The captions garble the question as "is it worth1 billion if it's worth 1010 billion". The wording of the second step is loose, and the source page reads it as a payout that must grow about 10% every year.
 - Internet companies valued at "many billions" with "practically no prospects of making any money": "that's a bubble" ([[buffett-lecture-investor-center|Buffett lecture]], 51:50, 52:21). See [[market-bubbles]].
 
