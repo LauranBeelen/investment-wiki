@@ -57,3 +57,4 @@ Primary sources that should replace the clips. They are listed, not summarised, 
 - [[warren-buffett]]: how his words are used in other sources.
 - [[buffett-videos-compared]], [[finance-video-red-flags]]: the reliability of the video that carries the clips.
 - [[market-bubbles]]: the market setting the host applies it to.
+- [[source-suggestions-2026-12]]: where the wiki lists sources still to be added.

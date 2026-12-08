@@ -86,7 +86,7 @@ A fund cannot be bought from the fund company. A broker is needed, and it also h
 | Broker | What is said | Source | Tie |
 |---|---|---|---|
 | [[interactive-brokers\|Interactive Brokers]] | For "sophisticated investors with large portfolios". An option for people outside the US | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41; [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 10:21 | None stated |
-| Saxo | Same group as Interactive Brokers | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
+| Saxo | Named with Interactive Brokers for the same kind of investor | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
 | [[trading-212\|Trading 212]] | For beginners; used for his demonstration. Offered to viewers "in the UK or Europe" | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41; [[tilbury-68k-month-stocks\|Tilbury 2023]], 06:41 | None for Crosshill; sponsor of three Tilbury videos |
 | Trade Republic, Lightyear | For beginners | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
 | eToro | "Ticks all of the checklist"; 0% commission on stocks; the description limits the sign-up offer to "UK & Europe residents" | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 11:54, 14:29 | Sponsor |

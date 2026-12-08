@@ -43,7 +43,7 @@ He treats a share as a slice of the whole business and asks whether he would pay
 | Berkshire Hathaway | "105 or so billion" | The talk, early 2000s | It has never paid out anything. Its value is its growing ability to pay | [[buffett-lecture-investor-center\|Buffett lecture]], 19:51 |
 | A new carpet machine for Shaw | Not given | The talk | The same calculation as for a whole company | [[buffett-lecture-investor-center\|Buffett lecture]], 18:20 |
 | "Perfectly decent businesses" | Two times earnings, with interest rates at 2.5% | About 1950 | Nobody would buy them | [[buffett-lecture-investor-center\|Buffett lecture]], 50:14 |
-| Kansas City Life | Less than three times earnings, which he gives as a 35% return | About 1951 | Its own policies assumed 2% interest, and its own agent would not buy the stock | [[buffett-lecture-investor-center\|Buffett lecture]], 50:14–51:17 |
+| Kansas City Life | Less than three times earnings, which he gives as a 35% return | Early 1950s, when he began selling securities | Its own policies assumed 2% interest, and its own agent would not buy the stock | [[buffett-lecture-investor-center\|Buffett lecture]], 50:14–51:17 |
 
 All the figures are from memory. In the 1950 examples he speaks in multiples of one year's earnings, not in cash paid out.
 
@@ -76,7 +76,7 @@ Jeremy Grantham describes "the efficient market idea": every share stands for a 
 >
 > On the second question Buffett does not disagree in the lecture. He describes investors pricing shares by the rear-view mirror, a Dow that moved one point in 17 years, and internet companies worth billions with no prospect of earnings (48:11, 51:17, 51:50). Grantham, for his part, calls US shares "so badly overpriced" and measures them against "a more normal 17" times earnings (09:50, 12:26–14:32). That judgement needs a yardstick other than the next buyer's price, and the clip does not say what his yardstick is.
 >
-> On how to value a business, the lecture is the stronger source: tier 2, Buffett's own extended reasoning. Grantham's remark is three sentences in an edited tier 3 clip, from a manager whose firm is known for warning of bubbles. On how prices are set, both describe the same behaviour and neither gives data. Whether Grantham also rejects discounting as a way to value a business cannot be told from the clip.
+> On how to value a business, the lecture is the stronger source: tier 2, Buffett's own extended reasoning. Grantham's remark is a few sentences in an edited tier 3 clip, from a manager whose firm is known for warning of bubbles. On how prices are set, both describe the same behaviour and neither gives data. Whether Grantham also rejects discounting as a way to value a business cannot be told from the clip.
 
 ### Valuation multiples (tier 4 additions)
 

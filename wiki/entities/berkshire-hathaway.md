@@ -1,0 +1,103 @@
+---
+type: entity
+entity_kind: company
+title: Berkshire Hathaway
+aliases: ["Berkshire"]
+ticker:
+isin:
+tags: [company, holding-company, buffett, us-equities]
+created: 2026-12-07
+updated: 2026-12-07
+---
+
+# Berkshire Hathaway
+
+## What it is
+
+The company [[warren-buffett|Warren Buffett]] runs. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. Every fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
+
+## Key facts
+
+### As Buffett states them in the lecture
+
+The talk is undated and the source page places it at about 2001 to 2003. Each figure is from memory, about two decades old, and passed through automatic captions.
+
+| Fact | What he says | Locator |
+|---|---|---|
+| Origin | "A lousy textile business", bought because it sold below its working capital per share. "20 years later I was still running a lousy business." He says a new entity would have served better | [[buffett-lecture-investor-center\|Buffett lecture]], 22:58, 24:02, 25:04 |
+| Market value | "105 or so billion" dollars | [[buffett-lecture-investor-center\|Buffett lecture]], 19:51, 1:01:45 |
+| Employees | 112,000, more of them in Georgia than in any other state, many "up near Dalton" and at Geico | [[buffett-lecture-investor-center\|Buffett lecture]], 1:01:13 |
+| Headquarters staff | "13.8 people", one of whom works four days a week | [[buffett-lecture-investor-center\|Buffett lecture]], 1:01:45 |
+| Cash generation | "Five billion of cash a year at least", which he rounds to $100 million a week. It has "more money than ideas" | [[buffett-lecture-investor-center\|Buffett lecture]], 30:19, 31:55 |
+| Dividend | It "has never distributed anything to its shareholders". Its value is its growing ability to distribute | [[buffett-lecture-investor-center\|Buffett lecture]], 19:51 |
+| Annual report | Published on the company's website, with a section at the back setting out its "economic principles". The captions garble the address as "Berkshire out.com" | [[buffett-lecture-investor-center\|Buffett lecture]], 30:19 |
+
+Businesses he names as Berkshire's, as of the talk:
+
+- Insurance, and Geico ([[buffett-lecture-investor-center|Buffett lecture]], 24:33, 1:01:13).
+- See's Candy and the Buffalo News. A third name in the same list is garbled in the captions as "Bor shimes" ([[buffett-lecture-investor-center|Buffett lecture]], 25:04, 30:51).
+- Shaw, a carpet maker with "40% of the carpet business in the country" ([[buffett-lecture-investor-center|Buffett lecture]], 18:20, 1:07:30).
+- Nebraska Furniture Mart in Omaha, doing "$325 million in one location" ([[buffett-lecture-investor-center|Buffett lecture]], 1:02:46, 1:03:19).
+- A home furnishings business in Utah run by Bill Child, with sales "close to 400 million" ([[buffett-lecture-investor-center|Buffett lecture]], 1:02:15, 1:02:46).
+- USAir preferred stock, bought in 1989, which he calls a mistake ([[buffett-lecture-investor-center|Buffett lecture]], 25:04).
+
+He names no shareholding that Berkshire held at the time and refuses to say what it is buying or selling ([[buffett-lecture-investor-center|Buffett lecture]], 09:24). He uses Coca-Cola and Wrigley as examples of businesses he understands, and mentions going to a Coca-Cola meeting that week, without saying in the talk that Berkshire owns either ([[buffett-lecture-investor-center|Buffett lecture]], 10:29, 18:20, 37:43).
+
+How he says it is run:
+
+- Wholly owned businesses are not sold at any price, and stocks are rarely sold. See [[value-investing]] ([[buffett-lecture-investor-center|Buffett lecture]], 30:51, 31:23).
+- Business units are kept small on purpose, for "nimbleness" ([[buffett-lecture-investor-center|Buffett lecture]], 1:01:45).
+- It hires for intelligence, energy and integrity ([[buffett-lecture-investor-center|Buffett lecture]], 06:16).
+- It uses low-income housing tax credits, a small part of its value, and will not reincorporate in Bermuda ([[buffett-lecture-investor-center|Buffett lecture]], 35:03, 36:08).
+- It stays out of internet and technology companies ([[buffett-lecture-investor-center|Buffett lecture]], 15:40). This had changed by 2024: see below.
+
+### Later figures, from tier 4 sources
+
+None of these names a filing. Each is attributed and dated, and none can stand alone.
+
+| Claim | As of | Source |
+|---|---|---|
+| The stock has averaged 20% a year since Buffett took control in 1965, "double the return of the S&P 500", for a total of "5.5 million%" against "39,000%" | No end date given. Uploaded 2025-10-23 | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 00:00, 00:31 |
+| Buffett's stock portfolio includes Apple, Coca-Cola and American Express | Uploader's description, 2024-08-05 | [[buffett-lecture-investor-center\|Buffett lecture]], description |
+| $347.7 billion in cash and equivalents, read by the creator as a sign that Buffett sees few opportunities | Q1 2025, quoted in March 2026 | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 17:44 |
+| One of the ten largest companies in the S&P 500 | Early 2026 | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 01:00 |
+| Buffett sold all his airline stocks "when COVID hit" | Not dated | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:02:09 |
+
+A script attributed to Buffett (unverified) makes further claims. They are not his statements, the script gives no dates, and it was uploaded on 2025-11-28:
+
+- More than 60 wholly owned businesses, and holdings in Apple, Coca-Cola, American Express and Bank of America ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 07:21).
+- "Over $150 billion in cash and treasury bills", no meaningful debt at the parent company, and no dividend ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 07:51).
+- A share price of "roughly 1.3 times book value", with book value given "a reasonable chance" of growing 8 to 10% a year ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 08:54).
+- $10,000 of the stock bought in 1990 would be worth "something like $400,000 today" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 08:23).
+- The same script later tells viewers to reinvest the dividend "every time ... Berkshire pays" one, which contradicts its own statement that there is none ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 21:56).
+
+> [!warning] Conflict
+> Two cash figures. Tilbury gives $347.7 billion as of Q1 2025 (17:44). The script, uploaded eight months after that quarter, says "over $150 billion" with no date (07:51). The two can both be literally true, but they describe very different amounts. Both sources are tier 4 and neither names a filing. Tilbury's figure is the stronger because it is exact and dated. The script's source page judges its figure to be stale text. Neither should be used until checked against Berkshire's own reports.
+
+## What sources say
+
+- **Buffett uses Berkshire as his example of valuing a whole company.** The question he poses is whether a buyer paying about $105 billion would get enough cash back, soon enough, at the interest rates of the time ([[buffett-lecture-investor-center|Buffett lecture]], 19:51, 20:22). See [[intrinsic-value]].
+- **His examples of good businesses are Berkshire's own.** That is a conflict of interest noted on the source page, and all of them are survivors. See [[value-investing]].
+- **The technology position changed.** In the lecture Berkshire stays out of technology. The uploader's 2024 description and the 2025 script both list Apple as a holding. No source in the wiki explains the change.
+- **The script recommends the stock.** It puts 25% of a $10,000 portfolio into Berkshire and says its returns "should beat the market over time" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 07:21, 08:54). This is an unverified script speaking as the company's own chief, and it is not evidence of anything about the company.
+- **Size is treated as a drag by two sources.** Buffett says cheap "cigar butt" stocks cannot be bought "with big money" ([[buffett-lecture-investor-center|Buffett lecture]], 24:02). Hormozi says Buffett's returns fell as his capital grew ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 15:31). Neither gives figures.
+
+## Gaps
+
+Berkshire's annual report, a tier 1 source, would settle all of these. Nothing below is filled in from general knowledge.
+
+- Current market value, cash, debt, employees and headquarters staff.
+- The list of businesses owned and of shares held, with dates, including when Apple was bought.
+- Dividend and buyback policy today.
+- The long-run return of the stock against the S&P 500, to check the 20% a year figure.
+- Book value and the price-to-book ratio.
+- Tickers and share classes. No ingested source gives them.
+- Who runs the company now.
+- The "economic principles" section Buffett refers to.
+
+## Related
+
+- [[warren-buffett]]: the person, and how other sources use his name.
+- [[value-investing]], [[intrinsic-value]]: the method he says the company follows.
+- [[s-and-p-500]], [[s-and-p-500-top-10-weight]]: the index it is compared with and sits in.
+- [[buffett-videos-compared]], [[finance-video-red-flags]]: the reliability of the videos these figures come from.

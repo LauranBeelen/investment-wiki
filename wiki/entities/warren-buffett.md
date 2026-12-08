@@ -2,7 +2,7 @@
 type: entity
 entity_kind: person
 title: Warren Buffett
-aliases: ["Buffett", "Warren E. Buffett"]
+aliases: ["Buffett"]
 ticker:
 isin:
 tags: [person, investor, value-investing, berkshire-hathaway]
@@ -103,4 +103,5 @@ None of the following is a statement by Buffett about the present. The compariso
 - [[market-bubbles]], [[stock-return-skew]]: his market history and industry examples.
 - [[buffett-indicator]]: the measure named after him.
 - [[buffett-videos-compared]], [[finance-video-red-flags]]: how far each video about him can be trusted.
+- [[source-suggestions-2026-12]]: the primary sources still to be added.
 - [[jeremy-grantham]], [[cathie-wood]]: two other investors in the wiki, with different views of price and value.

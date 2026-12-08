@@ -109,7 +109,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 | Share prices can go nowhere for decades while the economy grows | Dated index levels from Buffett. Specific and checkable, but from memory, price only and not yet checked against data |
 | Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
 | Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
-| Missing the best days costs most of the return | The one statistic here with a footnoted source and period, in Fink's letter. It is one-sided and comes from an asset manager. See [[time-in-the-market]] |
+| Missing the best days costs most of the return | The one statistic here with a footnoted source and period ([[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1). It is one-sided and comes from an asset manager. See [[time-in-the-market]] |
 | Fund investors earn less than their funds | A name (Fidelity) with no document. Unverified |
 | Panic selling is how most people lose money | Assertion, illustrated by recoveries picked afterwards |
 | Temperament matters more than brains | Buffett's judgement, backed by his anecdotes. An opinion from a strong source |

@@ -1,8 +1,8 @@
 ---
 type: concept
 title: Time in the market
-aliases: ["staying invested", "market timing", "missing the best days"]
-tags: [behaviour, long-term]
+aliases: ["staying invested", "market timing", "missing the best days", "missed best days", "holding period", "investing at all-time highs", "stocks always recover"]
+tags: [behaviour, long-term, market-timing]
 created: 2026-12-07
 updated: 2026-12-07
 ---
@@ -15,19 +15,101 @@ The claim that how long an investor stays invested matters more to the result th
 
 The argument, as Larry Fink puts it: short-term trading has a purpose, because it is how markets absorb information and price risk. For the individual saver, though, staying invested "has mattered far more than getting the timing right", because a few very strong days account for much of the long-run gain, and those days often come when the news is worst ([[fink-2026-chairmans-letter|Fink 2026]], p. 1).
 
+The creator videos make the same argument in three steps:
+
+- **The best days cannot be picked.** Markets "surge when you least expect it" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 16:03). Nobody can predict whether the market will go up or down ([[tilbury-next-recession|Tilbury 2024]], 07:46), and a crash cannot be timed by selling before it and buying back later ([[fintek-buffett-advice-2026|Fin Tek 2025]], 14:25).
+- **Losses shrink with the holding period.** The longer the holding, the better the chance of getting the long-run average ([[doac-nischa-shah-interview|Shah interview 2025]], 28:15, 28:48).
+- **A fall is not a loss until it is sold.** "You haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). Tilbury says the same and adds that some stocks never recover ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28).
+
+How to buy without choosing the moment is on [[dollar-cost-averaging]]. Why people sell at the bottom is on [[investor-behaviour]].
+
 ## Evidence
 
 - Over the two decades to 31 December 2025, a dollar in the [[s-and-p-500|S&P 500]] grew more than eightfold. An investor who missed the ten best days earned less than half of that ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1, citing BlackRock and Bloomberg).
 - $1,000 in the S&P 500 in 1989 Q1, dividends reinvested, was worth just over $18,000 after inflation by 2025 Q3 ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 2).
 - Families who invested "broadly and consistently" through depression, war, inflation and financial crises saw their wealth grow with their economies ([[fink-2026-chairmans-letter|Fink 2026]], p. 2). This is asserted, with no data.
 
+### Missing the best days, by source
+
+All four versions are for the S&P 500 or "the stock market" in the US.
+
+| Source | Period | Staying invested | Missing the best days | Origin given |
+|---|---|---|---|---|
+| [[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1 | Two decades to 31 December 2025 | $1 grew to more than $8 | 10 best days: less than half | BlackRock; Bloomberg |
+| [[tilbury-next-recession\|Tilbury 2024]], 10:53–11:26 | 1 January 1980 to 31 December 2022 | $10,000 grew to $1,082,009 | 5 best days: $671,051. 50 best days: $76,104 | "A study by Fidelity", no title |
+| [[yang-investing-2026-beginners-guide\|Yang 2025]], 11:17 | "The past 30 years", said in November 2025 | Not given | 10 best days: gains cut by 54%. 20 days: 73%. 30 days: 83% | A chart; source not read out |
+| [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 15:31–16:03 | Not given | $100,000 grows to "over $200,000" | 10 best days: "around $144,000", returns "cut by over half" | "Studies have shown" |
+
+The figures differ because the periods differ. They agree in direction. Call to Leap's numbers fit "cut by over half" only if "returns" means the gain and not the final sum (my arithmetic).
+
+### Holding-period claims
+
+| Who | Claim | Basis stated |
+|---|---|---|
+| [[tilbury-68k-month-stocks\|Tilbury 2023]], 09:46 | "No one has ever lost any money if they've bought and held an S&P 500 index fund for more than 20 years" | None |
+| [[yang-investing-2026-beginners-guide\|Yang 2025]], 12:50, quoting Nick Maggiulli | "Over any 20-year period, US stocks have had no real negative returns when including dividends." Over 30 years returns "have generally converged" | "Real" returns, dividends included; the data is not described |
+| [[nischa-what-id-buy-2026\|Shah Jul 2026]], 10:47–11:19 | Investors who held the S&P 500 for a 20-year period "almost never lost money", including through the Great Depression, the tech bubble and the financial crisis | None |
+| [[insider-whales-buffett-portfolio-2026\|Insider Whales script]], 32:50 | "The S&P 500 has never had a negative return over any rolling 20-year period" (a script attributed to Buffett, unverified) | None |
+| [[crosshill-investing-2026-europe\|Crosshill 2025]], 15:01–15:32 | The market rises in three years out of four. A patient investor's portfolio "usually recovers within a few weeks, months, or at worst years" | None |
+| [[tilbury-next-recession\|Tilbury 2024]], 13:30–14:02 | The market "usually pushes above and beyond the last market highs"; "a bull market almost always follows a bear market" | His own experience |
+| [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 12:56, 15:00 | Hold "at least 3 to 5 years"; "the stock market always wins" | One episode, below |
+
+The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almost never" (Shah), and "no real negative returns when including dividends" for US stocks (Maggiulli, as quoted by Yang). Only the last states what is being measured.
+
+### Investing at all-time highs
+
+- The S&P 500 spends about 8.3% of trading days at an all-time high, roughly 21 days a year, and new highs are usually followed by more ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:45). No source is named.
+- Yang quotes Nick Maggiulli's article "Just Keep Buying": "Market high or market low, just keep buying" ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:17, 11:47).
+- From the same article he reports the other side: as stocks get more expensive their future returns generally fall, and a higher price-to-earnings ratio goes with lower returns over the next five years. The 20-year quotation above is his answer to it ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:47–12:50). See [[s-and-p-500-pe-ratio]].
+- His example of a wrong warning: in 2012 many articles called the market overpriced by 50%. The S&P 500 was then around 1,400 and was "nearly 4.5x" that in November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50, 13:20). One chosen case.
+
+### Recovery times
+
+- **SPY after 2007.** A share bought in October 2007 for $154 fell to about $73 in the 2008 crisis, was back to about $150 by February 2013, about $229 by 2015 and $300 by 2018, and stood at "around $5 to $600" in April 2025 ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 13:57–15:00). The prices are recited from a chart with no source and leave out dividends. By these figures the share needed more than five years to return to its purchase price.
+- **Averages.** Since 1932 bear markets (falls of more than 20%) have come on average every 4 years and 8 months and lasted about 289 days; bull markets usually last about 965 days ([[tilbury-next-recession|Tilbury 2024]], 01:02). No source or index is named.
+- **Size of falls.** The whole market fell by 50% in the financial crisis and by more than 30% in March 2020 ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01).
+- **Experience.** Tilbury says every market he has invested in "has bounced back" after the dot-com bubble, 2008 and 2020 ([[tilbury-68k-month-stocks|Tilbury 2023]], 12:55).
+
 ## Criticisms and limits
 
-- The only source so far is an asset manager, which gains when investors stay invested.
-- The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns (unsourced). The letter does not address this.
+- The only source above tier 4 that argues for the claim is an asset manager, which gains when investors stay invested. The creator videos repeat one another and count as one voice.
+- The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns (unsourced). The letter does not address this. Neither do the three creator versions.
 - The figures are for an index. They leave out costs and taxes, and the letter's own footnote notes that nobody can invest directly in an index ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1).
+
+> [!warning] Conflict
+> "The stock market always wins" and "nobody has lost money over 20 years" against the record that two better sources describe.
+>
+> - **Buffett** (tier 2, early 2000s): the Dow went from 381 in September 1929 to about 180 at the end of 1948. It closed 1964 at 864 and 1981 at 865: "it moved one point in 17 years". Of the hundred years of the twentieth century, 56¼ were "periods of stagnation" in which the Dow fell, net ([[buffett-lecture-investor-center|Buffett lecture]], 46:37, 47:09, 51:17).
+> - **Grantham** (tier 3, 2026): from 2000 to 2010 an investor in the US market "simply lost money". In Japan an investor had lost money after 20 years, had not got back after 30, and needed 35 years to recover ([[doac-grantham-bubble-warning|Grantham 2026]], 09:50–10:21).
+> - A creator adds, without a reference, that the US market returned "only 2%" a year from 2000 through 2012, "less than inflation" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 11:19).
+>
+> **Basis.** The claims are not measured the same way. Buffett quotes index levels; he remarks "you got dividends too" and leaves them out (46:06), and says nothing about inflation. Grantham does not say whether his figures include dividends or inflation. Maggiulli's sentence, as Yang quotes it, is for "real" returns with dividends. Fink's 1989 figure is after inflation with dividends reinvested. Tilbury, Shah and the script state no basis at all. No source in the wiki puts the two sides on one basis.
+>
+> **Which is stronger.** Buffett and Grantham, for the facts they state. Those facts are enough to reject the unqualified wordings: a price index that halves over 19 years or stands still for 17 is not a market that "always wins" or recovers in "at worst years", and "hold at least 3 to 5 years" is shorter than several of these stretches. They do not settle the careful wording. Buffett's two flat periods are 19 and 17 years long, just under the 20 in the claim (my arithmetic), and they exclude dividends. Grantham's 20-year loss is in Japan, while the claim is made for US stocks. Japan does show that the rule is not a law of stock markets in general.
+
+- **Timing by another name.** Tilbury uses the Fidelity figures against market timing in a video that also advises cutting risk and raising cash when the market looks euphoric ([[tilbury-next-recession|Tilbury 2024]], 05:42, 11:26). He holds more cash again in March 2026 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 17:44). See [[asset-allocation]].
+- **A horizon shorter than the example.** Call to Leap's "3 to 5 years" is shorter than the recovery in his own SPY story ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 12:56, 14:30).
+- **"Not a loss until you sell"** treats a fall in market value as nothing. It is true only if the price comes back, and the fallen companies on [[stock-return-skew]] did not.
+- **One country.** Every figure for staying invested is for the US. Tilbury himself cites Japan after 1989 as a market that "spent decades going absolutely nowhere" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:24). See [[global-diversification]].
+- **Valuation is waved through.** Yang reports that expensive markets have returned less over five years and advises buying regardless. The case that price matters in 2026 is on [[market-bubbles]].
+
+## Synthesis
+
+The missed-best-days statistic reaches the wiki four times (Fink, Tilbury, Yang, Call to Leap) with four different periods and sets of numbers. Only Fink's has a stated data origin, and all four show one side. The holding-period claim loses its qualifiers as it is retold: the one version that says what it measures is limited to US stocks, after inflation, with dividends, and arrives second-hand; the versions said to camera are "never" and "always". Buffett's and Grantham's history is the counterweight, on a different basis. What would decide the matter is a total-return series after inflation for the US and for other markets, which the wiki does not hold.
+
+## Gaps
+
+- Rolling 20-year returns after inflation, with dividends, for the US and for other markets, from primary data, including the stretches from 1929, 1964 and 2000 and Japan from 1989.
+- Maggiulli's article and the data behind it.
+- The Fidelity study Tilbury quotes, and any study showing the effect of missing the worst days as well as the best.
 
 ## Related
 
 - [[capital-market-participation]]: the letter's reason for caring about this.
 - [[s-and-p-500]]
+- [[dollar-cost-averaging]]: buying on a schedule instead of choosing a moment.
+- [[investor-behaviour]]: panic selling, and Buffett's explanation of the flat decades.
+- [[index-funds]] and [[monthly-index-fund-investing]]: what the creators say to hold through the falls.
+- [[asset-allocation]]: how much to keep out of shares, and for how long.
+- [[market-bubbles]], [[s-and-p-500-pe-ratio]]: whether the starting price matters.
+- [[warren-buffett]], [[jeremy-grantham]].
