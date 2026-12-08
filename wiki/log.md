@@ -127,3 +127,9 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Tool: `tools/check_locators.py` now also checks paragraph numbers cited from captured articles.
 - Thirteen sources remain queued. Next: the two Fibonacci articles from the same blog.
 
+
+## [2026-12-08] schema | Capture tool leaves out images embedded as data
+
+- One image in [[grimes-testing-fibonacci-part-1]] is embedded in the page as text (a data address), and the first capture copied its 117,000 characters into the raw file. `tools/article_capture.py` now writes a one-line marker for such an image instead.
+- The raw file for that article was captured again with the corrected tool. This is the one case so far of a raw capture being replaced: the article text and its paragraph numbers are unchanged, and the earlier file held image data that should never have been committed.
+- The embedded chart was read from the page for the takeaways note. It is not stored.

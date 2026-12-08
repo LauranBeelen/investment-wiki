@@ -107,7 +107,12 @@ class Page(html.parser.HTMLParser):
             src = a.get("src") or a.get("data-src") or ""
             alt = (a.get("alt") or "").strip()
             self._close()
-            self.blocks.append(("img", f"Image: {urllib.parse.urljoin(self.base_url, src)}" + (f" (alternative text: {alt})" if alt else "")))
+            if src.startswith("data:"):
+                # An image embedded in the page as text. Never copy it into the capture.
+                where = f"embedded in the page itself as {src[5:src.find(';')] or 'data'}, about {len(src) // 1000} thousand characters, left out"
+            else:
+                where = urllib.parse.urljoin(self.base_url, src)
+            self.blocks.append(("img", f"Image: {where}" + (f" (alternative text: {alt})" if alt else "")))
         elif tag == "a" and a.get("href"):
             self._text("[")
             self.current.append(urllib.parse.urljoin(self.base_url, a["href"]))
