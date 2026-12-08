@@ -89,3 +89,11 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Conflicts of interest recorded: the guest sells signals for the strategies discussed and tests strategies for pay; the host is his client. No result is shown anywhere in the interview.
 - Twelve sources remain queued. Next: [[rayner-adam-grimes-interview]].
 
+## [2026-12-08] ingest | Queued: six articles from Adam Grimes's blog
+
+- The owner allowed the host `www.adamhgrimes.com`. The address without `www` is not allowed and is not needed.
+- Captured with the new `tools/article_capture.py` and queued: [[grimes-200-day-moving-average]], [[grimes-moving-averages-digging-deeper]], [[grimes-death-cross]], [[grimes-death-and-golden-crosses]], [[grimes-testing-fibonacci-part-1]], [[grimes-fibonacci-conclusions-part-2]]. Reasons are in [[source-suggestions-2026-12]].
+- Not captured: the 24 chart and table images in these articles. They sit on `storage.ghost.io`, which the environment does not allow.
+- Nothing read or filed yet. [[rayner-adam-grimes-interview]] is read and waits for the owner's reply to the takeaways note.
+- Eighteen sources are now queued.
+

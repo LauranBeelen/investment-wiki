@@ -65,6 +65,19 @@ Queued, with transcripts captured:
 | [[nischa-financial-literacy-54-minutes]] | 0:55 | Her summary of the checklist; probably repeats what is already here |
 | [[nischa-how-to-invest-for-beginners]] | 0:19 | Her October 2026 guide; a check on whether her advice moved |
 
+Added on 2026-12-08, after the owner allowed the host `www.adamhgrimes.com`: six articles from Adam Grimes's blog. In [[rayner-adam-grimes-interview]] he says that the tests behind his statements are published there. The blog's own list of posts held 896 entries on that day. These six cover the two statements that bear most on the wiki, on moving averages and on Fibonacci levels. Their text is captured. Their charts and tables are images on a second host, `storage.ghost.io`, and are not captured.
+
+| Source page | Words, about | Why this one |
+|---|---|---|
+| [[grimes-200-day-moving-average]] | 1,200 | His own test of the 200-day moving average, which the Alvarez interview uses as a switch for the whole market (see [[trend-following-and-breakouts]]) |
+| [[grimes-moving-averages-digging-deeper]] | 1,800 | The follow-up to [[grimes-200-day-moving-average]], written to give more detail on the same tests |
+| [[grimes-death-cross]] | 1,300 | A test of the "death cross" signal, prompted by one approaching in the Russell 2000 index |
+| [[grimes-death-and-golden-crosses]] | 1,400 | The follow-up to [[grimes-death-cross]]; its opening says the first post found a short-term signal for the death cross and none for the golden cross, so it may show where he did find something |
+| [[grimes-testing-fibonacci-part-1]] | 1,200 | The data and charts of his test of Fibonacci retracement ratios; the wiki's only statement on Fibonacci so far is an untested one from a tier 4 glossary video (see [[technical-analysis]]) |
+| [[grimes-fibonacci-conclusions-part-2]] | 1,300 | The conclusions he draws from the test in [[grimes-testing-fibonacci-part-1]] |
+
+Also on the blog and not queued: "Reader question: what's wrong with Fibonacci?" (2016), "When is a human better than a machine? Using human discretion in quantitative testing." (2019), "Two Statistical Studies" (2011), "Market Myths: Data-Driven Insights on the Bearish Engulfing Pattern" (2024) and "The Breadth Myth: What Market Data Really Says" (2026).
+
 Shortlisted but not captured, because YouTube returned no captions for them: The Trading Channel's technical-analysis course, candlestick guide and chart-pattern guide; Rayner Teo's technical-analysis course; Ross Cameron's technical-analysis guide.
 
 Left out on purpose: forex courses (outside the wiki's scope), daily trade recaps, "how I turned $X into $Y" challenge videos, and equipment and platform reviews.

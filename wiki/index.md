@@ -58,6 +58,12 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[grimes-200-day-moving-average]]: Adam Grimes's blog test of the 200-day moving average, 2014.
+- [[grimes-moving-averages-digging-deeper]]: Adam Grimes's follow-up on his moving average tests, 2014.
+- [[grimes-death-cross]]: Adam Grimes's blog test of the "death cross" signal, 2014.
+- [[grimes-death-and-golden-crosses]]: Adam Grimes's follow-up on death and golden crosses, 2014.
+- [[grimes-testing-fibonacci-part-1]]: Adam Grimes's blog test of Fibonacci retracement ratios, part 1, 2013.
+- [[grimes-fibonacci-conclusions-part-2]]: Adam Grimes's conclusions from his Fibonacci test, part 2, 2013.
 
 ## Concepts
 
