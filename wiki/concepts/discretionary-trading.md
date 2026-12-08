@@ -75,6 +75,8 @@ None is shown.
 
 The planned trader executes written rules, and `CLAUDE.md` requires a tested strategy page before any paper trading. Nothing discretionary can pass that gate. Grimes's "gray box" is still worth noting as a design: a tested rule proposes, a person disposes. The trader rules already contain one element of it, since no live order goes out without the owner's go-ahead.
 
+A day trader who sells courses states the case for limits that overrule the trader: "the judgment is in creating those rules" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:36). He is not consistent about it. He says he will "go in my gut at times", and that trading plans "still leave room for judgment" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:40:54, 4:19:26). Tier 4. See [[position-sizing]].
+
 A trading agent run by a language model is closer to discretionary trading than to systematic trading: the model's judgment decides, and there is nothing to backtest. See [[llm-trading-agents]].
 
 ## Gaps

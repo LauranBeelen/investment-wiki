@@ -125,7 +125,7 @@ The setup then has three steps: the trend on the next time frame up, the last ma
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[technical-analysis]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[technical-analysis]]
 - Strategies: [[pullback-to-broken-swing-level]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: the currency and Litecoin examples, which are out of scope; his "one two three reversal".

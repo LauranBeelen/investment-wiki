@@ -157,7 +157,7 @@ Recorded because it is the conflict of interest. The description is his own.
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[classical-chart-patterns]], [[day-trading]], [[discretionary-trading]], [[fibonacci-levels]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[moving-averages]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[trend-following-and-breakouts]]
+- Concepts: [[backtesting-pitfalls]], [[classical-chart-patterns]], [[day-trading]], [[discretionary-trading]], [[fibonacci-levels]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[moving-averages]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[trend-following-and-breakouts]]
 - Entities: [[adam-grimes]], [[larry-connors]], [[rayner-teo]]
 - Strategies: [[pullback-to-broken-swing-level]]
 - Analyses: [[source-suggestions-2026-12]]

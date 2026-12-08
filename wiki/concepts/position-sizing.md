@@ -56,6 +56,23 @@ Ross Cameron sells day-trading courses and trades shares of small companies on a
 - **Limits on the day.** A maximum loss of $5,000 and a goal of $5,000 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 39:44, 41:18). A caution once 20% of the day's profit has been given back, and a hard stop at 50% ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 41:18–41:51). After three losses in a row he walks away or stays small ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 45:36–46:09).
 - **What he reports.** More than 40 winning days in a row, and that he now teaches the rule to his members ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41, 49:19).
 
+His book of April 2024 gives the rules he says he already had ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]). They are on this page and not on a strategy page, as the owner chose.
+
+- **A loss limit per trade and per day.** The day's maximum loss equals the day's profit target, and the maximum loss on one trade is about 25% of that target. After three or four such losses in a row he stops ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:04–3:00:06).
+- **No trade able to undo the day.** No single trade should be able to "erase more than one or two previous winners" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:06:23–3:06:54). He changes the amount at risk within a day only in small steps, from $100 to $150 or $75 in his example ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:06:54–3:07:25).
+- **Raising size slowly.** His own share limit goes up by about 1,000 shares a week, from 10,000 toward 20,000 in his example, and back down in a losing run. The caption garbles the weekly figure ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:17:46–3:18:17).
+- **After a losing run.** A smaller share limit, a daily loss limit cut to a half or a quarter, and one trade a day for five days. He keeps these until about half of the loss is recovered ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:26:03–3:26:34, 3:28:08).
+- **For a beginner.** One trade a day until five or six winning weeks in a row, in a simulator or with a few shares, then real money, with size raised by 100 shares after two or three weeks in his example ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:20:29, 4:22:03–4:22:34, 4:26:14–4:26:45).
+- **Limits held by the broker.** He has his broker set a maximum position size, in shares and in dollars, and a maximum daily loss on his account: "I still use both to this day" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:01:07–3:01:40). His reason is that "the judgment is in creating those rules", and that judgment is compromised once the limit has been passed ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:36).
+- **The whole account in one stock.** A day trader "may allocate most or even all of their accounts buying power to one stock at a time" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:53:52–2:54:23).
+
+Where the book and the video differ:
+
+- **The quarter-size start is not in the book.** That fits his statement that he adopted it in 2024.
+- **Giving back profit.** In the book he stops after giving back "about 10 to 15% of my profit on the day" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:52:27). In the video the caution comes at 20% and the hard stop at 50% ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 41:18–41:51).
+- **Old rules presented as new.** The book lists the stop after three losses and the rule against giving back half the day's profit among rules he had, and broke, in his first years ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 49:48). The video presents them as part of what he worked out in 2024.
+- **The rules against his own figures.** The book caps a trade's loss at about a quarter of the daily target. With the $5,000 target that both recordings use, that is $1,250 (this page's arithmetic; the book gives $5,000 only as an example, [[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:15:11). The video reports an average loss of $2,600 on losing days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06).
+
 His unit differs from the others on this page. They size a trade against the account. He sizes it against the day's result so far, in shares and dollars, and gives no account size. So none of his numbers can be stated as a share of capital.
 
 ## What other sources use
@@ -66,6 +83,7 @@ His unit differs from the others on this page. They size a trade against the acc
 | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:34:01 | 0.6% to 0.8% of capital lost if the stop is hit | Futures, his own account. The size of the position follows from the distance to the stop |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]], 41:40 | An amount small enough to lose without emotion; no figure | A creator's tutorial on a trading setup |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]], 37:41, 39:44 | A quarter of full size until $1,000 ahead on the day; a maximum loss of $5,000 a day | Day trading shares of small companies, his own account. No account size given |
+| [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 2:59:04, 3:00:06 | A day's loss capped at the day's profit target; one trade's loss at about a quarter of it | Day trading, his own rules. Tied to a daily target and not to the account |
 | [[herk-claude-24-7-trader\|Herk 2026]], 17:56 | "Max 5% of my portfolio per position", at most three new positions a week | A suggested guardrail for a trading agent run by a language model |
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 09:52, 10:22 | About 20% of a portfolio in individual stocks; "closer to 5% if that" for a newer investor | A long-term investor's cap on all stock picks together |
 | [[buffett-lecture-investor-center\|Buffett lecture]], 28:15 | Few and large: a lifetime "punch card" of 20 decisions | Long-term ownership of businesses |
@@ -83,6 +101,7 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 - **His sizing for shorts rests on what he can bear**, not on a calculation.
 - **"Risk 4% and you go broke" is stated as a law.** Brandt gives no derivation ([[rayner-peter-brandt-interview|Brandt 2024]], 1:06:22). Whether a run of losses ruins an account also depends on how often the trader wins and by how much, which the remark leaves out (unsourced). It is recorded as his rule of thumb. By his own account he risked more than that for years and survived, which he puts down partly to luck ([[rayner-peter-brandt-interview|Brandt 2024]], 1:05:52–1:06:54).
 - **A stop does not cap the loss.** Brandt's limit assumes the stop is filled near its price. He says himself that news can make a market cascade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:46:06). The interview does not discuss a price that jumps past a stop.
+- **Halts.** Cameron gives the mechanism for shares: a halted stock cannot be sold, and "it could reopen far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). See [[order-types]].
 - **A winning streak says nothing about size.** More than 40 winning days in a row is a count. What those days made, against the losing day that ends the run, is not given ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41).
 - **"Statistically" green.** Cameron says that if he keeps 60% to 70% accuracy after an early loss, "over the next 10 trades statistically I'll be able to finish the day green as long as I don't increase my size" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 48:48). Whether a day ends ahead depends on the size of wins and losses as well as their number. On his own figures for losing days, half the trades win and the average loss is more than twice the average win ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06). He makes the claim conditional on staying disciplined, which by his own account is what fails on those days.
 - **A seller's rule.** He teaches it to paying members, and the only result offered for it is his own. See [[finance-video-red-flags]].
@@ -92,7 +111,7 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 
 `CLAUDE.md` requires position limits, a daily loss limit and a kill switch in code before the first order path is written. It does not set the numbers. The table above is what sources use, not a recommendation, and the owner has not chosen any.
 
-Cameron's account shows what a daily loss limit looks like in one trader's use: a fixed amount per day, a stop once half of the day's profit has been given back, and smaller size until the day is ahead ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 39:44, 41:18–41:51, 37:41). He applies them himself, by discipline, and says that discipline is what fails when he is behind ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:03). This project's rule is that such limits sit in code.
+Cameron's account shows what a daily loss limit looks like in one trader's use: a fixed amount per day, a stop once half of the day's profit has been given back, and smaller size until the day is ahead ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 39:44, 41:18–41:51, 37:41). His book adds that his broker holds a maximum position size and a maximum daily loss on the account as a safety net, set with some room above his own limits ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:01:07–3:01:40). His reason is the one behind this project's rule that limits sit in code: "the judgment is in creating those rules" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:36). His own tighter limits rest on discipline, and he says that discipline is what fails when he is behind ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:03).
 
 ## Gaps
 
@@ -110,5 +129,6 @@ Cameron's account shows what a daily loss limit looks like in one trader's use: 
 - [[backtesting-pitfalls]]
 - [[llm-trading-agents]]
 - [[order-types]]: where the stop goes, which sets the risk a size is based on.
+- [[risk-reward-ratio]]: what a trade is meant to make against the amount a size puts at risk.
 - [[ross-cameron]], [[day-trading]]: the source of the rule for size within a day.
 - [[investor-behaviour]]: chasing a loss, which that rule is meant to stop.

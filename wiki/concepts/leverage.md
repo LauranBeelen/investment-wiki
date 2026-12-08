@@ -21,10 +21,12 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 | Rental property bought on credit | "Your rent will take care of the expenses and mortgage payments and also bring you some profits" | None, and no caution attached | [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]], 10:53 |
 | A private equity fund | A $100 million fund, $5 million of it the manager's, borrows $200 million and buys $300 million of businesses. At 20% a year for six years the manager's stake becomes tens of millions. "This is leverage" | An invented example | [[hormozi-4-paths-to-wealth\|Hormozi 2026]], 17:06–21:13 |
 | A small day-trading account | An offshore broker "that was not enforcing the PDT rules" offered six times leverage, so that under $600 gave about $3,500 of buying power | His own result, as he states it. No losing case | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]], 19:48 |
+| US margin for day trading | Brokers in the US "offer four times intraday leverage and two times overnight leverage". On a $25,000 account used in full, a 10% move in the shares is a 40% gain or a 40% loss. "Margin has the potential to wipe you out" | His own example. No source for the terms | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 2:21:38–2:22:11 |
 
 - Hormozi's example has no losing case. On his own numbers, $200 million of debt on $300 million of assets means a fall of one third in their value leaves nothing for the fund's investors (the wiki's arithmetic). He also calls the outside investors' capital "guaranteed" and then warns against using that word ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 19:42, 21:45).
 - Tilbury says he never uses margin and accepts that he gives up some profit by it ([[tilbury-next-recession|Tilbury 2024]], 05:12; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
 - Cameron presents the six times leverage as what made his small-account challenge possible, and does not say what a fall would have done to it. With the whole buying power in use, a fall of about one sixth in the shares held uses up the account (the wiki's arithmetic). A US regulator's complaint says day traders often trade on borrowed money, which raises both gains and losses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 16). See [[day-trading]] and [[ross-cameron]].
+- His book advises the opposite for a beginner: no margin until 6 to 12 months of consistent profit in cash ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:22:11–2:22:42). It also says what leverage does in a halt: if a halted stock reopens 20% lower, the loss "could be somewhere between massive and catastrophic" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:56:28–2:57:00).
 
 ## Evidence
 
@@ -54,11 +56,11 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 
 ## Synthesis
 
-This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026, Wealth Rebuilds 2023 and Cameron Sep 2024 as comparison.
+This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026, Wealth Rebuilds 2023, Cameron Sep 2024 and Cameron book 2024 as comparison.
 
 - The investors who speak of borrowing to buy shares say they do not do it: Buffett in the lecture and in the clip, and Tilbury in two videos. The reason given is the same in the clip and in Tilbury: a fall can force a sale.
 - The sources that present leverage favourably are talking about property, private equity or, in one case, day trading. Of these, only Crosshill puts the loss beside the gain.
-- The one source that describes using borrowed money on shares is a day trader who sells courses. He reports the gain and no losing case.
+- The one source that describes using borrowed money on shares is a day trader who sells courses. He reports the gain from his own use and no losing case, and his book tells beginners to stay off margin for their first 6 to 12 months of profit.
 - Buffett, Fin Tek's host, Tilbury and Grantham each tie more borrowing to the late stage of a rising market. These are statements. The wiki holds no series that would show it.
 - Keeping a mortgage while investing is leverage in effect, though Shah does not call it that.
 

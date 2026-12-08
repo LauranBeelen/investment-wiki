@@ -81,6 +81,7 @@ None is shown, and one of his own findings cuts against reading patterns closely
 - **Described without charts** and through machine captions.
 - **He teaches them for money.** See [[adam-grimes]].
 - **The names are his.** Other teachers use the same words differently, and the creator glossary on [[technical-analysis]] lists dozens more patterns with no test of any.
+- **A list is not a definition.** A day trader's book puts "the first and second pullback on a strong stock" at the head of ten patterns it calls the most useful, and defines none of them ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:17:21). See [[technical-analysis]].
 
 ## In practice
 

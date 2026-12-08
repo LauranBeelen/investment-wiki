@@ -31,6 +31,7 @@ A finance video has three layers that can each say something different: the titl
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | "Trading Strategies That Work" | The guest declines to give the rules of any strategy he trades (31:35) |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | "The Only Day Trading Strategy You Will Ever Need"; the description calls it "rules-based and profitable" | He says repeatedly that the trend step cannot be made objective (04:13, 08:21, 18:13, 33:22), and no result is shown |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]] | "If I'm REALLY a Profitable Day Trader...Why do I Make YouTube Videos?" | He says why he uploads, and that advertising pays him little (14:35). What the courses and memberships earn, which the question implies, is not said |
+| [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]] | "How to Day Trade: The Plain Truth"; chapter 1 says it "is not a thinly disguised sales pitch" (01:04) | A stock screen and risk rules, with no entry, stop or target. Indicators are "beyond the scope of this book" (3:41:36–3:42:07), the plan goes to members (4:19:26), and the close asks for membership (4:29:50) |
 
 ### Titles are re-dated to look current
 
@@ -57,12 +58,14 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A mentorship programme with weekly trade alerts, pitched at the end of a strategy tutorial and placed first in its description, which also seeks "500 new or struggling traders" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 43:12–44:14).
 - Advertisements and videos that lead to a free two-hour webinar, which ends in an offer of programmes at $997 and $4,297 that renew automatically ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 50, 55, 69, 72–73).
 - A two-week trial of the seller's broadcast, software and course chapters, offered in the middle and at the end of a video about why he makes videos, and placed first in its description at $19 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 22:55, 59:07).
+- A book whose list of necessary equipment matches what the author's company sells: a simulator, scanners, a chat room and a broker guide on the company's site ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:50:56–1:55:05). It opens with an offer of bonus downloads and closes by asking for membership and contact details ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 00:00, 4:29:50–4:30:52).
 
 ### Words are put in someone's mouth
 
 - A script written in the first person as Warren Buffett, with no sign that it is a recording and with internal contradictions. Nothing in it may be cited as his ([[insider-whales-buffett-portfolio-2026|Insider Whales script]]). See [[buffett-videos-compared]].
 - Compound interest "which Albert Einstein calls the eighth wonder of the world", with no reference ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 01:33).
 - Margin of safety credited to one person and then illustrated with another's words ([[fintek-buffett-advice-2026|Fin Tek 2025]], 10:47, 13:24).
+- A creator's name used by others. Cameron says scammers pose as him and ask his followers for money, in one example "$1,000 in Bitcoin" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:01:44).
 
 ### Authority is asserted
 
@@ -100,6 +103,8 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - The seller's results shown and the buyers' unknown. Advertising cited "Verified Profits" and the founder's broker statements, while the company's small print said "We do not track the typical results of our current or past students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32, 37 and 53). The regulator alleged that most of those students lost money ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 82 and 85).
 - Seven years of a seller's own profits recited year by year and called "audited". The captions name no auditor, and the statements are shown only on screen ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31, 30:49–31:20). Nothing is said about buyers' results.
 - A winning streak offered as the result of a rule: more than 40 winning days in a row, with no figure for what the days made ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41).
+- "Audited" said five times in one book, with no auditor named ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 10:59, 12:00, 1:02:16, 1:15:08).
+- A test for choosing a teacher that the author sets and then passes. His six criteria are all about the teacher's own record, such as "audited brokerage statements". None is about what students achieve ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 09:58–10:59).
 
 ### A disclaimer that works as part of the pitch
 
@@ -123,6 +128,17 @@ From the same complaint, unless marked.
 - **A club of winners.** Students who sent broker statements showing $100,000 of profit received a badge. The founder said of the rest, "I'm sure there's people obviously who have lost money. We don't know the success of all of our students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 66). This page's reading: only those who volunteer are counted, and only winners have a reason to.
 - **A broker tie-in.** Buyers were steered to brokers in a rebate programme, advertised as an "opportunity to earn back the money spent" on the courses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 84).
 
+### Failure is put on the learner
+
+All from one seller. See [[ross-cameron]].
+
+- **The signals are there.** "If you don't see them yet, it's just because your eye is not yet trained" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:42:07–3:42:39).
+- **One strategy away.** In 2020 he told new customers that most day traders lose for want of "a proven strategy" and that a viewer is "one strategy away" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54).
+- **Other teachers are to blame.** Traders come to him "after taking courses from other educators" with poor habits and losses ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:47:39–2:48:10).
+- **Keep the doubters away.** "I suggest you tell as few people as possible. Keep your circle small" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:29:27).
+
+This page's reading: a method described this way cannot be shown wrong by a student's losses, because each loss is explained by the student's eye, discipline or earlier teachers.
+
 ### The interviewer has a stake
 
 - The host of two of the interviews says he is invested in two private companies the guest's fund holds, and does not challenge her forecasts ([[doac-cathie-wood-interview|Wood 2025]], 54:08, 1:22:33). See [[diary-of-a-ceo]].
@@ -136,6 +152,7 @@ From the same complaint, unless marked.
 - A $60 dividend growing 6% a year said to reach "$17" in ten years, as captioned ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 16:15).
 - "Over the next 10 trades statistically I'll be able to finish the day green", argued from an accuracy of 60% to 70% alone. A day's result also depends on the size of wins and losses, and on his own figures his losing days have losses more than twice the wins ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06, 48:48). See [[position-sizing]].
 - "$583 into 100 Grand" in "less than 45 days", beside monthly figures of $16,000, $60,000 and $28,000 that pass $100,000 only in the third month. It fits only as trading days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31).
+- "After a string of rejections, a sale statistically is right around the corner", offered as a way to think about a run of losing trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:37:15). A past run does not change the odds of the next trade (unsourced). See [[risk-reward-ratio]].
 
 ## Criticisms and limits
 

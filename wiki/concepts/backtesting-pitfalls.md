@@ -92,6 +92,16 @@ A creator tutorial shows what a setup looks like when it is presented with examp
 - **"Proven."** The word is used for his own experience of the setup over nearly a decade ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11).
 - **An outcome shown after an edit.** The one trade presented as live is already open when the recording starts, and its result appears after a cut ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:04–02:35).
 
+## A backtest that assumed every order filled
+
+Ross Cameron, a day trader who sells courses, describes automating his own method early in his career ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]). It is his own account, at tier 4, with one figure.
+
+- The system bought a set number of shares by his rules and sold with a 15 cent trailing stop. Tested on "the previous 30 days of real trading activity" with orders of 1,000 shares, it showed a profit of $20,000 ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:04:19–1:04:51).
+- With real orders it failed, for two reasons he names. The test "didn't factor any slippage on entries or exits". And some buy orders were never executed "because the market jumped over my order", among them some of what would have been the best trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:05:52–1:06:53).
+- He says that slippage and the loss of a few of the best trades made the whole difference between success and failure ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:06:53–1:07:23).
+
+This agrees with Alvarez on the direction: a test is kinder than the market. It adds two things a test for the planned trader would have to model, the price actually paid and orders that do not fill. Thirty days is also a short sample (this page's reading). See [[order-types]].
+
 ## Practice in a simulator is not a record
 
 A US regulator's case against a seller of day-trading courses bears on paper trading. See [[ross-cameron]].
@@ -99,8 +109,10 @@ A US regulator's case against a seller of day-trading courses bears on paper tra
 - The seller told prospects to trade in a simulator before using real money: in his words, "if you can't make money in a simulator, you've got no business trading with real money" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60).
 - The regulator used the simulator's records against the seller, and still noted that simulator data "might not entirely represent customers' actual performance in the market" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82).
 - The agreed order bars the seller from claiming that simulator practice gives a customer enough experience to be consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
+- In his book of 2024 the same seller makes simulated results the gate to real money: one trade a day until "five or six green weeks in a row", then real money once a losing run has been recovered ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:22:03–4:22:34, 4:24:42). At one trade a day that is 25 to 30 trades (this page's arithmetic).
+- He states the limit himself: "trading with real money is a little different", because emotions pick up ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:34:17, 4:25:12). He also says a beginner may lose so fast "even in the simulator" as to give up ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:04:27).
 
-This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. None of the documents says why the two differ. The wiki has no source yet on what separates simulated from live results, such as the prices orders are filled at, costs and the trader's own behaviour.
+This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. That is one seller's account. The wiki has no measured source on the gap.
 
 ## Evidence
 
@@ -137,3 +149,5 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[moving-averages]]: four posts that apply these points.
 - [[fibonacci-levels]]
 - [[ross-cameron]]: the course seller whose simulator records a regulator cited.
+- [[order-types]]: slippage, unfilled orders and halts.
+- [[risk-reward-ratio]]: the two figures a test would report.

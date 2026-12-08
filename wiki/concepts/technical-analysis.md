@@ -26,6 +26,17 @@ Mark Tilbury gives the same short list for beginners: trend, support and resista
 
 One creator tutorial builds a full setup from three of these tools: swing structure to define the trend, a broken support or resistance level as the place to trade, and a double top or bottom as the trigger ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11). It is the only source in the wiki that states an entry, a stop and a target together, and it shows no test. See [[pullback-to-broken-swing-level]].
 
+### Candlestick charts, in a day trader's book
+
+Ross Cameron's book of 2024 has a chapter on candlesticks, the chart he says day traders use most ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:31:11). It is a glossary of shapes and what each is said to mean. It is tier 4, and no evidence is offered for any shape.
+
+- **The one stated trigger.** A hammer after a long fall, confirmed "when the next candle breaks the high of the hammer" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:37:58–3:38:29). The mirror image after a long rise is the inverted hammer, or shooting star ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:38:29).
+- **Indicators.** He names moving averages, the volume-weighted average price, MACD and the relative strength index, says the details are "beyond the scope of this book", and calls most indicators "lagging" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07). Later he calls most of them "overrated and unnecessary" and lists the ones he uses ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:15:17).
+- **Ten patterns, named only.** In his opinion they "have the highest likelihood of resolving in the right direction": the first and second pullback on a strong stock, flat top breakouts, flat bottom breakdowns, bull and bear flags, moving average retracements, a higher high after a pullback, parabolic moves, head and shoulders, and the "ABCD" pattern ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:17:21–4:17:53). The book defines none of them.
+- **If the reader cannot see it.** "I assure you, the signals are there. If you don't see them yet, it's just because your eye is not yet trained" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:42:07–3:42:39).
+
+The last statement is the reverse of Grimes's standard below, that a level "can't be both really important and invisible" in data. Grimes is the stronger source, tier 3 with published tests against an untested list.
+
 ## Evidence
 
 The creator videos show none. Two practitioners describe tests in interviews, and one of them, Adam Grimes, publishes result tables on his blog. A third, Peter Brandt, describes fifty years of practice and no test.
@@ -119,3 +130,4 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[pullback-to-broken-swing-level]]: a creator's setup with a stated entry, stop and target, kept as an untested idea.
 - [[moving-averages]]: the uses of one tool and the only tests of it in the wiki.
 - [[fibonacci-levels]]: the claim and the one set of data on it.
+- [[ross-cameron]]: a day trader's candlestick glossary and list of patterns.

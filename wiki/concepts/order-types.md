@@ -58,6 +58,11 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
   - **Break-even fast.** His "driving ambition" is a stop at his entry price within a week, and on half of each trade within a day or two ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:35:40).
   - **A time exit.** Any trade showing a loss on Friday is closed before the weekend ([[rayner-peter-brandt-interview|Brandt 2024]], 1:28:17).
 - A creator's trend-continuation setup enters at the close of a confirming candle and puts the stop below the low of a double bottom. In one example the stop sits a further average true range lower, which he describes as the average movement of the last 14 candles ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 35:27–36:00, 38:35–39:06). See [[pullback-to-broken-swing-level]].
+- Ross Cameron, a day trader who sells courses, sets a maximum loss before every trade. His book says four things about stops ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]). The amounts are on [[position-sizing]].
+  - **Where it goes.** A stop "should not be arbitrary or based on a hunch". It sits at "a recent level of support or resistance" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:52:21). How to find such levels "goes beyond the scope of this book".
+  - **Resting orders for those who cannot sell.** A trader who cannot bring himself to take a loss by hand can leave an automatic stop order with the broker ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:00:37–3:01:07).
+  - **After a partial sale.** His next step up from one entry and one exit is to sell half at the target and "move their stop-loss to protect the profit on the remaining position" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:19:20).
+  - **In his automated system** the exit was a 15 cent trailing stop ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:04:19). The system failed. See below.
 
 > [!warning] Conflict
 > Herk's tutorial puts a 10% trailing stop on every position and cuts at 7% down ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). Alvarez says that in his tests of mean reversion strategies each tighter stop made the results worse and no stop was best, and he counts "you always have to have stops" among the things traders wrongly believe ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:46:04).
@@ -70,6 +75,16 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 > Brandt works to have his stop at break-even within a week and moves half of each trade there within a day or two ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:35:40). Grimes does not aim for a break-even stop, because his entry price is "just some number I made up" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:31:43), and he warns that tightening too fast produces "a constant string of very small losses which add up to a big loss" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:07:19).
 >
 > Neither source is stronger. Both are tier 3 interviews with the same host, both men trade by judgment, and neither shows what the practice did to his results. Their trades differ. Brandt enters breakouts from ranges weeks long and says the trades that pay are in profit from the first day ([[rayner-peter-brandt-interview|Brandt 2024]], 1:42:27–1:43:01). Grimes enters pullbacks and often takes profit at one unit of risk. Brandt also stops tightening once he is at break-even ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:47). Whether a quick move to break-even helps is a question to test for a given entry rule, like the stop itself.
+
+### When a stop or an order does not hold
+
+One day trader's account, at tier 4, of three ways an order fails to do what it says ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]).
+
+- **Halts.** US exchanges pause a share that moves too fast. By his account a move of more than 10% within five minutes brings a five-minute halt, and this kind is "very common" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:54:54–2:55:25). Halts pending news last longer, and one he calls a "T12" halt "can last for weeks or even months" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:55:25–2:55:56). Nobody can buy or sell while a share is halted, and "it could reopen far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). He gives no rule or source for the thresholds.
+- **Slippage.** He defines it as "the difference between the price you want or expect to pay" and "the actual price that you pay for the trade" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:05:52).
+- **Orders that never fill.** In fast shares some of his buy orders were not executed at all "because the market jumped over my order", and those included some of what would have been the best trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:06:53).
+
+The last two are why his automated system failed after a good backtest. See [[backtesting-pitfalls]]. Brandt says of futures that news can make a market cascade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:46:06).
 
 ## Evidence
 
@@ -105,7 +120,7 @@ What the sources do not cover:
 - **Costs.** No commission in money terms. The only statements are the sponsored brokers' "no commissions" and "0% commission on stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54).
 - **Spreads.** The difference between buying and selling prices is never mentioned, and neither is the charge for converting currency.
 - **Order routing.** Where an order is sent, who fills it and how a fractional share is held.
-- **How stop orders behave** when a price falls fast, and what they cost.
+- **How stop orders behave** when a price falls fast, and what they cost. One day trader describes halts and slippage above. The exchanges' own rules on halts have not been read.
 - **Interactive Brokers.** No demonstration uses the broker the owner plans to trade through. See [[interactive-brokers]].
 - **Orders attached to other orders.** Brandt's stop goes live when his entry fills. No source shows how the owner's broker handles such an order.
 
@@ -120,3 +135,5 @@ What the sources do not cover:
 - [[technical-analysis]]: trading methods that depend on entry and stop levels.
 - [[price-action-patterns]]: the patterns Grimes places these stops around.
 - [[classical-chart-patterns]]: the patterns Brandt places his orders around.
+- [[risk-reward-ratio]]: the stop and the target taken together.
+- [[backtesting-pitfalls]]: slippage and unfilled orders in a test.

@@ -202,3 +202,14 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Contradiction marked on [[ross-cameron]]: the first million took "almost two years" in a webinar of December 2020 and "a little over 3 years" in this video. Both are his own statements and neither is stronger. On [[day-trading]] the conflict over why day traders lose gained his second reason, lack of discipline.
 - Found on filing and not in the note: the description's sentence that customers perform no "better or worse than traders as a whole", read beside its statement that most traders lose; the synthesis on [[leverage]] had to change, because he is the first source there who describes borrowing to buy shares.
 - Eight videos remain queued, three of them Cameron's.
+
+## [2026-12-08] ingest | How to Day Trade: The Plain Truth by Ross Cameron (Full Audiobook)
+
+- Source: [[cameron-how-to-day-trade-audiobook]], a recording of 4:31 uploaded on 25 April 2024. Tier 4, as the owner confirmed after a takeaways note. Read as four chapter groups in parallel, with the quotations checked against the captions.
+- New concept page, as the owner approved: [[risk-reward-ratio]].
+- No strategy page, as the owner chose. The book gives a stock screen and risk rules and no entry, stop or target. The screen is on [[day-trading]] and the risk rules are on [[position-sizing]].
+- Extended: [[ross-cameron]], [[day-trading]], [[position-sizing]], [[order-types]] (halts, slippage, unfilled orders), [[backtesting-pitfalls]] (his failed automation; simulated weeks as the gate to real money), [[investor-behaviour]], [[leverage]], [[short-selling]], [[technical-analysis]] (candlesticks), [[price-action-patterns]], [[moving-averages]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[source-suggestions-2026-12]], [[index]], [[overview]].
+- Corrected on [[position-sizing]]: the page said he applies his limits himself, by discipline. The book says his broker also holds a maximum position size and a maximum daily loss on the account.
+- Contradictions: on [[ross-cameron]] the book's date for the first million, 2019, joins the video against the "almost two years" of the 2020 webinar. On [[day-trading]] the conflict over why day traders lose gained the book's statement that day trading is very hard. Differences between the book and the video on giving back profit and on his accuracy are on [[position-sizing]] and [[ross-cameron]].
+- Added to the suggested sources: the taxi-driver study he retells at third hand, and the US rules on trading halts.
+- Seven videos remain queued, two of them Cameron's.

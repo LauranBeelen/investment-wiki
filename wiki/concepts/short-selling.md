@@ -24,9 +24,17 @@ Cesar Alvarez trades short strategies and sells signals for one. See [[cesar-alv
 
 Mark Tilbury mentions shorting once. He does not do it, and names Michael Burry as someone who succeeded with it ([[tilbury-next-recession|Tilbury 2024]], 12:59).
 
+Ross Cameron, a day trader who sells courses, treats shorting as something to put off ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]):
+
+- **The same asymmetry, with an example.** A long position of $5,000 can lose $5,000. A short "could lose multiples" of that, within minutes. He says he has seen a stock go from $20 to over $2,500 in under a week ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:45).
+- **His rule, in hindsight.** No shorting with real money before a profitable record of three to six months in a simulator ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:14).
+- **Short sellers talk their position.** They "will trash a stock" in interviews, on social media and in chat rooms, because they gain if it falls ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:14).
+
+Alvarez's answer to the open-ended loss is a smaller position. Cameron's is to stay out at first. Neither gives figures.
+
 ## Evidence
 
-None beyond Alvarez's own account, which carries no figures. He does not say how often the large losses occurred or what the strategy returned.
+None beyond Alvarez's own account, which carries no figures, and Cameron's one example, which names no stock. He does not say how often the large losses occurred or what the strategy returned.
 
 ## Criticisms and limits
 
@@ -46,3 +54,4 @@ None beyond Alvarez's own account, which carries no figures. He does not say how
 - [[leverage]]: the other way to lose more than was put in.
 - [[position-sizing]]
 - [[market-bubbles]]: the setting in which shorting is most tempting.
+- [[ross-cameron]]: a day trader's rule against shorting early.

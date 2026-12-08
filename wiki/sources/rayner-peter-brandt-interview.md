@@ -171,7 +171,7 @@ Crypto is outside the wiki's scope, so these claims stay on this page.
 
 ## Feeds into
 
-- Concepts: [[classical-chart-patterns]], [[day-trading]], [[discretionary-trading]], [[investment-industry-incentives]], [[moving-averages]], [[order-types]], [[position-sizing]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[trend-following-and-breakouts]]
+- Concepts: [[classical-chart-patterns]], [[day-trading]], [[discretionary-trading]], [[investment-industry-incentives]], [[moving-averages]], [[order-types]], [[position-sizing]], [[risk-reward-ratio]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[trend-following-and-breakouts]]
 - Entities: [[peter-brandt]], [[rayner-teo]]
 - Strategies: [[pullback-to-broken-swing-level]]
 - Analyses: [[source-suggestions-2026-12]]

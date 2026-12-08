@@ -124,7 +124,7 @@ All figures are his, from captions. He says three times that his results are not
 
 ## Feeds into
 
-- Concepts: [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[position-sizing]]
+- Concepts: [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[position-sizing]], [[risk-reward-ratio]]
 - Entities: [[ross-cameron]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: his school and early web-design history; his remark that reinvesting company profit avoids tax; the cruise-line trades of March 2020.

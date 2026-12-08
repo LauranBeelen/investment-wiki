@@ -9,7 +9,7 @@ updated: 2026-12-08
 
 # Day trading
 
-Buying and selling within the same day, on charts of minutes, so that no position is held overnight (unsourced; no source in the wiki defines it). Its usual contrast is swing trading, which holds for days to weeks on daily charts. This page records what sources say about the odds of day trading. It holds one practitioner's judgment, several unsupported remarks, a US regulator's case against a seller of day-trading courses and that seller's own later account. The case supplies the page's first figures, and they are allegations.
+Buying and selling within the same day, so that no position is held overnight. The one definition in the wiki is a course seller's: "you buy and sell on the same day. You do not carry any positions over to the next day" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 08:25). It is usually done on charts of minutes (unsourced). Its usual contrast is swing trading, which holds for days to weeks on daily charts. This page records what sources say about the odds of day trading. It holds one practitioner's judgment, several unsupported remarks, a US regulator's case against a seller of day-trading courses and that seller's own later account. The case supplies the page's first figures, and they are allegations.
 
 ## What sources say
 
@@ -39,6 +39,27 @@ A creator who sells day-trading education frames it differently:
 - He claims that about half of its trades win at two to one, and shows no record ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 40:37).
 - Ross Cameron, who also sells day-trading courses, says in 2024 that most traders "will lose money", for one of two reasons: they never learn a strategy, or they have one and "lack the discipline to follow" it ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 55:33, 57:04). His answer to the first is to learn "from someone who's proven profitable", and to the second a staged path: a simulator, then 100 shares ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 56:03, 57:36–58:07).
 - His own trading, as he describes it: shares of small companies with breaking news, on a one-minute chart, with an average holding time of five minutes in his 2017 challenge ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:35, 48:48, 58:37). He says size is limited: above about 50,000 shares he cannot get in and out quickly ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:04–27:38). The method itself is in a queued source. See [[ross-cameron]].
+- His book of the same year puts the odds more strongly. It sets out to describe "how very hard it is to become a good day trader" and says a reader's chances of long-term success are "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). Its reasons why most people fail are wrong impressions, unwillingness to put in the time, and lack of aptitude ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:28:04). It gives no figure and no source.
+
+### One seller's stock screen
+
+Cameron's book says which shares he day trades and when. It gives no entry, stop or target, so the screen is recorded here as a description and has no strategy page, as the owner chose. It is tier 4. He says these are the features of the stocks he has had most success with, and shows no test ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:18:44).
+
+| Criterion | What he says | Where |
+|---|---|---|
+| Move on the day | Up over 10% on the previous close. In a later chapter: "already up 15 to 20% or more" | 1:18:44, 3:46:45 |
+| Volume | Relative volume of at least two, meaning twice the stock's average daily volume | 1:18:44, 3:59:49 |
+| Price | $2 to $10, and not more than $20 | 1:18:44 |
+| News | News or another catalyst announced that day | 1:18:44–1:19:16 |
+| Float | Under 50 million shares available to trade, preferably under 20 million | 1:19:16 |
+| Which stock | The day's strongest, and the "obvious" one | 4:01:52 |
+| Time of day | About 7:30 to 11:30 a.m. US Eastern | 1:42:04, 3:44:42 |
+| Aim | 10 to 15 cents a share each day, "as a minimum" | 3:54:32–3:55:05 |
+
+- **Why these shares, on his account.** Market-making algorithms "turn off" when volatility rises, and day traders then trade "without competing against institutional traders" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:15:55–2:16:27). He gives no evidence. In another chapter he says "we're competing against machines that can execute orders a thousand times faster than we can" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:41:00).
+- **Who is on the other side.** He calls these stocks "a breeding ground for irrational trading" and aims to "capitalize on FOMO", the fear of missing out ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:51:25–3:51:56). This page's reading: on his own description the profit comes from other traders' mistakes in the same shares.
+- **Halts.** Shares that move this fast can be halted, and a halted share can reopen "far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). See [[order-types]].
+- **What is missing.** Indicators are "beyond the scope of this book", and his trading plan goes to paying members ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07, 4:19:26).
 
 ### A regulator's case against a course seller
 
@@ -63,19 +84,23 @@ From the same complaint unless marked. These are US rules for stock accounts.
 - Day traders often trade on borrowed money, which raises both gains and losses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 16). See [[leverage]].
 - The FTC alleged that the company advertised starting with as little as $500, and taught customers to "get around" the rule by opening several small accounts or by using foreign brokers that do not follow it ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 14 and 48–49).
 - Cameron's own account matches the last point for himself. He funded his small-account challenge of 2017 at an offshore broker "that was not enforcing the PDT rules" and that offered six times leverage, so that under $600 gave about $3,500 of buying power ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 19:48). He does not say what a customer gives up by using such a broker.
+- His book explains the rule from the customer's side. With $5,000 he could make three day trades in any five days, and above $25,000 the limit no longer applied. He attributes the rule to the Securities and Exchange Commission ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 28:28–28:59). The complaint calls it FINRA's rule and is the stronger source.
+- The book says other countries have different rules, and that "it's possible to open a foreign account with as little as $500 and day trade in the US" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:14:37–1:15:08). It names no country and no broker.
+- On small accounts the book says two things. A $500 account is "like driving your first car", where "the damage is minimal" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:39:26). And with $500 a losing run of eight or ten trades means adding money, and day trading is "the very hardest and the slowest when your account is tiny" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:37:52, 4:11:39).
+- US brokers, he says, offer four times leverage within the day and two times overnight ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:21:38). See [[leverage]].
 
 ## Evidence
 
-Thin. Grimes appeals to statistics without naming them, and the creators give no source. The FTC's complaint adds two findings about one company's customers. The simulator figure is specific and comes from the company's own records, and it measures practice trades. The broker finding concerns real money and comes with no numbers. Both are allegations in a case that was settled without a ruling. Their limits are listed on [[ftc-v-warrior-trading-2022]]. The seller's video of 2024 adds his own results as he states them, and nobody else's.
+Thin. Grimes appeals to statistics without naming them, and the creators give no source. The FTC's complaint adds two findings about one company's customers. The simulator figure is specific and comes from the company's own records, and it measures practice trades. The broker finding concerns real money and comes with no numbers. Both are allegations in a case that was settled without a ruling. Their limits are listed on [[ftc-v-warrior-trading-2022]]. The seller's video of 2024 adds his own results as he states them, and nobody else's. His book adds his first three years, which by his account began with $100,000 and ended behind and in debt ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 22:47, 29:30–31:33).
 
 What the sources share is a direction: nobody in the wiki says day trading pays for most people who try it. That now includes a regulator and, in its own small print, the company that sold the courses. Agreement between unsupported statements proves nothing by itself. The measurement would be in the three studies that small print names, which are not yet read. See [[technical-analysis]] for the same gap.
 
 ## Criticisms and limits
 
 - **A seller of swing-trading courses is saying swing trading is better.** Grimes teaches the daily-chart patterns he favours here.
-- **No costs or taxes.** No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax.
+- **No costs or taxes.** No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax. Cameron's chapter on equipment gives no price for anything, and his break-even arithmetic leaves costs out. See [[risk-reward-ratio]].
 - **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. It is listed as a gap in [[source-suggestions-2026-12]]. The $25,000 rule above is a US rule, and no source says whether anything like it applies to a Swiss resident's account.
-- **Three queued sources are from the other side.** They are videos by Ross Cameron, whose company the FTC's case concerns. A fourth has been read. See [[ross-cameron]].
+- **Two queued sources are from the other side.** They are videos by Ross Cameron, whose company the FTC's case concerns. Two more of his recordings have been read. See [[ross-cameron]].
 - **The regulator's figures are allegations about one seller.** They describe customers of one company, in the US, up to 2021, and were never tested in court. They say nothing about day traders who did not buy that course.
 
 > [!warning] Conflict
@@ -86,10 +111,13 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 > Cameron gives Hart's diagnosis in nearly the same words: traders lose "not because trading is hard" but for want of "a proven strategy" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54). The FTC's allegations run against it. Customers who had bought his strategy and practised it in a simulator mostly lost there as well ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82). That supports Grimes's side as far as it goes: it is one company's customers, and an allegation the company settled without admitting.
 >
 > In 2024 Cameron gives two reasons: no strategy, or a strategy and no discipline to follow it ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 55:33, 57:04). This page's reading: both put the cause in the trader, and in that passage neither is that day trading is hard in itself, which is Grimes's point. The video gives no results but his own.
+>
+> His book of the same year does say it is hard: "how very hard it is to become a good day trader", with the chances "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). It adds lack of aptitude as a reason people fail ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:28:04). That reverses his line of 2020 and moves him toward Grimes on this one point. He gives no figure for it, and his remedy is still a strategy, discipline and a community.
 
 ## Gaps
 
 - Studies of retail day traders' results from brokerage or exchange records. Three are named in the disclaimer the FTC quotes: Barber, Lee, Liu and Odean (2014), Garvey and Murphy (2005), and Jordan and Diltz (2003). They would be tier 2 and are listed in [[source-suggestions-2026-12]].
+- Whether the screen above selects shares that go on rising. It could be tested with price, volume and float data.
 - The SEC and FINRA documents the complaint quotes, read at first hand.
 - Whether a rule like the US minimum of $25,000 for frequent day trading applies to a Swiss resident, for example at [[interactive-brokers]].
 - Broker and regulator disclosures on the share of retail accounts that lose money.
@@ -103,6 +131,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 - [[order-types]]
 - [[investor-behaviour]]
 - [[position-sizing]]: one day trader's rule for size within a day.
+- [[risk-reward-ratio]]: the win rate a target and a stop require.
 - [[finance-video-red-flags]]: how trading courses are sold.
 - [[pullback-to-broken-swing-level]]: a creator's setup sold as a day-trading strategy.
 - [[ross-cameron]]: a seller of day-trading courses, and the US regulator's case against his company.

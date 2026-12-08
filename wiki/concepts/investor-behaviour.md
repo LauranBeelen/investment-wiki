@@ -78,6 +78,14 @@ One day trader's account of himself, at tier 4. Ross Cameron says that when he i
 
 The figures are read from his own screen and cannot be checked, and he sells courses on the trading he describes. See [[ross-cameron]].
 
+His book of the same year names the pattern ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]):
+
+- **"Emotional hijack."** A fight-or-flight state, almost always after a big loss, in which a trader goes on trading to avoid accepting it ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:03:14–3:04:49).
+- **"Revenge trading."** Larger and larger risks after a loss ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:08:29).
+- **Holding a loser.** The thought behind it, he says, is that "a trade is not a loss until you press that sell button" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:10:02). He presents this as the error. Long-term creators offer the same sentence as comfort. See "The overclaims" below.
+- **Impulse.** His own biggest losses, he says, were on trades he jumped into ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:24:59).
+- **A study, at third hand.** He retells from Annie Duke's book "Quit" a study of New York taxi drivers who stopped early on busy days, once they reached a daily earnings goal, and worked long hours on slow days ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:13:09–3:14:09). He uses it against stopping at a daily target on a good day. The study is not named and has not been read. It is listed in [[source-suggestions-2026-12]].
+
 ## Criticisms and limits
 
 ### The overclaims

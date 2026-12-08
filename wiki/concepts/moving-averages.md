@@ -23,6 +23,7 @@ Those posts are the first sources in the wiki that show result tables for any tr
 | A switch for the whole market | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 49:41, 1:25:55, 1:56:23 | A 200-day rule on an index fund as a filter, a benchmark and a fallback |
 | The centre of a channel | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:25:29 | Grimes gauges momentum by whether price reaches the outer band of a Keltner channel drawn around an average |
 | A rough measure of trend, for exits | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:49:43–1:50:44, 2:00:03 | Brandt wants price above rising 8-day and 18-day averages while he holds a long trade, and exits half of it when either turns. He withholds the exact rule |
+| A pullback to buy | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 4:17:21–4:17:53 | "Moving average retracements" are on a day trader's list of patterns with "the highest likelihood of resolving in the right direction". Not defined and not tested. Grimes's tests of averages as levels, below, found nothing special |
 
 ## What the tests show
 

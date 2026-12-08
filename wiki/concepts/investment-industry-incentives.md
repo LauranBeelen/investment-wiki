@@ -72,6 +72,7 @@ The ties recorded on the source pages, by video:
 | [[data-trader-every-trading-strategy\|Data Trader 2024]] | An affiliate link to the charting software used | description |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | His own mentorship programme with trade alerts and a refund offer. A discount link, a free currency-trading course and a paid report | 43:12–44:14; description |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]] | His own company's courses, software and membership. A two-week trial, offered twice and priced at $19 in the description | 22:55, 59:07; description |
+| [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]] | The audiobook itself ($9.95 in the description, free on YouTube), bonus downloads in exchange for contact details, and his company's courses, scanners, chat room and broker guide | 00:00, 1:51:56, 4:19:26, 4:29:50–4:30:52; description |
 
 The two interviews with professionals have ties too. The Wood episode carries a sponsor read for LinkedIn Jobs and links to ARK's own site and report ([[doac-cathie-wood-interview|Wood 2025]], 57:52, description). The Grantham clip has no sponsor and two requests to subscribe ([[doac-grantham-bubble-warning|Grantham 2026]], 16:34, 20:42). See [[diary-of-a-ceo]].
 
@@ -101,6 +102,8 @@ The founder's own account of the business comes from a video of September 2024. 
 - **Advertising against memberships.** He says YouTube advertising pays him little, because his subject is too narrow, and that affiliate links did not cover his costs. So he "had to create" a membership platform ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 14:35–15:39).
 - **Where the fees went.** Into a development team and the company's own software, he says ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 21:23–21:53).
 - **What he leaves out.** What members pay in total, what the company earns, and the case of 2022.
+- **What his book adds.** His first income from the site was affiliate commissions on tools he used, and the chat room became a paid subscription in 2014 "in order to upgrade the chat room features" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:10:58–1:11:29, 1:12:01).
+- **His view of other sellers.** Alert services "wouldn't teach you to develop your own strategy because it would be bad for their business model", and some course sellers "only make money on the courses" without trading profitably ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 28:28, 09:27–09:58). His own book gives a screen and risk rules and keeps the trading plan for members ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:19:26).
 
 **Revenue beside trading profit.** This is the page's own reading, set side by side as the owner chose. The regulator alleged "tens of millions of dollars in revenue" for the company from January 2018 to March 2021 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 25). Cameron says his own trading profit passed $1 million in 2019, a little over three years after he opened the account in January 2017 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 25:03–25:33). Taken together, the two statements say that selling courses brought in far more than his trading made up to 2019. Three caveats:
 

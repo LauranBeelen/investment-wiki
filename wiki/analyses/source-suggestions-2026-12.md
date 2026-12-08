@@ -56,7 +56,7 @@ Queued, with transcripts captured:
 | [[rayner-peter-brandt-interview]] | 2:16 | A veteran chart trader on risk and on how often he is wrong. Read on 2026-12-08 |
 | [[rayner-stock-trading-course]] | 1:37 | The channel's full beginner course, as a statement of what is taught |
 | [[trading-channel-day-trading-strategy]] | 0:45 | One complete rule set, which could become a strategy page to test. Read on 2026-12-08: the rule set is not complete, and it is kept as the idea page [[pullback-to-broken-swing-level]]. Nothing further from this channel is queued |
-| [[cameron-how-to-day-trade-audiobook]] | 4:31 | His whole method in one place, as a book reading |
+| [[cameron-how-to-day-trade-audiobook]] | 4:31 | His whole method in one place, as a book reading. Read on 2026-12-08: a stock screen and risk rules with no entry, stop or target. The trading plan is kept for members |
 | [[cameron-level-2-market-data]] | 0:55 | Order-book mechanics; relevant to how orders fill |
 | [[cameron-biggest-red-day]] | 1:02 | A loss, described by the trader; rare in this genre |
 | [[cameron-why-i-make-youtube-videos]] | 1:00 | His own account of the conflict of interest. Read on 2026-12-08: he says advertising pays little and memberships fund the company, and gives no figure for what they earn |
@@ -163,6 +163,8 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | European regulators' required disclosures of the share of retail accounts that lose money on leveraged products | 1 | Retail outcomes |
 | FTC v. Warrior Trading: complaint and order (2022). Read 2026-12-08: [[ftc-v-warrior-trading-2022]] | 1 | How trading courses are sold. See [[finance-video-red-flags]] and [[ross-cameron]] |
 | Barber, Lee, Liu and Odean, "Do Day Traders Rationally Learn About Their Ability?" (2014); Garvey and Murphy, "The Profitability of Active Stock Traders" (2005); Jordan and Diltz, "The Profitability of Day Traders" (2003). Added 2026-12-08 | 2 | [[day-trading]]: the three studies of day traders' results that Warrior Trading's own disclaimer cites, as quoted in the FTC's complaint |
+| The study of New York taxi drivers' daily earnings goals that Cameron's book retells from Annie Duke's "Quit". The book does not name it, so it has to be identified first. Added 2026-12-08 | 2 | [[investor-behaviour]]: daily targets and when people stop |
+| US exchange and regulator rules on trading halts. Added 2026-12-08 | 1 | [[order-types]]: why a stop does not hold through a halt |
 | SEC, "Day Trading: Your Dollars at Risk" (2005); FINRA's day-trading risk disclosure statement (Rule 2270) and its pattern day trading rule. Added 2026-12-08 | 1 | [[day-trading]]: the regulators' statements the FTC's complaint quotes, at first hand |
 
 **Seventh: data for the tracker.**

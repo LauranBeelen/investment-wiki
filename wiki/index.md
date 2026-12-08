@@ -56,13 +56,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[trading-channel-day-trading-strategy]]: Steven Hart's tutorial on one trend-continuation setup, June 2021. Entry, stop and target are stated; the trend step is judgment by his own account. No evidence, and it ends in a pitch for his mentorship.
 - [[warrior-trading-ftc-settlement-statement]]: Warrior Trading's letter to its customers about that settlement, April 2022. It says the case was about disclaimers and does not mention the payment. Kept as the defendants' side.
 - [[cameron-why-i-make-youtube-videos]]: Ross Cameron on how a trading journal became a company that sells memberships, his own profits year by year as he states them, and a sizing rule of 2024. September 2024. No record in the captions, and it ends in a pitch for a paid trial.
+- [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book "How to Day Trade: The Plain Truth", read aloud, April 2024. A stock screen, twenty risk rules and his own history. No entry, stop or target, and it closes with a membership pitch.
 
 ### Queued
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
-- [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book, read in full, 2024.
 - [[cameron-level-2-market-data]]: Ross Cameron on order-book data, 2016.
 - [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, 2021.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
@@ -120,6 +120,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[mean-reversion-trading]]: Buying short falls for a bounce. One practitioner's account, including his case against stop-losses, and one published test with numbers.
 - [[trend-following-and-breakouts]]: Buying new highs or stocks above a moving average, with exits and ranking as one practitioner recalls them, and breakouts from chart patterns as a futures trader describes them.
 - [[position-sizing]]: How much per trade. Equal sizes, size as the risk control, risk per trade as a share of capital, and the limits different sources use.
+- [[risk-reward-ratio]]: What a trade is meant to make against what it may lose, and the win rate that requires. One seller's arithmetic and four traders' own figures, none with a record.
 - [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
 - [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
@@ -145,7 +146,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
 - [[adam-grimes]]: Discretionary chart trader, author and course seller; what he says he tested, what his blog shows, and how to weigh it.
 - [[peter-brandt]]: Futures trader who uses classical chart patterns; what he says about sizing, stops and decay, and why his record is still a claim.
-- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business and his results, from a 2024 video. Three videos queued.
+- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business, his results and his rules, from a 2024 video and his book. Two videos queued.
 - [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
 - [[rayner-teo]]: Trading creator and interview host; three interviews read, one video queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
