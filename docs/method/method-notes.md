@@ -29,7 +29,7 @@ The captured texts are in `docs/method/raw/`.
 
 ## Where the practice has departed from the note
 
-- **One source at a time.** Karpathy's example flow has the model read a source, discuss the key takeaways with the human, and only then write pages. He prefers one source at a time while staying involved, and says batch ingestion with less supervision is possible ([[karpathy-llm-wiki|Karpathy gist 2026]], section "Operations"). The first video batch here, 23 videos on 2026-12-07 and 2026-12-08, was read and filed with no discussion step.
+- **One source at a time.** Karpathy's example flow has the model read a source, discuss the key takeaways with the human, and only then write pages. He prefers one source at a time while staying involved, and says batch ingestion with less supervision is possible ([[karpathy-llm-wiki|Karpathy gist 2026]], section "Operations"). The first video batch here, 23 videos on 2026-12-07 and 2026-12-08, was read and filed with no discussion step. Since 2026-12-08 the ingest workflow in `CLAUDE.md` has that step: a takeaways note to the owner before anything is filed.
 - **Scope.** For one day the wiki also held these method notes as if they were investing content. They were moved here on 2026-12-08.
 
 ## Karpathy's channel

@@ -71,3 +71,9 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - [[finance-video-red-flags]] stays in the wiki. [[source-suggestions-2026-12]] keeps only the questions about investing sources.
 - Closing the first batch: every ingested source page's "Feeds into" list is rebuilt from the pages that cite it. Two wordings the transcripts do not support are corrected, on [[nischa-changing-how-i-invest]] and [[monthly-index-fund-investing]].
 
+## [2026-12-08] schema | Ingest one source at a time, with a note to the owner first
+
+- Agreed with the owner: each source is read on its own, and the owner gets a note on its takeaways, proposed tier, conflicts of interest and contradictions before any page is filed. Batches only on request.
+- `CLAUDE.md`, "Ingest": the note is now step 3. A confirmed shortlist is read one source at a time.
+- The owner chose the first three queued sources to read: [[rayner-cesar-alvarez-interview]], [[rayner-adam-grimes-interview]], [[rayner-peter-brandt-interview]]. The other ten stay queued.
+

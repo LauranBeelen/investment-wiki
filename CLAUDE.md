@@ -102,29 +102,30 @@ For video and podcast sources:
 
 ### Ingest
 
-One source at a time unless the owner asks for a batch.
+One source at a time, with the owner involved. A batch only when the owner asks for one.
 
 1. Capture the source (see "Capture rules").
 2. Read all of it. For a book or long report, work through it chapter by chapter.
-3. Write `wiki/sources/<slug>.md` from `templates/source.md`: tier, summary, key claims with locators, limits.
-4. Update every concept, entity, strategy and indicator page the source bears on, and create the ones that are missing. Cite the source. Mark contradictions.
-5. Revise `wiki/overview.md` if the big picture moved.
-6. Add new pages to `wiki/index.md`.
-7. Append to `wiki/log.md`.
-8. Run `uv run tools/wiki_lint.py` and `python3 tools/check_locators.py` and fix what they report.
-9. Commit as `ingest: <source title>`.
-10. Tell the owner the main takeaways, which pages changed, and anything that contradicts what the wiki said before.
+3. Before filing anything, send the owner a short note: the main takeaways, the proposed tier and why, conflicts of interest and red flags, what contradicts the wiki, and which pages the source would touch or create. Then wait. File once the owner has replied, and follow what they say about emphasis, tier and scope.
+4. Write `wiki/sources/<slug>.md` from `templates/source.md`: tier, summary, key claims with locators, limits.
+5. Update every concept, entity, strategy and indicator page the source bears on, and create the ones that are missing. Cite the source. Mark contradictions.
+6. Revise `wiki/overview.md` if the big picture moved.
+7. Add new pages to `wiki/index.md`.
+8. Append to `wiki/log.md`.
+9. Run `uv run tools/wiki_lint.py` and `python3 tools/check_locators.py` and fix what they report.
+10. Commit as `ingest: <source title>`.
+11. Tell the owner which pages changed and anything that turned out differently from the note.
 
 A source that is known but not yet read gets a source page with `status: queued` and nothing else.
 
-**Batches.** When the owner hands over many sources at once:
+**Batches.** Only when the owner asks for many sources to be handled at once:
 
 1. Capture all of them first.
 2. Read them in parallel, one reader per source or small group. A reader writes only the source page and reports the claims, conflicts of interest and red flags it found.
-3. Then do steps 4 to 8 once for the whole batch, so that concept pages compare the sources instead of repeating them.
-4. Commit as `ingest: <batch description>` and report as in step 10, including how the sources rate against each other.
+3. Then do steps 5 to 9 once for the whole batch, so that concept pages compare the sources instead of repeating them.
+4. Commit as `ingest: <batch description>` and report the takeaways, the pages changed and how the sources rate against each other.
 
-When the owner points at a whole channel, feed or archive, list what is there, propose a shortlist with reasons, queue it, and read it once the owner has confirmed or trimmed the list.
+When the owner points at a whole channel, feed or archive, list what is there, propose a shortlist with reasons and queue it. Once the owner has confirmed or trimmed the list, read the confirmed sources one at a time.
 
 ### Query
 
