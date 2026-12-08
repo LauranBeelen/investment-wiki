@@ -12,13 +12,17 @@ each is marked where it stood with its address and alternative text.
 The host must be on the cloud environment's allowed list. An existing capture
 is never overwritten: raw files are not edited after capture.
 
-Standard library only.
+The page is downloaded with curl when it is installed, with a browser's
+headers, because some sites refuse a plain script or answer only over HTTP/2.
+Without curl, Python's own client is used. No Python packages are needed.
 """
 
 import datetime
 import html.parser
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -33,6 +37,19 @@ BODY_TAGS = ["article", "main"]
 SKIP = {"script", "style", "noscript", "svg", "form", "nav", "aside", "footer", "button", "iframe"}
 BLOCKS = {"p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "blockquote", "pre", "tr", "figcaption", "dt", "dd"}
 VOID = {"img", "br", "hr", "meta", "link", "input", "source", "wbr", "area", "base", "col", "embed", "track"}
+
+# Some sites answer a plain script with "403 Forbidden" or an error page and
+# serve the article only to a request that carries a browser's headers.
+BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+    "Upgrade-Insecure-Requests": "1",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-User": "?1",
+}
 
 
 class Page(html.parser.HTMLParser):
@@ -143,7 +160,18 @@ class Page(html.parser.HTMLParser):
 
 
 def fetch(url):
-    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (article capture)"})
+    """Download a page. curl is tried first because it speaks HTTP/2, which some sites require."""
+    curl = shutil.which("curl")
+    if curl:
+        command = [curl, "-sS", "-L", "--fail", "--compressed", "--max-time", "60", "-w", "\n%{content_type}"]
+        for name, value in BROWSER_HEADERS.items():
+            command += ["-H", f"{name}: {value}"]
+        done = subprocess.run(command + [url], capture_output=True)
+        if done.returncode == 0:
+            body, _, content_type = done.stdout.rpartition(b"\n")
+            found = re.search(r"charset=([\w-]+)", content_type.decode("ascii", "replace"))
+            return body.decode(found.group(1) if found else "utf-8", errors="replace")
+    request = urllib.request.Request(url, headers=BROWSER_HEADERS)
     with urllib.request.urlopen(request, timeout=60) as response:
         charset = response.headers.get_content_charset() or "utf-8"
         return response.read().decode(charset, errors="replace")
