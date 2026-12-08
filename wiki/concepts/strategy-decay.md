@@ -11,7 +11,7 @@ updated: 2026-12-08
 
 The tendency of a trading rule's advantage, its "edge", to shrink and eventually vanish as more people trade it. This page records one practitioner's account of how that happens and of how hard it is to tell, while trading, that a strategy has stopped working.
 
-The page rests almost entirely on one source, an interview with Cesar Alvarez. He sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
+The page rests mainly on one source, an interview with Cesar Alvarez, with one worked example from a blog post by Adam Grimes. He sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
 
 ## How it works
 
@@ -44,6 +44,19 @@ His own experience, without figures. Strategies he says he has dropped: several 
 
 A second practitioner agrees in one sentence. Adam Grimes says academics publish legitimate research that can be traded, and that "when it's published it usually stops working" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:56:09). He gives no example. He is a discretionary trader with no signals of this kind to protect, so the remark does not carry Alvarez's conflict of interest, but it is no more than a remark.
 
+### A published rule, before and after
+
+The wiki's one worked example. Grimes repeated a rule from an academic paper by Brock, Lakonishok and LeBaron: trade the Dow as its price crosses the 50-day moving average. He shows two equity curves, with $100,000 put on each signal ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 15–17, figures):
+
+| Period | What the curve does |
+|---|---|
+| 1920 to 1986, roughly the period the paper studied | Rises steadily to about $750,000, through the Depression and the Second World War |
+| 1987 to 2010, after it | Swings between about -$25,000 and +$40,000 and ends near where it began |
+
+He offers no explanation, only a warning against putting weight on moving-average crosses. He also says the gap between the S&P 500's returns above and below its 200-day average has faded in recent decades, without showing it ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 12, 14).
+
+What this does and does not show: a rule that worked for 66 years in the data stopped. Whether that is because it became known, because markets changed, or because the earlier result was partly luck, the post cannot say. He gives two charts and no figures, and the paper itself has not been ingested. See [[moving-averages]].
+
 ## Criticisms and limits
 
 - **The argument suits a signal seller.** "Published rules lose their edge" is his stated reason for selling signals without rules ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 31:35–32:07). It also means subscribers cannot test what they buy. The claim may be true and is still convenient.
@@ -67,3 +80,4 @@ For the planned trader this suggests that a tested strategy is not finished work
 - [[mean-reversion-trading]], [[trend-following-and-breakouts]]: the strategy families he describes.
 - [[systematic-investing]]
 - [[investment-industry-incentives]]: other sellers whose advice lines up with their product.
+- [[moving-averages]]

@@ -115,3 +115,15 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - A correction to the takeaways note: the course presentation runs about ten minutes, not nine.
 - Seventeen sources remain queued. Next: the six articles from his blog, read as two groups at the owner's request, moving averages first.
 
+## [2026-12-08] ingest | Four articles on moving averages from Adam Grimes's blog
+
+- Sources, read as one group at the owner's request: [[grimes-death-cross]], [[grimes-death-and-golden-crosses]], [[grimes-200-day-moving-average]], [[grimes-moving-averages-digging-deeper]]. All tier 3, as confirmed by the owner after a takeaways note. Their tables are images; the figures were read from the image host on this date and written onto the source pages.
+- New concept: [[moving-averages]], which gathers the uses of the tool and these tests, with a synthesis.
+- Extended: [[technical-analysis]], [[trend-following-and-breakouts]], [[mean-reversion-trading]] (the wiki's first numbers for a trading rule), [[backtesting-pitfalls]] (method lessons), [[strategy-decay]] (a published rule before and after), [[adam-grimes]], [[price-action-patterns]], [[overview]].
+- Contradictions marked: on [[moving-averages]], Alvarez's 200-day switch against Grimes's "no strong effect", left open because Grimes's table does not test the switch and leans its way; on [[trend-following-and-breakouts]], whether trend rules work on single stocks. The conflict on [[technical-analysis]] over averages as levels now has tests behind one side.
+- The wiki's own reading is kept under a "Synthesis" heading on [[moving-averages]]: "not statistically significant" is not "no effect", and the table's volatility gap is not discussed by its author.
+- The alias "200-day moving average" moved from [[trend-following-and-breakouts]] to [[moving-averages]].
+- Added to the suggested sources: the 1992 paper by Brock, Lakonishok and LeBaron that one post repeats a rule from.
+- Tool: `tools/check_locators.py` now also checks paragraph numbers cited from captured articles.
+- Thirteen sources remain queued. Next: the two Fibonacci articles from the same blog.
+

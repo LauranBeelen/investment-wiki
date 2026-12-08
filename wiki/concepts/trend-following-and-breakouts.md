@@ -1,7 +1,7 @@
 ---
 type: concept
 title: Trend following and breakouts
-aliases: ["trend following", "breakout trading", "momentum trading", "200-day moving average"]
+aliases: ["trend following", "breakout trading", "momentum trading"]
 tags: [trading, systematic, momentum]
 created: 2026-12-08
 updated: 2026-12-08
@@ -42,7 +42,9 @@ A 200-day moving average of an index appears three times in the interview, as a 
 
 He does not state the rule. The usual reading, hold the fund while its price is above the average and step aside when it is below, is general knowledge (unsourced).
 
-A second practitioner bears on this. Adam Grimes says there is "no statistical edge to a moving average" and that he has not entered a trade at one in 15 years ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57–1:10:28). He is speaking of a moving average as a level to buy at on a single chart. Alvarez uses one as a switch for the whole market, which is a different claim, and the Grimes interview does not address it. Two articles in which Grimes tests the 200-day average are queued: [[grimes-200-day-moving-average]] and [[grimes-moving-averages-digging-deeper]]. The conflict over moving averages as levels is on [[technical-analysis]].
+A second practitioner bears on this. Adam Grimes says there is "no statistical edge to a moving average" and that he has not entered a trade at one in 15 years ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57–1:10:28). He is speaking of a moving average as a level to buy at on a single chart. Alvarez uses one as a switch for the whole market, which is a different claim, and the Grimes interview does not address it. The conflict over moving averages as levels is on [[technical-analysis]].
+
+His blog gives the one table the wiki has on the switch itself. From 1961 to 2014 the S&P 500 returned an annualized 11.0% on days above its 200-day average and 2.1% on days below, with standard deviations of 12.3% and 22.2%. He calls the gap in returns statistically insignificant and says it has faded in recent decades, which he does not show ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 11–14, table). The table sorts days; it does not simulate the rule Alvarez describes. The two men's statements are set against each other on [[moving-averages]].
 
 ## Evidence
 
@@ -61,11 +63,16 @@ None is shown.
 - **Chart tools without tests.** New highs and moving averages are among the tools on [[technical-analysis]], where the wiki holds no test of any of them. Alvarez says he tests everything and shows nothing.
 - **Momentum at market scale.** Jeremy Grantham describes buying what is rising as what feeds bubbles ([[doac-grantham-bubble-warning|Grantham 2026]], 18:06). See [[market-bubbles]].
 
+> [!warning] Conflict
+> Grimes writes that short-term mean reversion in single stocks "is also why quantitative trend following systems have trouble with individual stocks" ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 13). Alvarez trades trend following and breakout strategies on single stocks and describes them as part of his mix ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:00:33–1:01:37).
+>
+> They may not be describing the same horizon. Grimes's tests measure the days after a sharp close. Alvarez's rules aim at gains of 50% or more and give a breakout about six months, and he reports that one breakout strategy of his did fail. Neither shows a test of a trend rule on stocks, so neither is stronger. The research on momentum listed in [[source-suggestions-2026-12]] is where this would be settled.
+
 ## Gaps
 
 - Published tests of momentum and trend following, which exist in the research literature. Titles are suggested in [[source-suggestions-2026-12]].
 - A tested, exactly stated moving-average rule, with costs and taxes.
-- Grimes's published tests of moving-average crossovers, also queued: [[grimes-death-cross]] and [[grimes-death-and-golden-crosses]].
+- A simulation of the 200-day switch with costs, dividends and the return on cash. See [[moving-averages]].
 
 ## Related
 
@@ -75,3 +82,4 @@ None is shown.
 - [[time-in-the-market]]: the case against stepping in and out of the market.
 - [[backtesting-pitfalls]]
 - [[price-action-patterns]]: joining a move by judgment.
+- [[moving-averages]]: uses and tests of the tool itself.

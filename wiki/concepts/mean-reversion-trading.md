@@ -11,7 +11,7 @@ updated: 2026-12-08
 
 A short-term approach that buys a stock after a brief fall, on the expectation that the price returns to where it was heading, and sells on the bounce. On the short side it sells a stock after a sharp rise. Holding periods are days.
 
-Everything here comes from one interview with Cesar Alvarez, who traded little else for his first eight years and sells signals for strategies of this kind. See [[cesar-alvarez]]. He describes the family and withholds the rules, so nothing on this page can be tested as it stands.
+Most of this page comes from one interview with Cesar Alvarez, who traded little else for his first eight years and sells signals for strategies of this kind. See [[cesar-alvarez]]. He describes the family and withholds the rules. The one set of numbers comes from a blog post by a different trader, Adam Grimes, who found the effect while testing something else.
 
 ## How it works
 
@@ -34,6 +34,29 @@ The conflict with sources that put a stop on every position is marked on [[order
 
 ## Evidence
 
+### A published test
+
+Adam Grimes tested a rule with one condition: buy a stock at the close when it closes below the previous day's low, and sell short when it closes above the previous day's high. He ran it on 600 stocks over ten years and on futures and currencies ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 12–14). Excess return over each market's normal return, in basis points (hundredths of a percent), after the number of days shown ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], table 16.17):
+
+| Days after | Stocks, buy | Stocks, sell | Futures, buy | Futures, sell | Currencies, buy | Currencies, sell |
+|---|---|---|---|---|---|---|
+| 1 | 9.1** | -8.9** | 1.6 | -3.3* | 1.8 | -2.8* |
+| 5 | 20.7** | -23.5** | 0.7 | -2.1 | -2.7 | 0.0 |
+| 10 | 17.9** | -35.1** | 0.1 | -4.4 | -5.3 | 0.9 |
+| 20 | 12.4** | -48.0** | -3.6 | 3.8 | -11.8* | 3.1 |
+
+Two stars mark significance at the 0.01 level and one star at 0.05, as printed.
+
+- In stocks the effect is statistically significant at every horizon and small: about a fifth of one percent over five days on the buy side, before any costs.
+- In futures and currencies there is almost nothing. He says these markets come closer to a random walk than stocks do ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 15).
+- He arrived here from a test of moving averages. Buying the first close below an average gave a similar pattern, and removing the average left it intact ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 12–13). See [[moving-averages]].
+- A related observation from another post: in the days after a "death cross", which fires after falling prices, stocks closed higher 55% to 61% of the time against a normal 50.6% ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 13, table).
+- The sample contains no company that was delisted or went bankrupt, as he says himself ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 17). That flatters a rule that buys falling stocks.
+
+This agrees with Alvarez on stocks and on currencies, where he has not seen mean reversion work. It differs on futures, where Alvarez says he has seen it work in tests for clients and Grimes's one rule shows nothing. The two are not testing the same rule, and neither shows enough to say more.
+
+### Alvarez's account
+
 - His account of results: from 2003 to 2008, winners of 10% to 30% were common and his account moved 5% in a day ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:20–38:51). No figures are shown.
 - The edge has shrunk since, as more people trade it ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 55:22). See [[strategy-decay]].
 - Outside the US he believes it is stronger. He has tested Canada, where the individual trades are good and there are too few stocks to fill a portfolio. For Australia he relies on what others tell him ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:07:17–1:08:52).
@@ -41,7 +64,8 @@ The conflict with sources that put a stop on every position is marked on [[order
 
 ## Criticisms and limits
 
-- **One conflicted source.** He sells mean reversion signals and co-wrote books promoting the approach with Connors ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 47:40–48:10).
+- **The numbers are thin.** One blog post, one simple rule, ten undated years, no failed companies and no costs. An excess of 20 basis points over five days has to pay for two trades.
+- **A conflicted main source.** He sells mean reversion signals and co-wrote books promoting the approach with Connors ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 47:40–48:10).
 - **Large single losses.** By his own account a long position can lose 75% and a short position can double against the trader overnight ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 39:23, 59:29).
 - **Hard to follow.** He ranks it as harder to trade than trend following, because the trader buys what is falling ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 54:50–55:22).
 - **Variants are not diversification.** He once traded four mean reversion strategies and concluded they were one, since they triggered together ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 40:56–41:26).
@@ -50,7 +74,7 @@ The conflict with sources that put a stop on every position is marked on [[order
 
 ## Gaps
 
-- Any published test of a short-term reversal rule, with costs.
+- A published test of a short-term reversal rule that includes costs and companies that failed. The one test here has neither.
 - The books Alvarez wrote with Connors, which he says contain rules that were public and later stopped working.
 
 ## Related
@@ -60,3 +84,5 @@ The conflict with sources that put a stop on every position is marked on [[order
 - [[backtesting-pitfalls]]
 - [[technical-analysis]]: the chart indicators that short-term traders use.
 - [[larry-connors]]
+- [[moving-averages]]: the test that turned out to be measuring mean reversion.
+- [[adam-grimes]]

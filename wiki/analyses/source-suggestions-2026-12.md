@@ -65,14 +65,14 @@ Queued, with transcripts captured:
 | [[nischa-financial-literacy-54-minutes]] | 0:55 | Her summary of the checklist; probably repeats what is already here |
 | [[nischa-how-to-invest-for-beginners]] | 0:19 | Her October 2026 guide; a check on whether her advice moved |
 
-Added on 2026-12-08, after the owner allowed the host `www.adamhgrimes.com`: six articles from Adam Grimes's blog. In [[rayner-adam-grimes-interview]] he says that the tests behind his statements are published there. The blog's own list of posts held 896 entries on that day. These six cover the two statements that bear most on the wiki, on moving averages and on Fibonacci levels. Their text is captured. Their charts and tables are images on a second host, `storage.ghost.io`, and are not captured.
+Added on 2026-12-08, after the owner allowed the host `www.adamhgrimes.com`: six articles from Adam Grimes's blog. In [[rayner-adam-grimes-interview]] he says that the tests behind his statements are published there. The blog's own list of posts held 896 entries on that day. These six cover the two statements that bear most on the wiki, on moving averages and on Fibonacci levels. Their text is captured. Their charts and tables are images on a second host, `storage.ghost.io`, which was allowed the same day; the images are read from there at ingest and not stored.
 
 | Source page | Words, about | Why this one |
 |---|---|---|
-| [[grimes-200-day-moving-average]] | 1,200 | His own test of the 200-day moving average, which the Alvarez interview uses as a switch for the whole market (see [[trend-following-and-breakouts]]) |
-| [[grimes-moving-averages-digging-deeper]] | 1,800 | The follow-up to [[grimes-200-day-moving-average]], written to give more detail on the same tests |
-| [[grimes-death-cross]] | 1,300 | A test of the "death cross" signal, prompted by one approaching in the Russell 2000 index |
-| [[grimes-death-and-golden-crosses]] | 1,400 | The follow-up to [[grimes-death-cross]]; its opening says the first post found a short-term signal for the death cross and none for the golden cross, so it may show where he did find something |
+| [[grimes-200-day-moving-average]] | 1,200 | His own test of the 200-day moving average, which the Alvarez interview uses as a switch for the whole market (see [[trend-following-and-breakouts]]). Read on 2026-12-08 |
+| [[grimes-moving-averages-digging-deeper]] | 1,800 | The follow-up to [[grimes-200-day-moving-average]], written to give more detail on the same tests. Read on 2026-12-08 |
+| [[grimes-death-cross]] | 1,300 | A test of the "death cross" signal, prompted by one approaching in the Russell 2000 index. Read on 2026-12-08 |
+| [[grimes-death-and-golden-crosses]] | 1,400 | The follow-up to [[grimes-death-cross]]; its opening says the first post found a short-term signal for the death cross and none for the golden cross, so it may show where he did find something. Read on 2026-12-08 |
 | [[grimes-testing-fibonacci-part-1]] | 1,200 | The data and charts of his test of Fibonacci retracement ratios; the wiki's only statement on Fibonacci so far is an untested one from a tier 4 glossary video (see [[technical-analysis]]) |
 | [[grimes-fibonacci-conclusions-part-2]] | 1,300 | The conclusions he draws from the test in [[grimes-testing-fibonacci-part-1]] |
 
@@ -134,6 +134,7 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Source | Tier | Fills |
 |---|---|---|
 | Fama and French (1992, 1993); Jegadeesh and Titman (1993); Carhart (1997) | 2 | Factor premia |
+| Brock, Lakonishok and LeBaron, "Simple Technical Trading Rules and the Stochastic Properties of Stock Returns" (1992), the paper whose moving-average rule Grimes repeats, and later studies of whether its rules kept working. Added 2026-12-08 | 2 | [[moving-averages]], [[strategy-decay]] |
 | Asness, Moskowitz and Pedersen, "Value and Momentum Everywhere" (2013); Hurst, Ooi and Pedersen on a century of trend following | 2 | Momentum and trend, with tests |
 | Antti Ilmanen, "Expected Returns" | 2 | Return sources across asset classes |
 | Harvey, Liu and Zhu on the multiplicity of published factors; Bailey and López de Prado, "The Deflated Sharpe Ratio" | 2 | How backtests mislead |

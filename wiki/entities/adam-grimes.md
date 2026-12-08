@@ -14,7 +14,7 @@ updated: 2026-12-08
 
 ## What it is
 
-A discretionary chart trader, author and seller of trading courses, known in the wiki through one long interview. He is useful mainly for what he says did not survive his own tests. He teaches chart reading for a living, so those negative statements run against his interest. Nothing about his results has been verified.
+A discretionary chart trader, author and seller of trading courses, known in the wiki through one long interview and four posts from his blog. He is useful mainly for what he says did not survive his own tests. He teaches chart reading for a living, so those negative statements run against his interest. Nothing about his results has been verified.
 
 ## Key facts
 
@@ -32,13 +32,14 @@ All from his own account in the interview.
 
 - Trading courses through his company MarketLife Trading, among them "Tradecraft", launched in 2023 and presented at length in the interview ([[rayner-adam-grimes-interview|Grimes 2023]], 1:42:34–1:52:33, 2:04:36).
 - "Power levels", a published set of support and resistance levels ([[rayner-adam-grimes-interview|Grimes 2023]], 1:57:11).
-- His blog, which he describes as free and as holding nearly all of his statistical research ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of its articles are queued; see [[source-suggestions-2026-12]].
+- His blog, which he describes as free and as holding nearly all of his statistical research ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Four of its posts on moving averages have been read and two on Fibonacci levels are queued; see [[source-suggestions-2026-12]]. One post links to his book on Amazon with an affiliate tag ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 7).
 
 Anything he says about how traders should learn, or about the value of his patterns, is said by someone who sells that instruction.
 
 ## What sources say
 
 - **Tools that showed no edge in his tests:** buying at a moving average, Fibonacci levels, published pivot levels, and the visual quality of his own setups. See [[technical-analysis]].
+- **Moving averages, with tables.** Four blog posts from 2014 test averages as levels, as crossover signals and as a dividing line for index returns. They are the first result tables in the wiki. See [[moving-averages]]. The posts are more careful than the interview: there he says moving averages have no statistical edge, and in the post on the 200-day average he writes that the results "are not crystal clear" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 18).
 - **Discretion against systems:** his own discretionary results were better than his systems, and he cannot reduce his method to rules. See [[discretionary-trading]].
 - **Patterns:** the failure test, the pullback, the complex pullback and the "anti" or snap pullback. See [[price-action-patterns]].
 - **Trade management:** stops outside the pattern, tightened and almost never widened, with profits often taken at one unit of risk. See [[order-types]] and [[position-sizing]].
@@ -53,3 +54,4 @@ How he compares with the wiki's other practitioner, [[cesar-alvarez]]: both say 
 - [[larry-connors]]: co-author of the book the "anti" pattern comes from.
 - [[cesar-alvarez]]
 - [[technical-analysis]], [[discretionary-trading]], [[price-action-patterns]], [[day-trading]]
+- [[moving-averages]], [[mean-reversion-trading]], [[backtesting-pitfalls]]: where his published tests are used.

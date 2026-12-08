@@ -59,9 +59,28 @@ A chart trader, Adam Grimes, adds a standard for claims that some price level ma
 
 He shows none of these tests in the interview. See [[technical-analysis]] for the list of what he says failed.
 
+## Lessons from a set of published tests
+
+Grimes's four blog posts on moving averages show their method as they go. The points below are his, with the place each is made. The tests themselves are on [[moving-averages]].
+
+- **Compare with the market's normal return, not with zero.** An index that rises 10% in an average year will be "up after the signal" most of the time whatever the signal is ([[grimes-death-cross|Grimes Sep 2014a]], para. 6).
+- **Report several horizons.** Quoting only the window that looks good is a common fault ([[grimes-death-cross|Grimes Sep 2014a]], para. 5).
+- **Report significance.** Without a p-value or a t-value, "up Y% of the time after the event" says little, since market data is mostly noise ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], paras. 10–12).
+- **Distrust small samples.** A one-week effect found in 19 events on one index was absent in 56 events on another ([[grimes-death-cross|Grimes Sep 2014a]], para. 10; [[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3).
+- **Large stock samples are smaller than they look.** Stocks move together, so thousands of signals may reflect a handful of market days ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 9).
+- **Long histories may not resemble the present** ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 5).
+- **Check how the event day is classified.** Counting the day of a crossing in the wrong group produced widely quoted figures that were far too large ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 13).
+- **Run the test without the tool.** His moving-average result survived the removal of the moving average, which showed that the average was not the cause ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 12–13).
+- **Do not pick examples.** A few chosen charts can "show" that anything works ([[grimes-death-cross|Grimes Sep 2014a]], para. 16).
+- **Looking at each event invites curve fitting** ([[grimes-death-cross|Grimes Sep 2014a]], para. 13).
+- **Say what the sample leaves out.** His stock sample has no failed companies, and he says so ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 17).
+- **"Trust me" is not an argument**, which he says while withholding most of his own detail ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 8).
+
+These posts also show the limits of such tests. A result that is "not statistically significant" has not been shown to be zero; see the synthesis on [[moving-averages]].
+
 ## Evidence
 
-None is shown. These are one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
+For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
 
 ## Criticisms and limits
 
@@ -89,3 +108,4 @@ None is shown. These are one practitioner's working habits, described from memor
 - [[technical-analysis]]: chart tools, none of which the wiki holds a test for.
 - [[llm-trading-agents]]: a trading setup with nothing to backtest.
 - [[discretionary-trading]]: a method its own user says cannot be backtested.
+- [[moving-averages]]: four posts that apply these points.

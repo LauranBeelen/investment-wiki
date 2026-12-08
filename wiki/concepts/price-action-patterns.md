@@ -85,7 +85,7 @@ Nothing here can become a strategy page. A strategy page needs rules that could 
 ## Gaps
 
 - A published, exactly specified test of any pullback or failed-breakout rule, with costs.
-- Grimes's own published statistics. Six articles from his blog are queued; see [[source-suggestions-2026-12]].
+- Grimes's own published statistics on these patterns. The blog posts read so far test moving averages, not the patterns; see [[moving-averages]].
 - The book "Street Smarts", for the original definition of the "anti".
 
 ## Related

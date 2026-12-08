@@ -1,0 +1,122 @@
+---
+type: concept
+title: Moving averages
+aliases: ["moving average", "200-day moving average", "50-day moving average", "simple moving average", "SMA", "death cross", "golden cross", "moving average crossover"]
+tags: [trading, technical-analysis, trend-following, backtest]
+created: 2026-12-08
+updated: 2026-12-08
+---
+
+# Moving averages
+
+A moving average is the average of the last N closing prices, recalculated each day, so that it trails the price as a smoothed line (unsourced; no source in the wiki defines it). The 50-day and 200-day averages are the ones most often quoted. This page gathers the ways sources use a moving average and the one set of tests the wiki holds, from four blog posts by Adam Grimes.
+
+Those posts are the first sources in the wiki that show result tables for any trading tool. They are one author's self-published work; see [[adam-grimes]] and "Criticisms and limits".
+
+## How it is used
+
+| Use | Who | What is claimed |
+|---|---|---|
+| A level where price turns | Creator videos; see [[technical-analysis]] | Price tends to stop or bounce at the average |
+| A crossover signal | Financial media, as quoted by Grimes | The 50-day average falling below the 200-day, a "death cross", warns of a bear market; the reverse, a "golden cross", is the buy signal ([[grimes-death-cross\|Grimes Sep 2014a]], paras. 3–4) |
+| An entry condition for a stock | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 1:00:33–1:01:37 | Trend following buys a stock that is above its average. See [[trend-following-and-breakouts]] |
+| A switch for the whole market | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 49:41, 1:25:55, 1:56:23 | A 200-day rule on an index fund as a filter, a benchmark and a fallback |
+| The centre of a channel | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:25:29 | Grimes gauges momentum by whether price reaches the outer band of a Keltner channel drawn around an average |
+
+## What the tests show
+
+All four posts are by Grimes, written in September and October 2014.
+
+### As a level: nothing special
+
+He tests what happens after price closes through an average, buying the first close below it and selling short the first close above, in 600 stocks over ten years and in futures and currencies ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 2–5, 14).
+
+- In stocks there is a small, statistically significant pattern, for the 50-day and the 200-day average alike. He says every period from 10 to 200 looks the same, simple or exponential, without showing those ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11).
+- In futures and currencies there is "no predictable pattern" ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 10).
+- He then removes the average and fades any close outside the previous day's range. Stocks show the same pattern ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 12–13). The numbers are on [[mean-reversion-trading]].
+- His conclusion: "absolutely no evidence validating moving averages as important levels". What the first test measured was short-term mean reversion in stocks ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 11, 13).
+
+This control, running the test again without the tool, is recorded on [[backtesting-pitfalls]].
+
+### Crossovers: one weak result, not repeated
+
+Difference between the index's average return after a cross and its normal return over the same number of trading days ([[grimes-death-cross|Grimes Sep 2014a]], tables after paras. 8 and 11; [[grimes-death-and-golden-crosses|Grimes Sep 2014b]], tables after para. 2):
+
+| Index and period | Events | 5 days | 20 days | 60 days | 125 days | 252 days |
+|---|---|---|---|---|---|---|
+| Russell 2000, 1988–2014, death cross | 19 | -2.12% | -1.32% | -1.17% | 2.10% | 1.93% |
+| Russell 2000, 1988–2014, golden cross | 19 | -0.30% | -0.83% | -1.82% | -1.97% | 2.15% |
+| Dow, 1925–2014, death cross | 56 | -0.05% | -0.51% | 0.37% | -0.35% | -3.66% |
+| Dow, 1925–2014, golden cross | 56 | -0.09% | -0.58% | -0.78% | -1.19% | -1.62% |
+
+- He calls the one-week fall after a death cross in the Russell 2000 statistically significant, without a test statistic, and says it may be chance ([[grimes-death-cross|Grimes Sep 2014a]], paras. 10, 13).
+- On the Dow, with three times the events, he finds "no effect at all" and says none of the differences is significant ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3).
+- On 100 stocks over ten years there is "no clear and strong effect" ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 7).
+- His conclusion is that the crosses deserve no attention ([[grimes-death-cross|Grimes Sep 2014a]], para. 16).
+
+### Above or below the 200-day average
+
+S&P 500, 1961 to October 2014, days sorted by whether the index was above or below its 200-day average ([[grimes-200-day-moving-average|Grimes Oct 2014a]], table after para. 9):
+
+| | All days | Above | Below |
+|---|---|---|---|
+| Days | 13,591 | 9,397 | 4,194 |
+| Return, annualized | 8.2% | 11.0% | 2.1% |
+| Standard deviation | 16.0% | 12.3% | 22.2% |
+| p-value, as printed | | 0.3877 | 0.3261 |
+
+- He calls the difference in returns weak and "quite likely to be due to luck of the draw" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 11).
+- He reports similar figures for the Dow since 1925 and says the difference has all but vanished in the last one or two decades, without a table ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 12, 14).
+- He concedes that the result is "not crystal clear" and that a believer could read the table as a small effect ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 14, 18).
+- He warns that much larger figures in circulation, such as 23.5% above and -19.5% below, come from assigning the day of the crossing to the wrong group ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 13).
+
+### A crossover rule over ninety years
+
+He repeated one rule from an academic paper by Brock, Lakonishok and LeBaron: trade the Dow as price crosses its 50-day average. From 1920 to 1986, roughly the paper's period, the rule's equity curve climbs steadily. From 1987 to 2010 it goes nowhere ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 15–17, figures). See [[strategy-decay]].
+
+## Synthesis
+
+Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-interview]] and [[rayner-cesar-alvarez-interview]]. This is the wiki's reading, not a source's.
+
+- **As a level and as a crossover signal, the only tests in the wiki find nothing.** The creator videos that teach these uses show no test at all. This is as settled as anything in the wiki's trading pages, which is not very: one author, no costs, no replication.
+- **As a switch for the whole market, the question is open.** The one table leans the switch's way, with a higher return and a much lower volatility above the average. Its author says the return gap is indistinguishable from chance. Both can be true: a p-value of 0.39 means the data cannot rule out luck, not that the gap is zero.
+- **The table does not test a switch.** It sorts days. It does not simulate holding the index above the average and cash below, with trading costs, dividends and interest on the cash.
+- **Volatility is the part nobody argues about.** 12.3% against 22.2% is a large difference and Grimes does not discuss it. Whether lower volatility is worth a possibly lower return is a different question from whether the average predicts returns.
+- **The interview is more sweeping than the posts.** In 2023 he says "there's just no statistical edge to a moving average" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57). In 2014 he writes that the results "are not crystal clear" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 18).
+
+> [!warning] Conflict
+> Cesar Alvarez keeps a 200-day moving average rule on an index fund as one of his strategies and as the fallback if his others stop working ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:25:55, 1:56:23). Adam Grimes writes that there is "no strong effect from price crossing the 200 day moving average" and "really appears to be no effect at all" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 18).
+>
+> Neither is clearly stronger. Both are tier 3. Grimes shows a table and Alvarez shows nothing, but Grimes's table does not test the rule Alvarez describes, and its figures lean Alvarez's way. Alvarez himself calls the rule "brain dead" and uses it as a low bar, not as an edge. What would settle it is a simulation of the rule with costs, or published research on trend rules for indexes; see "Gaps".
+
+## Criticisms and limits
+
+- **One author, self-published.** No review, no code, no data, and nobody in the wiki has repeated any of it.
+- **No costs anywhere.** Every figure is a raw price return.
+- **Survivorship in the stock sample.** It contains no company that later failed, by his own statement ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 17).
+- **Samples end in 2014**, and the stock sample covers about ten years that he does not date.
+- **Partly unshown.** The other periods, the exponential averages and the fading of the 200-day effect are reported in words.
+- **Significance is handled unevenly.** Two posts give p-values or significance marks. Two tell the reader what is significant.
+- **He has a view.** The posts open with the conclusion that popular tools are "meaningless" ([[grimes-death-cross|Grimes Sep 2014a]], para. 1). The tests support much of that, and the 200-day table less than he says.
+
+## In practice
+
+A moving-average rule is one of the few ideas on the wiki's trading pages that can be written down exactly. That makes it a candidate for the first strategy page to be specified and tested once the project has a testing tool: the test would settle the open question above for the project's own purposes, and would exercise the tool on a rule simple enough to check by hand. This is a note about what can be tested, not a recommendation to trade it.
+
+## Gaps
+
+- Brock, Lakonishok and LeBaron's paper itself, and later research on whether its rules kept working. Listed in [[source-suggestions-2026-12]].
+- Research on trend rules applied to indexes and asset classes, with costs.
+- A simulated 200-day switch with costs, dividends and the return on cash.
+- Anything after 2014.
+- Whether the lower volatility above the average is stable across periods and countries. Nothing on Swiss or European indexes.
+
+## Related
+
+- [[technical-analysis]]: the wider toolkit, and the conflict over moving averages as levels.
+- [[trend-following-and-breakouts]]: how Alvarez uses averages.
+- [[mean-reversion-trading]]: what the level test actually found.
+- [[backtesting-pitfalls]]: the method lessons in these posts.
+- [[strategy-decay]]: the rule that stopped working.
+- [[time-in-the-market]]: the case against stepping in and out.
+- [[adam-grimes]], [[cesar-alvarez]]
