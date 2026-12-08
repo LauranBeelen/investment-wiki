@@ -9,9 +9,9 @@ caption block or of a chapter in raw/transcripts/<source-slug>-raw.md.
 Source pages are skipped unless --all is given, because they cite their own
 transcript without a link.
 
-A citation of a captured article looks like ([[source-slug|Short name]], para. 12),
+A citation of a captured article or filing looks like ([[source-slug|Short name]], para. 12),
 also "paras. 3–5" or "paras. 3 and 7". Each number must be a numbered paragraph
-in raw/articles/<source-slug>-raw.md.
+in raw/articles/<source-slug>-raw.md or raw/filings/<source-slug>-raw.md.
 
 Exit status is 1 if any locator is not found.
 """
@@ -50,9 +50,10 @@ def main() -> int:
         valid[path.stem[: -len("-raw")]] = stamps
 
     paragraphs: dict[str, set[int]] = {}
-    for path in (root / "raw" / "articles").glob("*-raw.md"):
-        text = path.read_text(encoding="utf-8")
-        paragraphs[path.stem[: -len("-raw")]] = {int(n) for n in re.findall(r"^\[(\d+)\] ", text, re.M)}
+    for kind in ("articles", "filings"):
+        for path in (root / "raw" / kind).glob("*-raw.md"):
+            text = path.read_text(encoding="utf-8")
+            paragraphs[path.stem[: -len("-raw")]] = {int(n) for n in re.findall(r"^\[(\d+)\] ", text, re.M)}
 
     total = bad = ptotal = pbad = 0
     for path in sorted((root / "wiki").rglob("*.md")):
