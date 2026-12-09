@@ -7,7 +7,7 @@ updated: 2026-12-09
 
 # Overview
 
-The wiki rests on 42 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, two circulars of the Swiss Federal Tax Administration, and one Swiss federal act. Another 5 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 42 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, two circulars of the Swiss Federal Tax Administration, and one Swiss federal act. Another 5 videos and one Swiss federal act, the Act on Direct Federal Tax, are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 

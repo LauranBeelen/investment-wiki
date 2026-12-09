@@ -335,3 +335,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Found while filing and not in the takeaways note: the circular's first letter of the list names banks and the National Bank, while the act's present wording adds bank-like finance companies; a resident adviser or asset manager who arranges trades is a dealer under the list, which limits the reading on a broker abroad to trades the account holder places directly.
 - Five videos remain queued.
 
+
+## [2026-12-09] ingest | queue the Swiss Federal Act on Direct Federal Tax
+
+- The owner approved reading the Federal Act on Direct Federal Tax for the articles on income from securities. No new host was needed: the act is on Fedlex.
+- Fedlex's data service listed the consolidated versions of the act (SR 642.11). The newest whose date has passed is that of 2 September 2026. Versions dated 1 January 2027, 2028 and 2029 are already published ahead of their dates. The files exist in German, French and Italian and not in English.
+- Captured: [[swiss-direct-federal-tax-act-2026]], the German text of the version of 2 September 2026, whole: 240 articles, about 35,400 words, in 974 paragraphs numbered at capture, footnotes included. The capture was made from the web version and checked against it: the letters and the digits are the same, in order. The two formulas that Art. 22 prints as images are not captured.
+- The four versions were compared article by article. 2027 changes only indexed franc amounts and one procedural paragraph. 2028 lengthens the carry-forward of business losses from seven years to ten. 2029 ends the taxation of the rental value of a home one lives in and rewrites the deduction for private debt interest. Eight articles of the 2028 and 2029 versions were added to the capture as paragraphs 975 to 1018. They are not in force; whether and how to cite them is put to the owner in the takeaways note.
+- The three PDFs, the versions of 2 September 2026, 1 January 2028 and 1 January 2029, are in the Drive folder.
+- Read in part: the articles on the income tax of natural persons in full; the parts on companies, on tax withheld at source, on procedure and on penalties only where they touch securities. Not filed: the takeaways note is with the owner.
