@@ -244,3 +244,16 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Added to the suggested sources: two papers on what traders do after a loss.
 - All four of Cameron's captured recordings are now read. Five videos remain queued.
 
+## [2026-12-09] schema | article capture: several pages in one file, sections by id, badly nested pages
+
+- `tools/article_capture.py --into slug URL [URL ...]` writes several pages of one site to a single capture as numbered parts, with paragraph numbers that run on, so that one source page can cite all of them. `CLAUDE.md` names the new form under "Where sources come from".
+- A URL that ends in `#name` captures only the element with that id. It is for a long reference page of which a few sections are wanted.
+- The capture now ends at the end tag that matches the article body, where it used to count every tag. One fee page of the broker's site is badly nested, and the old count stopped halfway down it. A table row with empty cells no longer gets a paragraph number. Four earlier captures were run again as a test and came out the same.
+
+## [2026-12-09] ingest | queue: Interactive Brokers website (December 2026)
+
+- Captured as the owner approved, after the last Cameron recording: [[interactive-brokers-website-2026-12]], status queued. Thirty pages as 39 parts, about 51,000 words: the pages on who serves a Swiss resident and how assets are protected, commissions on stocks and currencies, other fees, market data prices, margin and interest rates, funds a retail client may not buy, order routing, nine order types, paper trading and the programming interfaces.
+- `www.interactivebrokers.com`, `www.interactivebrokers.co.uk` and `ibkb.interactivebrokers.com` were added to the environment's allowed hosts with the owner's approval. The third, the knowledge base, redirects to `www.ibkr.info`, which is not allowed, so nothing from it is captured.
+- Not captured: the commission pages for options, futures, bonds and funds; the rest of the order type catalogue (about 100 entries); the reference documentation of the programming interfaces; the client agreements, which are PDFs; the pages' images, among them the table of ticks that compares the three interfaces.
+- Nothing is filed on topic pages yet. The takeaways note goes to the owner first. Five videos and this capture are queued.
+

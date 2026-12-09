@@ -7,7 +7,7 @@ updated: 2026-12-09
 
 # Overview
 
-The wiki rests on 37 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings and one company statement. Another 5 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 37 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings and one company statement. Another 5 videos and one set of pages from a broker's website are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 

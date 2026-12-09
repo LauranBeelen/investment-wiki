@@ -4,10 +4,20 @@
 Usage:
     python3 tools/article_capture.py URL=slug [URL=slug ...]
 
+    python3 tools/article_capture.py --into slug [--title "Title"] URL [URL ...]
+
 For each pair, downloads the page, takes the text of its article body and
 writes raw/articles/<slug>-raw.md. Paragraphs are numbered in square brackets
 so that a wiki page can cite one, e.g. "para. 12". Images are not downloaded;
 each is marked where it stood with its address and alternative text.
+
+With --into, several pages of one site are written to a single file as parts
+1, 2, 3 and so on, and the paragraph numbers run on from one part to the next,
+so that one source page can cite all of them. Nothing is written unless every
+page was read.
+
+A URL that ends in #name captures only the element whose id is that name. It
+is meant for a long reference page of which a few sections are wanted.
 
 The host must be on the cloud environment's allowed list. An existing capture
 is never overwritten: raw files are not edited after capture.
@@ -58,12 +68,15 @@ class Page(html.parser.HTMLParser):
     def __init__(self, base_url, wanted):
         super().__init__(convert_charrefs=True)
         self.base_url = base_url
-        self.wanted = wanted          # ("class", name) or ("tag", name) or None for the whole body
+        self.wanted = wanted          # ("class", name), ("tag", name), ("id", name) or None for the whole body
         self.meta = {}
         self.title_text = []
         self.in_title = False
-        self.depth = 0                # depth inside the wanted element; 0 means outside
-        self.skip_depth = 0
+        self.depth = 0                # 1 while inside the wanted element; 0 means outside
+        self.end_tag = None           # the wanted element's own tag: its matching end tag ends the capture
+        self.nested = 0               # elements of that same tag open inside it
+        self.skip_tag = None          # tag of the element being left out, or None
+        self.skip_nested = 0
         self.blocks = []              # (kind, text)
         self.current = None           # [kind, [text parts]]
         self.found = False
@@ -100,19 +113,25 @@ class Page(html.parser.HTMLParser):
                 self.wanted is None and tag == "body"
                 or self.wanted and self.wanted[0] == "class" and self.wanted[1] in classes
                 or self.wanted and self.wanted[0] == "tag" and self.wanted[1] == tag
+                or self.wanted and self.wanted[0] == "id" and self.wanted[1] == a.get("id")
             )
-            if hit and not self.found:
+            if hit and not self.found and tag not in VOID:
                 self.found = True
                 self.depth = 1
+                self.end_tag = tag
             return
-        if tag not in VOID:
-            self.depth += 1
-        if self.skip_depth:
-            if tag not in VOID:
-                self.skip_depth += 1
+        # Pages are not always well formed, so nothing here counts every tag.
+        # The capture ends at the end tag that matches the wanted element, and
+        # a left-out element ends at the end tag that matches it.
+        if tag == self.end_tag:
+            self.nested += 1
+        if self.skip_tag:
+            if tag == self.skip_tag:
+                self.skip_nested += 1
             return
         if tag in SKIP:
-            self.skip_depth = 1
+            self.skip_tag = tag
+            self.skip_nested = 0
             return
         if tag in BLOCKS:
             self._open(tag)
@@ -139,12 +158,19 @@ class Page(html.parser.HTMLParser):
             self.in_title = False
         if self.depth == 0 or tag in VOID:
             return
-        self.depth -= 1
-        if self.skip_depth:
-            self.skip_depth -= 1
-            return
-        if self.depth == 0:
-            self._close()
+        if tag == self.end_tag:
+            if self.nested == 0:
+                self._close()
+                self.depth = 0
+                self.skip_tag = None
+                return
+            self.nested -= 1
+        if self.skip_tag:
+            if tag == self.skip_tag:
+                if self.skip_nested == 0:
+                    self.skip_tag = None
+                else:
+                    self.skip_nested -= 1
             return
         if tag in BLOCKS:
             self._close()
@@ -154,7 +180,7 @@ class Page(html.parser.HTMLParser):
     def handle_data(self, data):
         if self.in_title:
             self.title_text.append(data)
-        if self.depth and not self.skip_depth:
+        if self.depth and not self.skip_tag:
             if data.strip() or self.current:
                 self._text(data)
 
@@ -178,7 +204,16 @@ def fetch(url):
 
 
 def parse(url, text):
-    """Try each way of finding the article body; keep the first that yields text."""
+    """Try each way of finding the article body; keep the first that yields text.
+
+    A URL with a #name fragment asks for the element with that id and nothing else.
+    """
+    fragment = urllib.parse.urlparse(url).fragment
+    if fragment:
+        page = Page(url, ("id", fragment))
+        page.feed(text)
+        page.close()
+        return page, ("id", fragment)
     choices = [("class", c) for c in BODY_CLASSES] + [("tag", t) for t in BODY_TAGS] + [None]
     for wanted in choices:
         page = Page(url, wanted)
@@ -189,18 +224,84 @@ def parse(url, text):
     return page, None
 
 
-def render(blocks):
-    lines, number = [], 0
+def render(blocks, number=0, top=2):
+    """Blocks as text. Numbering starts after `number`; headings start at level `top`."""
+    lines = []
     for kind, text in blocks:
         if kind == "img":
             lines.append(f"({text})")
         elif kind.startswith("h") and len(kind) == 2:
-            lines.append("#" * min(int(kind[1]) + 1, 6) + " " + text)
+            lines.append("#" * min(int(kind[1]) + top - 1, 6) + " " + text)
         else:
+            if kind == "tr":
+                text = text.strip(" |")
+                if not text:      # a table row with nothing in its cells
+                    continue
             number += 1
             mark = {"li": "- ", "blockquote": "> "}.get(kind, "")
-            lines.append(f"[{number}] {mark}{text.strip(' |') if kind == 'tr' else text}")
+            lines.append(f"[{number}] {mark}{text}")
     return "\n\n".join(lines), number
+
+
+def taken_from(wanted):
+    if wanted is None:
+        return "the whole page body"
+    if wanted[0] == "id":
+        return f"the element with id `{wanted[1]}`"
+    return f"the page's `{wanted[1]}` element"
+
+
+def capture_into(slug, urls, title=None):
+    """Write several pages to one file as parts 1, 2, 3 ..., with paragraph numbers that run on."""
+    target = OUT / f"{slug}-raw.md"
+    if target.exists():
+        return f"{slug}: already captured, left as it is", 0
+    parts, number, total_words, total_images = [], 0, 0, 0
+    fetched = {}                      # one download per page, however many of its sections are wanted
+    for i, url in enumerate(urls):
+        address = urllib.parse.urldefrag(url)[0]
+        if address not in fetched:
+            if fetched:
+                time.sleep(1)
+            fetched[address] = fetch(address)
+        page, wanted = parse(url, fetched[address])
+        words = sum(len(t.split()) for k, t in page.blocks if k != "img")
+        if words < 30:
+            return f"{slug}: only {words} words found at {url}, nothing written.", 1
+        first = number + 1
+        body, number = render(page.blocks, number)
+        images = sum(1 for k, _ in page.blocks if k == "img")
+        name = page.meta.get("og:title") or re.sub(r"\s+", " ", "".join(page.title_text)).strip() or url
+        if wanted and wanted[0] == "id":
+            name = f"{name}: section `{wanted[1]}`"
+        parts.append((i + 1, name, url, taken_from(wanted), words, first, number, images, body))
+        total_words += words
+        total_images += images
+    hosts = sorted({urllib.parse.urlparse(u).netloc for u in urls})
+    header = [
+        f"# Raw capture: {title or hosts[0] + ', ' + str(len(urls)) + ' pages'}",
+        "",
+        f"- Site: {', '.join(hosts)}",
+        "- Author: the site's owner; no author is named on the pages",
+        "- Published: not stated on the pages; they are reference pages that change without notice",
+        f"- Retrieved: {datetime.date.today().isoformat()}, all parts",
+        f"- Method: {len(fetched)} pages downloaded by `tools/article_capture.py --into` and written as {len(urls)} parts; {total_words} words, {number} numbered paragraphs.",
+        "- Reading aid: the number in square brackets at the start of each paragraph was added at capture, for citing. The numbers run on from one part to the next. Headings are not numbered. A table row is one paragraph, with its cells separated by a vertical bar.",
+        f"- Not captured: {total_images} image(s), each marked where it stood with its address; the pages' menus, forms and footers; anything a page loads only after a click."
+        if total_images else "- Not captured: the pages' menus, forms and footers; anything a page loads only after a click.",
+        "",
+        "| Part | Page | Text taken from | Words | Paragraphs | URL |",
+        "|---|---|---|---|---|---|",
+    ]
+    for letter, name, url, where, words, first, last, images, body in parts:
+        header.append(f"| {letter} | {name.replace('|', '/')} | {where} | {words} | {first}–{last} | {url} |")
+    header += ["", "Everything below this line is the extracted text, unedited apart from the part headings and the paragraph numbers.", "", "---", ""]
+    out = "\n".join(header)
+    for letter, name, url, where, words, first, last, images, body in parts:
+        out += f"\n# Part {letter}. {name}\n\n- URL: {url}\n- Text taken from: {where}\n- Paragraphs {first}–{last}\n\n{body}\n"
+    OUT.mkdir(parents=True, exist_ok=True)
+    target.write_text(out, encoding="utf-8")
+    return f"{slug}: {len(urls)} parts, {total_words} words, {number} paragraphs, {total_images} image(s) -> {target.relative_to(ROOT)}", 0
 
 
 def capture(url, slug):
@@ -218,7 +319,7 @@ def capture(url, slug):
     host = urllib.parse.urlparse(url).netloc
     published = (meta.get("article:published_time") or meta.get("date") or "")[:10] or "not stated on the page"
     modified = (meta.get("article:modified_time") or "")[:10]
-    where = "the whole page body" if wanted is None else f"the page's `{wanted[1]}` element"
+    where = taken_from(wanted)
     header = [
         f"# Raw capture: {title}",
         "",
@@ -243,6 +344,21 @@ def capture(url, slug):
 
 
 def main(args):
+    if args and args[0] == "--into":
+        title = None
+        if "--title" in args:
+            at = args.index("--title")
+            title = args[at + 1]
+            del args[at:at + 2]
+        if len(args) < 3 or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", args[1]):
+            print(__doc__)
+            return 2
+        try:
+            message, status = capture_into(args[1], args[2:], title)
+        except Exception as error:
+            message, status = f"{args[1]}: failed ({error}), nothing written", 1
+        print(message)
+        return status
     if not args or any("=" not in a for a in args):
         print(__doc__)
         return 2

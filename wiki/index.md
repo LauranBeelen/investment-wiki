@@ -62,13 +62,14 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 ### Queued
 
-Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
+Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[interactive-brokers-website-2026-12]]: Thirty pages of Interactive Brokers' own website on accounts, fees, market data, orders, routing, paper trading and the API, captured 2026-12-09. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
