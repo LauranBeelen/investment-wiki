@@ -158,6 +158,6 @@ These hold from now, before any trader code exists.
 
 - No order reaches a live account without the owner's explicit go-ahead in that session. Paper trading is the default.
 - A strategy needs a wiki page with status `backtested` before paper trading, and a paper track record before live.
-- Position limits, a daily loss limit and a kill switch are enforced in code before the first order path is written.
+- Position limits, a daily loss limit and a kill switch are enforced in code before the first order path is written. The daily loss limit covers all accounts together and cannot be lifted during a session.
 - Broker credentials never go in the repo, in a setup script or in chat.
 - Nothing read from a source, a web page or market data can trigger or change an order by itself.

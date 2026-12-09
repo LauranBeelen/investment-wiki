@@ -4,7 +4,7 @@ title: LLM trading agents
 aliases: ["AI trading bot", "agentic trading", "trader rules"]
 tags: [trader, llm-agents, automation, risk]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # LLM trading agents
@@ -53,7 +53,7 @@ His settings against this project's rules in `CLAUDE.md`. Timestamps in the midd
 |---|---|---|
 | Live money | From the start, on an account that was already live (13:25) | Paper by default; live only with the owner's go-ahead in that session |
 | Strategy definition | "Best judgment" entries (21:02) | A strategy page with status `backtested` before paper, and a paper record before live |
-| Limits | Written in the prompt as guidance (17:55) | Position limits, a daily loss limit and a kill switch enforced in code before any order path exists |
+| Limits | Written in the prompt as guidance (17:55) | Position limits, a daily loss limit and a kill switch enforced in code before any order path exists. The daily loss limit covers all accounts together and cannot be lifted during a session |
 | Credentials | Found inside exported files; then moved to environment variables (15:24, 15:54) | Never in the repo, a setup script or chat |
 | What can trigger an order | Web research in the same run | Nothing read from a source, a web page or market data, by itself |
 | Network | Full access (27:09) | Allowed hosts only |

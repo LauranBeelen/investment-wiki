@@ -110,7 +110,7 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 
 ## In practice
 
-`CLAUDE.md` requires position limits, a daily loss limit and a kill switch in code before the first order path is written. It does not set the numbers. The table above is what sources use, not a recommendation, and the owner has not chosen any.
+`CLAUDE.md` requires position limits, a daily loss limit and a kill switch in code before the first order path is written. Since 2026-12-09 it also says that the daily loss limit covers all accounts together and cannot be lifted during a session, as the owner decided. It does not set the numbers. The table above is what sources use, not a recommendation, and the owner has not chosen any.
 
 Cameron's account shows what a daily loss limit looks like in one trader's use: a fixed amount per day, a stop once half of the day's profit has been given back, and smaller size until the day is ahead ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 39:44, 41:18–41:51, 37:41). His book adds that his broker holds a maximum position size and a maximum daily loss on the account as a safety net, set with some room above his own limits ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:01:07–3:01:40). His reason is the one behind this project's rule that limits sit in code: "the judgment is in creating those rules" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:36). His own tighter limits rest on discipline, and he says that discipline is what fails when he is behind ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:03).
 

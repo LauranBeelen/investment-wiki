@@ -228,3 +228,8 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Added to the suggested sources: a market-structure textbook, US regulator material on order routing, and Interactive Brokers' documentation on market data and routing.
 - Six videos remain queued, one of them Cameron's.
 
+## [2026-12-09] schema | Daily loss limit covers all accounts and cannot be lifted in a session
+
+- `CLAUDE.md`, trader rules: the rule on limits gained one sentence. "The daily loss limit covers all accounts together and cannot be lifted during a session." As the owner decided.
+- Reason: Ross Cameron's video of January 2021, read today and filed in the next entry. He describes reaching the maximum loss in one account and carrying on in another, and a share limit he could override himself.
+- The two wiki pages that restate the rule, [[position-sizing]] and [[llm-trading-agents]], were brought into line.
