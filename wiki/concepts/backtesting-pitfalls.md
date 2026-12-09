@@ -141,7 +141,7 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 ## Gaps
 
 - Research on how backtests mislead, with numbers: work on overfitting and on testing many strategies at once. Titles are suggested in [[source-suggestions-2026-12]].
-- How to model costs and delisted companies in a test.
+- How to model costs and delisted companies in a test. For a Swiss resident the costs include tax on gains where trading counts as a business and, where a Swiss dealer takes part, the transfer duty; see [[professional-securities-trading-switzerland]] and [[swiss-securities-transfer-duty]].
 - A measured comparison of paper and live results. One broker's list of differences is on [[paper-trading]].
 - Documentation for whichever testing tool the project ends up using.
 

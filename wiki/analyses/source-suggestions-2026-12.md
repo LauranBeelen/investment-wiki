@@ -94,9 +94,12 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 
 | Source | Tier | Fills |
 |---|---|---|
-| Federal Tax Administration (ESTV): circulars on the taxation of collective investment schemes and on when private trading counts as a business; the official price list of taxable values | 1 | [[etfs-for-european-investors]], [[tax-advantaged-accounts]], and the tax position of an automated trader |
+| Federal Tax Administration (ESTV). Read on 2026-12-09: circular no. 36 on when private trading counts as a business ([[estv-circular-36-securities-trading-2012]]) and circular no. 12 on the securities transfer duty ([[estv-circular-12-transfer-duty-2011]]). Still to read: circular no. 24 on collective investment schemes and circular no. 15 on bonds and derivatives, both cited by no. 12; the administration's material on how the income of funds is taxed; the official price list of taxable values | 1 | [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[professional-securities-trading-switzerland]], [[swiss-securities-transfer-duty]] |
 | Federal Social Insurance Office: the three-pillar pension system and pillar 3a limits | 1 | [[tax-advantaged-accounts]], [[funded-pensions]] |
-| Federal act and guidance on stamp duty on securities transactions | 1 | Trading costs for a Swiss resident |
+| The Federal Act on Stamp Duties as in force today, and any publication of the administration on the transfer duty later than circular no. 12 of 2011, in particular on foreign members of a Swiss exchange and on trades through a broker abroad. Updated 2026-12-09 | 1 | [[swiss-securities-transfer-duty]]: today's rates, and the open question on a broker abroad |
+| Federal Supreme Court decisions on professional securities trading since 2011, starting from those the circular cites (2C_868/2008, 2C_766/2010, 2C_385/2011). Added 2026-12-09 | 1 | [[professional-securities-trading-switzerland]]: whether practice has moved since 2012 |
+| The tax administration of the owner's canton: its guidance on professional securities trading and on tax on investment income and wealth. Added 2026-12-09 | 1 | [[professional-securities-trading-switzerland]], [[tax-advantaged-accounts]]: cantonal taxes, which the federal circular does not cover |
+| A Swiss broker's price list and tax information, for how the transfer duty reaches a client's statement. Added 2026-12-09 | 1 for its own terms | [[swiss-securities-transfer-duty]] |
 | Key information documents and annual reports of the Ireland-domiciled funds the videos name; the US–Switzerland tax treaty summary | 1 | Fund domicile and withholding tax |
 | Swiss National Bank data portal; Federal Statistical Office inflation data | 1 | [[inflation-and-cash]] in francs; the tracker |
 | SIX: index rules for the Swiss indices and its list of ETFs | 1 | Home-market funds; [[global-diversification]] |

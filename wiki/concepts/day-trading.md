@@ -113,7 +113,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 - **A seller of swing-trading courses is saying swing trading is better.** Grimes teaches the daily-chart patterns he favours here.
 - **One cost figure, and no taxes.** The one figure is a seller's own: in December 2020 his fees and commissions took $90,000 of $740,000 of gross profit, about 12% ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:31; this page's arithmetic). That is one very active trader in his best month. No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax. Cameron's chapter on equipment gives no price for anything, and his break-even arithmetic leaves costs out. See [[risk-reward-ratio]].
 - **One price list.** The planned broker charges USD 0.005 a share for US shares on its all-in plan, with a minimum of USD 1.00 an order ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 480 and 485). That is a price list and not a measure of what a day trader ends up paying: the spread, market data and, on the other plan, venue fees come on top. See [[interactive-brokers]].
-- **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. Cameron day trades in a US retirement account he calls "tax-free" ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:46); that is a US arrangement and says nothing about Switzerland. It is listed as a gap in [[source-suggestions-2026-12]]. The $25,000 rule above is a US rule, and no source says whether anything like it applies to a Swiss resident's account.
+- **Switzerland, for one federal tax.** One official source covers how a Swiss resident's frequent trading is looked at for direct federal tax. Capital gains on private assets are tax-free; gains from trading that counts as self-employment are income ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 3–4). The administration's safe harbour asks, among five conditions, that securities sold were held for at least six months and that the year's purchases plus sales stay within five times the opening balance ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 10–11). Day trading meets neither (this page's reading). Outside the safe harbour the case is judged as a whole, with frequent trades, short holding periods and borrowed money in the foreground ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 15 and 24–28). The circular is guidance from 2012 and covers that one tax. See [[professional-securities-trading-switzerland]]. Cameron day trades in a US retirement account he calls "tax-free" ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:46); that is a US arrangement and says nothing about Switzerland. The $25,000 rule above is a US rule; what the planned broker says about its reach is recorded above.
 - **The other side has been read.** Four recordings by Ross Cameron, whose company the FTC's case concerns, are in the wiki. See [[ross-cameron]] and [[cameron-rules-against-practice]].
 - **The regulator's figures are allegations about one seller.** They describe customers of one company, in the US, up to 2021, and were never tested in court. They say nothing about day traders who did not buy that course.
 
@@ -139,7 +139,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 - The SEC and FINRA documents the complaint quotes, read at first hand.
 - FINRA's own text of the rule change that replaces the day-trading margin requirements, with its dates. The wiki has one broker's summary. Whether the planned broker has moved a Swiss resident's kind of account to the new standard is also open. See [[interactive-brokers]].
 - Broker and regulator disclosures on the share of retail accounts that lose money.
-- The Swiss tax treatment of frequent trading.
+- The Swiss tax treatment of frequent trading beyond direct federal tax: cantonal taxes, what else follows from being classed as self-employed, and case law since 2011. The federal administration's test is on [[professional-securities-trading-switzerland]].
 
 ## Related
 
@@ -147,6 +147,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 - [[order-book]]: what a day trader reads besides the chart.
 - [[cameron-rules-against-practice]]: one seller's rules set beside his largest losing day.
 - [[low-float-momentum-pullback]]: one seller's screen, entry and stop as an untested strategy page.
+- [[professional-securities-trading-switzerland]]: when a Swiss resident's trading counts as a business for federal tax.
 - [[discretionary-trading]]
 - [[price-action-patterns]]
 - [[order-types]]

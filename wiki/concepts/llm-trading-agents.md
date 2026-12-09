@@ -78,6 +78,8 @@ This page's reading: the first two fit this project's rule that paper is the def
 
 **Open design question: signing in.** Recorded as the owner approved. Nothing is decided. An individual's sign-in at this broker is manual, with a second factor, at least once a week, and it cannot be scripted. So the planned trader cannot sign itself in. Wherever it runs, the owner signs in by hand, and a session that ends in between stays down until the owner returns. A cloud session of this repo cannot do that sign-in, and under the rule that credentials never go in the repo, a setup script or chat it must not be given the means. Open: where the trader runs, which username it uses, and what it does when its session is lost while positions are open. Whether a kill switch in the trader's own code can act while its session is down is part of that question (this page's reading).
 
+**A Swiss tax question for the trader.** This is this page's reading of one official circular. For direct federal tax, capital gains on private assets are tax-free and gains from trading that counts as self-employment are income ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 3–4). The administration puts frequent trades, short holding periods, borrowed money and derivatives beyond hedging in the foreground. A systematic or planned approach is a lesser sign that does not suffice alone ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 24–31 and 38). Trades placed by an authorised third party count as the taxpayer's own; the circular names a bank and a trustee and does not discuss software ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 39). So what a strategy does is what the test looks at, and not that a program runs it. Nothing is decided here. See [[professional-securities-trading-switzerland]].
+
 What he reports going wrong during setup is useful as a checklist: a leaked key, a prompt that looked for keys in a file that did not exist, a variable name off by one word, and his advice to run every scheduled job by hand before trusting it ([[herk-claude-24-7-trader|Herk 2026]], 15:24, 29:11).
 
 ## Synthesis
@@ -93,7 +95,7 @@ The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 - Any independent, long-run record of an LLM-driven strategy.
 - A citable source on how language models fail and on attacks through the text they read. The two points marked unsourced above rest on the project's method notes in `docs/method/`, which are not wiki sources.
 - Interactive Brokers' full interface documentation: what the interface reports when a session is lost or when the broker itself closes a position, and how a second username for a program is set up and limited. Its pages on signing in, sessions, order types and paper accounts are read; see [[interactive-brokers]] and [[paper-trading]].
-- Rules that apply to a Swiss resident running automated orders.
+- Rules that apply to a Swiss resident running automated orders, beyond the federal tax test on [[professional-securities-trading-switzerland]].
 
 ## Related
 
@@ -102,3 +104,4 @@ The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 - [[order-types]]: the stop and trailing-stop orders the tutorial relies on.
 - [[technical-analysis]]: the chart-based timing that the cited benchmark says nothing about.
 - [[paper-trading]]: what a paper record can and cannot show.
+- [[professional-securities-trading-switzerland]]: how Swiss federal tax looks at frequent, systematic trading.

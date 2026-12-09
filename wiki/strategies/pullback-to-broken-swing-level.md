@@ -78,7 +78,7 @@ None.
 - **Costs on short time frames.** The source mentions none. On a five-minute chart the stop is small, so the gap between buying and selling prices and the commission take a large share of each unit of risk (unsourced).
 - **Gaps between sessions.** One of the source's examples opens lower after a break between sessions without reaching the stop ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 39:36). What a stop order does when the price opens beyond it is listed as a gap on [[order-types]].
 - **The odds of the time frame.** A practitioner says the statistics are against day traders. See [[day-trading]].
-- **Tax.** How frequent trading is taxed for a Swiss resident is not covered by any source.
+- **Tax.** For Swiss direct federal tax, the administration's safe harbour for tax-free private capital gains requires that securities sold were held for at least six months ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 10). Trades held for hours or days fall outside it, and the case is then judged as a whole ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 15). See [[professional-securities-trading-switzerland]].
 
 ## Data needed
 

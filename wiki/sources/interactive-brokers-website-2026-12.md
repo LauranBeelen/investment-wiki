@@ -214,7 +214,7 @@ Two plans. "Fixed" is described as "All-inclusive pricing that includes all exch
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[etfs-for-european-investors]], [[investment-industry-incentives]], [[leverage]], [[llm-trading-agents]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[etfs-for-european-investors]], [[investment-industry-incentives]], [[leverage]], [[llm-trading-agents]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[swiss-securities-transfer-duty]]
 - Entities: [[interactive-brokers]]
 - Strategies: [[low-float-momentum-pullback]]
 - Analyses: [[source-suggestions-2026-12]]

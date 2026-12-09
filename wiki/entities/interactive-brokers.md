@@ -134,13 +134,14 @@ This page's reading of the firm's statements against the trader rules in `CLAUDE
 - **Sending orders to a chosen venue costs more by program** than letting the broker route them.
 - **The trader cannot sign itself in.** An individual's sign-in is manual, with a second factor, at least once a week. See the open design question on [[llm-trading-agents]].
 - **The data a strategy needs is priced separately** and limited in depth. See [[low-float-momentum-pullback]].
+- **How the trader trades bears on Swiss tax.** For direct federal tax the administration looks first at how often securities are traded, how briefly they are held and whether money is borrowed. A systematic approach counts for less and does not suffice alone ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 24–28 and 38). The account's statements are the record from which its five conditions would be worked out. See [[professional-securities-trading-switzerland]].
 
 ## Gaps
 
 For the firm's contracts, its knowledge base and user guides, the regulator's register and Swiss official sources to settle:
 
 - **Funds for a Swiss resident.** The firm blocks US-listed funds for "retail investors domiciled in the EEA and the UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2687). Switzerland is in neither (unsourced). The pages do not say whether a Swiss resident whose account is with the UK company is blocked. The follow-up pages do not say either. See [[etfs-for-european-investors]].
-- **Swiss taxes and duties** on trades made through a foreign broker. Nothing in the pages. Not filled in from general knowledge.
+- **Swiss taxes and duties** on trades made through a foreign broker. The broker's pages say nothing. Two official circulars are now read. On federal income tax see [[professional-securities-trading-switzerland]]. On the securities transfer duty, the circular describes a duty owed by a Swiss securities dealer that takes part in a trade and has no sentence on a broker abroad ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 6 and 115). Whether any duty arises on a trade placed with this broker is open. See [[swiss-securities-transfer-duty]].
 - **The rule change on day trading.** FINRA's own text and its dates. The wiki has the broker's summary only. See [[day-trading]].
 - **Limits held by the broker.** None found in the guides and support answers read, only warnings on single orders. Whether the broker offers any daily loss limit on its side would take its support or its contract to settle. One day trader describes going round a limit that another broker held on one of his two accounts. See [[position-sizing]].
 - **Stops handled by an exchange.** The trigger rules read cover stops the broker holds. Which exchanges take a stop as their own order type, and how each triggers it, is on pages per exchange that were not captured.
@@ -163,6 +164,7 @@ A queued video, not yet read, also names the company in a list of American broke
 - [[order-book]]: buying and selling prices, depth, data and routing.
 - [[leverage]]: margin, and the broker's terms for it.
 - [[etfs-for-european-investors]]: brokers and funds for European investors.
+- [[swiss-securities-transfer-duty]], [[professional-securities-trading-switzerland]]: the two Swiss tax questions with an official source.
 - [[investment-industry-incentives]]: how a broker is paid.
 - [[trading-212]]: the broker the creator videos show most often.
 - [[systematic-investing]]: rule-based investing, the approach the trader would follow.

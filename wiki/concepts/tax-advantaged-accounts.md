@@ -4,7 +4,7 @@ title: Tax-advantaged accounts
 aliases: ["tax-sheltered accounts", "tax wrappers", "ISA", "Roth IRA", "401(k)", "TFSA", "NISA", "retirement accounts"]
 tags: [accounts, tax, retirement, country-specific, switzerland]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # Tax-advantaged accounts
@@ -77,13 +77,15 @@ What the sources say about the Swiss case, in full:
 - Crosshill names Switzerland once, among four countries where accumulating ETFs do not shield the investor from dividend tax ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48–23:19). That is a point about funds, not accounts, and it is recorded on [[etfs-for-european-investors]].
 - In the next sentence he lists countries with special reduced-tax accounts: the UK, France and Denmark. Switzerland is not among them ([[crosshill-investing-2026-europe|Crosshill 2025]], 23:19–23:51). He does not say that Switzerland has no such account.
 - Tilbury's on-screen list of other countries' accounts is not in the transcript, so it is unknown whether Switzerland appears on it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:50–09:21).
+- An official circular on the securities transfer duty lists, among Swiss pension institutions, "Bankstiftungen, die im Rahmen der Säule 3a Gelder zur Altersvorsorge entgegennehmen" (in English: bank foundations that take in money for old-age provision under pillar 3a) ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 5). That shows such foundations exist. The circular says nothing on what pillar 3a is, who may pay in, the limits or the tax treatment.
+- An official circular on federal income tax says capital gains on private assets are tax-free for direct federal tax unless the trading counts as a business ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 3). The exemption it describes attaches to private assets and not to a type of account (this page's reading). See [[professional-securities-trading-switzerland]].
 - No other source mentions Swiss accounts, pensions or investment taxes.
 
 Gaps, not filled in here:
 
-- Whether Switzerland has a tax-advantaged account for an individual's own investments, what may be held in it, its limits and its withdrawal rules.
+- Whether Switzerland has a tax-advantaged account for an individual's own investments, what may be held in it, its limits and its withdrawal rules. One official source names pillar 3a without describing it.
 - How the Swiss workplace pension works for an employee, and whether there is an employer match in the sense the UK and US sources use.
-- How dividends, capital gains and wealth are taxed in an ordinary Swiss brokerage account.
+- How dividends and wealth are taxed in an ordinary Swiss brokerage account, and how cantons treat capital gains. The federal rule on capital gains is on [[professional-securities-trading-switzerland]].
 - Whether a Swiss resident can open or keep any of the foreign accounts in the table.
 
 ## Synthesis
@@ -101,6 +103,7 @@ The sources agree on a general shape (employer plan up to the match, then an ind
 
 - [[financial-order-of-operations]]: where the account step sits in the sequence.
 - [[etfs-for-european-investors]]: tax on funds by country, including the one Swiss statement.
+- [[professional-securities-trading-switzerland]]: the federal rule on capital gains, and when trading counts as a business.
 - [[funded-pensions]]: the pension systems behind employer accounts.
 - [[capital-market-participation]]: accounts as a policy tool, in Fink's letter.
 - [[monthly-index-fund-investing]]: the strategy the creators run inside these accounts.

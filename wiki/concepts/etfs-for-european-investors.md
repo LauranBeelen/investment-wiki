@@ -117,6 +117,8 @@ All from Crosshill, one line each, with no detail, date or source ([[crosshill-i
 
 Not paying is a legal problem as well as a financial one ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:16). Where to find one's own country's rules: his training ([[crosshill-investing-2026-europe|Crosshill 2025]], 23:51). Tilbury's UK figures (the ISA, the capital gains allowance) and the US accounts are on [[tax-advantaged-accounts]].
 
+**Switzerland, from an official source.** Crosshill says capital gains tax is "usually" due when an ETF is sold at a profit, and gives that for most countries ([[crosshill-investing-2026-europe|Crosshill 2025]], 23:19). That does not describe the Swiss federal case. For direct federal tax, capital gains from the sale of private assets are tax-free, and they become income only when the trading counts as self-employment ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 3–4). Buying a fund and holding it sits inside the administration's safe harbour on holding period, borrowing and derivatives ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 10, 13 and 14). The two statements do not conflict, since Crosshill hedges; the official one is the stronger and the only one about Switzerland. It is guidance from 2012 on one tax and says nothing on dividends, on income kept inside an accumulating fund, or on cantonal taxes. See [[professional-securities-trading-switzerland]].
+
 ## Switzerland
 
 What the sources state:
@@ -126,19 +128,21 @@ What the sources state:
 - The only other mention of Switzerland in any source is about the franc. An anonymous video calls it a "safe haven asset" for savers who hold dollars and quotes 1.1074 US dollars per franc in early 2023 ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 04:09–05:12). It says nothing about investing from Switzerland.
 - One broker's own pages, as of 9 December 2026: [[interactive-brokers|Interactive Brokers]] has no company in Switzerland, and "clients residing in Switzerland open their accounts with" its UK company ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1–2).
 - The same pages block US-listed funds for retail clients "in the EEA and UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2749). Switzerland is in neither (unsourced), and the pages do not say how a Swiss resident with an account at the UK company is treated. A follow-up set of the broker's support pages names the same two areas and does not mention Switzerland ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 528).
+- An official circular on federal income tax: a capital gain on privately held securities, fund units included, is tax-free for direct federal tax unless the trading counts as a business ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 3 and 17). See [[professional-securities-trading-switzerland]].
+- An official circular on the securities transfer duty, as of March 2011. When a Swiss securities dealer takes part in a trade, a duty of 1.5 per mille of the price is due on a Swiss security and 3.0 per mille on a foreign one, half for each party ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 6 and 11). A security is Swiss only when its issuer is resident, so a fund set up abroad is a foreign security wherever it is listed ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 18). Buying new units of a foreign fund is subject to the duty and buying new units of a Swiss fund is exempt ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 65 and 67). Reinvested distributions are subject only when they go into a foreign fund ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 112). See [[swiss-securities-transfer-duty]].
 
 No other source mentions the country. Tilbury tells viewers elsewhere to use "whatever your country's version" of a tax-sheltered account is ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:14:07).
 
 ## Gaps
 
-None of the following is answered by any source. They are listed as questions and deliberately left open.
+The following are answered by no source, or only in part where a line says so. They are listed as questions and deliberately left open.
 
 - **UCITS:** what the label means and whether it matters to a Swiss resident.
 - **Fund domicile and withholding tax:** where a fund is domiciled, what tax is withheld on dividends inside it, and how that differs between funds.
-- **Swiss tax treatment:** how dividends kept inside an accumulating fund are taxed, whether capital gains are taxed, and any tax on the holding itself.
+- **Swiss tax treatment:** how dividends and income kept inside an accumulating fund are taxed, any tax on the holding itself, and cantonal taxes. For direct federal tax, capital gains on private assets are tax-free; see [[professional-securities-trading-switzerland]].
 - **Tax-advantaged accounts:** whether Switzerland has an account in which ETFs can be held with reduced tax. See [[tax-advantaged-accounts]].
 - **Brokers:** Interactive Brokers says it takes Swiss residents through its UK company; see [[interactive-brokers]]. Whether the other brokers named do, and which Swiss brokers exist, is open. No Swiss broker is named anywhere.
-- **Stamp duty:** whether any duty or transaction tax applies to buying or selling an ETF.
+- **Stamp duty:** the Swiss securities transfer duty is on [[swiss-securities-transfer-duty]], from a circular of 2011. Open: today's rates, whether it arises on a trade through a broker abroad, and what Swiss brokers charge clients for it.
 - **Currency risk in francs:** which listing currency to choose, what a fund of US or global stocks means for someone who spends francs, and whether hedged share classes exist.
 - **US-listed ETFs:** whether a Swiss resident can buy them. One broker blocks them for retail clients in the EEA and the UK and does not say where a Swiss resident stands.
 - **Physical against synthetic** replication, and which is which among the funds named.
@@ -146,12 +150,13 @@ None of the following is answered by any source. They are listed as questions an
 
 ## Synthesis
 
-The one Europe-specific source maps the decisions (share class, replication, listing currency, broker, country tax) and withholds the answers for its course, so its gaps are also its sales pitch, as its source page notes. The UK creator supplies tickers, but from inside sponsored demonstrations and for UK accounts. For Switzerland the single stated fact is negative: by Crosshill's own account, the tax argument he gives for accumulating funds does not hold there, and he does not say what does. The page is therefore mostly a list of questions. It rests on Crosshill 2025 and the five Tilbury videos, all tier 4.
+The one Europe-specific source maps the decisions (share class, replication, listing currency, broker, country tax) and withholds the answers for its course, so its gaps are also its sales pitch, as its source page notes. The UK creator supplies tickers, but from inside sponsored demonstrations and for UK accounts. For Switzerland the creator sources state one fact, and it is negative: by Crosshill's own account, the tax argument he gives for accumulating funds does not hold there, and he does not say what does. Two official circulars add the federal rule on capital gains and the transfer duty, both set out in the Switzerland section. The page is still mostly a list of questions. Apart from those circulars and one broker's pages it rests on Crosshill 2025 and the five Tilbury videos, all tier 4.
 
 ## Related
 
 - [[index-funds]]: definition, costs, the full table of funds named.
 - [[tax-advantaged-accounts]]: account types by country.
+- [[swiss-securities-transfer-duty]], [[professional-securities-trading-switzerland]]: the Swiss duty on trades, and the federal line between investing and trading as a business.
 - [[global-diversification]]: S&P 500, MSCI World and all-world funds compared.
 - [[bonds]]: the bond ETFs named hold US Treasuries in dollars.
 - [[order-types]]: Crosshill's purchase on Trading 212, step by step.

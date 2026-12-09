@@ -102,7 +102,8 @@ None for the setup. What the wiki holds around it:
 - **Size.** He says that above about 50,000 shares he cannot get in and out quickly ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:04–27:38). In a thin share any order is a larger part of the trading than in a large company's. In January 2021 he describes profits that fall as size rises, "because of liquidity issues in the market" ([[cameron-biggest-red-day|Cameron Jan 2021]], 47:38).
 - **The odds of the time frame.** See [[day-trading]].
 - **US account rules.** A US broker limits day trades in an account under $25,000 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22). The planned broker's main account is carried by its US company ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 51). It says non-US residents with such accounts are subject to the rule, and also that the rule is being replaced ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 307 and 389). See the conflict note on [[day-trading]].
-- **Tax.** How frequent trading is taxed for a Swiss resident is not covered by any source.
+- **Tax.** For Swiss direct federal tax, capital gains are tax-free only on private assets. The administration's safe harbour requires, among five conditions, a holding period of at least six months and a year's turnover within five times the opening balance ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 10–11). A strategy that holds for minutes meets neither (this page's reading), so the question would be decided on the whole picture, in which frequent trades and short holding periods are in the foreground ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 15 and 24–26). On the business side gains are income and recorded losses are deductible ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 4 and 41). A test of this strategy states results before any of that. See [[professional-securities-trading-switzerland]].
+- **Swiss transfer duty.** Whether any arises on trades placed with a broker abroad is open. See [[swiss-securities-transfer-duty]].
 
 ## Data needed
 
@@ -131,6 +132,7 @@ Before a test, the open points under "Rules" have to be settled, and a choice ma
 - [[cameron-rules-against-practice]]: his rules set beside his largest losing day.
 - [[order-book]]: the display the signals come from.
 - [[day-trading]]: the screen, and the odds.
+- [[professional-securities-trading-switzerland]]: how Swiss federal tax looks at frequent trading.
 - [[pullback-to-broken-swing-level]]: the other pullback setup with a page.
 - [[price-action-patterns]]: pullbacks as a discretionary trader describes them.
 - [[risk-reward-ratio]], [[position-sizing]], [[order-types]], [[short-selling]]

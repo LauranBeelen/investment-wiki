@@ -4,7 +4,7 @@ title: Systematic investing
 aliases: ["quantitative investing", "quant investing", "systematic strategies", "systematic trading", "rule-based trading"]
 tags: [systematic, approach]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Systematic investing
@@ -48,7 +48,7 @@ See [[discretionary-trading]], where the disagreement with Alvarez is marked.
 - **Nothing here can be tested.** No source in the wiki states a strategy exactly or shows a result.
 - **The two pictures barely overlap.** The letter is about models that weigh thousands of securities for institutions. Alvarez describes a handful of price-based rules on US stocks in a personal account. Neither says anything about the other.
 - **Research is missing.** Nothing has been ingested on factors, on measured returns to any rule, or on trading costs.
-- **Nothing on Switzerland**: which markets and products a Swiss resident can trade this way, or how frequent trading is taxed.
+- **Little on Switzerland**: which markets and products a Swiss resident can trade this way is open. How frequent trading is looked at for federal tax is on [[professional-securities-trading-switzerland]]: a systematic approach is a lesser sign there, and turnover, holding period and borrowing weigh most ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 24–28 and 38).
 
 ## Gaps
 

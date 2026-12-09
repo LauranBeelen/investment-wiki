@@ -46,7 +46,7 @@ None beyond Alvarez's own account, which carries no figures, and Cameron's one e
 ## Gaps
 
 - How short selling works at a broker: borrowing, fees, margin and forced buy-ins. The pages read from Interactive Brokers' website on 9 December 2026 did not include its pages on borrowing shares. See [[interactive-brokers]].
-- Whether and how a Swiss resident can short US stocks, and how the results are taxed.
+- Whether and how a Swiss resident can short US stocks, and how the results are taxed. The federal circular on trading as a business does not mention short sales; see [[professional-securities-trading-switzerland]].
 - Any measured record of a short strategy.
 
 ## Related

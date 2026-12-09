@@ -8,7 +8,7 @@ instruments: [etfs]
 horizon: decades
 tags: [passive, index-funds, dollar-cost-averaging, beginner-investing]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # Monthly index fund investing
@@ -83,7 +83,7 @@ The wiki's own list of what a test would require. No source supplies any of it.
 - Monthly total-return series for each candidate index (S&P 500, a developed-world index, an all-world index, emerging markets, a bond index), as far back as they go, in local currency and in Swiss francs.
 - A consumer price series for the investor's currency, to state results after inflation.
 - For each candidate fund: fee and tracking difference. For the broker: cost per recurring order and currency conversion cost.
-- The tax treatment for a Swiss resident, which is a gap (see [[etfs-for-european-investors]]).
+- The tax treatment for a Swiss resident. For federal tax on capital gains see [[professional-securities-trading-switzerland]]; for the duty on each purchase see [[swiss-securities-transfer-duty]]. Tax on dividends and on income kept inside a fund is a gap (see [[etfs-for-european-investors]]).
 - A valuation series, to test whether results depend on the starting level. See [[s-and-p-500-pe-ratio]].
 
 ## Test record
@@ -93,6 +93,8 @@ None. No backtest or paper result exists for this page. The figures under "Evide
 ## Switzerland
 
 The sources' funds, accounts and brokers are American or British. The one Europe-specific source says the choice of ETF and broker depends on the country and leaves the answer to its own training, and states only that accumulating ETFs do not shield a Swiss resident from dividend tax ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:06–18:37, 22:48–23:19). Which funds, account and broker a Swiss resident would use is a gap. See [[etfs-for-european-investors]] and [[interactive-brokers]].
+
+Two official circulars add the following, each with its limits. For direct federal tax, capital gains on private assets are tax-free, and buying every month and holding for years sits inside the administration's safe harbour on holding period, borrowing and derivatives ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 3, 10, 13 and 14). Each purchase made through a Swiss securities dealer carries the securities transfer duty, which as of March 2011 was 1.5 per mille of the price for the buyer's half on a fund set up abroad ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 11 and 18). Whether the duty arises at a broker abroad is open. See [[professional-securities-trading-switzerland]] and [[swiss-securities-transfer-duty]].
 
 ## Related
 

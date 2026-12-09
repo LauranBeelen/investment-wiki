@@ -16,6 +16,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[ftc-v-warrior-trading-2022]]: The US Federal Trade Commission's complaint against Warrior Trading and Ross Cameron and the agreed order that settled it, 2022. The complaint is allegation. The order's terms, the $3 million payment and the refunds are of record.
 - [[interactive-brokers-website-2026-12]]: Thirty pages of Interactive Brokers' own website, captured 9 December 2026: the company that serves Swiss residents, custody and protection, commissions, market data, margin, order types, routing, paper trading and the programming interfaces. Tier 1 for the firm's terms on that date; what it says in its own praise is recorded as a claim.
 - [[interactive-brokers-support-pages-2026-12]]: Twenty-six pages of Interactive Brokers' guides, support answers and interface documentation, captured 9 December 2026: what triggers a stop, the per-order warnings it calls precautionary settings, the US day-trading rule and the rule change that replaces it, signing in by program, and maintenance windows. Tier 1 for the firm's own software and policies on that date; where it summarises a regulator's rule it is a summary.
+- [[estv-circular-36-securities-trading-2012]]: The Swiss Federal Tax Administration's circular no. 36 of 2012, in German: when trading one's own securities counts as a business for direct federal tax. Five conditions under which it never does, and how a case outside them is weighed. Guidance, not the statute; case law up to 2011.
+- [[estv-circular-12-transfer-duty-2011]]: The Swiss Federal Tax Administration's circular no. 12 of 2011, in German, with its schema on derivatives: the securities transfer duty owed when a Swiss securities dealer takes part in a trade, its rates, exemptions and procedure. Guidance, not the statute; nothing on a broker abroad.
 
 ### Tier 2
 
@@ -71,8 +73,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[estv-circular-36-securities-trading-2012]]: The Swiss Federal Tax Administration's circular no. 36 of 2012 on when trading one's own securities counts as a business, in German. Read; waiting for the owner's reply to the takeaways note.
-- [[estv-circular-12-transfer-duty-2011]]: The Swiss Federal Tax Administration's circular no. 12 of 2011 on the securities transfer duty, with its schema on derivatives, in German. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
@@ -82,9 +82,10 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[budget-rules]]: Rule-of-thumb income splits by source, and how they changed between videos.
 - [[inflation-and-cash]]: What the sources say inflation does to cash, and where they say to hold it.
 - [[compounding]]: Compounding illustrations and the return assumptions behind them.
-- [[tax-advantaged-accounts]]: Account types by country as the sources name them. Switzerland is a gap.
+- [[tax-advantaged-accounts]]: Account types by country as the sources name them. Switzerland is mostly a gap.
 - [[index-funds]]: What they are, costs, active against passive, market-cap against equal weight, funds named by source.
 - [[etfs-for-european-investors]]: UCITS funds, accumulating against distributing, selection, brokers, tax by country. The Swiss case and its gaps.
+- [[swiss-securities-transfer-duty]]: The Swiss stamp duty on trades in shares, bonds and fund units through a Swiss securities dealer, from a circular of 2011: rates, who owes it, what is exempt. Whether it arises at a broker abroad is open.
 - [[dollar-cost-averaging]]: Investing on a schedule against a lump sum.
 - [[asset-allocation]]: Stock and bond mix by age and horizon, three-fund and target-date portfolios, core and satellite, cash, gold.
 - [[bonds]]: How a bond works and where the sources place bonds.
@@ -118,6 +119,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[classical-chart-patterns]]: Head and shoulders, rectangles and triangles as one futures trader uses them, with what he specifies set apart from what he withholds. Not testable as stated.
 - [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. Two traders' accounts; the conflict with the rule-based view is marked.
 - [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
+- [[professional-securities-trading-switzerland]]: When a Swiss resident's trading of their own securities counts as a business for direct federal tax, so that gains are income: the administration's five-condition test and its weighing outside it, set against the styles on this wiki.
 - [[order-book]]: Bid, ask and spread, depth, market makers, routing, dark pools and the list of trades, as one day trader describes them, with one broker's own account of its routing and its data prices. No measurement.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
 - [[backtesting-pitfalls]]: How a test on past prices misleads, one practitioner's checks, and the method lessons from a set of published tests.
