@@ -70,6 +70,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[interactive-brokers-support-pages-2026-12]]: Twenty-six pages of Interactive Brokers' user guides, support answers and interface documentation, captured 2026-12-09 as a follow-up on stop triggers, order precautions, the day-trading rule and sign-in. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 

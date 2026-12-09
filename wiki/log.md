@@ -270,3 +270,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Added to the suggested sources: the regulators' records of the two companies, and the rules on key information documents and on offering foreign funds in Switzerland.
 - Five videos remain queued.
 
+## [2026-12-09] ingest | queue Interactive Brokers support pages (December 2026)
+
+- The owner approved two more hosts for a short follow-up, `www.ibkr.info` and `www.ibkrguides.com`. They were added to the environment's allowed hosts after the first broker source was filed.
+- Captured: [[interactive-brokers-support-pages-2026-12]], 26 pages as 26 parts, about 12,000 words and 539 numbered paragraphs: the desktop program's guide pages on order presets, interface settings and automatic restart; support answers on stop orders, the US day-trading rule and the rule change that replaces it, cash accounts, signing in by program and sessions; the interface documentation on trigger methods, order precautions and maintenance; the system status page.
+- `www.ibkr.info` now redirects to the search and support pages of the main site, so the support answers were taken from `www.interactivebrokers.com`. The guide pages are from `www.ibkrguides.com`.
+- A first capture of 17 pages was discarded before it was committed: one glossary page came through as 400 paragraphs of menus, and the answers on the rule change were found only while reading. Nothing cited it.
+- In some support answers the capture also holds a list of related questions with the first lines of their answers, cut off with "…". Those lines are teasers. Only full answers will be cited.
+- Read in full. Not filed: the takeaways note is with the owner.
+
