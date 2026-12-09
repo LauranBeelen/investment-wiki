@@ -86,6 +86,7 @@ For video and podcast sources:
 - General knowledge that no ingested source supports is marked `(unsourced)`. It is a gap to fill, not a fact.
 - **Contradictions:** never overwrite silently. Keep both claims, cite both, and mark the spot with a `> [!warning] Conflict` callout that says which source is stronger and why.
 - Summarize in your own words. Quote only short passages.
+- **Sources in another language:** a source is captured and cited in its own language. A quotation gives the original words in quotation marks, so that they can be checked against the capture, followed by an English rendering in brackets that begins "in English:" and has no quotation marks of its own. The rendering is this wiki's translation and not the source. A term of art keeps the original beside the English at its first use on a page, e.g. securities transfer duty (*Umsatzabgabe*).
 - The wiki records what sources say and how well supported it is. It does not tell the owner what to buy or sell.
 
 ## Page types

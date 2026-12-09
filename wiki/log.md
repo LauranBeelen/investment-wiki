@@ -298,3 +298,7 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Both texts are German and are captured as they are. How a German source is quoted on a wiki page is not yet a convention; the question goes to the owner with the takeaways note.
 - The captures were checked against the extracted text of the PDFs: letter for letter, nothing is missing or added outside the numbers, headings and capture notes. The two tables and the diagram of circular no. 12 keep the layout of the extracted text. The flow chart of the schema is captured as labels and footnotes only, since its arrows are not text.
 - Read in full. Not filed: the takeaways note is with the owner.
+
+## [2026-12-09] schema | Quoting sources in another language
+
+- The two circulars of the Swiss Federal Tax Administration are the first sources that are not in English. As the owner approved, `CLAUDE.md` now says how they are quoted: the original words in quotation marks, checked against the capture, then an English rendering in brackets that begins "in English:" and has no quotation marks. The rendering is this wiki's translation and not the source. A term of art keeps the original beside the English at its first use on a page.
