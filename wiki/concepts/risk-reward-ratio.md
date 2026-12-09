@@ -38,6 +38,7 @@ Ross Cameron, a day trader who sells courses, sets it out in his book with one s
 - He says most traders who fail trade with an inverted ratio. He gives no figure and no source for that ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:46:37).
 - A video of 2016 shows the plan and the practice side by side. He says "I focus on a 2 to1 profit loss ratio" ([[cameron-level-2-market-data|Cameron Dec 2016]], 49:27). In a trade replayed in the same video he sells three quarters of the position early, and says "once I have profit I start to take some off the table" ([[cameron-level-2-market-data|Cameron Dec 2016]], 45:47, 46:50). Selling part before the target lowers the ratio realised on the whole position (this page's arithmetic).
 - There he calls accuracy and the profit loss ratio a trader's "metrics", and uses them on simulator results to decide when a student is ready for real money ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:01–52:32). See [[backtesting-pitfalls]].
+- A video of January 2021 shows what the exit does to the ratio. He held a gain of $10,000 because he "needed it to go up a dollar a share", and it became a loss of $10,000. In another share he was up about $9,000 and stopped out $15,000 down ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:00, 15:50–16:24). The planned ratio was the same in both. See [[cameron-rules-against-practice]].
 
 ### The same idea as a unit: R
 
@@ -50,6 +51,7 @@ Adam Grimes measures every trade in "R", the amount first risked, and states sto
 | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 2:44:33, 11:29 | At least 2 to 1 planned, at least 1 to 1 kept | 69% overall, as he states it | None. "Audited" is asserted |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]], 36:35–37:06 | About 1.4 to 1 on winning days and 0.4 to 1 on losing days (this page's arithmetic) | 69% on winning days, 50% on losing days | Read from his own screen |
 | [[cameron-level-2-market-data\|Cameron Dec 2016]], 49:27 | 2 to 1 planned: "I risk 100 to make 200" | Not stated | None |
+| [[cameron-biggest-red-day\|Cameron Jan 2021]], 46:37, 54:52 | Not stated. His largest winning trade of 2020 was about $120,000 and his largest loser $58,000 | Loses "30% of the time" | Read from his own screen |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]], 40:37 | A target at 2 to 1 | About half | None |
 | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:34:19, 1:16:04 | Often out of the whole position at 1 R | "A little bit more than 50%" | None in the interview |
 | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:21:01, 1:41:23–1:42:27 | Not stated as a ratio. 10% to 15% of his trades give 80% to 90% of the year's profit | Wrong on 45% to 50% | None |
@@ -62,7 +64,7 @@ None. Every figure above is a trader's statement about himself. The arithmetic i
 
 ## Criticisms and limits
 
-- **Costs are left out.** Cameron's break-even figures ignore commissions, the gap between buying and selling prices, and slippage. Each raises the share of winners needed (this page's arithmetic). His own automated test failed on slippage and unfilled orders. See [[backtesting-pitfalls]].
+- **Costs are left out.** Cameron's break-even figures ignore commissions, the gap between buying and selling prices, and slippage. Each raises the share of winners needed (this page's arithmetic). His one cost figure: fees and commissions took $90,000 of $740,000 of gross profit in December 2020, about 12% ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:31; this page's arithmetic). His own automated test failed on slippage and unfilled orders. See [[backtesting-pitfalls]].
 - **The target is a guess, by his own account.** A planned ratio is a hope until the trades are counted.
 - **The loss side is not fixed either.** A halted share can reopen "far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). See [[order-types]].
 - **The two numbers pull against each other.** Selling winners early raises accuracy and lowers the ratio, as he says ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:11:35–3:12:38).

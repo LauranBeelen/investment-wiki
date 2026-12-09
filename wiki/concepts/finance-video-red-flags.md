@@ -84,6 +84,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - Precious metals "will always rise" with inflation; land's "demand will never fall" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 01:02, 08:49).
 - "The only day trading strategy you will ever need" as a title; a refund offer called "kind of a no risk offer"; a risk plan said to cut the chance of losing an account "by 99" percent ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 41:40, 44:14).
 - "I guarantee you that next week, the week after, the week after that, I'll be trading the one or two stocks each day that move up 20 to 30 percent"; "Learn To Trade With Certainty"; a viewer told that "you are one strategy away from living the life of your dreams" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32 and 54).
+- "I can pretty much guarantee you that there is a $100,000 green day in my future not too far away", said on the day of a $65,000 loss ([[cameron-biggest-red-day|Cameron Jan 2021]], 35:09–35:41).
 
 ### Numbers without a source, repeated from video to video
 
@@ -108,6 +109,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A test for choosing a teacher that the author sets and then passes. His six criteria are all about the teacher's own record, such as "audited brokerage statements". None is about what students achieve ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 09:58–10:59).
 - A result credited to the tool being taught: $4,365 "in 10 minutes of trading", then "12 minutes", with the order-book display "a huge part of that" ([[cameron-level-2-market-data|Cameron Dec 2016]], 48:24–48:56). The five trades replayed are his own and all profitable.
 - Other people's gains with nobody named: traders "who were smart" made tens or hundreds of thousands of dollars on two shares that multiplied in days ([[cameron-level-2-market-data|Cameron Dec 2016]], 36:00–36:31). Nothing is said of those who bought late.
+- A recap of a $65,000 loss that states far larger gains beside it: over $5 million for 2020, $650,000 for one month, $120,000 in one trade, and "a lot of people would love to make $200,000 in one day" ([[cameron-biggest-red-day|Cameron Jan 2021]], 10:10, 06:31, 46:37, 59:30). He says this "isn't bragging" but perspective ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:31).
 
 ### A disclaimer that works as part of the pitch
 
@@ -130,6 +132,7 @@ From the same complaint, unless marked.
 - **The challenge, in the seller's telling.** He says he ran it to answer viewers who said his method would not work with $2,000, and that he funded it at an offshore broker with six times leverage ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 18:14–18:46, 19:48).
 - **The day's profit in the thumbnail.** The channel's library of live sessions showed a profit figure on its thumbnails ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 45).
 - **A club of winners.** Students who sent broker statements showing $100,000 of profit received a badge. The founder said of the rest, "I'm sure there's people obviously who have lost money. We don't know the success of all of our students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 66). This page's reading: only those who volunteer are counted, and only winners have a reason to.
+- **The club as a credential.** A video of January 2021 introduces its guest as a "member of the 100K club" who "has made over $100,000 in profits trading" ([[cameron-biggest-red-day|Cameron Jan 2021]], 04:25). No record is shown, and nothing is said of any other member.
 - **A broker tie-in.** Buyers were steered to brokers in a rebate programme, advertised as an "opportunity to earn back the money spent" on the courses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 84).
 
 ### Failure is put on the learner
@@ -141,8 +144,10 @@ All from one seller. See [[ross-cameron]].
 - **Strategy, framework and support.** In 2016: 90% of traders fail "not because they're not trying hard but because they lack the strategy the framework and the support" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04). Those three are what the company sells.
 - **Other teachers are to blame.** Traders come to him "after taking courses from other educators" with poor habits and losses ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:47:39–2:48:10).
 - **Keep the doubters away.** "I suggest you tell as few people as possible. Keep your circle small" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:29:27).
+- **The same reasoning applied to himself.** After his own largest loss the cause is his emotions and a "cold market", and "my strategy is sound" ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22, 48:40).
+- **Persistence as the mark of a trader.** Successful traders "refuse to give up" and "keep coming back day after day" after big losses, and "if you can't handle the losers, you're not going to be allowed to have the winners" ([[cameron-biggest-red-day|Cameron Jan 2021]], 09:07, 59:30). On this framing a loss is a reason to continue.
 
-This page's reading: a method described this way cannot be shown wrong by a student's losses, because each loss is explained by the student's eye, discipline or earlier teachers.
+This page's reading: a method described this way cannot be shown wrong by a student's losses, because each loss is explained by the student's eye, discipline or earlier teachers. Nor can it be shown wrong by the teacher's own losses, which are explained by his emotions and the state of the market.
 
 ### The interviewer has a stake
 

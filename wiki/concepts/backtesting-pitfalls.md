@@ -117,8 +117,9 @@ A US regulator's case against a seller of day-trading courses bears on paper tra
 - He states the limit himself: "trading with real money is a little different", because emotions pick up ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:34:17, 4:25:12). He also says a beginner may lose so fast "even in the simulator" as to give up ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:04:27).
 - His video of 2016 set the gate lower and stated it flatly. The simulator shows whether the last 30 days would have been profitable with real money, and after two such months "you're ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32). The measures are accuracy and the ratio of average win to average loss ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:01).
 - In the same video he says a simulator "would have saved me over $30,000 in trading losses" in his first 18 months ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:57). That is a claim about what would have happened, from the seller of the simulator.
+- In January 2021, explaining his largest loss, he names a difference himself: "if I was paper trading, you know, trading a simulator, I could just hit the bid like that. But, with real money, there's liquidity issues" ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01). On his account a simulated order of 30,000 to 50,000 shares sells at once, and a real one does not.
 
-This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. That is one seller's account. The wiki has no measured source on the gap.
+This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. His video of January 2021 adds a third: the size of the order. That is one seller's account. The wiki has no measured source on the gap.
 
 ## Evidence
 
@@ -157,5 +158,6 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[ross-cameron]]: the course seller whose simulator records a regulator cited.
 - [[order-types]]: slippage, unfilled orders and halts.
 - [[order-book]]: what a fill depends on, and signals that price bars do not hold.
+- [[cameron-rules-against-practice]]: the same seller's rules set beside a day of his own trading.
 - [[low-float-momentum-pullback]]: a second setup with examples and no test.
 - [[risk-reward-ratio]]: the two figures a test would report.

@@ -41,6 +41,7 @@ A creator who sells day-trading education frames it differently:
 - His own trading, as he describes it: shares of small companies with breaking news, on a one-minute chart, with an average holding time of five minutes in his 2017 challenge ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:35, 48:48, 58:37). He says size is limited: above about 50,000 shares he cannot get in and out quickly ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:04–27:38). His entry and stop, from a video of 2016, are on [[low-float-momentum-pullback]].
 - His book of the same year puts the odds more strongly. It sets out to describe "how very hard it is to become a good day trader" and says a reader's chances of long-term success are "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). Its reasons why most people fail are wrong impressions, unwillingness to put in the time, and lack of aptitude ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:28:04). It gives no figure and no source.
 - In 2016, before the regulator's case, he put a number on it: "inevitably 90% of Traders will fail", for lack of "the strategy the framework and the support". He gave no source, and went on: "all you have to do is focus on your metrics" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04).
+- In January 2021, on the day of his largest loss: "Trading is not easy. Trading even for someone who's been doing it for a long time can be very difficult" ([[cameron-biggest-red-day|Cameron Jan 2021]], 01:47). He lost about $65,000 that day against a goal of $10,000 ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50, 52:50). See [[cameron-rules-against-practice]].
 
 ### One seller's stock screen
 
@@ -64,6 +65,7 @@ Cameron's book says which shares he day trades and when. It gives no entry, stop
 - **The screen has moved.** In December 2016 his float limit was 100 million shares, "ideally under 10 million" ([[cameron-level-2-market-data|Cameron Dec 2016]], 13:01). The book says 50 million, preferably under 20 million. He does not say why it changed.
 - **Why few shares matter, on his account.** A share with few standing orders moves far on one order, and he reads the spacing of those orders as "the potential for volatility" ([[cameron-level-2-market-data|Cameron Dec 2016]], 06:17–06:48). See [[order-book]].
 - **The opposite of what an investor wants.** He says shares of large companies make "great vehicles for long-term investment because they're lower risk", and that "the desires of an investor are almost the opposite of the desires of a day trader" ([[cameron-level-2-market-data|Cameron Dec 2016]], 11:26–11:57).
+- **It depends on the market's mood, by his account.** After his largest loss he says the same trades "probably would have produced very different results" a month earlier, in what he calls a hot market ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22). He does not say how to tell a hot market from a cold one in advance.
 
 ### A regulator's case against a course seller
 
@@ -96,16 +98,16 @@ From the same complaint unless marked. These are US rules for stock accounts.
 
 ## Evidence
 
-Thin. Grimes appeals to statistics without naming them, and the creators give no source. The FTC's complaint adds two findings about one company's customers. The simulator figure is specific and comes from the company's own records, and it measures practice trades. The broker finding concerns real money and comes with no numbers. Both are allegations in a case that was settled without a ruling. Their limits are listed on [[ftc-v-warrior-trading-2022]]. The seller's video of 2024 adds his own results as he states them, and nobody else's. His book adds his first three years, which by his account began with $100,000 and ended behind and in debt ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 22:47, 29:30–31:33).
+Thin. Grimes appeals to statistics without naming them, and the creators give no source. The FTC's complaint adds two findings about one company's customers. The simulator figure is specific and comes from the company's own records, and it measures practice trades. The broker finding concerns real money and comes with no numbers. Both are allegations in a case that was settled without a ruling. Their limits are listed on [[ftc-v-warrior-trading-2022]]. The seller's video of 2024 adds his own results as he states them, and nobody else's. His book adds his first three years, which by his account began with $100,000 and ended behind and in debt ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 22:47, 29:30–31:33). His video of January 2021 adds one day on which he lost about $65,000 ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50).
 
 What the sources share is a direction: nobody in the wiki says day trading pays for most people who try it. That now includes a regulator and, in its own small print, the company that sold the courses. Agreement between unsupported statements proves nothing by itself. The measurement would be in the three studies that small print names, which are not yet read. See [[technical-analysis]] for the same gap.
 
 ## Criticisms and limits
 
 - **A seller of swing-trading courses is saying swing trading is better.** Grimes teaches the daily-chart patterns he favours here.
-- **No costs or taxes.** No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax. Cameron's chapter on equipment gives no price for anything, and his break-even arithmetic leaves costs out. See [[risk-reward-ratio]].
-- **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. It is listed as a gap in [[source-suggestions-2026-12]]. The $25,000 rule above is a US rule, and no source says whether anything like it applies to a Swiss resident's account.
-- **One queued source is from the other side.** It is a video by Ross Cameron, whose company the FTC's case concerns. Three of his recordings have been read. See [[ross-cameron]].
+- **One cost figure, and no taxes.** The one figure is a seller's own: in December 2020 his fees and commissions took $90,000 of $740,000 of gross profit, about 12% ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:31; this page's arithmetic). That is one very active trader in his best month. No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax. Cameron's chapter on equipment gives no price for anything, and his break-even arithmetic leaves costs out. See [[risk-reward-ratio]].
+- **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. Cameron day trades in a US retirement account he calls "tax-free" ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:46); that is a US arrangement and says nothing about Switzerland. It is listed as a gap in [[source-suggestions-2026-12]]. The $25,000 rule above is a US rule, and no source says whether anything like it applies to a Swiss resident's account.
+- **The other side has been read.** Four recordings by Ross Cameron, whose company the FTC's case concerns, are in the wiki. See [[ross-cameron]] and [[cameron-rules-against-practice]].
 - **The regulator's figures are allegations about one seller.** They describe customers of one company, in the US, up to 2021, and were never tested in court. They say nothing about day traders who did not buy that course.
 
 > [!warning] Conflict
@@ -120,6 +122,8 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 > His book of the same year does say it is hard: "how very hard it is to become a good day trader", with the chances "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). It adds lack of aptitude as a reason people fail ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:28:04). That reverses his line of 2020 and moves him toward Grimes on this one point. He gives no figure for it, and his remedy is still a strategy, discipline and a community.
 >
 > His earliest statement in the wiki, from December 2016, is the 2020 diagnosis with a number: 90% "will fail", and "not because they're not trying hard but because they lack the strategy the framework and the support" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04). The figure has no source. Strategy, framework and support are what his company sells.
+>
+> In January 2021, on the day of his largest loss, he says the reverse of his line of September 2020: "Trading is not easy", even for someone who has done it for a long time ([[cameron-biggest-red-day|Cameron Jan 2021]], 01:47). The two statements are four months apart. The first was made to people who had signed up for a sales webinar, the second to viewers after a loss. In the same video he still puts the loss down to his own emotions and a cold market and calls the strategy sound ([[cameron-biggest-red-day|Cameron Jan 2021]], 48:40).
 
 ## Gaps
 
@@ -134,6 +138,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 
 - [[technical-analysis]]: the toolkit day traders use.
 - [[order-book]]: what a day trader reads besides the chart.
+- [[cameron-rules-against-practice]]: one seller's rules set beside his largest losing day.
 - [[low-float-momentum-pullback]]: one seller's screen, entry and stop as an untested strategy page.
 - [[discretionary-trading]]
 - [[price-action-patterns]]

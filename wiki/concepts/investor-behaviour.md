@@ -4,7 +4,7 @@ title: Investor behaviour
 aliases: ["investor behavior", "behavioural finance", "panic selling", "temperament", "behaviour gap", "extrapolation"]
 tags: [behaviour, psychology, market-timing, long-term]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Investor behaviour
@@ -86,6 +86,17 @@ His book of the same year names the pattern ([[cameron-how-to-day-trade-audioboo
 - **Impulse.** His own biggest losses, he says, were on trades he jumped into ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:24:59).
 - **A study, at third hand.** He retells from Annie Duke's book "Quit" a study of New York taxi drivers who stopped early on busy days, once they reached a daily earnings goal, and worked long hours on slow days ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:13:09–3:14:09). He uses it against stopping at a daily target on a good day. The study is not named and has not been read. It is listed in [[source-suggestions-2026-12]].
 
+A video of January 2021, three years before the book, shows the pattern on one day. He lost about $65,000 and describes it the same evening ([[cameron-biggest-red-day|Cameron Jan 2021]]). The comparison with his rules is on [[cameron-rules-against-practice]].
+
+- **Larger after each loss.** "Now, I'm every trade basically taking with big size cuz I'm trying to recover" ([[cameron-biggest-red-day|Cameron Jan 2021]], 17:58). The plan in his head was a couple of quick trades to get back to even ([[cameron-biggest-red-day|Cameron Jan 2021]], 24:45–25:16).
+- **Stopping did not hold.** He recorded a recap at $40,000 down and then traded again. Each break ended with a return to "cut the losses in half" and a further loss ([[cameron-biggest-red-day|Cameron Jan 2021]], 03:53–04:25, 38:45–39:16).
+- **It had paid before.** On several days in December he was down $25,000 to $40,000, kept trading and ended ahead. He calls those days dangerous, "because they can teach you that revenge trading in a hot market can get back those losses" ([[cameron-biggest-red-day|Cameron Jan 2021]], 27:52–28:22).
+- **Small size feels pointless.** Trading small after a large loss means accepting a slow recovery and giving up "one trade quick recovery back into the green" ([[cameron-biggest-red-day|Cameron Jan 2021]], 32:32, 41:57–42:28).
+- **Expecting the turn.** "Out of every cold streak opens up the next hot streak." His days had alternated, so "I've got a good chance of being green tomorrow". He can "pretty much guarantee" a $100,000 winning day ahead ([[cameron-biggest-red-day|Cameron Jan 2021]], 00:45, 51:17–51:48, 35:09–35:41). A past run does not change the odds of the next day (unsourced), and he does not act on the second of these.
+- **Persistence as a virtue.** Successful traders "refuse to give up" and "keep coming back day after day" after big losses ([[cameron-biggest-red-day|Cameron Jan 2021]], 09:07).
+
+This page's reading: the book of 2024 describes these patterns as errors to be trained out. The video shows its author in all of them in the month after his best year, which he puts at over $5 million ([[cameron-biggest-red-day|Cameron Jan 2021]], 10:10). On his own account, knowing the pattern and having rules against it did not stop it. What he turned to afterwards was a limit held by someone else.
+
 ## Criticisms and limits
 
 ### The overclaims
@@ -149,6 +160,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 - [[investment-industry-incentives]]: career risk and the business reasons for optimism.
 - [[leverage]]: borrowing after prices have risen, and forced sales.
 - [[position-sizing]]: a rule one day trader adopted against chasing losses.
+- [[cameron-rules-against-practice]]: a day trader's rules set beside the day he broke them.
 - [[value-investing]], [[intrinsic-value]]: Buffett's way of ignoring the crowd.
 - [[financial-order-of-operations]], [[dollar-cost-averaging]], [[asset-allocation]]: the remedies the beginner videos offer.
 - [[stock-return-skew]]: why chasing last year's winners fails.

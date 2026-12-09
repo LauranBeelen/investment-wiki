@@ -4,7 +4,7 @@ title: Strategy decay
 aliases: ["edge erosion", "strategy death", "when a strategy stops working", "broken strategy", "capacity"]
 tags: [systematic, trading, risk]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Strategy decay
@@ -18,6 +18,7 @@ The page rests mainly on one source, an interview with Cesar Alvarez, with one w
 - **More traders, smaller edge.** Mean reversion on stocks "worked really really well" from 2003 to 2008, when few people traded it. Alvarez says the edges have "definitely gotten smaller over the years" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:20–38:51, 55:22). See [[mean-reversion-trading]].
 - **Publication speeds it up.** In the 2000s a strategy could be published and keep its edge for years, because there were few systematic traders. He thinks a good strategy published now would lose its edge within months ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 48:40–49:10).
 - **Capacity.** His arithmetic for a small signal service: 100 subscribers with $10,000 each, spread over five positions, send $200,000 into one stock. If that stock trades $1 million a day, the service is a fifth of the day's trading ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 36:15–37:19).
+- **Capacity, from a day trader.** Ross Cameron describes the same limit in his own account: profits that fall as his share size rises, "because of liquidity issues in the market", and positions of 30,000 to 50,000 shares that he cannot sell at once ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01–45:33, 47:38). It is his own account, at tier 4. See [[position-sizing]].
 - **Discomfort protects an edge.** He finds edges last longer where the trade is hard to make. Short selling is his example. He and the host agree that an edge is larger where the trade is more uncomfortable ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 38:51–39:23, 54:19). See [[short-selling]].
 - **Illiquid stocks.** Edges are larger in less liquid stocks, because large traders cannot use them ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:08:20–1:08:52).
 - **Other causes.** One of his strategies ended when the Federal Reserve stopped publishing the data it used ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:21:18–1:21:49).

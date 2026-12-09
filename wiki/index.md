@@ -58,13 +58,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[cameron-why-i-make-youtube-videos]]: Ross Cameron on how a trading journal became a company that sells memberships, his own profits year by year as he states them, and a sizing rule of 2024. September 2024. No record in the captions, and it ends in a pitch for a paid trial.
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book "How to Day Trade: The Plain Truth", read aloud, April 2024. A stock screen, twenty risk rules and his own history. No entry, stop or target, and it closes with a membership pitch.
 - [[cameron-level-2-market-data]]: Ross Cameron on the order-book display, order routing, dark pools and halts, December 2016, with recordings of five of his own winning trades. States an entry and a stop. Says it is a partial lesson, and ends in a pitch for his simulator.
+- [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, about $65,000, January 2021. Size raised to recover, a broker-held loss limit he had gone round, positions too large to sell at once. He calls his strategy sound. Unverified and from memory.
 
 ### Queued
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
-- [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, 2021.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
@@ -147,7 +147,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
 - [[adam-grimes]]: Discretionary chart trader, author and course seller; what he says he tested, what his blog shows, and how to weigh it.
 - [[peter-brandt]]: Futures trader who uses classical chart patterns; what he says about sizing, stops and decay, and why his record is still a claim.
-- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business, his results and his rules, from a 2016 video, a 2024 video and his book. One video queued.
+- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business, his results and his rules, from four of his own recordings, 2016 to 2024, including his account of his largest losing day.
 - [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
 - [[rayner-teo]]: Trading creator and interview host; three interviews read, one video queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
@@ -185,4 +185,5 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[beginner-investing-videos-compared]]: Where five beginner guides agree and differ, and why their agreement counts for little.
 - [[grantham-versus-wood-on-valuation]]: Two investors, opposite conclusions about the same market; how to weigh them.
 - [[buffett-videos-compared]]: Which of three "Buffett" videos is really him, and what the other two share with his own words.
+- [[cameron-rules-against-practice]]: One course seller's stated rules set beside what he says he did on his largest losing day, and what that means for limits in this project.
 - [[source-suggestions-2026-12]]: Where the wiki stands after the first batch, the channel shortlists, and what to ingest next.

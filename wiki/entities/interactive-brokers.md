@@ -44,6 +44,7 @@ Everything the trader needs to know is missing. For a primary source (the compan
 - **Paper trading.** Whether a paper account exists and how closely it matches live trading. The trader rules in `CLAUDE.md` make paper trading the default.
 - **Order types.** Which ones it supports and how stop orders behave in a gap. [[order-types]] has creator descriptions only.
 - **Market data and routing.** Whether it supplies order-book data and at what price, and how it routes an order by default. [[order-book]] has one day trader's description of another broker's platform in 2016, and his claim that a broker's automatic routing may serve the broker.
+- **Limits held by the broker.** Whether it can hold a daily loss limit or a position limit on an account, whether such a limit can cover several accounts, and who can lift it. One day trader describes going round a limit that another broker held on one of his two accounts. See [[position-sizing]].
 - **Products.** Whether a Swiss resident can buy the funds in [[etfs-for-european-investors]] there, and US-listed funds.
 - **Account currencies** and the cost of holding francs, euros and dollars.
 

@@ -67,6 +67,7 @@ Not specified by either source:
 - Whether buying ahead of a whole or half dollar is a second setup or part of this one ([[cameron-level-2-market-data|Cameron Dec 2016]], 28:09, 44:46–45:17).
 - How large an order must be to count as a signal, and how it is weighed against the chart.
 - Which float limit applies.
+- What makes a market "hot" or "cold", which he uses afterwards to explain why the same trades won or lost.
 - How long to hold, and what cancels a setup.
 - What is done in and around a halt. He buys just before one in a recording ([[cameron-level-2-market-data|Cameron Dec 2016]], 42:12–42:42).
 - Position size as a share of the account.
@@ -83,16 +84,20 @@ None for the setup. What the wiki holds around it:
 - **A statistic asserted.** "I know statistically that we get a quick snap" when the price passes a large sell order ([[cameron-level-2-market-data|Cameron Dec 2016]], 39:05). No count is shown.
 - **His customers, as a regulator alleges.** The company's simulator records for November 2020 to March 2021 showed 74% of accounts losing money and 10% earning more than $90 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82). The complaint does not say which setups those customers traded, the period is four years after the video, and it is an allegation in a case settled without a ruling. It is still the only data in the wiki on people taught by this seller.
 - **His own automation failed.** A coded version of his rules made $20,000 in a 30-day backtest and failed with real orders, on slippage and on orders that never filled ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:04:19–1:07:23). See [[backtesting-pitfalls]].
+- **His own largest losing day.** On 12 January 2021 he lost about $65,000 trading shares of this kind, and says the strategy was sound and his execution at fault ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50, 48:40). One of the losses came from buying before the entry signal: he bought "to anticipate the first 1-minute make a new high", and the candle made no new high ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:14). See [[cameron-rules-against-practice]].
 
 ## Failure modes and costs
 
 - **Fills.** His own account of the failed automation is the first warning: in fast shares the price paid is worse than the price wanted, and some orders do not fill at all, among them the best trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:05:52–1:06:53).
 - **The spread.** One of his recordings shows a 20 cent spread on a share near $5 ([[cameron-level-2-market-data|Cameron Dec 2016]], 28:39). The book's aim is 10 to 15 cents a share a day ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:54:32–3:55:05). A spread of that size is larger than the aim (this page's arithmetic).
 - **Halts.** A halted share cannot be sold, and "it could reopen far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). These are the shares that halt most. See [[order-types]].
+- **A halt, in figures.** In one share that day he was halted on the way down and sold when trading resumed for a loss of about $12,000. Had the order not filled, he says, 10,000 shares "could have been a $70,000 loss" ([[cameron-biggest-red-day|Cameron Jan 2021]], 19:00–19:32).
+- **It works in some markets and not in others, by his account.** The same trades would have paid a month earlier, he says, and that day "the breakout momentum strategy is not working really well" ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22, 39:16). Nothing in the sources defines a hot or a cold market in advance, so a test has to cover both and report them apart.
+- **Waiting for the pullback means missing the move, he says.** "If you don't jump and chase it, well, it you you miss the trade" ([[cameron-biggest-red-day|Cameron Jan 2021]], 13:48). On that account the rule as stated leaves out the moves that never pause, and the pressure is to enter early.
 - **The stop is as wide as the pullback.** Nothing limits how deep the pullback may be, so the amount at risk per share is not known until the pattern is defined.
 - **Signals a test cannot see.** He says his results could not be had "just looking at the charts" ([[cameron-level-2-market-data|Cameron Dec 2016]], 48:56). This page's reading: if that is true, a test on price bars leaves out the part he calls decisive. If it is not true, the order-book reading is a selling point for his courses. Either way a bar test checks only the chart half.
 - **Hindsight in the pattern.** On a finished chart every pullback low is visible. A test has to mark each one using only the candles before it. See [[backtesting-pitfalls]].
-- **Size.** He says that above about 50,000 shares he cannot get in and out quickly ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:04–27:38). In a thin share any order is a larger part of the trading than in a large company's.
+- **Size.** He says that above about 50,000 shares he cannot get in and out quickly ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:04–27:38). In a thin share any order is a larger part of the trading than in a large company's. In January 2021 he describes profits that fall as size rises, "because of liquidity issues in the market" ([[cameron-biggest-red-day|Cameron Jan 2021]], 47:38).
 - **The odds of the time frame.** See [[day-trading]].
 - **US account rules.** A US broker limits day trades in an account under $25,000 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22). Whether anything like it applies to a Swiss resident's account is not covered by any source.
 - **Tax.** How frequent trading is taxed for a Swiss resident is not covered by any source.
@@ -118,6 +123,7 @@ Before a test, the open points under "Rules" have to be settled, and a choice ma
 
 - [[cameron-level-2-market-data]] and [[cameron-how-to-day-trade-audiobook]]: the sources.
 - [[ross-cameron]]: the seller, the regulator's case and his stated results.
+- [[cameron-rules-against-practice]]: his rules set beside his largest losing day.
 - [[order-book]]: the display the signals come from.
 - [[day-trading]]: the screen, and the odds.
 - [[pullback-to-broken-swing-level]]: the other pullback setup with a page.

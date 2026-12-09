@@ -233,3 +233,14 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - `CLAUDE.md`, trader rules: the rule on limits gained one sentence. "The daily loss limit covers all accounts together and cannot be lifted during a session." As the owner decided.
 - Reason: Ross Cameron's video of January 2021, read today and filed in the next entry. He describes reaching the maximum loss in one account and carrying on in another, and a share limit he could override himself.
 - The two wiki pages that restate the rule, [[position-sizing]] and [[llm-trading-agents]], were brought into line.
+
+## [2026-12-09] ingest | Biggest Red Day of My Career (to date) -$65k (Ross Cameron)
+
+- Source: [[cameron-biggest-red-day]], a video of 61 minutes uploaded on 13 January 2021. Tier 4, as the owner confirmed after a takeaways note.
+- New analysis page, as the owner approved: [[cameron-rules-against-practice]]. It sets the rules from his book and his videos of 2016 and 2024 beside what he says he did on 12 January 2021.
+- Extended: [[ross-cameron]], [[position-sizing]], [[investor-behaviour]], [[order-types]] (a halt on the way down; slippage that grows with size), [[backtesting-pitfalls]] (his own statement of how a simulator differs), [[day-trading]] (the wiki's first cost figure), [[low-float-momentum-pullback]], [[risk-reward-ratio]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[strategy-decay]], [[interactive-brokers]], [[source-suggestions-2026-12]], [[index]], [[overview]].
+- Contradictions: the book of 2024 presents limits held by his broker as a working safeguard, and this video describes going round one in 2020 by changing accounts. The dates do not conflict; the book leaves the failure out. On [[day-trading]] the conflict note gained "Trading is not easy", said four months after "not because trading is hard".
+- A correction to the takeaways note: it dated "not because trading is hard" to December 2020. The complaint dates that welcome video to 15 September 2020.
+- Added to the suggested sources: two papers on what traders do after a loss.
+- All four of Cameron's captured recordings are now read. Five videos remain queued.
+

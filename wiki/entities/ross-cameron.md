@@ -14,7 +14,7 @@ updated: 2026-12-09
 
 ## What it is
 
-A US day trader and the founder of Warrior Trading, a company that sells day-trading courses, a trading simulator, stock scanners and a chat room. This page covers him and the company together, as the owner chose. The wiki knows them through a US regulator's case of 2022, the company's letter about it and three of his own recordings: a video of 2016 on order-book data, and from 2024 a video and his book read aloud. One more of his videos is captured and not yet read.
+A US day trader and the founder of Warrior Trading, a company that sells day-trading courses, a trading simulator, stock scanners and a chat room. This page covers him and the company together, as the owner chose. The wiki knows them through a US regulator's case of 2022, the company's letter about it and four of his own recordings: a video of 2016 on order-book data, a video of January 2021 on his largest losing day, and from 2024 a video and his book read aloud.
 
 ## Key facts
 
@@ -68,6 +68,19 @@ His own statements reach the wiki in two ways: as the regulator quotes them, fro
 - **Why traders fail, in 2016.** "Inevitably 90% of Traders will fail", for lack of "the strategy the framework and the support", and to trade profitably "all you have to do is focus on your metrics" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04). See [[day-trading]].
 - **His screen then.** A float under 100 million shares, "ideally under 10 million" ([[cameron-level-2-market-data|Cameron Dec 2016]], 13:01). The book says 50 million, preferably under 20 million ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:19:16).
 
+### His largest losing day, January 2021
+
+"Biggest Red Day of My Career (to date) -$65k", uploaded on 13 January 2021. He talks through the day with a member of his chat room. How the day compares with the rules he teaches is on [[cameron-rules-against-practice]].
+
+- **The loss.** About $65,000 across two accounts, against a daily goal of $10,000, with the month already about $100,000 down ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50, 52:50, 06:31–07:02).
+- **How, on his account.** He chased, bought before his entry signal, and raised his size as the loss grew: "every trade basically taking with big size cuz I'm trying to recover" ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:14, 17:58, 22:40–23:10). See [[investor-behaviour]].
+- **A limit he had gone round.** In 2020, when he reached the maximum loss in his retirement account, he carried on in his main account ([[cameron-biggest-red-day|Cameron Jan 2021]], 49:43–50:15). After this loss he had his broker set a new limit. See [[position-sizing]].
+- **Too large to leave.** He could not sell 30,000 to 50,000 shares at once without moving the price, and says a simulator would have let him ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01–45:33). See [[order-types]] and [[backtesting-pitfalls]].
+- **His diagnosis.** His emotions and a "cold market". "My strategy is sound" ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22, 48:40).
+- **"Trading is not easy."** "Trading even for someone who's been doing it for a long time can be very difficult" ([[cameron-biggest-red-day|Cameron Jan 2021]], 01:47). Four months earlier, in a welcome video for people who had signed up for his free webinar, he said most day traders lose "not because trading is hard" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54). See [[day-trading]].
+- **The guest.** Introduced as a "member of the 100K club" ([[cameron-biggest-red-day|Cameron Jan 2021]], 04:25). The complaint describes the club as a badge for students who sent in winning statements ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 66).
+- **His broker.** Lightspeed ([[cameron-biggest-red-day|Cameron Jan 2021]], 49:43), one of the two brokers the complaint names in the company's rebate programme ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 84).
+
 ### His own account in 2024
 
 - **How the business began.** A blog of notes on his own trades in 2013, with YouTube as the place its videos were hosted ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 00:00–00:32, 01:33–02:06). A free chat room in 2014, which he put behind a paywall to pay for better software. He calls that step "the beginning of a business" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 10:58–12:30). A course in the summer of 2014 and the first version of his book in 2015 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 15:39–16:41, 17:12).
@@ -101,16 +114,20 @@ From the video unless marked, read from captions and unverified. He says three t
 | January to March 2017 | $583 grown to $100,000 "in less than 45 days" | 23:59–24:31 |
 | 2019 | Passed $1 million of profit | 25:03 |
 | 2020 | $5 million | 31:50 |
+| December 2020 | $740,000 gross, $650,000 after fees and commissions | ([[cameron-biggest-red-day\|Cameron Jan 2021]], 06:31) |
+| 12 January 2021 | A loss of about $65,000, his largest in one day | ([[cameron-biggest-red-day\|Cameron Jan 2021]], 02:18–02:50) |
 | 2021 | Nearly $5 million | 32:53–33:26 |
 | 2022 | About $1 million gross | 33:56 |
 | 2017 to the time of the video | "Over 10 million" | 25:33 |
 
 - **2016, stated twice.** In December 2016 he gave about $210,000 for the previous 12 months ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:27). In 2024 he gave about $225,000 for the calendar year. The two periods differ by a few weeks, and the figures are close enough to agree.
 - **A best day larger than the best month.** The same video's captions give his best day of 2016 as "over $110,000" and his best month as "a34 ,000" ([[cameron-level-2-market-data|Cameron Dec 2016]], 49:27–49:57). Both cannot be right beside $210,000 for the year. The likeliest reading is a best day of $10,000 (this page's reading).
+- **2020, stated twice.** In January 2021 he gave "a little over 5 million gross profit" for 2020 ([[cameron-biggest-red-day|Cameron Jan 2021]], 10:10). In 2024 he gave $5 million. The two agree.
+- **What trading cost him.** The December 2020 figures put fees and commissions at $90,000 for the month, about 12% of the gross profit (this page's arithmetic). It is the only cost figure he gives in the four recordings.
 - **"Audited".** He says the last seven years are audited: "it is real it is audited" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31). The captions name no auditor. The book says it five times and names none ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 10:59, 12:00). The company's letter says the same and names none ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], para. 3). Nothing has been verified here.
 - **"Less than 45 days."** The monthly figures he gives beside it are $16,000 for January, $60,000 for February and $28,000 for March. They pass $100,000 only in March, so the claim fits only if he means trading days (this page's arithmetic).
 - **The book's milestones.** $100,000 in 45 days, $1 million in 2019 and $10 million in 2022 ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:15:38). The video's yearly figures add up to about $11 million by the end of 2021 (this page's arithmetic), a year earlier. The figures are rounded, so this is a possible mismatch and no more.
-- **Accuracy.** The book gives 69% as his accuracy overall ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 11:29). The video gives 69% for winning days and 50% for losing days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06), which would put the overall figure below 69% (this page's arithmetic).
+- **Accuracy.** The book gives 69% as his accuracy overall ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 11:29). The video gives 69% for winning days and 50% for losing days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06), which would put the overall figure below 69% (this page's arithmetic). In January 2021 he says "I lose 30% of the time statistically" ([[cameron-biggest-red-day|Cameron Jan 2021]], 54:52).
 
 > [!warning] Conflict
 > How long the first million took. In a webinar of December 2020 he said of the $583 account: "It took me almost two years to do it" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 58). In the video of 2024 he says he passed $1 million in 2019, "a little over 3 years" after starting in January 2017 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 25:03–25:33).
@@ -126,12 +143,12 @@ From the video unless marked, read from captions and unverified. He says three t
 
 ## In the wiki
 
-Three of his recordings are read and one is queued. All are creator content from a seller of courses, and so tier 4 whatever they contain.
+All four of his captured recordings are read. All are creator content from a seller of courses, and so tier 4 whatever they contain.
 
 | Video | Uploaded | Against the order of May 2022 |
 |---|---|---|
 | [[cameron-level-2-market-data]] | 2016-12-14 | Before. Read on 2026-12-09 |
-| [[cameron-biggest-red-day]] | 2021-01-13 | Before, and inside the period the complaint covers |
+| [[cameron-biggest-red-day]] | 2021-01-13 | Before, and inside the period the complaint covers. Read on 2026-12-09 |
 | [[cameron-how-to-day-trade-audiobook]] | 2024-04-25 | After. Read on 2026-12-08 |
 | [[cameron-why-i-make-youtube-videos]] | 2024-09-11 | After. Read on 2026-12-08 |
 
@@ -142,6 +159,12 @@ What the video of December 2016 shows. It is from before the order, so the order
 - Two profitable months in the simulator and a student is "ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32). The order bars the claim that simulator practice gives a customer enough experience to be consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
 - Results of his own stated beside a pitch: about $210,000 in 12 months, and $4,365 in about ten minutes ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:27, 48:24).
 - The description now carries the later disclaimer. The audio is unchanged. See [[finance-video-red-flags]].
+
+What the video of January 2021 shows. It is also from before the order, and inside the period the complaint covers:
+
+- It makes no pitch for a course. It does state his results at length: over $5 million for 2020, $650,000 for December, a single trade of $120,000 and "$200,000 in one day" ([[cameron-biggest-red-day|Cameron Jan 2021]], 10:10, 06:31, 46:37, 59:30).
+- Its guest is presented by his membership of the "100K club" ([[cameron-biggest-red-day|Cameron Jan 2021]], 04:25), which the complaint treats as part of the advertising ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 63 and 66).
+- On the simulator he says what the complaint also says, that it does not match the market: with real money and large positions he could not sell as a simulator would let him ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01; [[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82).
 
 What the video of September 2024 shows on that point:
 
@@ -164,6 +187,7 @@ This page's reading, which is not a legal opinion: the book stops short of each 
 - Anything on how the company has marketed since 2022, and whether the regulator has acted on the order.
 - What the company earns from courses and memberships. He gives no figure, and the regulator's is an allegation for 2018 to early 2021.
 - His method in full. The video of 2016 gives an entry and a stop in a sentence each. What he means by a pullback, a bull flag and a flat top breakout is not in any source read, and his current plan goes to paying members.
+- How often his limits were passed. The video of January 2021 describes one day and mentions others in 2020, with no count.
 - The 2015 edition of the book, which would show what changed after the order.
 - His published broker statements and the audit the company refers to. According to a web search recorded in [[source-suggestions-2026-12]], the company's pages name an accounting firm. None has been read.
 - The broker records behind the regulator's "vast majority", which the complaint does not publish.
@@ -171,6 +195,8 @@ This page's reading, which is not a legal opinion: the book stops short of each 
 ## Related
 
 - [[day-trading]]: what the case adds on the odds.
+- [[cameron-rules-against-practice]]: his stated rules set beside his largest losing day.
+- [[investor-behaviour]]: chasing a loss within a day, in his own words.
 - [[order-book]]: the display he trades from, and his claims about routing.
 - [[low-float-momentum-pullback]]: his screen, entry and stop as an untested strategy page.
 - [[finance-video-red-flags]]: the sales patterns the complaint documents.
