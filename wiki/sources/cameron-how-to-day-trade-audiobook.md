@@ -14,14 +14,14 @@ tier: 4
 ingested: 2026-12-08
 tags: [transcript, book, day-trading, creator, courses, incentives, position-sizing, trading]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # How to Day Trade: The Plain Truth by Ross Cameron (Full Audiobook)
 
 A recording of 4 hours 31 minutes in which Ross Cameron, founder of Warrior Trading, reads his own book. Its eleven chapters hold his life story, answers to objections, market basics, rules for limiting losses that he calls "guardrails", a glossary of candlestick shapes, a screen for choosing stocks and a path for beginners. It gives no entry, stop or target for any trade, and it ends by asking the listener to join his community. Captions were captured on 2026-12-07 in [[cameron-how-to-day-trade-audiobook-raw]]. For the speaker and his company see [[ross-cameron]].
 
-**Tier 4 because:** it is a seller's own book, read on his own channel, and no number in it has a source that can be followed. As the owner confirmed after a takeaways note. The book has no strategy page, as the owner chose: its screen is kept on [[day-trading]] and its risk rules on [[position-sizing]].
+**Tier 4 because:** it is a seller's own book, read on his own channel, and no number in it has a source that can be followed. As the owner confirmed after a takeaways note. On the book alone there was no strategy page, as the owner chose: its screen is kept on [[day-trading]] and its risk rules on [[position-sizing]]. A video read on 2026-12-09, [[cameron-level-2-market-data]], supplied an entry and a stop, and the screen is now also on [[low-float-momentum-pullback]].
 
 **Whose results:** only the seller's own, as he states them. The audio gives no result for buyers of his courses beyond one chat-room member's single win (3:51:25), and the description says the company does not track them.
 
@@ -207,7 +207,8 @@ He words them as what he did or should have done, "because I don't know your sit
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[moving-averages]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[short-selling]], [[technical-analysis]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[moving-averages]], [[order-book]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[short-selling]], [[technical-analysis]]
 - Entities: [[ross-cameron]]
+- Strategies: [[low-float-momentum-pullback]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: his childhood, family and early jobs; the Apple and Lindbergh asides; the market-capitalisation tiers and the SEC filing types; the fields of his trading journal.

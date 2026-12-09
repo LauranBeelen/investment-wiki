@@ -4,7 +4,7 @@ title: Investment industry incentives
 aliases: ["career risk", "benchmark hugging", "research as marketing", "conflicts of interest in finance", "sponsored recommendations"]
 tags: [incentives, conflicts-of-interest, asset-management, creators]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Investment industry incentives
@@ -104,6 +104,7 @@ The founder's own account of the business comes from a video of September 2024. 
 - **What he leaves out.** What members pay in total, what the company earns, and the case of 2022.
 - **What his book adds.** His first income from the site was affiliate commissions on tools he used, and the chat room became a paid subscription in 2014 "in order to upgrade the chat room features" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:10:58–1:11:29, 1:12:01).
 - **His view of other sellers.** Alert services "wouldn't teach you to develop your own strategy because it would be bad for their business model", and some course sellers "only make money on the courses" without trading profitably ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 28:28, 09:27–09:58). His own book gives a screen and risk rules and keeps the trading plan for members ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:19:26).
+- **A free lesson that holds back.** In a video of 2016 he calls the lesson the "cliffnotes version", says the depth is in the company's paid courses and that teaching it free would not be "fair" to paying students, and does not expect viewers to trade profitably from it. He expects that they will "want to learn more" ([[cameron-level-2-market-data|Cameron Dec 2016]], 02:36–03:07). The free video is the shop window, in his own words.
 
 **Revenue beside trading profit.** This is the page's own reading, set side by side as the owner chose. The regulator alleged "tens of millions of dollars in revenue" for the company from January 2018 to March 2021 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 25). Cameron says his own trading profit passed $1 million in 2019, a little over three years after he opened the account in January 2017 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 25:03–25:33). Taken together, the two statements say that selling courses brought in far more than his trading made up to 2019. Three caveats:
 
@@ -114,6 +115,8 @@ The founder's own account of the business comes from a video of September 2024. 
 ### Brokers paid per trade
 
 Grimes's first broker, in 1995, charged $100 for each completed trade on a $3,000 account. When a few hundred dollars were left, the broker called to recommend a call option; when Grimes said his chart pointed down, the broker recommended a put instead. Grimes took from it that the business was "sales-driven" and that nobody advising him knew more than he did ([[rayner-adam-grimes-interview|Grimes 2023]], 22:03, 26:11–27:14). He adds that commissions are now zero in many markets ([[rayner-adam-grimes-interview|Grimes 2023]], 1:55:07). The wiki has no source on how brokers that charge no commission are paid.
+
+One source makes a claim about where a broker's interest lies when it chooses the venue for a customer's order. Ross Cameron says a broker may route to a venue with which it has "an arranged discount rate", or match the order inside the firm, and that this "may be good for the broker but it may not be good for you" ([[cameron-level-2-market-data|Cameron Dec 2016]], 18:14–18:45). It is a course seller's remark of 2016 with no evidence and no broker named. It is the wiki's only statement on the subject and a pointer to check, not a finding. He names the broker whose platform he uses in the same passage ([[cameron-level-2-market-data|Cameron Dec 2016]], 17:12–17:43), and the regulator later alleged that his company steered customers to brokers in a rebate programme ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 84). See [[order-book]].
 
 ### Firms that charge traders to be tested
 

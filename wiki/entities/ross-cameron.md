@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [person, company, day-trading, creator, courses, regulator]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Ross Cameron
 
 ## What it is
 
-A US day trader and the founder of Warrior Trading, a company that sells day-trading courses, a trading simulator, stock scanners and a chat room. This page covers him and the company together, as the owner chose. The wiki knows them through a US regulator's case of 2022, the company's letter about it and two of his own recordings from 2024: a video, and his book read aloud. Two more of his videos are captured and not yet read.
+A US day trader and the founder of Warrior Trading, a company that sells day-trading courses, a trading simulator, stock scanners and a chat room. This page covers him and the company together, as the owner chose. The wiki knows them through a US regulator's case of 2022, the company's letter about it and three of his own recordings: a video of 2016 on order-book data, and from 2024 a video and his book read aloud. One more of his videos is captured and not yet read.
 
 ## Key facts
 
@@ -56,6 +56,18 @@ His own statements reach the wiki in two ways: as the regulator quotes them, fro
 - **His students' results.** In his words, "we don't know what the typical result is for our students because we don't have access to their brokerage accounts" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60).
 - **Risk.** In a webinar of December 2020 he says day trading is risky, most people lose money, and nobody should trade real money before making money in a simulator ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60). The order later barred the claim that simulator practice is enough to become consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
 
+### A video of 2016, before the case
+
+"How to use Level 2 market data for Day Trading", uploaded on 14 December 2016. It is the earliest of his recordings in the wiki, and the only one read so far that was made before the order of 2022.
+
+- **What it is.** An explanation of the order-book display, order routing, dark pools and trading halts, followed by recordings of five of his own trades. The mechanics are on [[order-book]].
+- **Held back, by his own account.** He calls it the "cliffnotes version", says the depth is kept for paying students, and does not expect a viewer to trade profitably from it ([[cameron-level-2-market-data|Cameron Dec 2016]], 02:36–03:07).
+- **An entry and a stop.** He buys "the first candle to make a new high" after a pullback and sets the stop "at the low of the pullback" ([[cameron-level-2-market-data|Cameron Dec 2016]], 41:10). His book of 2024 gives neither. The two are combined on [[low-float-momentum-pullback]].
+- **The simulator as the gate.** Two profitable months in the company's simulator and "you're ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32). See [[backtesting-pitfalls]].
+- **He looks at students' practice trades.** "I can actually look at their trades" ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:57–51:30). The regulator later drew on those simulator records ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82).
+- **Why traders fail, in 2016.** "Inevitably 90% of Traders will fail", for lack of "the strategy the framework and the support", and to trade profitably "all you have to do is focus on your metrics" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04). See [[day-trading]].
+- **His screen then.** A float under 100 million shares, "ideally under 10 million" ([[cameron-level-2-market-data|Cameron Dec 2016]], 13:01). The book says 50 million, preferably under 20 million ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:19:16).
+
 ### His own account in 2024
 
 - **How the business began.** A blog of notes on his own trades in 2013, with YouTube as the place its videos were hosted ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 00:00–00:32, 01:33–02:06). A free chat room in 2014, which he put behind a paywall to pay for better software. He calls that step "the beginning of a business" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 10:58–12:30). A course in the summer of 2014 and the first version of his book in 2015 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 15:39–16:41, 17:12).
@@ -70,7 +82,7 @@ His own statements reach the wiki in two ways: as the regulator quotes them, fro
 "How to Day Trade: The Plain Truth", read by him and uploaded on 25 April 2024. He says it replaces an earlier version of 2015 that went with his first course ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:12:33).
 
 - **What it gives.** A stock screen and twenty rules he calls guardrails, most of them about risk. The screen is on [[day-trading]] and the rules are on [[position-sizing]] and [[risk-reward-ratio]].
-- **What it withholds.** No entry, stop or target. Indicators are "beyond the scope of this book" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07), and his trading plan goes to "members at Warrior Trading" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:19:26). The book has no strategy page for that reason, as the owner chose.
+- **What it withholds.** No entry, stop or target. Indicators are "beyond the scope of this book" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07), and his trading plan goes to "members at Warrior Trading" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:19:26). On the book alone there was no strategy page for that reason, as the owner chose. The video of 2016, read afterwards, supplies an entry and a stop, and the two are combined on [[low-float-momentum-pullback]].
 - **Pitch.** Chapter 1 says the book "is not a thinly disguised sales pitch" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:04). The recording opens with an offer of bonus downloads and closes by asking the listener to join his community and to leave contact details on the company's site ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 00:00, 4:29:50–4:30:52).
 - **His first years.** He received $100,000 from his father's estate in 2009 ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 22:47). He made about $30,000 in his first year of trading, lost it in the second, and in the third was behind, with nearly $30,000 of credit card debt and $25,000 left in the account ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 29:30–31:33).
 - **A failed automation.** A coded version of his rules made $20,000 in a 30-day backtest and failed with real orders. See [[backtesting-pitfalls]].
@@ -85,6 +97,7 @@ From the video unless marked, read from captions and unverified. He says three t
 | Period | What he says | Where |
 |---|---|---|
 | 2016 | About $225,000 | 17:43 |
+| 12 months to December 2016 | About $210,000, "trading two hours a day" | ([[cameron-level-2-market-data\|Cameron Dec 2016]], 50:27) |
 | January to March 2017 | $583 grown to $100,000 "in less than 45 days" | 23:59–24:31 |
 | 2019 | Passed $1 million of profit | 25:03 |
 | 2020 | $5 million | 31:50 |
@@ -92,6 +105,8 @@ From the video unless marked, read from captions and unverified. He says three t
 | 2022 | About $1 million gross | 33:56 |
 | 2017 to the time of the video | "Over 10 million" | 25:33 |
 
+- **2016, stated twice.** In December 2016 he gave about $210,000 for the previous 12 months ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:27). In 2024 he gave about $225,000 for the calendar year. The two periods differ by a few weeks, and the figures are close enough to agree.
+- **A best day larger than the best month.** The same video's captions give his best day of 2016 as "over $110,000" and his best month as "a34 ,000" ([[cameron-level-2-market-data|Cameron Dec 2016]], 49:27–49:57). Both cannot be right beside $210,000 for the year. The likeliest reading is a best day of $10,000 (this page's reading).
 - **"Audited".** He says the last seven years are audited: "it is real it is audited" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31). The captions name no auditor. The book says it five times and names none ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 10:59, 12:00). The company's letter says the same and names none ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], para. 3). Nothing has been verified here.
 - **"Less than 45 days."** The monthly figures he gives beside it are $16,000 for January, $60,000 for February and $28,000 for March. They pass $100,000 only in March, so the claim fits only if he means trading days (this page's arithmetic).
 - **The book's milestones.** $100,000 in 45 days, $1 million in 2019 and $10 million in 2022 ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:15:38). The video's yearly figures add up to about $11 million by the end of 2021 (this page's arithmetic), a year earlier. The figures are rounded, so this is a possible mismatch and no more.
@@ -104,18 +119,29 @@ From the video unless marked, read from captions and unverified. He says three t
 >
 > The book of April 2024 also says 2019 ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:15:38). Two of his three statements now agree, and "almost two years" stands alone.
 
+> [!warning] Conflict
+> His first years. In the video of 2016 he says a simulator would have saved him "over $30,000 in trading losses that I incurred during my first 18 months as a Trader" ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:57). In the book of 2024 he made about $30,000 in his first year and lost it in the second ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 29:30–31:33).
+>
+> Neither is stronger. Both are his own words, read from captions. The same sum appears as a loss in one and as a gain later lost in the other. On the book's account he was ahead after the first year and about level after the second. On the video's he was $30,000 down after 18 months. The earlier statement was made while presenting the simulator his company sells.
+
 ## In the wiki
 
-Two of his recordings are read and two are queued. All are creator content from a seller of courses, and so tier 4 whatever they contain.
+Three of his recordings are read and one is queued. All are creator content from a seller of courses, and so tier 4 whatever they contain.
 
 | Video | Uploaded | Against the order of May 2022 |
 |---|---|---|
-| [[cameron-level-2-market-data]] | 2016-12-14 | Before |
+| [[cameron-level-2-market-data]] | 2016-12-14 | Before. Read on 2026-12-09 |
 | [[cameron-biggest-red-day]] | 2021-01-13 | Before, and inside the period the complaint covers |
 | [[cameron-how-to-day-trade-audiobook]] | 2024-04-25 | After. Read on 2026-12-08 |
 | [[cameron-why-i-make-youtube-videos]] | 2024-09-11 | After. Read on 2026-12-08 |
 
 The order defines an earnings claim widely and requires written substantiation for any made while promoting a product ([[ftc-v-warrior-trading-2022|FTC order 2022]], order definition F and sec. I). This page's reading, which is not a legal opinion: a result he states in the two later videos would fall under it. Whether a video shows any substantiation is something to record when it is read.
+
+What the video of December 2016 shows. It is from before the order, so the order does not apply to it. It shows the kind of statement the order later barred:
+
+- Two profitable months in the simulator and a student is "ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32). The order bars the claim that simulator practice gives a customer enough experience to be consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
+- Results of his own stated beside a pitch: about $210,000 in 12 months, and $4,365 in about ten minutes ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:27, 48:24).
+- The description now carries the later disclaimer. The audio is unchanged. See [[finance-video-red-flags]].
 
 What the video of September 2024 shows on that point:
 
@@ -137,7 +163,7 @@ This page's reading, which is not a legal opinion: the book stops short of each 
 
 - Anything on how the company has marketed since 2022, and whether the regulator has acted on the order.
 - What the company earns from courses and memberships. He gives no figure, and the regulator's is an allegation for 2018 to early 2021.
-- His entries, stops and targets. The book does not give them, and his plan goes to paying members.
+- His method in full. The video of 2016 gives an entry and a stop in a sentence each. What he means by a pullback, a bull flag and a flat top breakout is not in any source read, and his current plan goes to paying members.
 - The 2015 edition of the book, which would show what changed after the order.
 - His published broker statements and the audit the company refers to. According to a web search recorded in [[source-suggestions-2026-12]], the company's pages name an accounting firm. None has been read.
 - The broker records behind the regulator's "vast majority", which the complaint does not publish.
@@ -145,6 +171,8 @@ This page's reading, which is not a legal opinion: the book stops short of each 
 ## Related
 
 - [[day-trading]]: what the case adds on the odds.
+- [[order-book]]: the display he trades from, and his claims about routing.
+- [[low-float-momentum-pullback]]: his screen, entry and stop as an untested strategy page.
 - [[finance-video-red-flags]]: the sales patterns the complaint documents.
 - [[investment-industry-incentives]]: how a course seller is paid.
 - [[position-sizing]]: his sizing rule of 2024.

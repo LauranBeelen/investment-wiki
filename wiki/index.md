@@ -2,7 +2,7 @@
 type: meta
 title: Index
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Index
@@ -57,13 +57,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[warrior-trading-ftc-settlement-statement]]: Warrior Trading's letter to its customers about that settlement, April 2022. It says the case was about disclaimers and does not mention the payment. Kept as the defendants' side.
 - [[cameron-why-i-make-youtube-videos]]: Ross Cameron on how a trading journal became a company that sells memberships, his own profits year by year as he states them, and a sizing rule of 2024. September 2024. No record in the captions, and it ends in a pitch for a paid trial.
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book "How to Day Trade: The Plain Truth", read aloud, April 2024. A stock screen, twenty risk rules and his own history. No entry, stop or target, and it closes with a membership pitch.
+- [[cameron-level-2-market-data]]: Ross Cameron on the order-book display, order routing, dark pools and halts, December 2016, with recordings of five of his own winning trades. States an entry and a stop. Says it is a partial lesson, and ends in a pitch for his simulator.
 
 ### Queued
 
 Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
-- [[cameron-level-2-market-data]]: Ross Cameron on order-book data, 2016.
 - [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, 2021.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
@@ -114,6 +114,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[classical-chart-patterns]]: Head and shoulders, rectangles and triangles as one futures trader uses them, with what he specifies set apart from what he withholds. Not testable as stated.
 - [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. Two traders' accounts; the conflict with the rule-based view is marked.
 - [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
+- [[order-book]]: Bid, ask and spread, depth, market makers, routing, dark pools and the list of trades, as one day trader describes them. Vocabulary and claims to check; no measurement.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
 - [[backtesting-pitfalls]]: How a test on past prices misleads, one practitioner's checks, and the method lessons from a set of published tests.
 - [[strategy-decay]]: Why trading edges shrink, how hard it is to tell that a strategy is broken, one published rule before and after, and a chart trader who says his patterns fail more than they did.
@@ -146,7 +147,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
 - [[adam-grimes]]: Discretionary chart trader, author and course seller; what he says he tested, what his blog shows, and how to weigh it.
 - [[peter-brandt]]: Futures trader who uses classical chart patterns; what he says about sizing, stops and decay, and why his record is still a claim.
-- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business, his results and his rules, from a 2024 video and his book. Two videos queued.
+- [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business, his results and his rules, from a 2016 video, a 2024 video and his book. One video queued.
 - [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
 - [[rayner-teo]]: Trading creator and interview host; three interviews read, one video queued.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
@@ -171,6 +172,7 @@ Captured and not yet read. Reasons are in [[source-suggestions-2026-12]].
 - [[monthly-index-fund-investing]]: The rule set the beginner videos share. Status `idea`; not specified tightly enough to test.
 - [[strategy-rotation-by-recent-performance]]: Trade only the recently best of a list of strategies. Status `idea`; the ranking formula and the strategies are not given.
 - [[pullback-to-broken-swing-level]]: Enter on a double bottom where price returns to a level the trend broke. Status `idea`; from a tier 4 tutorial, untested, and the trend step is not yet a rule.
+- [[low-float-momentum-pullback]]: Buy the first new high after a pause in a small company's share that is up on news. Status `idea`; one course seller's screen, entry and stop from two recordings, untested and not yet precise enough to code.
 
 ## Indicators
 

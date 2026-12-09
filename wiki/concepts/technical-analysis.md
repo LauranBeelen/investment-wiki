@@ -4,7 +4,7 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Technical analysis
@@ -32,7 +32,7 @@ Ross Cameron's book of 2024 has a chapter on candlesticks, the chart he says day
 
 - **The one stated trigger.** A hammer after a long fall, confirmed "when the next candle breaks the high of the hammer" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:37:58–3:38:29). The mirror image after a long rise is the inverted hammer, or shooting star ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:38:29).
 - **Indicators.** He names moving averages, the volume-weighted average price, MACD and the relative strength index, says the details are "beyond the scope of this book", and calls most indicators "lagging" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07). Later he calls most of them "overrated and unnecessary" and lists the ones he uses ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:15:17).
-- **Ten patterns, named only.** In his opinion they "have the highest likelihood of resolving in the right direction": the first and second pullback on a strong stock, flat top breakouts, flat bottom breakdowns, bull and bear flags, moving average retracements, a higher high after a pullback, parabolic moves, head and shoulders, and the "ABCD" pattern ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:17:21–4:17:53). The book defines none of them.
+- **Ten patterns, named only.** In his opinion they "have the highest likelihood of resolving in the right direction": the first and second pullback on a strong stock, flat top breakouts, flat bottom breakdowns, bull and bear flags, moving average retracements, a higher high after a pullback, parabolic moves, head and shoulders, and the "ABCD" pattern ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:17:21–4:17:53). The book defines none of them. A video of 2016 shows one, the bull flag, in a trade, with the entry at "the first candle to make a new high" ([[cameron-level-2-market-data|Cameron Dec 2016]], 41:10–41:41). See [[low-float-momentum-pullback]].
 - **If the reader cannot see it.** "I assure you, the signals are there. If you don't see them yet, it's just because your eye is not yet trained" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:42:07–3:42:39).
 
 The last statement is the reverse of Grimes's standard below, that a level "can't be both really important and invisible" in data. Grimes is the stronger source, tier 3 with published tests against an untested list.
@@ -125,6 +125,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[llm-trading-agents]]
 - [[market-bubbles]]: momentum at the scale of the whole market.
 - [[finance-video-red-flags]]: how trading courses are sold.
+- [[order-book]]: what one day trader reads besides the chart.
 - [[price-action-patterns]], [[discretionary-trading]], [[day-trading]]: one chart trader's patterns, his case for judgment, and the odds of the shortest time frame.
 - [[classical-chart-patterns]], [[peter-brandt]]: a futures trader's use of the classical shapes.
 - [[pullback-to-broken-swing-level]]: a creator's setup with a stated entry, stop and target, kept as an untested idea.

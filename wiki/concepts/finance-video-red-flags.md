@@ -4,7 +4,7 @@ title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
 tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Finance video red flags
@@ -59,6 +59,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - Advertisements and videos that lead to a free two-hour webinar, which ends in an offer of programmes at $997 and $4,297 that renew automatically ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 50, 55, 69, 72–73).
 - A two-week trial of the seller's broadcast, software and course chapters, offered in the middle and at the end of a video about why he makes videos, and placed first in its description at $19 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 22:55, 59:07).
 - A book whose list of necessary equipment matches what the author's company sells: a simulator, scanners, a chat room and a broker guide on the company's site ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:50:56–1:55:05). It opens with an offer of bonus downloads and closes by asking for membership and contact details ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 00:00, 4:29:50–4:30:52).
+- A free lesson its author calls the "cliffnotes version", with the depth kept for "premium classes". He does not expect viewers to profit from it and expects them to "want to learn more" ([[cameron-level-2-market-data|Cameron Dec 2016]], 02:36–03:07). Its last five minutes present the company's simulator ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:27–54:04).
 
 ### Words are put in someone's mouth
 
@@ -88,7 +89,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 
 - A long-run stock return of 7 to 12% a year appears in every beginner video, never with a source. See [[compounding]].
 - The "missed best days" statistic appears in four sources with different figures and periods. See [[time-in-the-market]].
-- "90% of traders lose money" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
+- "90% of traders lose money" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58). "Inevitably 90% of Traders will fail", from a seller of trading courses ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33). Neither gives a source.
 - Two videos by different creators, fifteen months apart, follow the same outline step by step ([[call-to-leap-starting-from-zero|Call to Leap 2025]]; [[nischa-what-id-buy-2026|Shah Jul 2026]]). Agreement between them is not corroboration. See [[beginner-investing-videos-compared]].
 
 ### Results claimed, record not shown
@@ -105,6 +106,8 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A winning streak offered as the result of a rule: more than 40 winning days in a row, with no figure for what the days made ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41).
 - "Audited" said five times in one book, with no auditor named ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 10:59, 12:00, 1:02:16, 1:15:08).
 - A test for choosing a teacher that the author sets and then passes. His six criteria are all about the teacher's own record, such as "audited brokerage statements". None is about what students achieve ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 09:58–10:59).
+- A result credited to the tool being taught: $4,365 "in 10 minutes of trading", then "12 minutes", with the order-book display "a huge part of that" ([[cameron-level-2-market-data|Cameron Dec 2016]], 48:24–48:56). The five trades replayed are his own and all profitable.
+- Other people's gains with nobody named: traders "who were smart" made tens or hundreds of thousands of dollars on two shares that multiplied in days ([[cameron-level-2-market-data|Cameron Dec 2016]], 36:00–36:31). Nothing is said of those who bought late.
 
 ### A disclaimer that works as part of the pitch
 
@@ -117,6 +120,7 @@ From the regulator's complaint against Warrior Trading, and so allegation, unles
 - **A regulator's standard.** The order defines a "clear and conspicuous" disclosure as one that is "difficult to miss", that is "unavoidable" online, and that is not "contradicted or mitigated by" anything else in the communication ([[ftc-v-warrior-trading-2022|FTC order 2022]], order definition C). The order defines the term, and no section of it then requires a disclaimer.
 - **The seller's account.** The company described the whole settlement to its customers as "regarding consumer disclaimers" ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], para. 3). See the conflict note on [[ross-cameron]].
 - **The small print in 2024.** The video's description says the company does not track customers' results and has "no reason to believe our customers perform better or worse than traders as a whole". It also says most traders lose money ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], description).
+- **A newer disclaimer on an older video.** A video of 2016 now carries the later description: most traders lose money, and "Prove profitability in a simulator before trading with real money". The audio is unchanged. It says two profitable simulator months mean "you're ready to transition to real money" and that to trade profitably "all you have to do is focus on your metrics" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32, 54:04). The description of a video can be newer than what is said in it.
 
 ### Challenges, clubs and "verified" profits
 
@@ -134,6 +138,7 @@ All from one seller. See [[ross-cameron]].
 
 - **The signals are there.** "If you don't see them yet, it's just because your eye is not yet trained" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:42:07–3:42:39).
 - **One strategy away.** In 2020 he told new customers that most day traders lose for want of "a proven strategy" and that a viewer is "one strategy away" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54).
+- **Strategy, framework and support.** In 2016: 90% of traders fail "not because they're not trying hard but because they lack the strategy the framework and the support" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04). Those three are what the company sells.
 - **Other teachers are to blame.** Traders come to him "after taking courses from other educators" with poor habits and losses ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:47:39–2:48:10).
 - **Keep the doubters away.** "I suggest you tell as few people as possible. Keep your circle small" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:29:27).
 

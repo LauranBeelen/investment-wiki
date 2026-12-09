@@ -2,12 +2,12 @@
 type: meta
 title: Overview
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Overview
 
-The wiki rests on 35 sources: one chairman's letter, 26 YouTube videos, six blog articles, one set of court filings and one company statement. Another 7 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 36 sources: one chairman's letter, 27 YouTube videos, six blog articles, one set of court filings and one company statement. Another 6 videos are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
@@ -16,7 +16,7 @@ The wiki rests on 35 sources: one chairman's letter, 26 YouTube videos, six blog
 | 1, primary records | 1 | A US regulator's complaint and agreed court order against a seller of day-trading courses. The complaint is allegation; the order and the refunds are of record |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
 | 3, informed commentary | 12 | The Fink letter, the Grantham and Wood interviews, interviews with a tester of trading rules and with two chart traders, and six blog posts by one of those traders, five of them with result tables |
-| 4, unverified or promotional | 21 | Creator videos, and the course seller's own letter about that case |
+| 4, unverified or promotional | 22 | Creator videos, and the course seller's own letter about that case |
 
 Most of what the wiki says about investing is therefore a record of what popular creators tell beginners, with their conflicts of interest noted, and not yet established fact. The creator videos repeat one another, so their agreement is not independent confirmation. How to read them is on [[finance-video-red-flags]].
 
@@ -36,7 +36,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Systematic trading.** One practitioner's account of trading by tested rules: how backtests mislead, why edges fade, and the strategy families he trades, described without their rules. See [[systematic-investing]], [[backtesting-pitfalls]], [[strategy-decay]], [[mean-reversion-trading]], [[trend-following-and-breakouts]], [[position-sizing]], [[short-selling]], [[volatility-funds]], [[cesar-alvarez]] and the strategy page [[strategy-rotation-by-recent-performance]].
 
-**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. In the interview he shows no test and says his method cannot be written as rules. Six posts from his blog do show data, on moving averages and on Fibonacci ratios. They hold the first result tables in the wiki and are gathered on [[moving-averages]] and [[fibonacci-levels]], with the method lessons on [[backtesting-pitfalls]]. A second chart trader, with fifty years in futures, describes classical chart patterns, under 1% of capital at risk per trade and stops moved quickly to break-even, and says the patterns fail more often than they did. He shows no record and withholds two of his rules. See [[classical-chart-patterns]] and [[peter-brandt]]. One creator tutorial states an entry, a stop and a target for a pullback setup. It is kept as an untested strategy page, [[pullback-to-broken-swing-level]]. A US regulator's case of 2022 against a seller of day-trading courses is the wiki's first primary record. It alleges that most of the seller's customers lost money, in a practice simulator and at their brokers, and the agreed order bars earnings claims that lack written substantiation. See [[ross-cameron]] and [[day-trading]]. The seller's own video of 2024 tells how a trading journal became a business that sells memberships, gives his profits year by year as he states them, and describes a rule for starting each day at small size, which is kept on [[position-sizing]] as untested. His book of the same year gives a stock screen and risk rules with no entry, stop or target, says day trading is very hard, and describes limits held by his broker. Its break-even arithmetic is on [[risk-reward-ratio]]. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
+**Short-term trading and automation.** A glossary of chart tools, several dismissals of them, and one chart trader's account of which tools failed his own tests, what he trades instead and how he manages a trade. In the interview he shows no test and says his method cannot be written as rules. Six posts from his blog do show data, on moving averages and on Fibonacci ratios. They hold the first result tables in the wiki and are gathered on [[moving-averages]] and [[fibonacci-levels]], with the method lessons on [[backtesting-pitfalls]]. A second chart trader, with fifty years in futures, describes classical chart patterns, under 1% of capital at risk per trade and stops moved quickly to break-even, and says the patterns fail more often than they did. He shows no record and withholds two of his rules. See [[classical-chart-patterns]] and [[peter-brandt]]. One creator tutorial states an entry, a stop and a target for a pullback setup. It is kept as an untested strategy page, [[pullback-to-broken-swing-level]]. A US regulator's case of 2022 against a seller of day-trading courses is the wiki's first primary record. It alleges that most of the seller's customers lost money, in a practice simulator and at their brokers, and the agreed order bars earnings claims that lack written substantiation. See [[ross-cameron]] and [[day-trading]]. The seller's own video of 2024 tells how a trading journal became a business that sells memberships, gives his profits year by year as he states them, and describes a rule for starting each day at small size, which is kept on [[position-sizing]] as untested. His book of the same year gives a stock screen and risk rules with no entry, stop or target, says day trading is very hard, and describes limits held by his broker. Its break-even arithmetic is on [[risk-reward-ratio]]. An older video of his, from 2016, explains the order book, order routing and trading halts as he sees them, and states the entry and stop the book withholds. The mechanics are on [[order-book]] as vocabulary and claims to check. The setup is kept as a second untested strategy page, [[low-float-momentum-pullback]]. Also one creator's tutorial on a trading agent driven by a language model. See [[technical-analysis]], [[price-action-patterns]], [[discretionary-trading]], [[day-trading]], [[adam-grimes]] and [[llm-trading-agents]].
 
 **Europe and Switzerland.** One creator video addresses European investors. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
 
@@ -56,6 +56,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Do trend rules work on single stocks?** The same chart trader says mean reversion gives them trouble; the tester of trading rules trades them. Neither shows a test. See [[trend-following-and-breakouts]].
 - **Rules or judgment?** One practitioner trades only by coded, tested rules. Another says his judgment beat his own systems and cannot be written down. A third has traded by judgment for fifty years and says he would learn to code and trade by rules if he started now. None shows a record. See [[discretionary-trading]].
 - **Why do day traders lose?** Two sellers of trading courses say for want of a strategy. One of them later adds want of discipline, and in his book says day trading is very hard. A chart trader says day trading is the hardest kind in itself. A regulator alleges that one of those sellers' customers mostly lost even in practice trading. See [[day-trading]].
+- **Does the order book tell a trader anything?** One course seller buys and sells on very large waiting orders and says charts alone are not enough. He shows five winning trades of his own and no count. No other source addresses it. See [[order-book]].
 - **Can timing work?** Fink and the creators say staying invested beats timing. The same tester says timing helps if it is "halfway right", and shows no record. See [[time-in-the-market]].
 - **Passive or active?** Most sources favour index funds; Wood says passive work will be replaced. See [[index-funds]].
 
@@ -65,7 +66,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Switzerland.** One sentence on ETF taxation. Nothing on pension pillars, tax, fund domicile, brokers or the franc.
 - **Systematic investing.** One interview, with no rules and no results.
 - **Options and derivatives.** In scope and empty, apart from a short page on [[volatility-funds]].
-- **Any tested strategy.** All three strategy pages have status `idea`.
+- **Any tested strategy.** All four strategy pages have status `idea`.
 - **Indicator data.** The three indicator pages have no data source yet, so the tracker has nothing to collect.
 
 What to ingest to repair this, in order, is in [[source-suggestions-2026-12]].

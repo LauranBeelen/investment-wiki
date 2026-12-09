@@ -4,7 +4,7 @@ title: Short selling
 aliases: ["shorting", "short position", "going short"]
 tags: [trading, risk, short-term]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Short selling
@@ -29,6 +29,7 @@ Ross Cameron, a day trader who sells courses, treats shorting as something to pu
 - **The same asymmetry, with an example.** A long position of $5,000 can lose $5,000. A short "could lose multiples" of that, within minutes. He says he has seen a stock go from $20 to over $2,500 in under a week ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:45).
 - **His rule, in hindsight.** No shorting with real money before a profitable record of three to six months in a simulator ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:14).
 - **Short sellers talk their position.** They "will trash a stock" in interviews, on social media and in chat rooms, because they gain if it falls ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:14).
+- **A forced exit, seen from the buying side.** In a video of 2016 he describes a share that is up 100% on the day. Those who sold it short the day before are "down big time" and start to buy back, and "their broker may even be covering for them because they've hit a margin call", buying at whatever price is offered ([[cameron-level-2-market-data|Cameron Dec 2016]], 31:15). That buying adds to the other buyers and can produce "extreme moves parabolic moves" ([[cameron-level-2-market-data|Cameron Dec 2016]], 31:45). He trades on it. See [[low-float-momentum-pullback]].
 
 Alvarez's answer to the open-ended loss is a smaller position. Cameron's is to stay out at first. Neither gives figures.
 
@@ -54,4 +55,5 @@ None beyond Alvarez's own account, which carries no figures, and Cameron's one e
 - [[leverage]]: the other way to lose more than was put in.
 - [[position-sizing]]
 - [[market-bubbles]]: the setting in which shorting is most tempting.
+- [[order-book]]: large buy orders that may be short sellers buying back.
 - [[ross-cameron]]: a day trader's rule against shorting early.

@@ -4,7 +4,7 @@ title: Position sizing
 aliases: ["equal weighting", "position limits", "Kelly formula", "risk parity", "bet size"]
 tags: [trading, systematic, risk, trader]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Position sizing
@@ -65,6 +65,7 @@ His book of April 2024 gives the rules he says he already had ([[cameron-how-to-
 - **For a beginner.** One trade a day until five or six winning weeks in a row, in a simulator or with a few shares, then real money, with size raised by 100 shares after two or three weeks in his example ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:20:29, 4:22:03–4:22:34, 4:26:14–4:26:45).
 - **Limits held by the broker.** He has his broker set a maximum position size, in shares and in dollars, and a maximum daily loss on his account: "I still use both to this day" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:01:07–3:01:40). His reason is that "the judgment is in creating those rules", and that judgment is compromised once the limit has been passed ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:36).
 - **The whole account in one stock.** A day trader "may allocate most or even all of their accounts buying power to one stock at a time" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:53:52–2:54:23).
+- **Risk raised when he can "justify" it.** In a video of 2016 the amount at risk per trade is not fixed. He risks $100 to make $200, and at times $1,000 or $2,000, "because I know I can justify the risk" ([[cameron-level-2-market-data|Cameron Dec 2016]], 49:27–49:57). He also adds to a position that strengthens and sells most of it on the way up ([[cameron-level-2-market-data|Cameron Dec 2016]], 45:47, 46:50). He gives no rule for when the larger amount applies.
 
 Where the book and the video differ:
 

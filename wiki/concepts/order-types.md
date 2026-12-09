@@ -4,7 +4,7 @@ title: Order types
 aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
 tags: [orders, brokers, execution]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Order types
@@ -24,6 +24,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 - Nothing is bought until the price gets there. With VOO at $610.18, Yang enters a limit of $600 and the app shows zero of one share purchased ([[yang-investing-2026-beginners-guide|Yang 2025]], 22:04–23:05).
 - A limit order has a life. It can expire at the close of the session or stay good until a date; his app offers 15 February 2026. While it is open, the cash for it is set aside ([[yang-investing-2026-beginners-guide|Yang 2025]], 23:05, 24:10).
 - Short-term traders use limit orders as entries. One practitioner's mean reversion strategies first bought at the close or the open and later with limit orders, and his short strategy sells at "a very high limit intraday" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 45:33–46:05, 50:12). See [[mean-reversion-trading]].
+- A day trader who sells courses says he does not use market orders at all, only limit orders, and that with a wide gap between buying and selling prices he posts his sell order at the asking price and waits ([[cameron-level-2-market-data|Cameron Dec 2016]], 16:39, 28:39–29:11). What that gap is, and where an order is sent, is on [[order-book]].
 
 ### Fractional orders
 
@@ -63,6 +64,7 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
   - **Resting orders for those who cannot sell.** A trader who cannot bring himself to take a loss by hand can leave an automatic stop order with the broker ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:00:37–3:01:07).
   - **After a partial sale.** His next step up from one entry and one exit is to sell half at the target and "move their stop-loss to protect the profit on the remaining position" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:19:20).
   - **In his automated system** the exit was a 15 cent trailing stop ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:04:19). The system failed. See below.
+  - **In a video of 2016** he says where it goes in one of his trades: "you set your stop at the low of the pullback" ([[cameron-level-2-market-data|Cameron Dec 2016]], 41:10). See [[low-float-momentum-pullback]].
 
 > [!warning] Conflict
 > Herk's tutorial puts a 10% trailing stop on every position and cuts at 7% down ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). Alvarez says that in his tests of mean reversion strategies each tighter stop made the results worse and no stop was best, and he counts "you always have to have stops" among the things traders wrongly believe ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 56:56–57:58, 1:46:04).
@@ -81,6 +83,7 @@ A stop order is an instruction to sell if the price falls to a set level, and a 
 One day trader's account, at tier 4, of three ways an order fails to do what it says ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]).
 
 - **Halts.** US exchanges pause a share that moves too fast. By his account a move of more than 10% within five minutes brings a five-minute halt, and this kind is "very common" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:54:54–2:55:25). Halts pending news last longer, and one he calls a "T12" halt "can last for weeks or even months" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:55:25–2:55:56). Nobody can buy or sell while a share is halted, and "it could reopen far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). He gives no rule or source for the thresholds.
+- **Halts, in more detail.** His video of 2016 describes the mechanism as he saw it then. A share has "volatility bands". Once the price is outside them it has 15 seconds to return, and if it does not, trading pauses for five minutes. He calls this the "limit up limit down" halt ([[cameron-level-2-market-data|Cameron Dec 2016]], 42:42–43:14, 43:44). The band in his example is 10%, and thresholds are looser in the first 15 minutes of the day ([[cameron-level-2-market-data|Cameron Dec 2016]], 44:15, 46:19). "When stocks get halted there's nothing we can do" ([[cameron-level-2-market-data|Cameron Dec 2016]], 42:42). He still buys just before a halt in one recording ([[cameron-level-2-market-data|Cameron Dec 2016]], 42:12–42:42). No rule is cited, and the figures are ten years old.
 - **Slippage.** He defines it as "the difference between the price you want or expect to pay" and "the actual price that you pay for the trade" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:05:52).
 - **Orders that never fill.** In fast shares some of his buy orders were not executed at all "because the market jumped over my order", and those included some of what would have been the best trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:06:53).
 
@@ -118,8 +121,8 @@ Crosshill's fill is captioned as "0.0476012 shares at 589.90 per share". Those f
 What the sources do not cover:
 
 - **Costs.** No commission in money terms. The only statements are the sponsored brokers' "no commissions" and "0% commission on stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54).
-- **Spreads.** The difference between buying and selling prices is never mentioned, and neither is the charge for converting currency.
-- **Order routing.** Where an order is sent, who fills it and how a fractional share is held.
+- **Spreads.** One day trader describes the difference between buying and selling prices; see [[order-book]]. No source measures it, and none mentions the charge for converting currency.
+- **Order routing.** One day trader's account of where an order is sent is on [[order-book]]. How the owner's broker routes an order, and how a fractional share is held, is not covered.
 - **How stop orders behave** when a price falls fast, and what they cost. One day trader describes halts and slippage above. The exchanges' own rules on halts have not been read.
 - **Interactive Brokers.** No demonstration uses the broker the owner plans to trade through. See [[interactive-brokers]].
 - **Orders attached to other orders.** Brandt's stop goes live when his entry fills. No source shows how the owner's broker handles such an order.
@@ -127,6 +130,7 @@ What the sources do not cover:
 ## Related
 
 - [[mean-reversion-trading]], [[position-sizing]]: where a stop-loss is disputed.
+- [[order-book]]: the buying and selling prices an order meets, depth, routing and hidden orders.
 - [[dollar-cost-averaging]] and [[monthly-index-fund-investing]]: what recurring orders are used for.
 - [[index-funds]] and [[etfs-for-european-investors]]: what is being bought, and in which listing currency.
 - [[trading-212]], [[interactive-brokers]]: the brokers.

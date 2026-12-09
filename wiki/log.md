@@ -2,7 +2,7 @@
 type: meta
 title: Log
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Log
@@ -217,3 +217,14 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 ## [2026-12-08] setup | Obsidian settings file saved the way Obsidian writes it
 
 - `.obsidian/app.json` no longer ends with a newline. Obsidian rewrites the file without one, which made the owner's copy differ from the repo's and blocked a pull. The settings themselves are unchanged. The file should stay without a final newline.
+
+## [2026-12-09] ingest | How to use Level 2 market data for Day Trading (Ross Cameron)
+
+- Source: [[cameron-level-2-market-data]], a video of 55 minutes uploaded on 14 December 2016. Tier 4, as the owner confirmed after a takeaways note.
+- New concept page, as the owner approved: [[order-book]]. It holds the bid, ask and spread, depth, market makers, routing, dark pools and the list of trades from this video and from the basics chapter of his book. One seller's description, with the broker's own documentation listed as the gap.
+- New strategy page with status `idea`, as the owner chose: [[low-float-momentum-pullback]]. It joins the book's stock screen to this video's entry and stop. This reverses the decision taken for the book alone, which gave no entry or exit. The join is the wiki's own step and is marked as such.
+- Extended: [[ross-cameron]], [[day-trading]], [[order-types]] (halts in more detail, limit orders, where his stop goes), [[backtesting-pitfalls]] (signals that price bars do not hold; the simulator gate of 2016), [[investment-industry-incentives]] (his routing claim; a free lesson that holds back), [[finance-video-red-flags]], [[risk-reward-ratio]], [[position-sizing]], [[short-selling]], [[price-action-patterns]], [[technical-analysis]], [[interactive-brokers]], [[source-suggestions-2026-12]], [[index]], [[overview]].
+- Contradictions: on [[ross-cameron]] a new conflict note on his first years, a loss of over $30,000 in 18 months here against a gain of about $30,000 in the first year in the book. His float limit differs between 2016 and 2024, recorded on [[day-trading]] and on the strategy page. The description's later disclaimer against the unchanged audio is on [[finance-video-red-flags]].
+- Added to the suggested sources: a market-structure textbook, US regulator material on order routing, and Interactive Brokers' documentation on market data and routing.
+- Six videos remain queued, one of them Cameron's.
+

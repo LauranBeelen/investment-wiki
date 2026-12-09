@@ -4,7 +4,7 @@ title: Backtesting pitfalls
 aliases: ["backtest", "backtesting", "overfitting", "curve fitting", "look-ahead bias", "out-of-sample testing", "strategy verification"]
 tags: [systematic, testing, trader]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Backtesting pitfalls
@@ -92,6 +92,8 @@ A creator tutorial shows what a setup looks like when it is presented with examp
 - **"Proven."** The word is used for his own experience of the setup over nearly a decade ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11).
 - **An outcome shown after an edit.** The one trade presented as live is already open when the recording starts, and its result appears after a cut ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:04–02:35).
 
+A second seller does the same with recordings. Ross Cameron's video of 2016 replays five of his own trades, all profitable, taken "at some point over the last few months" ([[cameron-level-2-market-data|Cameron Dec 2016]], 28:09). One of his rules rests on "I know statistically that we get a quick snap", with no count ([[cameron-level-2-market-data|Cameron Dec 2016]], 39:05). See [[low-float-momentum-pullback]].
+
 ## A backtest that assumed every order filled
 
 Ross Cameron, a day trader who sells courses, describes automating his own method early in his career ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]). It is his own account, at tier 4, with one figure.
@@ -102,6 +104,8 @@ Ross Cameron, a day trader who sells courses, describes automating his own metho
 
 This agrees with Alvarez on the direction: a test is kinder than the market. It adds two things a test for the planned trader would have to model, the price actually paid and orders that do not fill. Thirty days is also a short sample (this page's reading). See [[order-types]].
 
+**What price bars leave out.** In a video of 2016 he says his results depend on the order-book display and could not be had "just looking at the charts" ([[cameron-level-2-market-data|Cameron Dec 2016]], 48:56). His signals there are very large resting orders, which no record of prices holds. This page's reading: a test on price bars can check his screen and his chart entry. It cannot check the part he calls decisive, and a test that includes it would need recorded order-book data. See [[order-book]].
+
 ## Practice in a simulator is not a record
 
 A US regulator's case against a seller of day-trading courses bears on paper trading. See [[ross-cameron]].
@@ -111,6 +115,8 @@ A US regulator's case against a seller of day-trading courses bears on paper tra
 - The agreed order bars the seller from claiming that simulator practice gives a customer enough experience to be consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
 - In his book of 2024 the same seller makes simulated results the gate to real money: one trade a day until "five or six green weeks in a row", then real money once a losing run has been recovered ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:22:03–4:22:34, 4:24:42). At one trade a day that is 25 to 30 trades (this page's arithmetic).
 - He states the limit himself: "trading with real money is a little different", because emotions pick up ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:34:17, 4:25:12). He also says a beginner may lose so fast "even in the simulator" as to give up ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:04:27).
+- His video of 2016 set the gate lower and stated it flatly. The simulator shows whether the last 30 days would have been profitable with real money, and after two such months "you're ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32). The measures are accuracy and the ratio of average win to average loss ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:01).
+- In the same video he says a simulator "would have saved me over $30,000 in trading losses" in his first 18 months ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:57). That is a claim about what would have happened, from the seller of the simulator.
 
 This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. That is one seller's account. The wiki has no measured source on the gap.
 
@@ -150,4 +156,6 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[fibonacci-levels]]
 - [[ross-cameron]]: the course seller whose simulator records a regulator cited.
 - [[order-types]]: slippage, unfilled orders and halts.
+- [[order-book]]: what a fill depends on, and signals that price bars do not hold.
+- [[low-float-momentum-pullback]]: a second setup with examples and no test.
 - [[risk-reward-ratio]]: the two figures a test would report.

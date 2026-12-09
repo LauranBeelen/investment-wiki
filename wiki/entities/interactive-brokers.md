@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [broker, trader]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # Interactive Brokers
@@ -43,6 +43,7 @@ Everything the trader needs to know is missing. For a primary source (the compan
 - **API.** What the programming interface allows, its limits, and how credentials are handled.
 - **Paper trading.** Whether a paper account exists and how closely it matches live trading. The trader rules in `CLAUDE.md` make paper trading the default.
 - **Order types.** Which ones it supports and how stop orders behave in a gap. [[order-types]] has creator descriptions only.
+- **Market data and routing.** Whether it supplies order-book data and at what price, and how it routes an order by default. [[order-book]] has one day trader's description of another broker's platform in 2016, and his claim that a broker's automatic routing may serve the broker.
 - **Products.** Whether a Swiss resident can buy the funds in [[etfs-for-european-investors]] there, and US-listed funds.
 - **Account currencies** and the cost of holding francs, euros and dollars.
 
@@ -52,6 +53,7 @@ A queued video, not yet read, also names the company in a list of American broke
 
 - [[llm-trading-agents]]: what the wiki holds on agents that trade, and the broker used in the one tutorial.
 - [[order-types]]: the orders the sources describe.
+- [[order-book]]: buying and selling prices, depth and routing, from one day trader.
 - [[etfs-for-european-investors]]: the only source on brokers for European investors.
 - [[trading-212]]: the broker the creator videos show most often.
 - [[leverage]]: margin, which depends on the broker's terms.

@@ -4,7 +4,7 @@ title: Reward-to-risk ratio
 aliases: ["risk-reward ratio", "profit to loss ratio", "profit loss ratio", "break-even win rate", "R multiple"]
 tags: [trading, risk, systematic, trader]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Reward-to-risk ratio
@@ -36,6 +36,8 @@ Ross Cameron, a day trader who sells courses, sets it out in his book with one s
 - His own figures five months later are below the plan. On winning days his average winner is $1,300 and his average loser $900. On losing days the average winner is about $1,000 and the average loser $2,600 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06). That is about 1.4 to 1 and about 0.4 to 1 (this page's arithmetic).
 - For beginners he designs the other way round. The plan he gives to paying members aims at "a high degree of accuracy", and he says of it that "you sacrifice your profit loss ratio" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:19:57).
 - He says most traders who fail trade with an inverted ratio. He gives no figure and no source for that ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:46:37).
+- A video of 2016 shows the plan and the practice side by side. He says "I focus on a 2 to1 profit loss ratio" ([[cameron-level-2-market-data|Cameron Dec 2016]], 49:27). In a trade replayed in the same video he sells three quarters of the position early, and says "once I have profit I start to take some off the table" ([[cameron-level-2-market-data|Cameron Dec 2016]], 45:47, 46:50). Selling part before the target lowers the ratio realised on the whole position (this page's arithmetic).
+- There he calls accuracy and the profit loss ratio a trader's "metrics", and uses them on simulator results to decide when a student is ready for real money ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:01–52:32). See [[backtesting-pitfalls]].
 
 ### The same idea as a unit: R
 
@@ -47,6 +49,7 @@ Adam Grimes measures every trade in "R", the amount first risked, and states sto
 |---|---|---|---|
 | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 2:44:33, 11:29 | At least 2 to 1 planned, at least 1 to 1 kept | 69% overall, as he states it | None. "Audited" is asserted |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]], 36:35–37:06 | About 1.4 to 1 on winning days and 0.4 to 1 on losing days (this page's arithmetic) | 69% on winning days, 50% on losing days | Read from his own screen |
+| [[cameron-level-2-market-data\|Cameron Dec 2016]], 49:27 | 2 to 1 planned: "I risk 100 to make 200" | Not stated | None |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]], 40:37 | A target at 2 to 1 | About half | None |
 | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:34:19, 1:16:04 | Often out of the whole position at 1 R | "A little bit more than 50%" | None in the interview |
 | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:21:01, 1:41:23–1:42:27 | Not stated as a ratio. 10% to 15% of his trades give 80% to 90% of the year's profit | Wrong on 45% to 50% | None |
@@ -64,7 +67,7 @@ None. Every figure above is a trader's statement about himself. The arithmetic i
 - **The loss side is not fixed either.** A halted share can reopen "far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). See [[order-types]].
 - **The two numbers pull against each other.** Selling winners early raises accuracy and lowers the ratio, as he says ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:11:35–3:12:38).
 - **No sample size.** He says the ratio and the success rate "will indicate whether a strategy is sustainable" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:45:04–2:45:35), and does not say over how many trades. His own test for a beginner is five or six winning weeks at one trade a day. See [[backtesting-pitfalls]].
-- **"Statistically."** The book compares a run of losses to a salesperson's: "After a string of rejections, a sale statistically is right around the corner" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:37:15). A past run does not change the odds of the next trade (unsourced). A similar claim in his video is on [[position-sizing]].
+- **"Statistically."** The book compares a run of losses to a salesperson's: "After a string of rejections, a sale statistically is right around the corner" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:37:15). A past run does not change the odds of the next trade (unsourced). A similar claim in his video of 2024 is on [[position-sizing]]. In a video of 2016 he says of one entry "I know statistically that we get a quick snap", and shows no count ([[cameron-level-2-market-data|Cameron Dec 2016]], 39:05).
 - **Three of the four sell courses.** Cameron, Grimes and the author of the Trading Channel tutorial all teach for money. See [[finance-video-red-flags]].
 
 ## In practice
@@ -83,5 +86,6 @@ A strategy page in this wiki states an entry, a stop and a target, so its planne
 - [[order-types]]: where the stop goes, which sets the risk side.
 - [[day-trading]], [[discretionary-trading]]
 - [[pullback-to-broken-swing-level]]: a setup with a 2 to 1 target and a claimed win rate.
+- [[low-float-momentum-pullback]]: a second setup with a 2 to 1 target, and partial exits that work against it.
 - [[backtesting-pitfalls]]: why a planned ratio and a tested one differ.
 - [[ross-cameron]], [[adam-grimes]], [[peter-brandt]]
