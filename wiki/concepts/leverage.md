@@ -4,7 +4,7 @@ title: Leverage
 aliases: ["borrowing to invest", "margin", "margin call", "margin debt", "gearing"]
 tags: [risk, debt, margin, property]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Leverage
@@ -22,11 +22,17 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 | A private equity fund | A $100 million fund, $5 million of it the manager's, borrows $200 million and buys $300 million of businesses. At 20% a year for six years the manager's stake becomes tens of millions. "This is leverage" | An invented example | [[hormozi-4-paths-to-wealth\|Hormozi 2026]], 17:06–21:13 |
 | A small day-trading account | An offshore broker "that was not enforcing the PDT rules" offered six times leverage, so that under $600 gave about $3,500 of buying power | His own result, as he states it. No losing case | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]], 19:48 |
 | US margin for day trading | Brokers in the US "offer four times intraday leverage and two times overnight leverage". On a $25,000 account used in full, a 10% move in the shares is a 40% gain or a 40% loss. "Margin has the potential to wipe you out" | His own example. No source for the terms | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 2:21:38–2:22:11 |
+| Margin at one broker, in its own terms | "We usually do not issue margin calls." "We generally sell assets without prior notice", and the customer has no say in "what gets sold, when, or in what order". Loans on the first band cost the benchmark plus 1.5%: USD 5.390%, CHF 1.500% | The firm's own statement, as of 9 December 2026 | [[interactive-brokers-website-2026-12\|IBKR website 2026]], paras. 86, 88, 2375 and 2394 |
 
 - Hormozi's example has no losing case. On his own numbers, $200 million of debt on $300 million of assets means a fall of one third in their value leaves nothing for the fund's investors (the wiki's arithmetic). He also calls the outside investors' capital "guaranteed" and then warns against using that word ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 19:42, 21:45).
 - Tilbury says he never uses margin and accepts that he gives up some profit by it ([[tilbury-next-recession|Tilbury 2024]], 05:12; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
 - Cameron presents the six times leverage as what made his small-account challenge possible, and does not say what a fall would have done to it. With the whole buying power in use, a fall of about one sixth in the shares held uses up the account (the wiki's arithmetic). A US regulator's complaint says day traders often trade on borrowed money, which raises both gains and losses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 16). See [[day-trading]] and [[ross-cameron]].
 - His book advises the opposite for a beginner: no margin until 6 to 12 months of consistent profit in cash ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:22:11–2:22:42). It also says what leverage does in a halt: if a halted stock reopens 20% lower, the loss "could be somewhere between massive and catastrophic" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:56:28–2:57:00).
+
+> [!warning] Conflict
+> Tilbury describes a margin call as a limited time to repay, after which the broker may sell ([[tilbury-next-recession|Tilbury 2024]], 04:40–05:42). Interactive Brokers says of itself: "We usually do not issue margin calls", and "We generally sell assets without prior notice" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 86 and 88).
+>
+> For an account at this broker its own statement is the stronger source: tier 1 for its own practice, against a tier 4 description of platforms in general. Tilbury names no broker, so he is not shown wrong about others. Both agree on the outcome he warns of, a sale forced at a bad moment. At this broker it can come with no warning. See [[interactive-brokers]].
 
 ## Evidence
 
@@ -50,15 +56,16 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 ## Criticisms and limits
 
 - **No data.** Nothing here measures how leveraged investors have fared. The support is anecdote, one invented example and one chart nobody can see.
-- **Tier.** Apart from the Buffett lecture (tier 2), one remark by Grantham (tier 3) and one sentence from a regulator's complaint (tier 1, as allegation), every statement is from a tier 4 source.
+- **Tier.** Apart from the Buffett lecture (tier 2), one remark by Grantham (tier 3) and one sentence from a regulator's complaint (tier 1, as allegation) and one broker's own margin terms (tier 1 for those terms), every statement is from a tier 4 source.
 - **Self-interest.** The source most favourable to leverage presents fund management as the way to get "mega rich", and his firm raises money for such deals ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 20:43, 24:51).
 - **Country.** Margin terms and mortgage terms differ by broker and by country. Crosshill speaks of Europe in general and gives no terms. Tilbury's offers and examples are for the US and the UK. No source covers Switzerland.
 
 ## Synthesis
 
-This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026, Wealth Rebuilds 2023, Cameron Sep 2024 and Cameron book 2024 as comparison.
+This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026, Wealth Rebuilds 2023, Cameron Sep 2024 and Cameron book 2024 as comparison, and IBKR website 2026 for one broker's terms.
 
 - The investors who speak of borrowing to buy shares say they do not do it: Buffett in the lecture and in the clip, and Tilbury in two videos. The reason given is the same in the clip and in Tilbury: a fall can force a sale.
+- At the broker planned for the trader, by its own statement, a fall can force a sale with no call and no notice. That is the reason the clip and Tilbury give for not borrowing, in its strictest form.
 - The sources that present leverage favourably are talking about property, private equity or, in one case, day trading. Of these, only Crosshill puts the loss beside the gain.
 - The one source that describes using borrowed money on shares is a day trader who sells courses. He reports the gain from his own use and no losing case, and his book tells beginners to stay off margin for their first 6 to 12 months of profit.
 - Buffett, Fin Tek's host, Tilbury and Grantham each tie more borrowing to the late stage of a rising market. These are statements. The wiki holds no series that would show it.
@@ -68,7 +75,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 
 - A margin debt series with a named source, which could become an indicator page.
 - Evidence on the outcomes of investors who borrow to invest.
-- Margin terms at the broker the trader part of this repo is planned around. See [[interactive-brokers]].
+- The planned broker's margin requirements by product, and its rules for day trading on margin. Its practice on forced sales and its loan rates are read; see [[interactive-brokers]].
 - How borrowing against securities or property works for a Swiss resident.
 - Leverage through options and other derivatives, which are in the wiki's scope and which no source yet explains.
 

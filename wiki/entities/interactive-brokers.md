@@ -2,10 +2,10 @@
 type: entity
 entity_kind: company
 title: Interactive Brokers
-aliases: ["IBKR"]
+aliases: ["IBKR", "Interactive Brokers (U.K.) Limited", "Interactive Brokers LLC", "IBUK", "IBLLC"]
 ticker:
 isin:
-tags: [broker, trader]
+tags: [broker, trader, fees, switzerland]
 created: 2026-12-07
 updated: 2026-12-09
 ---
@@ -14,11 +14,80 @@ updated: 2026-12-09
 
 ## What it is
 
-A broker. This repo's plan names it as the broker for the automated trader (`CLAUDE.md`, which is the schema and not a source). The wiki knows almost nothing else about it. Two creator videos name it in one sentence each, and neither describes the company, shows it on screen or quotes a fee. Both are tier 4, so nothing below is established.
+A group of brokerage companies. This repo's plan names it as the broker for the automated trader (`CLAUDE.md`, which is the schema and not a source). Since 9 December 2026 the wiki holds thirty pages of the group's own website, read as tier 1 for the firm's terms, prices and policies on that date, and as the firm's claims only for anything promotional ([[interactive-brokers-website-2026-12|IBKR website 2026]]). Two creator videos also name it in one sentence each, at tier 4. Nothing below comes from a contract, the regulator's register or an independent test.
 
 ## Key facts
 
-- None with a figure or a date. No ingested source states a fee, a minimum deposit, an account type, a country served or a regulator for Interactive Brokers.
+All as of 9 December 2026, and all the firm's own statements. The full list with every locator is on [[interactive-brokers-website-2026-12]].
+
+### For a Swiss resident
+
+- **No Swiss company.** "Currently Interactive Brokers Group has no legal entity operating in Switzerland with which clients can open an account." Clients residing in Switzerland open their accounts with Interactive Brokers (U.K.) Limited ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1–2).
+- **The regulator of that company** is the UK's Financial Conduct Authority, reference number 208159 ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 131). It gives no advice ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 43).
+- **Shares, bonds and funds are held in the United States.** For the main account the UK company introduces the customer, and "IBLLC is the carrying broker and provides the core brokerage services – trade execution and custody (holding your assets)" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 51). IBLLC is Interactive Brokers LLC, regulated by the US Securities and Exchange Commission and the Commodity Futures Trading Commission ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 133).
+- **The protection that applies is American.** In the main account "your money and assets are protected in accordance with US law" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 106). The firm states the limits as $500,000 per customer from the Securities Investor Protection Corporation, of which at most $250,000 for cash, plus its own policy at Lloyd's of London. The cover is against the failure of the broker, not against market losses ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 150).
+- **A second, linked account is held in the UK.** It is for contracts for difference, precious metals, and index futures and options outside the US, and it falls under UK rules and the UK compensation scheme ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 54, 57–58 and 107).
+- **Moving to another of the group's companies** means a new account and a manual transfer that "is not guaranteed" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3).
+
+### Accounts
+
+- Cash and margin accounts are offered. A margin account needs an age of 21, a cash account 18 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 188 and 376–377).
+- "No added spreads, account minimums, or hidden fees" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 400). The page on funds adds "No inactivity fees" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2643).
+- Two withdrawals a month are free ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 1625).
+
+### Costs
+
+Two commission plans. "Fixed" includes exchange and regulatory fees. "Tiered" has lower rates plus those fees charged on top ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 438 and 448).
+
+| What | Tiered, lowest volume band | Fixed, routed by the broker | Locator |
+|---|---|---|---|
+| US shares | USD 0.0035 a share, minimum USD 0.35, plus third-party fees | USD 0.005 a share, minimum USD 1.00 | [[interactive-brokers-website-2026-12\|IBKR website 2026]], paras. 480 and 485 |
+| German shares | 0.05% of trade value, minimum EUR 1.25 | 0.05%, minimum EUR 3.00 | [[interactive-brokers-website-2026-12\|IBKR website 2026]], paras. 730 and 735 |
+| Swiss shares | 0.05% of trade value, minimum CHF 1.50 | 0.05%, minimum CHF 5.00 | [[interactive-brokers-website-2026-12\|IBKR website 2026]], paras. 1031 and 1036 |
+| UK shares | 0.05% of trade value, minimum GBP 1.00 | 0.05%, minimum GBP 3.00 | [[interactive-brokers-website-2026-12\|IBKR website 2026]], paras. 1143 and 1148 |
+
+- **Currency conversion.** An order placed by the customer costs 0.20 basis points of the trade value, minimum USD 2.00 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1486 and 1490). The automatic service instead moves the exchange rate by 0.03% ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 1501).
+- **Orders sent by program to a venue the customer picks** cannot use the tiered plan and carry a cancel or modify fee of USD 0.01. Orders the broker routes can use either plan and carry no such fee ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 586 and 1556–1558).
+- **The firm's example.** 100 shares at USD 25 cost USD 1.00 on the fixed plan ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 508). That is 0.04% of USD 2,500 (this page's arithmetic).
+- **Rates can change** "at any time" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 472).
+
+### Market data
+
+- **Free:** real-time quotes on US shares and funds from two venues only, which does not show the best bid and offer across all exchanges; delayed data elsewhere ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1916–1920).
+- **Paid, per month for a non-professional:** USD 16.50 for NASDAQ's full depth feed; CHF 6.50 for SIX Swiss Exchange level 1 and CHF 9.00 for level 2; a US bundle at USD 10.00 and a European one at EUR 12.50, each waived for an account that pays enough commission ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2065, 2099, 2141, 2203 and 2205).
+- **Limits:** 100 lines of real-time data at once, in the desktop program or through the programming interface, and depth for three symbols at that allowance ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1923 and 1930).
+- **Conditions:** USD 500 of equity to subscribe, and positions can be sold to pay data fees ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1933 and 2318).
+
+See [[order-book]].
+
+### Orders and routing
+
+- **A stop order** becomes a market order when triggered. It "is not guaranteed a specific execution price and may execute significantly away from its stop price" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2841).
+- **The broker may hold it.** "Interactive Brokers may simulate certain order types on its books and submit the order to the exchange when it becomes marketable" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2842).
+- **Other types read:** market, limit, stop-limit, trailing stop, trailing stop-limit and bracket. See [[order-types]].
+- **Routing.** The firm's routing counts the venue's fee or rebate when several exchanges show the same best price ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2759). A footnote warns that it "may route the order to an exchange with a better quoted price but with substantially higher fees", in particular for shares under USD 2.50 ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 584).
+
+### Margin and cash
+
+- "We usually do not issue margin calls." "We generally sell assets without prior notice" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 86 and 88).
+- Margin loans on the first band cost the benchmark plus 1.5%: USD 5.390%, EUR 4.122%, CHF 1.500% ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2375, 2394 and 2407).
+- Cash earns nothing on the first USD 10,000 or EUR 10,000. Francs earn nothing up to CHF 100,000 and are charged −0.404% above ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2521, 2530–2531 and 2538).
+
+See [[leverage]].
+
+### Paper trading and the programming interfaces
+
+- **A paper account exists,** with the same permissions and data as the live account ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3268). The firm lists how its simulator differs from the market. See [[paper-trading]].
+- **Two interfaces for individuals:** a web interface, and the interface of the desktop program, which needs Trader Workstation or IB Gateway running ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3070 and 3344).
+- **Orders by program are blocked by default.** "The setting 'Read-Only' is enabled by default and will block all API orders" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3358).
+- **Paper and live are separate.** Different default ports on the desktop interface, and a separate paper username on the web interface ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3359 and 3280).
+- **Request limit on the web interface:** ten a second per username, with a ten-minute block for an address that goes over ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3291 and 3294).
+
+See [[llm-trading-agents]].
+
+### What the firm says about its own strength
+
+Its figures, as of the end of the third quarter of 2026: $23.3 billion of equity capital, no long-term debt, and a rating of "A- Outlook Stable" from Standard & Poor's for the US company ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 169, 172–173 and 176). The accounts and the rating report were not read.
 
 ## What sources say
 
@@ -27,35 +96,59 @@ A broker. This repo's plan names it as the broker for the automated trader (`CLA
 - **An option outside the US.** Call to Leap lists Fidelity, Schwab and Vanguard for the American accounts it describes, then adds: "if you're out of the US, you can even look into interactive brokers" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 10:21). The video is from April 2025. That is all it says for viewers outside the US.
 - **Conflicts of interest.** Neither video reads out a sponsor. Crosshill's description carries no broker link, and says he "will never recommend you use a specific investment platform", which the sentence quoted above contradicts. Call to Leap's description says the channel may earn affiliate commissions from its links. Both points are recorded on the source pages.
 
+> [!warning] Conflict
+> Crosshill places the broker with "sophisticated investors with large portfolios" ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:41). The broker's own pages state "No added spreads, account minimums, or hidden fees" and "No minimums for general investment accounts" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 400 and 2642).
+>
+> On whether a large portfolio is needed, the broker's pages are the stronger source: tier 1 for its own terms against a tier 4 sentence with no reason given. The two do not fully meet. Crosshill gives a recommendation and does not say the broker requires a large account. The pages also show costs that weigh more on a small account: a minimum commission per order, market data that is paid for, and USD 500 of equity before data can be bought ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 485, 1933 and 2205).
+
+> [!warning] Conflict
+> The broker's pages disagree with each other in five places: whether the tiered plan passes fees through directly, when a paper account is opened, where negative interest on francs starts, the rate paid on dollars, and which order types the simulator lacks. They are listed on [[interactive-brokers-website-2026-12]]. In each case the more specific statement (a footnote or a table) is the better guide, and only the contract or the firm's support could settle it.
+
 ### What the sources do not show
 
 - **No demonstration.** Every purchase shown on screen in the wiki's sources uses another broker: Robinhood, Trading 212, eToro, or an app that is not named. See [[order-types]].
 - **No trading agent on it.** The one tutorial on an automated trading agent uses Alpaca's API as its broker and does not mention Interactive Brokers ([[herk-claude-24-7-trader|Herk 2026]], 02:04). Nothing in it can be assumed to carry over. See [[llm-trading-agents]].
-- **No criticism and no comparison.** No source says anything against the company or sets it beside another broker on cost or safety.
+- **No independent view.** No source measures the broker's execution, compares its costs with another broker's, or criticises it. The firm's own execution figure and its comparisons with rivals are promotional claims.
+
+## For the planned trader
+
+This page's reading of the firm's statements against the trader rules in `CLAUDE.md`. It describes how the two fit. It is not a decision; none has been taken.
+
+- **Paper by default fits the broker's own defaults.** Orders by program are blocked until a setting is changed, and paper and live use different ports or usernames. Code can be written to refuse the live ones.
+- **A paper record has known blind spots.** See [[paper-trading]].
+- **Limits still have to sit in code.** Nothing in the pages read shows a daily loss limit or a position limit that the broker would hold on an account. Whether it offers one is open.
+- **The broker can close positions by itself.** On margin it sells without a call and without notice. A program that assumes it alone changes the positions would be wrong on a margin account.
+- **A stop is not a guaranteed exit.** It becomes a market order, and it may be held on the broker's books until triggered.
+- **Sending orders to a chosen venue costs more by program** than letting the broker route them.
+- **The data a strategy needs is priced separately** and limited in depth. See [[low-float-momentum-pullback]].
 
 ## Gaps
 
-Everything the trader needs to know is missing. For a primary source (the company's fee schedule, account documents and API documentation, and the regulator's register) to settle:
+For the firm's contracts, its knowledge base and user guides, the regulator's register and Swiss official sources to settle:
 
-- **Swiss access.** Whether a Swiss resident can open an account, which legal entity of the company would hold it, and under which regulator and investor protection scheme. No source mentions Switzerland and Interactive Brokers together.
-- **Fees.** Commissions, currency conversion, market data, inactivity or minimum charges, each with its date.
-- **Account types.** Cash and margin accounts and their terms. [[leverage]] lists margin terms as an open question.
-- **API.** What the programming interface allows, its limits, and how credentials are handled.
-- **Paper trading.** Whether a paper account exists and how closely it matches live trading. The trader rules in `CLAUDE.md` make paper trading the default.
-- **Order types.** Which ones it supports and how stop orders behave in a gap. [[order-types]] has creator descriptions only.
-- **Market data and routing.** Whether it supplies order-book data and at what price, and how it routes an order by default. [[order-book]] has one day trader's description of another broker's platform in 2016, and his claim that a broker's automatic routing may serve the broker.
-- **Limits held by the broker.** Whether it can hold a daily loss limit or a position limit on an account, whether such a limit can cover several accounts, and who can lift it. One day trader describes going round a limit that another broker held on one of his two accounts. See [[position-sizing]].
-- **Products.** Whether a Swiss resident can buy the funds in [[etfs-for-european-investors]] there, and US-listed funds.
-- **Account currencies** and the cost of holding francs, euros and dollars.
+- **Funds for a Swiss resident.** The firm blocks US-listed funds for "retail investors domiciled in the EEA and the UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2687). Switzerland is in neither (unsourced). The pages do not say whether a Swiss resident whose account is with the UK company is blocked. See [[etfs-for-european-investors]].
+- **Swiss taxes and duties** on trades made through a foreign broker. Nothing in the pages. Not filled in from general knowledge.
+- **The US rule on day trading in small accounts.** A regulator's complaint describes it for US brokers ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22). The account here is carried by a US broker, and the pages read do not mention the rule. See [[day-trading]].
+- **Limits held by the broker.** Whether it can hold a daily loss limit or a position limit on an account, whether one can cover several accounts, and who can lift it. One day trader describes going round a limit that another broker held on one of his two accounts. See [[position-sizing]].
+- **What triggers a stop** by default. The pages point to a user guide that was not captured.
+- **Credentials.** How the interfaces authenticate and what the firm advises on keeping keys.
+- **Service plans.** A staff reply under a lesson says the interfaces "are not available for IBKR Lite accounts" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3377). The pages do not say which plans the UK company offers.
+- **A daily reset.** A reader's comment describes a window each night in which orders are blocked, and a staff reply says "there is no work around" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3404 and 3406). The firm's own page on system availability was not captured.
+- **Commissions on options, futures, bonds and mutual funds.** Not captured.
+- **The contract.** The customer agreements were not captured. Web pages are not the contract.
+- **The regulator's own record** of the UK company, and the US regulators' records of the US company.
 
 A queued video, not yet read, also names the company in a list of American brokerage accounts ([[yang-stock-market-for-beginners|Yang Jan 2025, queued]], 21:01). A check of the captions for the name found no detail there either.
 
 ## Related
 
-- [[llm-trading-agents]]: what the wiki holds on agents that trade, and the broker used in the one tutorial.
-- [[order-types]]: the orders the sources describe.
-- [[order-book]]: buying and selling prices, depth and routing, from one day trader.
-- [[etfs-for-european-investors]]: the only source on brokers for European investors.
+- [[interactive-brokers-website-2026-12]]: the source page, with every figure and locator.
+- [[paper-trading]]: the broker's simulator and its limits.
+- [[llm-trading-agents]]: what the wiki holds on agents that trade.
+- [[order-types]]: the orders the sources describe, and the broker's definitions.
+- [[order-book]]: buying and selling prices, depth, data and routing.
+- [[leverage]]: margin, and the broker's terms for it.
+- [[etfs-for-european-investors]]: brokers and funds for European investors.
+- [[investment-industry-incentives]]: how a broker is paid.
 - [[trading-212]]: the broker the creator videos show most often.
-- [[leverage]]: margin, which depends on the broker's terms.
 - [[systematic-investing]]: rule-based investing, the approach the trader would follow.

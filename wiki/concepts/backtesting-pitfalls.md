@@ -118,8 +118,9 @@ A US regulator's case against a seller of day-trading courses bears on paper tra
 - His video of 2016 set the gate lower and stated it flatly. The simulator shows whether the last 30 days would have been profitable with real money, and after two such months "you're ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32). The measures are accuracy and the ratio of average win to average loss ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:01).
 - In the same video he says a simulator "would have saved me over $30,000 in trading losses" in his first 18 months ([[cameron-level-2-market-data|Cameron Dec 2016]], 50:57). That is a claim about what would have happened, from the seller of the simulator.
 - In January 2021, explaining his largest loss, he names a difference himself: "if I was paper trading, you know, trading a simulator, I could just hit the bid like that. But, with real money, there's liquidity issues" ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01). On his account a simulated order of 30,000 to 50,000 shares sells at once, and a real one does not.
+- A broker's own description of its simulator gives a mechanism for that. "Fills are simulated from the top of the book; no deep book access", and stops "are always simulated in paper trading" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3207 and 3209). The broker is Interactive Brokers. Its full list of differences is on [[paper-trading]].
 
-This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. His video of January 2021 adds a third: the size of the order. That is one seller's account. The wiki has no measured source on the gap.
+This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. His video of January 2021 adds a third: the size of the order. That is one seller's account. A broker's own list of how its simulator differs supports the point about size, and is tier 1 for that simulator. The wiki still has no measured source on the gap. See [[paper-trading]].
 
 ## Evidence
 
@@ -135,13 +136,13 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 
 ## In practice
 
-`CLAUDE.md` says a strategy needs a wiki page with status `backtested` before paper trading. It does not yet say what a backtest must include to earn that status. The checks above are candidates. None has been adopted, and a stronger source than one interview should come first. `CLAUDE.md` also asks for a paper track record before live trading. The section on simulators above is a reason to treat that record as a condition for going live and not as proof that live trading will pay.
+`CLAUDE.md` says a strategy needs a wiki page with status `backtested` before paper trading. It does not yet say what a backtest must include to earn that status. The checks above are candidates. None has been adopted, and a stronger source than one interview should come first. `CLAUDE.md` also asks for a paper track record before live trading. The section on simulators above is a reason to treat that record as a condition for going live and not as proof that live trading will pay. What a paper record at the planned broker can and cannot show is on [[paper-trading]].
 
 ## Gaps
 
 - Research on how backtests mislead, with numbers: work on overfitting and on testing many strategies at once. Titles are suggested in [[source-suggestions-2026-12]].
 - How to model costs and delisted companies in a test.
-- What separates paper or simulator results from live ones.
+- A measured comparison of paper and live results. One broker's list of differences is on [[paper-trading]].
 - Documentation for whichever testing tool the project ends up using.
 
 ## Related
@@ -161,3 +162,4 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[cameron-rules-against-practice]]: the same seller's rules set beside a day of his own trading.
 - [[low-float-momentum-pullback]]: a second setup with examples and no test.
 - [[risk-reward-ratio]]: the two figures a test would report.
+- [[paper-trading]]: one broker's simulator and where it departs from the market.

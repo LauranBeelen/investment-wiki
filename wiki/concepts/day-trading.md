@@ -95,6 +95,7 @@ From the same complaint unless marked. These are US rules for stock accounts.
 - On small accounts the book says two things. A $500 account is "like driving your first car", where "the damage is minimal" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:39:26). And with $500 a losing run of eight or ten trades means adding money, and day trading is "the very hardest and the slowest when your account is tiny" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:37:52, 4:11:39).
 - His video of 2016 gives one month of a small account: $1,000 at the start and $765 made by the end. With so small an account he "couldn't really make a lot of money", so he took the best trades in his main account too ([[cameron-level-2-market-data|Cameron Dec 2016]], 30:13–30:44). The captions also give the starting amount as "$11,000".
 - US brokers, he says, offer four times leverage within the day and two times overnight ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:21:38). See [[leverage]].
+- The broker planned for this project's trader carries a Swiss resident's main account at its US company ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 51). The pages read from its website do not mention the day-trading rule, so whether it applies there is open. See [[interactive-brokers]].
 
 ## Evidence
 
@@ -106,6 +107,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 
 - **A seller of swing-trading courses is saying swing trading is better.** Grimes teaches the daily-chart patterns he favours here.
 - **One cost figure, and no taxes.** The one figure is a seller's own: in December 2020 his fees and commissions took $90,000 of $740,000 of gross profit, about 12% ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:31; this page's arithmetic). That is one very active trader in his best month. No source measures what frequent trading costs in commissions, in the gap between buying and selling prices, or in tax. Cameron's chapter on equipment gives no price for anything, and his break-even arithmetic leaves costs out. See [[risk-reward-ratio]].
+- **One price list.** The planned broker charges USD 0.005 a share for US shares on its all-in plan, with a minimum of USD 1.00 an order ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 480 and 485). That is a price list and not a measure of what a day trader ends up paying: the spread, market data and, on the other plan, venue fees come on top. See [[interactive-brokers]].
 - **Nothing on Switzerland.** How a Swiss resident's frequent trading is taxed, and whether it can count as a business, is not covered by any source. Cameron day trades in a US retirement account he calls "tax-free" ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:46); that is a US arrangement and says nothing about Switzerland. It is listed as a gap in [[source-suggestions-2026-12]]. The $25,000 rule above is a US rule, and no source says whether anything like it applies to a Swiss resident's account.
 - **The other side has been read.** Four recordings by Ross Cameron, whose company the FTC's case concerns, are in the wiki. See [[ross-cameron]] and [[cameron-rules-against-practice]].
 - **The regulator's figures are allegations about one seller.** They describe customers of one company, in the US, up to 2021, and were never tested in court. They say nothing about day traders who did not buy that course.
@@ -130,7 +132,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 - Studies of retail day traders' results from brokerage or exchange records. Three are named in the disclaimer the FTC quotes: Barber, Lee, Liu and Odean (2014), Garvey and Murphy (2005), and Jordan and Diltz (2003). They would be tier 2 and are listed in [[source-suggestions-2026-12]].
 - Whether the screen above selects shares that go on rising. It could be tested with price, volume and float data. See [[low-float-momentum-pullback]] for what a test would need.
 - The SEC and FINRA documents the complaint quotes, read at first hand.
-- Whether a rule like the US minimum of $25,000 for frequent day trading applies to a Swiss resident, for example at [[interactive-brokers]].
+- Whether a rule like the US minimum of $25,000 for frequent day trading applies to a Swiss resident at [[interactive-brokers]], whose main account is carried by a US broker. Its website pages do not say.
 - Broker and regulator disclosures on the share of retail accounts that lose money.
 - The Swiss tax treatment of frequent trading.
 

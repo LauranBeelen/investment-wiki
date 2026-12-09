@@ -163,7 +163,7 @@ None beyond demonstration. The recordings show his screen while he narrates, and
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[order-book]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[short-selling]], [[technical-analysis]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[short-selling]], [[technical-analysis]]
 - Entities: [[ross-cameron]]
 - Strategies: [[low-float-momentum-pullback]]
 - Analyses: [[cameron-rules-against-practice]], [[source-suggestions-2026-12]]

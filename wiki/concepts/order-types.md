@@ -9,7 +9,7 @@ updated: 2026-12-09
 
 # Order types
 
-An order is the instruction a customer gives a broker to buy or sell. Its type says at what price and when it may be carried out. Four beginner videos demonstrate market, limit, recurring and fractional orders in retail apps, and one automation video has an agent setting stop orders. All are tier 4, and none says what an order costs.
+An order is the instruction a customer gives a broker to buy or sell. Its type says at what price and when it may be carried out. Four beginner videos demonstrate market, limit, recurring and fractional orders in retail apps, and one automation video has an agent setting stop orders. All are tier 4, and none says what an order costs. One section gives the planned broker's own definitions, which are tier 1 for that broker's orders and nothing wider.
 
 ## How it works
 
@@ -40,7 +40,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 
 ### Stop and trailing-stop orders
 
-A stop order is an instruction to sell if the price falls to a set level, and a trailing stop moves that level up as the price rises (unsourced; no source in the wiki defines either).
+A stop order is an instruction to send a market order once the price reaches a set level. One broker defines it as "an instruction to submit a buy or sell market order if and when the user-specified stop trigger price is attained or penetrated" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2841). With a trailing stop on a sale, "as the market price rises, the stop price rises by the trail amount, but if the stock price falls, the stop loss price doesn't change" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2878). What that broker says these orders do and do not promise is in a section below.
 
 - Yang names "trailing stop orders" and "stop limit orders" and says he will not cover them ([[yang-investing-2026-beginners-guide|Yang 2025]], 21:32).
 - Herk's trading agent uses them as its exit rules. Its market-open run executes the planned trades and sets 10% trailing stops. Its midday run cuts positions that are down 7% and tightens the stops on winners ([[herk-claude-24-7-trader|Herk 2026]], 21:32, 22:04). The orders go to the broker Alpaca through its API. The video does not say what order type the entries use, and the entries themselves follow no stated rule. See [[llm-trading-agents]].
@@ -91,9 +91,27 @@ One day trader's account, at tier 4, of three ways an order fails to do what it 
 
 The last two are why his automated system failed after a good backtest. See [[backtesting-pitfalls]]. Brandt says of futures that news can make a market cascade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:46:06).
 
+### One broker's own definitions
+
+[[interactive-brokers|Interactive Brokers]], the broker planned for the trader, publishes a catalogue of its order types. Nine sections of it were read. This is the firm's description of its own orders as of 9 December 2026. How its practice simulator treats the same orders is on [[paper-trading]].
+
+- **Market.** "A Market order is an order to buy or sell at the market bid or offer price." It "provides no price protection and may fill at a price far lower/higher than the current displayed bid/ask" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2811).
+- **Limit.** "An order to buy or sell at a specified price or better." It "does not guarantee a fill" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2826).
+- **Stop.** Once triggered it is a market order. It "is not guaranteed a specific execution price and may execute significantly away from its stop price" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2841).
+- **Stop-limit.** At the trigger it becomes a limit order. That removes the price risk "but exposes the investor to the risk that the order may never fill even if the stop price is reached" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2860).
+- **Trailing stop.** When the trailing level is hit, "a market order is submitted" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2878).
+- **Bracket.** "A BUY order is bracketed by a high-side sell limit order and a low-side sell stop order", each for the same quantity as the entry ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2910–2911).
+- **Where a stop waits.** "Interactive Brokers may simulate certain order types on its books and submit the order to the exchange when it becomes marketable" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2842). Which exchanges take a stop as their own order type is listed on a page per exchange, not captured.
+- **What triggers it.** For stops the broker simulates, the default trigger method "can differ depending on the type of product" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2843). The method is in a user guide that was not captured.
+- **Outside regular hours** an order works only if the customer enables that, per order or as a default ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3021).
+- **Changing an order** counts as cancelling it and placing a new one, so a minimum commission can apply a second time ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 588).
+- **Fractional shares** are offered. In US shares the commission on one is the greater of 1% of the trade value or USD 0.01 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 281 and 578).
+
+This page's reading. The broker's definitions agree with the day trader's account above on the main point: a stop promises a trigger and not a price. They add a choice the creator sources never mention. A stop-limit caps the price and may not fill at all, which is the trade-off behind the buy orders that never filled in Cameron's automated system. The bracket is the arrangement Brandt describes, a stop and a target tied to the entry. None of this is measured: the broker says what its orders are, not how they have performed.
+
 ## Evidence
 
-There is none beyond demonstration. Four videos show orders being placed in a retail app, and they are listed under "In practice". No source measures what an order type costs or saves, and no source cites a study, a broker's documents or an exchange's rules.
+There is none beyond demonstration and definition. Four videos show orders being placed in a retail app, and they are listed under "In practice". One broker's own definitions are in the section above. No source measures what an order type costs or saves, and no source cites a study or an exchange's rules.
 
 ## Criticisms and limits
 
@@ -123,11 +141,12 @@ Crosshill's fill is captioned as "0.0476012 shares at 589.90 per share". Those f
 What the sources do not cover:
 
 - **Costs.** No commission in money terms. The only statements are the sponsored brokers' "no commissions" and "0% commission on stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54).
-- **Spreads.** One day trader describes the difference between buying and selling prices; see [[order-book]]. No source measures it, and none mentions the charge for converting currency.
-- **Order routing.** One day trader's account of where an order is sent is on [[order-book]]. How the owner's broker routes an order, and how a fractional share is held, is not covered.
-- **How stop orders behave** when a price falls fast, and what they cost. One day trader describes halts and slippage above. The exchanges' own rules on halts have not been read.
+- **Costs at the planned broker.** Its published commissions and currency charges are on [[interactive-brokers]]. No source compares brokers' costs.
+- **Spreads.** One day trader describes the difference between buying and selling prices; see [[order-book]]. No source measures it. One broker states its charge for converting currency; see [[interactive-brokers]].
+- **Order routing.** One day trader's account of where an order is sent is on [[order-book]]. What the planned broker says about its own routing is there too. How a fractional share is held is not covered.
+- **How stop orders behave** when a price falls fast, and what they cost. One day trader describes halts and slippage above, and the planned broker says only that a stop has no guaranteed price. Its default trigger method and the exchanges' own rules on halts have not been read.
 - **Interactive Brokers.** No demonstration uses the broker the owner plans to trade through. See [[interactive-brokers]].
-- **Orders attached to other orders.** Brandt's stop goes live when his entry fills. No source shows how the owner's broker handles such an order.
+- **Orders attached to other orders.** Brandt's stop goes live when his entry fills. The planned broker defines a bracket order for this; see above. What happens to the attached orders when the entry fills only in part has not been read.
 
 ## Related
 
@@ -143,3 +162,4 @@ What the sources do not cover:
 - [[classical-chart-patterns]]: the patterns Brandt places his orders around.
 - [[risk-reward-ratio]]: the stop and the target taken together.
 - [[backtesting-pitfalls]]: slippage and unfilled orders in a test.
+- [[paper-trading]]: how one broker's simulator treats stops and fills.

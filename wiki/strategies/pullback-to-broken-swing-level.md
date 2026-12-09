@@ -8,7 +8,7 @@ instruments: [stocks, etfs]
 horizon: intraday to days
 tags: [trading, technical-analysis, trend, pullback, day-trading]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 # Pullback to a broken swing level
@@ -84,7 +84,7 @@ None.
 
 - Intraday price bars, from five minutes to one hour, and daily bars, for a set of liquid stocks and funds over several years, including companies that later left the market.
 - Buying and selling prices, or a cost model that stands in for them.
-- Where to get this is open. See [[interactive-brokers]].
+- Where to get this is open. The planned broker's prices for live data are on [[interactive-brokers]]; past data is not covered.
 
 ## Test record
 

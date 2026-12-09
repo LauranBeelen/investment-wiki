@@ -90,6 +90,7 @@ None for the setup. What the wiki holds around it:
 
 - **Fills.** His own account of the failed automation is the first warning: in fast shares the price paid is worse than the price wanted, and some orders do not fill at all, among them the best trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:05:52–1:06:53).
 - **The spread.** One of his recordings shows a 20 cent spread on a share near $5 ([[cameron-level-2-market-data|Cameron Dec 2016]], 28:39). The book's aim is 10 to 15 cents a share a day ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:54:32–3:55:05). A spread of that size is larger than the aim (this page's arithmetic).
+- **Commission and venue fees, at the planned broker.** On its all-in plan US shares cost USD 0.005 a share, with a minimum of USD 1.00 an order and a maximum of 1% of the trade value ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 480 and 485–486). Its own example: 1,000 shares at USD 0.25 cost USD 2.50 ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 508). It warns that for shares under USD 2.50 its routing may pick "an exchange with a better quoted price but with substantially higher fees" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 584). Buying and selling 1,000 shares at USD 5 comes to USD 10 on that plan, one cent a share, against the book's aim of 10 to 15 cents (this page's arithmetic).
 - **Halts.** A halted share cannot be sold, and "it could reopen far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). These are the shares that halt most. See [[order-types]].
 - **A halt, in figures.** In one share that day he was halted on the way down and sold when trading resumed for a loss of about $12,000. Had the order not filled, he says, 10,000 shares "could have been a $70,000 loss" ([[cameron-biggest-red-day|Cameron Jan 2021]], 19:00–19:32).
 - **It works in some markets and not in others, by his account.** The same trades would have paid a month earlier, he says, and that day "the breakout momentum strategy is not working really well" ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22, 39:16). Nothing in the sources defines a hot or a cold market in advance, so a test has to cover both and report them apart.
@@ -99,7 +100,7 @@ None for the setup. What the wiki holds around it:
 - **Hindsight in the pattern.** On a finished chart every pullback low is visible. A test has to mark each one using only the candles before it. See [[backtesting-pitfalls]].
 - **Size.** He says that above about 50,000 shares he cannot get in and out quickly ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 26:04–27:38). In a thin share any order is a larger part of the trading than in a large company's. In January 2021 he describes profits that fall as size rises, "because of liquidity issues in the market" ([[cameron-biggest-red-day|Cameron Jan 2021]], 47:38).
 - **The odds of the time frame.** See [[day-trading]].
-- **US account rules.** A US broker limits day trades in an account under $25,000 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22). Whether anything like it applies to a Swiss resident's account is not covered by any source.
+- **US account rules.** A US broker limits day trades in an account under $25,000 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22). The planned broker's main account is carried by its US company ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 51). The pages read from its website do not mention the rule, so whether it applies to a Swiss resident's account there is still open.
 - **Tax.** How frequent trading is taxed for a Swiss resident is not covered by any source.
 
 ## Data needed
@@ -111,11 +112,14 @@ None of this is in the project.
 - News with timestamps, to apply the catalyst criterion.
 - Bid and ask prices, or order-book depth and the list of trades, to model what an order would have been filled at.
 - A record of trading halts.
-- Where to get this, and at what cost, is open. See [[interactive-brokers]].
+- **Live data at the planned broker, by its price list of 9 December 2026.** Full depth for NASDAQ-listed shares is USD 16.50 a month for a non-professional, and two NYSE depth feeds are USD 11.00 and USD 25.00 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2099, 2113 and 2116). At the default allowance, depth can be shown for three symbols at once ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 1930). The free US quotes come from two venues and do not show the best bid and offer across all exchanges ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1916 and 1920).
+- **History is still open.** Where to get past one-minute bars that include delisted companies, past depth, the float by date and the record of halts, and at what cost, is not covered. See [[interactive-brokers]].
 
 ## Test record
 
 None. No backtest or paper result exists for this page.
+
+A paper test at the planned broker would fill orders from the best quoted price, with no access to the depth behind it ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3207). Depth and order size are what several of the failure modes above turn on, so a paper record would say least where this strategy is most exposed (this page's reading). See [[paper-trading]].
 
 Before a test, the open points under "Rules" have to be settled, and a choice made between the two float limits. A first test could check the screen alone: whether shares that pass it go on rising after the first pullback, before any order-book signal is considered. How tests mislead is on [[backtesting-pitfalls]].
 

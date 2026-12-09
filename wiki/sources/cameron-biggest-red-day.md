@@ -156,7 +156,7 @@ The video is still useful as a record of a kind the wiki otherwise lacks: a sell
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[order-types]], [[position-sizing]], [[risk-reward-ratio]], [[strategy-decay]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[order-types]], [[paper-trading]], [[position-sizing]], [[risk-reward-ratio]], [[strategy-decay]]
 - Entities: [[ross-cameron]]
 - Strategies: [[low-float-momentum-pullback]]
 - Analyses: [[cameron-rules-against-practice]], [[source-suggestions-2026-12]]

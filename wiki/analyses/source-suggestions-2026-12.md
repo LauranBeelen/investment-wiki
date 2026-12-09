@@ -101,7 +101,9 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Swiss National Bank data portal; Federal Statistical Office inflation data | 1 | [[inflation-and-cash]] in francs; the tracker |
 | SIX: index rules for the Swiss indices and its list of ETFs | 1 | Home-market funds; [[global-diversification]] |
 | FINMA: list of authorized institutions; deposit protection rules | 1 | [[interactive-brokers]], [[trading-212]] and broker safety |
-| Interactive Brokers: fee schedule, the entity that serves Swiss residents, API and paper-trading documentation, and its documentation on market data and order routing (the last two added 2026-12-09) | 1 | [[interactive-brokers]], [[llm-trading-agents]], [[order-book]] |
+| Interactive Brokers. Its website pages on accounts, fees, data, orders, routing, paper trading and the interfaces were read on 2026-12-09 ([[interactive-brokers-website-2026-12]]). Still to read: the customer agreements; the knowledge base and user guides, for the stop trigger method, the account's precautionary settings and how the interfaces sign in; its pages on borrowing shares and on option and futures commissions; the routing reports it files | 1 | [[interactive-brokers]], [[paper-trading]], [[llm-trading-agents]], [[order-book]] |
+| The UK Financial Conduct Authority's register entry for Interactive Brokers (U.K.) Limited, and the US regulators' public records of Interactive Brokers LLC. Added 2026-12-09 | 1 | [[interactive-brokers]]: the firm's statements about who regulates and protects an account, checked at the regulator |
+| The European rule on key information documents for packaged products, and the Swiss rules on offering foreign funds to private clients. Added 2026-12-09 | 1 | [[etfs-for-european-investors]]: whether a Swiss resident can buy US-listed funds |
 | Established Swiss practitioner blogs and comparison sites | 3 | Practical detail, to be checked against the above |
 
 **Second: evidence for what the videos assert.**

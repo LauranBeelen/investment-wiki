@@ -59,6 +59,17 @@ His settings against this project's rules in `CLAUDE.md`. Timestamps in the midd
 | Network | Full access (27:09) | Allowed hosts only |
 | Broker | Alpaca | Interactive Brokers. See [[interactive-brokers]] |
 
+What the planned broker's own pages say about trading by program, as of 9 December 2026. They are the firm's statements. The full list is on [[interactive-brokers]].
+
+- **Orders are off by default.** On the desktop interface, "the setting 'Read-Only' is enabled by default and will block all API orders" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3358).
+- **Paper and live are kept apart.** Different default ports on the desktop interface, and a separate paper username on the web interface ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3359 and 3280). The broker recommends testing "all programs in a paper environment before moving to production trading" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3353).
+- **A program of the broker's has to be installed** for the desktop interface: Trader Workstation or IB Gateway ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3344).
+- **Request limits.** Ten a second per username on the web interface. An address that goes over "may be put in a penalty box for 10 minutes" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3291 and 3294).
+- **The broker acts on the account too.** On margin it sells positions "without prior notice" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 88).
+- **Not shown in the pages read.** A loss limit held by the broker, and how credentials are issued and kept.
+
+This page's reading: the first two fit this project's rule that paper is the default, since code can refuse the live port and the live username. The fifth means a trading program cannot assume it is the only thing that changes the positions. The simulator's blind spots are on [[paper-trading]].
+
 What he reports going wrong during setup is useful as a checklist: a leaked key, a prompt that looked for keys in a file that did not exist, a variable name off by one word, and his advice to run every scheduled job by hand before trusting it ([[herk-claude-24-7-trader|Herk 2026]], 15:24, 29:11).
 
 ## Synthesis
@@ -73,7 +84,7 @@ The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 
 - Any independent, long-run record of an LLM-driven strategy.
 - A citable source on how language models fail and on attacks through the text they read. The two points marked unsourced above rest on the project's method notes in `docs/method/`, which are not wiki sources.
-- Interactive Brokers' API, paper-trading accounts and order types, from its own documentation.
+- Interactive Brokers' full interface documentation: how a program signs in, how credentials are kept, and what the interface reports when the broker itself closes a position. Its website pages on the interfaces, paper accounts and order types are read; see [[interactive-brokers]] and [[paper-trading]].
 - Rules that apply to a Swiss resident running automated orders.
 
 ## Related
@@ -82,3 +93,4 @@ The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 - [[backtesting-pitfalls]]: what a test of a strategy has to guard against.
 - [[order-types]]: the stop and trailing-stop orders the tutorial relies on.
 - [[technical-analysis]]: the chart-based timing that the cited benchmark says nothing about.
+- [[paper-trading]]: what a paper record can and cannot show.

@@ -4,7 +4,7 @@ title: ETFs for European investors
 aliases: ["UCITS ETFs", "accumulating versus distributing", "European ETFs", "ETFs in Switzerland", "justETF"]
 tags: [etf, europe, switzerland, taxes, brokers]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-09
 ---
 
 # ETFs for European investors
@@ -19,6 +19,15 @@ An exchange-traded fund (ETF) is an index fund that trades on a stock exchange, 
 ### UCITS
 
 No source explains the term. It appears only inside fund names: "iShares MSCI World UCITS ETF" and "iShares USD Treasury Bond 7-10 Year UCITS ETF" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:26, 11:57). Crosshill's captions read "iShares core S&P 500 usage ETF", which is probably the captions' rendering of the same word ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36, 18:37). The wiki cannot yet say what the label means or why the funds offered to Europeans carry it.
+
+### Why US-listed funds are closed to European retail investors
+
+One broker explains it for its own customers, as of 9 December 2026. This is the firm's account of a rule and not the rule itself.
+
+- A packaged investment product needs a key information document before it can be offered to "retail investors domiciled in the EEA and the UK". Without one the product "will be restricted from trading for EEA and UK retail clients" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2687).
+- Issuers of US-listed funds usually produce none, so the broker "is required to block direct trading of US ETFs for retail clients in the EEA and UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2692 and 2749).
+- The alternatives it names: the European versions that many US fund firms issue, contracts for difference on the US funds, or reclassification as a professional client ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2694–2696).
+- The broker's pages do not use the term UCITS. That the European versions are the funds with "UCITS" in their names is this page's reading, not a statement in any source.
 
 ### Accumulating and distributing share classes
 
@@ -86,12 +95,13 @@ A fund cannot be bought from the fund company. A broker is needed, and it also h
 | Broker | What is said | Source | Tie |
 |---|---|---|---|
 | [[interactive-brokers\|Interactive Brokers]] | For "sophisticated investors with large portfolios". An option for people outside the US | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41; [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 10:21 | None stated |
+| [[interactive-brokers\|Interactive Brokers]], in its own pages | No Swiss company; Swiss residents open with its UK company. "No added spreads, account minimums, or hidden fees". Shares and funds on the Swiss exchange: 0.05% of the trade value, with a minimum of CHF 1.50 or CHF 5.00 depending on the plan | [[interactive-brokers-website-2026-12\|IBKR website 2026]], paras. 1–2, 400, 1031 and 1036 | The firm on itself |
 | Saxo | Named with Interactive Brokers for the same kind of investor | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
 | [[trading-212\|Trading 212]] | For beginners; used for his demonstration. Offered to viewers "in the UK or Europe" | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41; [[tilbury-68k-month-stocks\|Tilbury 2023]], 06:41 | None for Crosshill; sponsor of three Tilbury videos |
 | Trade Republic, Lightyear | For beginners | [[crosshill-investing-2026-europe\|Crosshill 2025]], 19:41 | None stated |
 | eToro | "Ticks all of the checklist"; 0% commission on stocks; the description limits the sign-up offer to "UK & Europe residents" | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 11:54, 14:29 | Sponsor |
 
-No source gives a fee, a list of countries served or a comparison. "The UK or Europe" is never broken down by country. Tilbury's four checks for a platform are regulation and insurance, low fees, the right accounts and ease of use. The protection limits he quotes are for the US and the UK only ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:22–11:54).
+No creator source gives a fee, a list of countries served or a comparison. One broker's own price list is on [[interactive-brokers]], and nothing compares brokers. "The UK or Europe" is never broken down by country. Tilbury's four checks for a platform are regulation and insurance, low fees, the right accounts and ease of use. The protection limits he quotes are for the US and the UK only ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:22–11:54).
 
 ### Tax by country
 
@@ -114,6 +124,8 @@ What the sources state:
 - One passage on tax: "In most European countries, accumulating ETFs shield you from dividend taxes. But there are some countries where this doesn't work. For example, Switzerland, Austria, the UK, and Denmark." ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48–23:19; Switzerland is named at 23:19). He does not say why, or what the tax treatment in those four countries is.
 - By the same source, the right fund and the right broker depend on the country of residence, so advice built for Germany, the UK or the US does not transfer ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37, 19:09).
 - The only other mention of Switzerland in any source is about the franc. An anonymous video calls it a "safe haven asset" for savers who hold dollars and quotes 1.1074 US dollars per franc in early 2023 ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 04:09–05:12). It says nothing about investing from Switzerland.
+- One broker's own pages, as of 9 December 2026: [[interactive-brokers|Interactive Brokers]] has no company in Switzerland, and "clients residing in Switzerland open their accounts with" its UK company ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1–2).
+- The same pages block US-listed funds for retail clients "in the EEA and UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2749). Switzerland is in neither (unsourced), and the pages do not say how a Swiss resident with an account at the UK company is treated.
 
 No other source mentions the country. Tilbury tells viewers elsewhere to use "whatever your country's version" of a tax-sheltered account is ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:14:07).
 
@@ -125,12 +137,12 @@ None of the following is answered by any source. They are listed as questions an
 - **Fund domicile and withholding tax:** where a fund is domiciled, what tax is withheld on dividends inside it, and how that differs between funds.
 - **Swiss tax treatment:** how dividends kept inside an accumulating fund are taxed, whether capital gains are taxed, and any tax on the holding itself.
 - **Tax-advantaged accounts:** whether Switzerland has an account in which ETFs can be held with reduced tax. See [[tax-advantaged-accounts]].
-- **Brokers:** which of the brokers named accept Swiss residents, on what terms, and which Swiss brokers exist. No Swiss broker is named anywhere.
+- **Brokers:** Interactive Brokers says it takes Swiss residents through its UK company; see [[interactive-brokers]]. Whether the other brokers named do, and which Swiss brokers exist, is open. No Swiss broker is named anywhere.
 - **Stamp duty:** whether any duty or transaction tax applies to buying or selling an ETF.
 - **Currency risk in francs:** which listing currency to choose, what a fund of US or global stocks means for someone who spends francs, and whether hedged share classes exist.
-- **US-listed ETFs:** whether a Swiss resident can buy them.
+- **US-listed ETFs:** whether a Swiss resident can buy them. One broker blocks them for retail clients in the EEA and the UK and does not say where a Swiss resident stands.
 - **Physical against synthetic** replication, and which is which among the funds named.
-- **Costs:** fund fees for the funds named, broker fees, spreads and currency conversion charges.
+- **Costs:** fund fees for the funds named, spreads, and broker fees beyond one broker's own price list ([[interactive-brokers]]).
 
 ## Synthesis
 

@@ -9,7 +9,7 @@ updated: 2026-12-09
 
 # Order book
 
-The order book is the list of orders waiting to buy and to sell a share, each with a price and a size. The best of them make the quote most apps show: the bid, the highest price a buyer is offering, and the ask, the lowest price a seller will accept. The gap between the two is the spread. Everything on this page comes from one source: Ross Cameron, a day trader who sells courses, in a video of 2016 and in his book of 2024. Both are tier 4 and cite no rule, exchange document or study. The page is kept because the terms decide what an order costs and whether it fills, which the planned trader will have to model. Treat it as vocabulary and as a list of claims to check.
+The order book is the list of orders waiting to buy and to sell a share, each with a price and a size. The best of them make the quote most apps show: the bid, the highest price a buyer is offering, and the ask, the lowest price a seller will accept. The gap between the two is the spread. Nearly everything on this page comes from one source: Ross Cameron, a day trader who sells courses, in a video of 2016 and in his book of 2024. Both are tier 4 and cite no rule, exchange document or study. One section adds what the planned broker says about its own routing and data, which is tier 1 for that broker's terms and nothing wider. The page is kept because the terms decide what an order costs and whether it fills, which the planned trader will have to model. Treat it as vocabulary and as a list of claims to check.
 
 ## How it works
 
@@ -25,6 +25,7 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 ### Depth: level 1 and level 2
 
 - Level 1 data is the bid and the ask alone. Level 2, "also known sometimes as Market depth", adds the orders waiting behind them, with their sizes ([[cameron-level-2-market-data|Cameron Dec 2016]], 00:00–01:01).
+- One broker's definitions agree. Level 1 is "the top of the order book, showing only the best available prices for buyers and sellers", and level 2 shows "the full depth of the order book" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1965–1966).
 - Sizes are displayed in hundreds of shares ([[cameron-level-2-market-data|Cameron Dec 2016]], 04:43).
 - What depth is for, in his example: someone selling 10,000 shares can see whether a buyer of that size is waiting. If only 100 shares are bid at the best price, the rest of the order sells at lower prices ([[cameron-level-2-market-data|Cameron Dec 2016]], 04:11–05:14).
 - The spacing of the price levels shows how far one order can move the price. With levels a cent apart the price moves slowly. With levels spaced out, one 10,000-share order can take a $10 share to $9.64 ([[cameron-level-2-market-data|Cameron Dec 2016]], 06:17–06:48).
@@ -55,6 +56,7 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 ### Hidden orders: dark pools
 
 - A dark pool is a venue whose orders are not displayed. Most routes do not check them, so a buyer may pay more than a hidden seller would have taken. He calls that a disadvantage for retail traders ([[cameron-level-2-market-data|Cameron Dec 2016]], 20:21–20:51).
+- One broker says its own routing does check them: it "includes eight dark pools in its SmartRouting logic" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2758). That is a firm's statement about itself, ten years after his.
 - Institutions and large brokers sometimes trade among themselves, which keeps those orders out of the open market ([[cameron-level-2-market-data|Cameron Dec 2016]], 20:51–21:22).
 - An order priced between the bid and the ask can find a hidden order, and then it fills. He calls this pinging the pool ([[cameron-level-2-market-data|Cameron Dec 2016]], 21:22–21:52).
 - He says it matters from about 10,000 shares up and makes little difference at 500 or 1,000 ([[cameron-level-2-market-data|Cameron Dec 2016]], 21:52).
@@ -76,9 +78,35 @@ Cameron treats very large resting orders as signals. This is his practice as he 
 - **He does not know whose order it is.** A large bid may be a buyer or a short seller buying back, and "we're not really sure" which ([[cameron-level-2-market-data|Cameron Dec 2016]], 32:52).
 - **Halts.** He says that trading a share that has just been halted "is all about reading the level two" ([[cameron-level-2-market-data|Cameron Dec 2016]], 44:46). What a halt is, by his account, is on [[order-types]].
 
+### The planned broker's routing and data, in its own words
+
+[[interactive-brokers|Interactive Brokers]] describes its own routing and prices its own data. All of it is the firm's statement as of 9 December 2026: tier 1 for its terms, and a claim where it praises itself.
+
+Routing:
+
+- **The promise.** Its routing "continuously evaluates fast changing market conditions and dynamically re-routes all or parts of your order seeking to achieve optimal execution and maximize your rebate" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2755).
+- **Fees count in the choice.** When several exchanges show the same best price, it "takes into account transaction costs along with the fee or rebate for taking/adding liquidity" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2759).
+- **A warning in the footnotes.** It "may route the order to an exchange with a better quoted price but with substantially higher fees", in particular for shares under USD 2.50 ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 584).
+- **What the customer is charged for a venue.** On the plan that bills venue fees separately, the firm may charge more than the venue charged it, and rebates passed on "may be less than the rebates" it receives ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 585).
+- **Naming the venue** costs more when orders are sent by program: only the all-in plan can be used, and cancelling or changing an order costs USD 0.01 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 586 and 1558).
+- **Its own execution figure,** a cost of 0.023% across 29.79 million orders, is a promotional claim worked out by its own method ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2752).
+- **No written policy was read for shares.** The UK company's order execution policy "does not cover trading in any product carried in accounts held at IBKR UK's U.S. affiliate Interactive Brokers LLC", which is where shares and funds are held ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2768). See [[interactive-brokers]].
+
+Data:
+
+- **Free.** Real-time US quotes from two venues, which the firm labels "Non-consolidated". They do "not show the NBBO", the best bid and offer across all exchanges ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1916 and 1920).
+- **Depth is paid for, exchange by exchange.** Per month for a non-professional: USD 16.50 for NASDAQ's full depth, USD 11.00 and USD 25.00 for two NYSE depth feeds, CHF 9.00 for SIX Swiss Exchange level 2 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2099, 2113, 2116 and 2205).
+- **Limits.** 100 lines of real-time data at once. Depth for one symbol per 100 lines, with a minimum of three symbols and a maximum of 60 ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 1923 and 1930).
+- **In its practice simulator** fills come "from the top of the book", with no access to depth ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3207). See [[paper-trading]].
+
+> [!warning] Conflict
+> Cameron says a broker's automatic routing may send orders where the broker has "an arranged discount rate", which "may be good for the broker but it may not be good for you" ([[cameron-level-2-market-data|Cameron Dec 2016]], 18:14–18:45). Interactive Brokers says its routing seeks "optimal execution" and to "maximize your rebate" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2755).
+>
+> They are not about the same firm or the same year. Cameron names no broker for the claim and speaks in 2016. On what Interactive Brokers says it does, its own pages are the stronger source: tier 1 against tier 4. They are also a firm describing itself, and nothing independent measures the result. Its footnotes concede part of Cameron's general point. The firm can pay a venue less, or receive more rebate, than it passes on to the customer ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 585). So it has money at stake in where an order goes. Whether that changes the price a customer gets is shown by neither source.
+
 ## Evidence
 
-None. The mechanics are one seller's description from memory, and the reading of large orders is shown on five trades he chose, all profitable. The claim that a price "statistically" jumps once a large sell order is used up comes with no count. No source in the wiki measures a spread, a routing outcome or the predictive value of anything in the order book.
+None that is independent. The mechanics are one seller's description from memory, and the reading of large orders is shown on five trades he chose, all profitable. The claim that a price "statistically" jumps once a large sell order is used up comes with no count. No source in the wiki measures a spread, a routing outcome or the predictive value of anything in the order book. One broker publishes a figure for its own execution cost, by its own method. It is recorded above as a claim.
 
 ## Criticisms and limits
 
@@ -88,17 +116,17 @@ None. The mechanics are one seller's description from memory, and the reading of
 - **A displayed order is not a trade.** The signal he acts on is an order that has not traded. In his own recording the large bid moves from price to price ([[cameron-level-2-market-data|Cameron Dec 2016]], 34:26–34:57). He does not discuss an order being withdrawn before it trades. Placing orders in order to be seen and then cancelling them is a known abuse (unsourced), and nothing in the source says how a viewer would tell the difference.
 - **It cannot be seen in price bars.** He says his results could not be had "just looking at the charts" ([[cameron-level-2-market-data|Cameron Dec 2016]], 48:56). If so, a test on price bars cannot check them either. See [[backtesting-pitfalls]].
 - **How much applies to a small order.** By his own account a small order in a thick market moves nothing, and hidden orders matter only at large size. This page's reading: for a few hundred shares of a large company or a fund, the part of this page that matters is the spread. That reading rests on his statements alone.
-- **Costs are named and not given.** No figure for route fees, for the data or for the platform.
+- **Costs are named and not given.** Cameron gives no figure for route fees, for the data or for the platform. One broker's data prices are in the section above.
 
 ## In practice
 
 - An app that shows one price is showing the last trade or one side of the quote. The demonstrations on [[order-types]] never mention a bid, an ask or a spread.
 - A test of any short-term strategy has to decide what price an order gets. Cameron's own automated system failed after a good backtest because the test assumed every order filled at the wanted price. See [[backtesting-pitfalls]]. The spread and the depth behind it are where that assumption breaks.
-- For the planned trader the open questions are which data the broker supplies, what it costs, and how the broker routes an order by default. None is covered by a source. See [[interactive-brokers]].
+- For the planned trader the broker's own pages now say which data it supplies, what it costs and how it says it routes. Still open: what its routing achieves in measured terms, and where past depth data for a test would come from. See [[interactive-brokers]].
 
 ## Gaps
 
-- **The owner's broker.** Interactive Brokers' own documentation on market data, order routing and fees. This would be tier 1 for what the broker does.
+- **The owner's broker.** Its website pages on data, routing and fees are read. Not read: its contract, the routing reports it files with regulators, and its user guide. Nothing independent measures its execution.
 - **The rules behind the claims.** The US rules on best prices across venues, on quoting steps, on trading halts and on what a broker must disclose about routing. He cites none.
 - **Europe and Switzerland.** How orders in shares and funds listed on European exchanges are quoted and routed, and what a Swiss resident's broker does with them. No source covers it.
 - **Measurement.** Research on what spreads cost investors, and on whether anything in the order book predicts the next move. A textbook on market structure is suggested in [[source-suggestions-2026-12]].
@@ -114,3 +142,4 @@ None. The mechanics are one seller's description from memory, and the reading of
 - [[investment-industry-incentives]]: who is paid when an order is routed.
 - [[interactive-brokers]]
 - [[ross-cameron]]
+- [[paper-trading]]: a simulator that fills from the top of the book.

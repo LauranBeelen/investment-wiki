@@ -207,7 +207,7 @@ He words them as what he did or should have done, "because I don't know your sit
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[moving-averages]], [[order-book]], [[order-types]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[short-selling]], [[technical-analysis]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[moving-averages]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[price-action-patterns]], [[risk-reward-ratio]], [[short-selling]], [[technical-analysis]]
 - Entities: [[ross-cameron]]
 - Strategies: [[low-float-momentum-pullback]]
 - Analyses: [[cameron-rules-against-practice]], [[source-suggestions-2026-12]]

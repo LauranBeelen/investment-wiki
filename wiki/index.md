@@ -14,6 +14,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 ### Tier 1
 
 - [[ftc-v-warrior-trading-2022]]: The US Federal Trade Commission's complaint against Warrior Trading and Ross Cameron and the agreed order that settled it, 2022. The complaint is allegation. The order's terms, the $3 million payment and the refunds are of record.
+- [[interactive-brokers-website-2026-12]]: Thirty pages of Interactive Brokers' own website, captured 9 December 2026: the company that serves Swiss residents, custody and protection, commissions, market data, margin, order types, routing, paper trading and the programming interfaces. Tier 1 for the firm's terms on that date; what it says in its own praise is recorded as a claim.
 
 ### Tier 2
 
@@ -69,7 +70,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[interactive-brokers-website-2026-12]]: Thirty pages of Interactive Brokers' own website on accounts, fees, market data, orders, routing, paper trading and the API, captured 2026-12-09. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
@@ -85,7 +85,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[dollar-cost-averaging]]: Investing on a schedule against a lump sum.
 - [[asset-allocation]]: Stock and bond mix by age and horizon, three-fund and target-date portfolios, core and satellite, cash, gold.
 - [[bonds]]: How a bond works and where the sources place bonds.
-- [[order-types]]: Market, limit, recurring, fractional and stop orders as the sources demonstrate them.
+- [[order-types]]: Market, limit, recurring, fractional and stop orders as the sources demonstrate them, and as one broker defines them.
 - [[housing-as-an-investment]]: Rent against buy, property against shares, price to income.
 
 ### Markets, valuation and behaviour
@@ -104,7 +104,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[value-investing]]: Buffett's method in his own words: a business not a ticker, circle of competence, quality at a fair price, few decisions.
 - [[intrinsic-value]]: Value as discounted future cash; Buffett's three questions; Grantham's objection.
 - [[margin-of-safety]]: Known to the wiki only second-hand. A gap to fill from Graham.
-- [[leverage]]: Borrowing to invest and margin calls.
+- [[leverage]]: Borrowing to invest, margin calls, and one broker's statement that it sells without one.
 
 ### Trading
 
@@ -115,9 +115,10 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[classical-chart-patterns]]: Head and shoulders, rectangles and triangles as one futures trader uses them, with what he specifies set apart from what he withholds. Not testable as stated.
 - [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. Two traders' accounts; the conflict with the rule-based view is marked.
 - [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
-- [[order-book]]: Bid, ask and spread, depth, market makers, routing, dark pools and the list of trades, as one day trader describes them. Vocabulary and claims to check; no measurement.
+- [[order-book]]: Bid, ask and spread, depth, market makers, routing, dark pools and the list of trades, as one day trader describes them, with one broker's own account of its routing and its data prices. No measurement.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
 - [[backtesting-pitfalls]]: How a test on past prices misleads, one practitioner's checks, and the method lessons from a set of published tests.
+- [[paper-trading]]: Simulated accounts. One broker's own list of how its simulator differs from the market, a regulator's figure from a course seller's simulator, and what a paper record can and cannot show.
 - [[strategy-decay]]: Why trading edges shrink, how hard it is to tell that a strategy is broken, one published rule before and after, and a chart trader who says his patterns fail more than they did.
 - [[mean-reversion-trading]]: Buying short falls for a bounce. One practitioner's account, including his case against stop-losses, and one published test with numbers.
 - [[trend-following-and-breakouts]]: Buying new highs or stocks above a moving average, with exits and ranking as one practitioner recalls them, and breakouts from chart patterns as a futures trader describes them.
@@ -160,7 +161,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[berkshire-hathaway]]: Facts Buffett states in the lecture, dated early 2000s, and later unverified figures.
 - [[blackrock]]: Asset manager behind iShares and Aladdin. Company-reported figures for 2025 and targets for 2030.
 - [[ark-invest]]: Cathie Wood's firm: funds, holdings and conflicts as stated in the interview. No performance data.
-- [[interactive-brokers]]: The broker planned for the trader. What two videos say; fees, API and Swiss access are gaps.
+- [[interactive-brokers]]: The broker planned for the trader, from its own website as of 9 December 2026: the UK company that serves Swiss residents, custody in the US, commissions, data prices, margin, paper trading and the programming interfaces. Swiss tax, limits held by the broker and the contract are gaps.
 - [[trading-212]]: Broker named or demonstrated in several videos and sponsor of some of them.
 - [[diary-of-a-ceo]]: The interview show behind three sources; its sponsors and the host's stakes.
 

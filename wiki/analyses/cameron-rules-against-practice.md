@@ -69,4 +69,4 @@ See [[investor-behaviour]].
 - His broker statements for the day and the month, which would confirm the figures.
 - How often his limits were passed. He mentions days in 2020 and gives no count.
 - Research on what traders do after a loss, and on whether limits set in advance are kept. Titles are suggested in [[source-suggestions-2026-12]].
-- What limits Interactive Brokers can hold on an account, whether across several accounts, and who can lift them. See [[interactive-brokers]].
+- What limits Interactive Brokers can hold on an account, whether across several accounts, and who can lift them. Thirty pages of its website, read on 9 December 2026, show none. See [[interactive-brokers]].

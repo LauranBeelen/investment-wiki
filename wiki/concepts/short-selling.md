@@ -45,7 +45,7 @@ None beyond Alvarez's own account, which carries no figures, and Cameron's one e
 
 ## Gaps
 
-- How short selling works at a broker: borrowing, fees, margin and forced buy-ins. Interactive Brokers' own documentation would be a tier 1 source. See [[interactive-brokers]].
+- How short selling works at a broker: borrowing, fees, margin and forced buy-ins. The pages read from Interactive Brokers' website on 9 December 2026 did not include its pages on borrowing shares. See [[interactive-brokers]].
 - Whether and how a Swiss resident can short US stocks, and how the results are taxed.
 - Any measured record of a short strategy.
 
