@@ -290,3 +290,11 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Three places where these pages disagree with each other are listed on the source page: the default trigger for shares, the start of regular hours, and whether the $25,000 rule is in force.
 - Five videos remain queued.
 
+## [2026-12-09] ingest | queue two circulars of the Swiss Federal Tax Administration
+
+- The owner approved reading the Swiss Federal Tax Administration's circulars no. 36 (when trading one's own securities counts as a business) and no. 12 (the securities transfer duty), and two hosts for them, `www.estv.admin.ch` and `www.estv2.admin.ch`. Both were added to the environment's allowed hosts.
+- Both circulars stood on the administration's lists of circulars on the day: no. 36 of 27 July 2012 under direct federal tax, no. 12 of 10 March 2011 under stamp duties, the second with a one-page schema on derivatives. The copies on the two hosts are the same files, byte for byte.
+- The three PDFs are in the Drive folder. Captured: [[estv-circular-36-securities-trading-2012]], 8 pages, about 2,600 words, 53 paragraphs numbered at capture; [[estv-circular-12-transfer-duty-2011]], 34 pages and the schema, about 7,700 words, under the circular's own 117 marginal numbers, with 118 to 121 added for the schema's four footnotes.
+- Both texts are German and are captured as they are. How a German source is quoted on a wiki page is not yet a convention; the question goes to the owner with the takeaways note.
+- The captures were checked against the extracted text of the PDFs: letter for letter, nothing is missing or added outside the numbers, headings and capture notes. The two tables and the diagram of circular no. 12 keep the layout of the extracted text. The flow chart of the schema is captured as labels and footnotes only, since its arrows are not text.
+- Read in full. Not filed: the takeaways note is with the owner.
