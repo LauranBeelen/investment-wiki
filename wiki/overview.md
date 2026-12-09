@@ -7,13 +7,13 @@ updated: 2026-12-09
 
 # Overview
 
-The wiki rests on 38 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement and one set of pages from a broker's website. Another 5 videos and one set of the broker's support pages are captured and queued. The catalog is in [[index]].
+The wiki rests on 39 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, and two sets of pages from a broker's website and support material. Another 5 videos are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
 | Tier | Sources | Which |
 |---|---|---|
-| 1, primary records | 2 | A US regulator's complaint and agreed court order against a seller of day-trading courses: the complaint is allegation, the order and the refunds are of record. And a broker's own website pages, for its terms and prices on one day; what it says in its own praise is recorded as a claim |
+| 1, primary records | 3 | A US regulator's complaint and agreed court order against a seller of day-trading courses: the complaint is allegation, the order and the refunds are of record. And two sets of a broker's own pages, its website and its guides and support answers, for its terms, prices and software on one day; what it says in its own praise is recorded as a claim |
 | 2, rigorous secondary | 1 | A Warren Buffett lecture, for his own words only |
 | 3, informed commentary | 12 | The Fink letter, the Grantham and Wood interviews, interviews with a tester of trading rules and with two chart traders, and six blog posts by one of those traders, five of them with result tables |
 | 4, unverified or promotional | 23 | Creator videos, and the course seller's own letter about that case |
@@ -40,7 +40,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 
 **Europe and Switzerland.** One creator video addresses European investors, and one broker's pages say which of its companies serves Swiss residents. See [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[housing-as-an-investment]] and [[interactive-brokers]].
 
-**The planned broker.** What Interactive Brokers' own website says as of 9 December 2026: a Swiss resident's account is with its UK company and the assets are held by its US company; commissions, data prices and margin terms; what its order types promise; how its practice simulator differs from the market; and the two programming interfaces. See [[interactive-brokers]] and [[paper-trading]].
+**The planned broker.** What Interactive Brokers' own website says as of 9 December 2026: a Swiss resident's account is with its UK company and the assets are held by its US company; commissions, data prices and margin terms; what its order types promise and what triggers a stop; how its practice simulator differs from the market; the two programming interfaces; and that an individual signs in by hand, which a program cannot do. See [[interactive-brokers]] and [[paper-trading]].
 
 **From the first source.** [[capital-market-participation]], [[funded-pensions]], [[economic-self-reliance]] and [[tokenization]] still rest on the Fink letter alone.
 
@@ -61,6 +61,7 @@ Most of what the wiki says about investing is therefore a record of what popular
 - **Does the order book tell a trader anything?** One course seller buys and sells on very large waiting orders and says charts alone are not enough. He shows five winning trades of his own and no count. No other source addresses it. See [[order-book]].
 - **Does a loss limit hold?** One course seller's book presents limits held by his broker as the safeguard against trading on after a loss. His own video of 2021 describes reaching such a limit in one account and carrying on in another. See [[position-sizing]] and [[cameron-rules-against-practice]].
 - **Does a margin call come first?** A creator describes a call and a limited time to repay. The planned broker says it usually issues none and sells without notice. See [[leverage]].
+- **Is the US $25,000 day-trading rule still in force?** A regulator's complaint of 2022 and a course seller's book of 2024 describe it. The planned broker says in December 2026 that the regulator has replaced it, with a transition, and gives no dates. The rule text has not been read. See [[day-trading]].
 - **Whose interest does automatic order routing serve?** A course seller says it may serve the broker. The planned broker says its routing serves the customer, and its own footnotes show it can keep part of a venue's rebate. Nothing measures the result. See [[order-book]].
 - **Is the planned broker only for large portfolios?** One creator recommends it for them. Its own pages state no account minimum, and show costs that weigh more on a small account. See [[interactive-brokers]].
 - **Can timing work?** Fink and the creators say staying invested beats timing. The same tester says timing helps if it is "halfway right", and shows no record. See [[time-in-the-market]].

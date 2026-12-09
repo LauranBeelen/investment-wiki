@@ -66,9 +66,17 @@ What the planned broker's own pages say about trading by program, as of 9 Decemb
 - **A program of the broker's has to be installed** for the desktop interface: Trader Workstation or IB Gateway ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3344).
 - **Request limits.** Ten a second per username on the web interface. An address that goes over "may be put in a penalty box for 10 minutes" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3291 and 3294).
 - **The broker acts on the account too.** On margin it sells positions "without prior notice" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 88).
-- **Not shown in the pages read.** A loss limit held by the broker, and how credentials are issued and kept.
+- **Signing in is manual.** An individual "must complete a manual login with their IBKR username and password, which in turn requires 2FA", a second factor ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 431). Access "can be automated only when employing token-based authentication schemes such as OAuth", which are for institutions ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 442 and 432).
+- **One session per username.** "Attempting to create a new, competing brokerage session may terminate a previous session" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 469). For a program the broker recommends "an additional username", so that the customer's own logins do not end its session ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 456).
+- **A week at most.** The gateway program can run "for up to a week, from Sunday to Sunday, from a single user authentication" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 506). A sleeping machine, a system update or a token the broker revokes can end it sooner ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 494–496).
+- **Nightly windows.** Logging in and managing orders can be interrupted during a daily reset, 00:15 to 01:45 US Eastern time for North America ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 522 and 526).
+- **The desktop program's order checks can be switched off for a program.** Its warnings on order size and value can be bypassed for orders sent through the interface ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 284).
+- **A stop needs care.** With a trigger method that does not fit the instrument, "the order may never trigger" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 226).
+- **Not shown in the pages read.** A loss limit held by the broker.
 
 This page's reading: the first two fit this project's rule that paper is the default, since code can refuse the live port and the live username. The fifth means a trading program cannot assume it is the only thing that changes the positions. The simulator's blind spots are on [[paper-trading]].
+
+**Open design question: signing in.** Recorded as the owner approved. Nothing is decided. An individual's sign-in at this broker is manual, with a second factor, at least once a week, and it cannot be scripted. So the planned trader cannot sign itself in. Wherever it runs, the owner signs in by hand, and a session that ends in between stays down until the owner returns. A cloud session of this repo cannot do that sign-in, and under the rule that credentials never go in the repo, a setup script or chat it must not be given the means. Open: where the trader runs, which username it uses, and what it does when its session is lost while positions are open. Whether a kill switch in the trader's own code can act while its session is down is part of that question (this page's reading).
 
 What he reports going wrong during setup is useful as a checklist: a leaked key, a prompt that looked for keys in a file that did not exist, a variable name off by one word, and his advice to run every scheduled job by hand before trusting it ([[herk-claude-24-7-trader|Herk 2026]], 15:24, 29:11).
 
@@ -84,7 +92,7 @@ The wiki's own reading, resting on [[herk-claude-24-7-trader|Herk 2026]] alone:
 
 - Any independent, long-run record of an LLM-driven strategy.
 - A citable source on how language models fail and on attacks through the text they read. The two points marked unsourced above rest on the project's method notes in `docs/method/`, which are not wiki sources.
-- Interactive Brokers' full interface documentation: how a program signs in, how credentials are kept, and what the interface reports when the broker itself closes a position. Its website pages on the interfaces, paper accounts and order types are read; see [[interactive-brokers]] and [[paper-trading]].
+- Interactive Brokers' full interface documentation: what the interface reports when a session is lost or when the broker itself closes a position, and how a second username for a program is set up and limited. Its pages on signing in, sessions, order types and paper accounts are read; see [[interactive-brokers]] and [[paper-trading]].
 - Rules that apply to a Swiss resident running automated orders.
 
 ## Related

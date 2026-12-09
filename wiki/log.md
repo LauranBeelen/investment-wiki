@@ -279,3 +279,14 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - In some support answers the capture also holds a list of related questions with the first lines of their answers, cut off with "…". Those lines are teasers. Only full answers will be cited.
 - Read in full. Not filed: the takeaways note is with the owner.
 
+## [2026-12-09] ingest | Interactive Brokers support pages (December 2026)
+
+- Source: [[interactive-brokers-support-pages-2026-12]], 26 pages of the broker's guides, support answers and interface documentation, captured on 9 December 2026. Tier 1 with the same split as the first broker source, as the owner confirmed after a takeaways note. Where the pages summarise a regulator's rule they are recorded as a broker's summary.
+- No new pages. Extended: [[interactive-brokers]] (stop triggers, a section on day trading, signing in, and the gaps rewritten), [[order-types]] (what triggers a stop the broker holds; regular hours only in US shares; delay during the nightly reset), [[day-trading]], [[leverage]], [[llm-trading-agents]], [[position-sizing]], [[paper-trading]], [[low-float-momentum-pullback]], [[etfs-for-european-investors]], [[order-book]], [[source-suggestions-2026-12]], [[index]], [[overview]].
+- Contradiction marked on [[day-trading]], as the owner approved: the complaint of 2022 and Cameron's book of 2024 describe the $25,000 minimum as in force; the broker says a FINRA rule change has removed it, with a transition and no dates. Both can be right at their dates. FINRA's own text is not read and is added to the suggested sources.
+- Recorded on [[llm-trading-agents]], as the owner approved: an open design question. An individual's sign-in at this broker is manual with a second factor and cannot be scripted, so the planned trader cannot sign itself in. `CLAUDE.md` is unchanged.
+- Settled from the list of gaps: the default stop trigger for shares; that the broker's "precautionary settings" are warnings on single orders and not a loss limit; that the US day-trading rule reaches accounts carried by the US or UK company; how an individual signs in.
+- Still open: a daily loss limit held by the broker (none found in 56 pages); how the simulator triggers stops; which exchanges handle a stop themselves; a Swiss resident's access to US-listed funds; the contract.
+- Three places where these pages disagree with each other are listed on the source page: the default trigger for shares, the start of regular hours, and whether the $25,000 rule is in force.
+- Five videos remain queued.
+

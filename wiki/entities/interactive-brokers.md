@@ -14,11 +14,11 @@ updated: 2026-12-09
 
 ## What it is
 
-A group of brokerage companies. This repo's plan names it as the broker for the automated trader (`CLAUDE.md`, which is the schema and not a source). Since 9 December 2026 the wiki holds thirty pages of the group's own website, read as tier 1 for the firm's terms, prices and policies on that date, and as the firm's claims only for anything promotional ([[interactive-brokers-website-2026-12|IBKR website 2026]]). Two creator videos also name it in one sentence each, at tier 4. Nothing below comes from a contract, the regulator's register or an independent test.
+A group of brokerage companies. This repo's plan names it as the broker for the automated trader (`CLAUDE.md`, which is the schema and not a source). Since 9 December 2026 the wiki holds thirty pages of the group's own website, read as tier 1 for the firm's terms, prices and policies on that date, and as the firm's claims only for anything promotional ([[interactive-brokers-website-2026-12|IBKR website 2026]]). A follow-up of 26 guide and support pages is read on the same terms ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]]). Two creator videos also name it in one sentence each, at tier 4. Nothing below comes from a contract, the regulator's register or an independent test.
 
 ## Key facts
 
-All as of 9 December 2026, and all the firm's own statements. The full list with every locator is on [[interactive-brokers-website-2026-12]].
+All as of 9 December 2026, and all the firm's own statements. The full lists with every locator are on [[interactive-brokers-website-2026-12]] and [[interactive-brokers-support-pages-2026-12]].
 
 ### For a Swiss resident
 
@@ -64,8 +64,17 @@ See [[order-book]].
 
 - **A stop order** becomes a market order when triggered. It "is not guaranteed a specific execution price and may execute significantly away from its stop price" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2841).
 - **The broker may hold it.** "Interactive Brokers may simulate certain order types on its books and submit the order to the exchange when it becomes marketable" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2842).
+- **What triggers a stop the broker holds.** For shares, the last traded price, which must lie within the quoted bid and ask or within 0.5% outside them ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 165 and 174–176).
+- **In US shares a stop triggers only in regular hours,** unless the order is set to work outside them ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 9 and 177).
+- **During the nightly reset** orders the broker holds itself are delayed. The windows are 00:15 to 01:45 US Eastern time for North America and 06:25 to 07:45 Central European Time for Europe ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 522 and 526).
 - **Other types read:** market, limit, stop-limit, trailing stop, trailing stop-limit and bracket. See [[order-types]].
 - **Routing.** The firm's routing counts the venue's fee or rebate when several exchanges show the same best price ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2759). A footnote warns that it "may route the order to an exchange with a better quoted price but with substantially higher fees", in particular for shares under USD 2.50 ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 584).
+
+### Day trading
+
+- **The US rule reaches this account.** "Non-U.S. residents whose accounts are carried by IB LLC or IB UK are subject to the rule" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 307). As the broker states it, the rule limits a margin account under USD 25,000 to three day trades in five business days ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 312).
+- **The broker says the rule is being replaced.** After a FINRA rule change, "the $25,000 minimum equity requirement for pattern day traders is no longer required", and accounts move to the new standard over a transition period ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 389 and 309). The pages give no dates. See the conflict note on [[day-trading]].
+- **A cash account** is outside the rule, but selling before a purchase has settled brings a 90-day restriction ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 319 and 427).
 
 ### Margin and cash
 
@@ -82,6 +91,9 @@ See [[leverage]].
 - **Orders by program are blocked by default.** "The setting 'Read-Only' is enabled by default and will block all API orders" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3358).
 - **Paper and live are separate.** Different default ports on the desktop interface, and a separate paper username on the web interface ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3359 and 3280).
 - **Request limit on the web interface:** ten a second per username, with a ten-minute block for an address that goes over ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3291 and 3294).
+- **Signing in is manual for an individual.** It needs the username, the password and a second factor. It "can be automated only when employing token-based authentication schemes such as OAuth", which are for institutions ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 431–432 and 442).
+- **One session per username.** A second login can end the first. For a program the broker recommends "an additional username" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 469 and 456).
+- **How long a sign-in lasts.** IB Gateway can run for up to a week on one. With automatic restart, a manual sign-in is needed once a week ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 506 and 492).
 
 See [[llm-trading-agents]].
 
@@ -116,24 +128,25 @@ This page's reading of the firm's statements against the trader rules in `CLAUDE
 
 - **Paper by default fits the broker's own defaults.** Orders by program are blocked until a setting is changed, and paper and live use different ports or usernames. Code can be written to refuse the live ones.
 - **A paper record has known blind spots.** See [[paper-trading]].
-- **Limits still have to sit in code.** Nothing in the pages read shows a daily loss limit or a position limit that the broker would hold on an account. Whether it offers one is open.
+- **Limits still have to sit in code.** The broker's "precautionary settings" are warnings on a single order that can be confirmed past, and orders sent by program can be set to skip them ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 105, 109 and 284). Nothing in the 56 pages read is a daily loss limit, or a limit across accounts, held by the broker.
 - **The broker can close positions by itself.** On margin it sells without a call and without notice. A program that assumes it alone changes the positions would be wrong on a margin account.
-- **A stop is not a guaranteed exit.** It becomes a market order, and it may be held on the broker's books until triggered.
+- **A stop is not a guaranteed exit.** It becomes a market order, and it may be held on the broker's books until triggered. A stop the broker holds does not trigger outside regular hours in US shares by default, and it is delayed during the nightly reset.
 - **Sending orders to a chosen venue costs more by program** than letting the broker route them.
+- **The trader cannot sign itself in.** An individual's sign-in is manual, with a second factor, at least once a week. See the open design question on [[llm-trading-agents]].
 - **The data a strategy needs is priced separately** and limited in depth. See [[low-float-momentum-pullback]].
 
 ## Gaps
 
 For the firm's contracts, its knowledge base and user guides, the regulator's register and Swiss official sources to settle:
 
-- **Funds for a Swiss resident.** The firm blocks US-listed funds for "retail investors domiciled in the EEA and the UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2687). Switzerland is in neither (unsourced). The pages do not say whether a Swiss resident whose account is with the UK company is blocked. See [[etfs-for-european-investors]].
+- **Funds for a Swiss resident.** The firm blocks US-listed funds for "retail investors domiciled in the EEA and the UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2687). Switzerland is in neither (unsourced). The pages do not say whether a Swiss resident whose account is with the UK company is blocked. The follow-up pages do not say either. See [[etfs-for-european-investors]].
 - **Swiss taxes and duties** on trades made through a foreign broker. Nothing in the pages. Not filled in from general knowledge.
-- **The US rule on day trading in small accounts.** A regulator's complaint describes it for US brokers ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22). The account here is carried by a US broker, and the pages read do not mention the rule. See [[day-trading]].
-- **Limits held by the broker.** Whether it can hold a daily loss limit or a position limit on an account, whether one can cover several accounts, and who can lift it. One day trader describes going round a limit that another broker held on one of his two accounts. See [[position-sizing]].
-- **What triggers a stop** by default. The pages point to a user guide that was not captured.
-- **Credentials.** How the interfaces authenticate and what the firm advises on keeping keys.
+- **The rule change on day trading.** FINRA's own text and its dates. The wiki has the broker's summary only. See [[day-trading]].
+- **Limits held by the broker.** None found in the guides and support answers read, only warnings on single orders. Whether the broker offers any daily loss limit on its side would take its support or its contract to settle. One day trader describes going round a limit that another broker held on one of his two accounts. See [[position-sizing]].
+- **Stops handled by an exchange.** The trigger rules read cover stops the broker holds. Which exchanges take a stop as their own order type, and how each triggers it, is on pages per exchange that were not captured.
+- **A second username.** How one is created for a program and what it can be limited to. The guide page on it was not captured.
 - **Service plans.** A staff reply under a lesson says the interfaces "are not available for IBKR Lite accounts" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 3377). The pages do not say which plans the UK company offers.
-- **A daily reset.** A reader's comment describes a window each night in which orders are blocked, and a staff reply says "there is no work around" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 3404 and 3406). The firm's own page on system availability was not captured.
+- **What the interfaces report** when a session is lost, during a reset, or when the broker closes a position itself.
 - **Commissions on options, futures, bonds and mutual funds.** Not captured.
 - **The contract.** The customer agreements were not captured. Web pages are not the contract.
 - **The regulator's own record** of the UK company, and the US regulators' records of the US company.
@@ -143,6 +156,7 @@ A queued video, not yet read, also names the company in a list of American broke
 ## Related
 
 - [[interactive-brokers-website-2026-12]]: the source page, with every figure and locator.
+- [[interactive-brokers-support-pages-2026-12]]: the follow-up on stop triggers, order precautions, the day-trading rule and sign-in.
 - [[paper-trading]]: the broker's simulator and its limits.
 - [[llm-trading-agents]]: what the wiki holds on agents that trade.
 - [[order-types]]: the orders the sources describe, and the broker's definitions.

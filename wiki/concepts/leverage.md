@@ -28,6 +28,7 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 - Tilbury says he never uses margin and accepts that he gives up some profit by it ([[tilbury-next-recession|Tilbury 2024]], 05:12; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
 - Cameron presents the six times leverage as what made his small-account challenge possible, and does not say what a fall would have done to it. With the whole buying power in use, a fall of about one sixth in the shares held uses up the account (the wiki's arithmetic). A US regulator's complaint says day traders often trade on borrowed money, which raises both gains and losses ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 16). See [[day-trading]] and [[ross-cameron]].
 - His book advises the opposite for a beginner: no margin until 6 to 12 months of consistent profit in cash ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:22:11–2:22:42). It also says what leverage does in a halt: if a halted stock reopens 20% lower, the loss "could be somewhere between massive and catastrophic" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:56:28–2:57:00).
+- One broker says the US rules for trading on margin within a day are changing. A FINRA rule change "removes day trading margin requirements and replaces them with intraday margin standards", with a minimum of $2,000 "to trade with leverage or execute short sales" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 369 and 389). A customer who makes a practice of not meeting a shortfall that arose within the day cannot add to borrowing for 90 days ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 412). This is a broker's summary of the rule. FINRA's text has not been read. See [[day-trading]].
 
 > [!warning] Conflict
 > Tilbury describes a margin call as a limited time to repay, after which the broker may sell ([[tilbury-next-recession|Tilbury 2024]], 04:40–05:42). Interactive Brokers says of itself: "We usually do not issue margin calls", and "We generally sell assets without prior notice" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 86 and 88).
@@ -75,7 +76,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 
 - A margin debt series with a named source, which could become an indicator page.
 - Evidence on the outcomes of investors who borrow to invest.
-- The planned broker's margin requirements by product, and its rules for day trading on margin. Its practice on forced sales and its loan rates are read; see [[interactive-brokers]].
+- The planned broker's margin requirements by product. Its practice on forced sales, its loan rates and its summary of the US day-trading rules are read; see [[interactive-brokers]].
 - How borrowing against securities or property works for a Swiss resident.
 - Leverage through options and other derivatives, which are in the wiki's scope and which no source yet explains.
 

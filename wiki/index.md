@@ -15,6 +15,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 - [[ftc-v-warrior-trading-2022]]: The US Federal Trade Commission's complaint against Warrior Trading and Ross Cameron and the agreed order that settled it, 2022. The complaint is allegation. The order's terms, the $3 million payment and the refunds are of record.
 - [[interactive-brokers-website-2026-12]]: Thirty pages of Interactive Brokers' own website, captured 9 December 2026: the company that serves Swiss residents, custody and protection, commissions, market data, margin, order types, routing, paper trading and the programming interfaces. Tier 1 for the firm's terms on that date; what it says in its own praise is recorded as a claim.
+- [[interactive-brokers-support-pages-2026-12]]: Twenty-six pages of Interactive Brokers' guides, support answers and interface documentation, captured 9 December 2026: what triggers a stop, the per-order warnings it calls precautionary settings, the US day-trading rule and the rule change that replaces it, signing in by program, and maintenance windows. Tier 1 for the firm's own software and policies on that date; where it summarises a regulator's rule it is a summary.
 
 ### Tier 2
 
@@ -70,7 +71,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[interactive-brokers-support-pages-2026-12]]: Twenty-six pages of Interactive Brokers' user guides, support answers and interface documentation, captured 2026-12-09 as a follow-up on stop triggers, order precautions, the day-trading rule and sign-in. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
@@ -162,7 +162,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[berkshire-hathaway]]: Facts Buffett states in the lecture, dated early 2000s, and later unverified figures.
 - [[blackrock]]: Asset manager behind iShares and Aladdin. Company-reported figures for 2025 and targets for 2030.
 - [[ark-invest]]: Cathie Wood's firm: funds, holdings and conflicts as stated in the interview. No performance data.
-- [[interactive-brokers]]: The broker planned for the trader, from its own website as of 9 December 2026: the UK company that serves Swiss residents, custody in the US, commissions, data prices, margin, paper trading and the programming interfaces. Swiss tax, limits held by the broker and the contract are gaps.
+- [[interactive-brokers]]: The broker planned for the trader, from its own website and support pages as of 9 December 2026: the UK company that serves Swiss residents, custody in the US, commissions, data prices, margin, stop triggers, the day-trading rule, paper trading, the programming interfaces and signing in. Swiss tax, a loss limit held by the broker and the contract are gaps.
 - [[trading-212]]: Broker named or demonstrated in several videos and sponsor of some of them.
 - [[diary-of-a-ceo]]: The interview show behind three sources; its sponsors and the host's stakes.
 

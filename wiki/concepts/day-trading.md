@@ -95,7 +95,12 @@ From the same complaint unless marked. These are US rules for stock accounts.
 - On small accounts the book says two things. A $500 account is "like driving your first car", where "the damage is minimal" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:39:26). And with $500 a losing run of eight or ten trades means adding money, and day trading is "the very hardest and the slowest when your account is tiny" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:37:52, 4:11:39).
 - His video of 2016 gives one month of a small account: $1,000 at the start and $765 made by the end. With so small an account he "couldn't really make a lot of money", so he took the best trades in his main account too ([[cameron-level-2-market-data|Cameron Dec 2016]], 30:13–30:44). The captions also give the starting amount as "$11,000".
 - US brokers, he says, offer four times leverage within the day and two times overnight ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:21:38). See [[leverage]].
-- The broker planned for this project's trader carries a Swiss resident's main account at its US company ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 51). The pages read from its website do not mention the day-trading rule, so whether it applies there is open. See [[interactive-brokers]].
+- The broker planned for this project's trader says the rule reaches its non-US customers: "Non-U.S. residents whose accounts are carried by IB LLC or IB UK are subject to the rule" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 307). A Swiss resident's account is with the UK company and carried by the US one ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2 and 51). A cash account is outside the rule, but selling before a purchase has settled brings a 90-day restriction ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 319 and 427). See [[interactive-brokers]].
+
+> [!warning] Conflict
+> The regulator's complaint of 2022 and Cameron's book of 2024 describe the $25,000 minimum as the rule in force ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22; [[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 28:28–28:59). The planned broker says, as of 9 December 2026, that a FINRA rule change "removes day trading margin requirements and replaces them with intraday margin standards", and that "the $25,000 minimum equity requirement for pattern day traders is no longer required" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 369 and 389).
+>
+> These are dated statements and both can be right. For the rule as it stood in 2022 the complaint is the stronger source: a regulator describing a rule it cites. For December 2026 the broker's pages are the only source, and they are a broker's summary and not the rule. They give no date. They say accounts "not yet been migrated" stay under the old rule for a transition period ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 309), and other answers on the same site still state the old rule in the present tense. FINRA's own text has not been read. Until it is, the $25,000 figure on this page is the rule of 2022 to 2024, and its present status is open.
 
 ## Evidence
 
@@ -132,7 +137,7 @@ What the sources share is a direction: nobody in the wiki says day trading pays 
 - Studies of retail day traders' results from brokerage or exchange records. Three are named in the disclaimer the FTC quotes: Barber, Lee, Liu and Odean (2014), Garvey and Murphy (2005), and Jordan and Diltz (2003). They would be tier 2 and are listed in [[source-suggestions-2026-12]].
 - Whether the screen above selects shares that go on rising. It could be tested with price, volume and float data. See [[low-float-momentum-pullback]] for what a test would need.
 - The SEC and FINRA documents the complaint quotes, read at first hand.
-- Whether a rule like the US minimum of $25,000 for frequent day trading applies to a Swiss resident at [[interactive-brokers]], whose main account is carried by a US broker. Its website pages do not say.
+- FINRA's own text of the rule change that replaces the day-trading margin requirements, with its dates. The wiki has one broker's summary. Whether the planned broker has moved a Swiss resident's kind of account to the new standard is also open. See [[interactive-brokers]].
 - Broker and regulator disclosures on the share of retail accounts that lose money.
 - The Swiss tax treatment of frequent trading.
 

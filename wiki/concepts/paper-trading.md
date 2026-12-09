@@ -93,7 +93,7 @@ This page's reading, resting on the broker's list and on Cameron's remark of 202
 - **A measured comparison** of paper and live fills for the same orders. No source has one.
 - **Commissions and fees** in this broker's paper account.
 - **Halts, auctions and short sales** in the simulator. The pages read say nothing about them.
-- **The stop trigger method,** live and simulated. It is in the broker's user guide, which was not captured.
+- **Whether the simulator triggers stops as the live system does.** The live rules for stops the broker holds are on [[order-types]]. The pages read do not say what the simulator uses.
 - **How long a paper record should be,** from a source stronger than a course seller.
 - **Other brokers' simulators.**
 
