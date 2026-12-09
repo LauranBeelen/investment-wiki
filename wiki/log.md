@@ -323,3 +323,15 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - The current text shows three provisions on foreign members of a Swiss exchange only as repealed with effect from 1 July 2010. How they read before was taken from the version of 1 January 2010 and added to the capture as paragraphs 300 to 306. This goes one step beyond "as in force today" and is put to the owner in the takeaways note.
 - Both PDFs, the 2024 version and the 2010 version, are in the Drive folder.
 - Read in full. Not filed: the takeaways note is with the owner.
+
+## [2026-12-09] ingest | Swiss Federal Act on Stamp Duties (version of 1 January 2024)
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is the statute and not the administration's practice; the version is that of 1 January 2024, the newest Fedlex listed on the day; the ordinance and the Banking Act were not read.
+- Source page: [[swiss-stamp-duties-act-2024]]. No new topic page. [[swiss-securities-transfer-duty]] was rewritten to rest on the act and the circular together.
+- Updated: [[estv-circular-12-transfer-duty-2011]], [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[interactive-brokers]], [[llm-trading-agents]], [[low-float-momentum-pullback]], [[monthly-index-fund-investing]], [[professional-securities-trading-switzerland]], the overview, the index and [[source-suggestions-2026-12]].
+- Settled by the act: the two rates, 1.5 and 3 per mille, unchanged since 1978; the list of securities dealers as it stands; that only the dealer is liable; and what the change of 1 July 2010 did. As the owner agreed, the three provisions repealed then are cited from the version of 1 January 2010: foreign members of a Swiss exchange were dealers for the Swiss securities traded there, and the exchange paid for them.
+- As the owner agreed, the point about a broker abroad stays labelled as the wiki's reading, now resting on the statute's wording, and the wiki gives no verdict on anyone's own trades. The gap is narrowed to a source that says it outright, the Banking Act's definition of a bank, the ordinance, and practice since 2011.
+- No conflict callout was needed. The act and circular no. 12 agree on rates and on the list of dealers. Differences are recorded in a table on the source page: the act's wording of 2016 on banks, central counterparties and foreign counterparties; Liechtenstein, which only the circular mentions; and options, which the circular names among the exceptions and the act does not name at all.
+- Found while filing and not in the takeaways note: the circular's first letter of the list names banks and the National Bank, while the act's present wording adds bank-like finance companies; a resident adviser or asset manager who arranges trades is a dealer under the list, which limits the reading on a broker abroad to trades the account holder places directly.
+- Five videos remain queued.
+

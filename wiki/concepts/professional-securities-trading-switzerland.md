@@ -113,7 +113,7 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 ## Related
 
 - [[estv-circular-36-securities-trading-2012]]: the source.
-- [[swiss-securities-transfer-duty]]: the other Swiss levy the wiki has an official source for.
+- [[swiss-securities-transfer-duty]]: the other Swiss levy the wiki has an official source for. Its "securities dealer" is a separate term with its own list in the Stamp Duties Act, and has nothing to do with the test on this page.
 - [[day-trading]], [[low-float-momentum-pullback]]: the style the foreground signs describe.
 - [[leverage]]: borrowed money, the sign the circular calls strongest.
 - [[llm-trading-agents]]: the planned trader.

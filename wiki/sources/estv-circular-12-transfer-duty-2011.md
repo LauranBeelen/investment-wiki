@@ -63,7 +63,7 @@ The duty falls on a paid transfer of ownership of shares, bonds or fund units wh
 - **Dealers:** banks in the sense of the Banking Act and the Swiss National Bank; and other resident persons, partnerships, institutions and Swiss branches of foreign companies whose activity is wholly or to a substantial part to trade taxable securities for third parties, or to arrange purchases and sales as investment adviser or asset manager (para. 5).
 - **Treated as dealers:** resident companies, cooperatives and pension institutions whose balance sheet holds more than 10 million francs of taxable securities; the Confederation, cantons and communes above the same amount; resident social insurance institutions (para. 5).
 - **Pension institutions** in that list include "Bankstiftungen, die im Rahmen der Säule 3a Gelder zur Altersvorsorge entgegennehmen" (in English: bank foundations that take in money for old-age provision under pillar 3a) (para. 5). The circular says nothing more about pillar 3a.
-- The printed list runs a), b), d), f). Letters c) and e) are absent, and the circular does not say why (para. 5).
+- The printed list runs a), b), d), f). Letters c) and e) are absent, and the circular does not say why (para. 5). The act does: both are repealed provisions ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 115 and 117).
 
 ### The rate, and when the duty arises
 
@@ -134,13 +134,13 @@ The list of exceptions (paras. 23–33) includes:
 
 This section is this page's reading and not a statement in the source.
 
-- **A private person with a broker abroad.** The circular is written for dealers and never addresses a resident who buys and sells through a foreign broker with no Swiss dealer involved. By its text the duty needs a securities dealer as a party or intermediary (paras. 6 and 115), and its list of dealers holds banks, resident firms and Swiss branches of foreign companies (para. 5). Read together, no dealer would owe a duty on such a trade. That is an inference from the wording, as the owner agreed to record it. It is not confirmed by any source, and the gap stays open on [[swiss-securities-transfer-duty]].
-- **Foreign members of a Swiss exchange.** The introduction says the edition reflects a change of 1 July 2010 for them (para. 2). The body does not explain the change, and two letters are missing from the list of dealers (para. 5). Whether a foreign broker that is a member of the Swiss exchange has any duty is therefore not answered here.
+- **A private person with a broker abroad.** The circular is written for dealers and never addresses a resident who buys and sells through a foreign broker with no Swiss dealer involved. By its text the duty needs a securities dealer as a party or intermediary (paras. 6 and 115), and its list of dealers holds banks, resident firms and branches of foreign companies (para. 5). Read together, no dealer would owe a duty on such a trade. That is an inference from the wording, as the owner agreed to record it. The act has since been read and supports the same reading, without a sentence that says it outright; the reasoning and what it leaves open are on [[swiss-securities-transfer-duty]].
+- **Foreign members of a Swiss exchange.** The introduction says the edition reflects a change of 1 July 2010 for them (para. 2). The body does not explain the change, and two letters are missing from the list of dealers (para. 5). The act explains it: until 30 June 2010 such members were securities dealers for the Swiss securities traded on that exchange, and since 1 July 2010 the list no longer names them ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 117 and 300).
 
 ## Limits
 
-- **Guidance, not law.** The Stamp Duty Act and its ordinance were not read.
-- **March 2011.** Rates, thresholds and the list of dealers are as of that date. It was on the list of circulars on 9 December 2026, which shows it has not been withdrawn; it does not show that the law is unchanged.
+- **Guidance, not law.** The act was read afterwards in its version of 1 January 2024, and a comparison is on [[swiss-stamp-duties-act-2024]]. The ordinance was not read.
+- **March 2011.** Rates, thresholds and the list of dealers are as of that date. It was on the list of circulars on 9 December 2026, which shows it has not been withdrawn. The act's version of 1 January 2024 has the same two rates and the same four letters in the list of dealers. Its sentences on banks and central counterparties as dealers and on foreign counterparties have a wording of 2016, which the circular predates ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 112, 143 and 169).
 - **Written for dealers.** It tells a bank or broker what to declare. What a client is then charged is left open, since the law has no rule on who bears the duty (para. 12).
 - **Not complete** by its own words (para. 1). It points to circular no. 15 of 2007 on derivatives and circular no. 24 of 2009 on collective investment schemes (paras. 35 and 88), which were not read.
 - **The schema** is captured as labels and footnotes only. Its logic can be read only from the PDF in Drive.
@@ -150,6 +150,5 @@ This section is this page's reading and not a statement in the source.
 ## Feeds into
 
 - Concepts: [[etfs-for-european-investors]], [[swiss-securities-transfer-duty]], [[tax-advantaged-accounts]]
-- Entities: [[interactive-brokers]]
 - Strategies: [[monthly-index-fund-investing]]
 - Analyses: [[source-suggestions-2026-12]]
