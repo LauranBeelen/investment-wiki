@@ -73,6 +73,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[swiss-stamp-duties-act-2024]]: The Swiss Federal Act on Stamp Duties in its version of 1 January 2024, in German, with three provisions of the 2010 version. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 

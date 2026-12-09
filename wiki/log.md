@@ -314,3 +314,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - No conflict callout was needed. A creator's line that capital gains tax is usually due in most countries is hedged and does not collide with the Swiss federal rule; the difference is noted on [[etfs-for-european-investors]] and in the overview.
 - Still open for Switzerland: cantonal taxes, tax on dividends and fund income, wealth tax, what else follows from being classed as self-employed, case law since 2011, today's stamp duty law, and pension pillars.
 - Five videos remain queued.
+
+## [2026-12-09] ingest | queue the Swiss Federal Act on Stamp Duties
+
+- The owner approved reading the Federal Act on Stamp Duties as in force today, and two hosts for it: `www.fedlex.admin.ch` and `fedlex.data.admin.ch`, the federal law portal and its data service. Both were added to the environment's allowed hosts.
+- Fedlex's data service listed the consolidated versions of the act (SR 641.10). The newest on the day is dated 1 January 2024. Its files exist in German, French and Italian and not in English.
+- Captured: [[swiss-stamp-duties-act-2024]], the German text of that version, 61 articles, about 10,100 words, in 299 paragraphs numbered at capture, footnotes included. The capture was made from the web version and checked against it: the letters and the digits are the same, in order.
+- The current text shows three provisions on foreign members of a Swiss exchange only as repealed with effect from 1 July 2010. How they read before was taken from the version of 1 January 2010 and added to the capture as paragraphs 300 to 306. This goes one step beyond "as in force today" and is put to the owner in the takeaways note.
+- Both PDFs, the 2024 version and the 2010 version, are in the Drive folder.
+- Read in full. Not filed: the takeaways note is with the owner.
