@@ -571,3 +571,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Conflict recorded, as the owner agreed: the treaty overview of 2026 says in one note that the United Kingdom levies no tax at source, and the sheet has 20 percent on property companies' distributions and on interest. The callout stands on [[withholding-tax]], on the sheet's page and on [[sif-treaty-limits-foreign-taxes-2026]], and names the sheet as the stronger source on this point.
 - Pointers on [[interactive-brokers]] and on the page of circular no. 24, whose table for funds has six years for Great Britain. Overview, index and suggestions updated.
 - Next, as the owner agreed: the federal sheet on the agreement with France.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with France
+
+- As the owner approved, the next source after the one on the United Kingdom is the federal sheet on the agreement with France.
+- Captured: [[sif-france-treaty-effects-2022]], the sheet of five pages, status 1 January 2022, and the tax administration's page for France, in 148 paragraphs numbered at capture. The PDF is in the Drive folder.
+- How the text was taken: from the PDF's characters with their positions, as for the sheet on the United Kingdom. The capture has the same letters and digits as the PDF, less the page feet, and the table was compared by eye with images of the two pages it stands on.
+- Recorded as printed: the contents on page 1 do not match the sheet's headings word for word, and a title in section II names paragraph 1 of an article where the text under it names paragraph 2.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
