@@ -24,6 +24,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[swiss-direct-federal-tax-act-2026]]: The Swiss Federal Act on Direct Federal Tax in its version of 2 September 2026, in German, with eight articles of the versions published for 2028 and 2029: the statute behind circular no. 36. Tax-free private capital gains, taxable dividends and fund income, deductions, the 2026 tariff, pension contributions and payouts, the return and penalties. Read in part; federal tax only.
 - [[swiss-withholding-tax-act-2025]]: The Swiss Federal Act on Withholding Tax in its version of 1 January 2025, in German, read in part: 35 percent off dividends and interest paid by Swiss issuers and banks and off the income of Swiss funds, deducted by the payer from everyone; the refund to a resident who declares the income, through the canton, without interest and within three years. Tier 1 for the statute's wording on that date; the ordinance and practice are not in it.
 - [[sif-treaty-limits-foreign-taxes-2026]]: The State Secretariat for International Finance's overview of the rates that Switzerland's tax treaties allow 98 other states on dividends, interest and other income, status 1 January 2026, in German, with two pages of the tax administration's website on reclaiming foreign tax. Tier 1 for the ceilings on that date; what a state deducts and how the Swiss credit works are not in it.
+- [[swiss-foreign-tax-credit-ordinance-2024]]: The Federal Council's ordinance on crediting foreign taxes at source in its version of 1 January 2024, in German, read in full: who can claim the Swiss credit for tax a treaty state keeps, its ceiling, the 100-franc threshold, the deduction instead, and where and by when to apply. Tier 1 for the federal rules; the Finance Department's procedure and the cantons' forms are not in it.
 
 ### Tier 2
 
@@ -79,7 +80,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[swiss-foreign-tax-credit-ordinance-2024]]: the Federal Council's ordinance on crediting foreign taxes at source in its version of 1 January 2024, in German: who can claim the Swiss credit, its ceiling, the 100-franc threshold and the time limit. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
@@ -138,7 +138,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[risk-reward-ratio]]: What a trade is meant to make against what it may lose, and the win rate that requires. One seller's arithmetic and four traders' own figures, none with a record.
 - [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
 - [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
-- [[withholding-tax]]: Tax taken at source from dividends and interest. Switzerland's own, from its act: what is taxed, the rate, and how a resident gets it back. Tax withheld abroad: what the treaties permit each of the owner's markets, how the excess is reclaimed and that Switzerland credits the rest; what is deducted in fact is still a gap.
+- [[withholding-tax]]: Tax taken at source from dividends and interest. Switzerland's own, from its act: what is taxed, the rate, and how a resident gets it back. Tax withheld abroad: what the treaties permit each of the owner's markets, how the excess is reclaimed, and how Switzerland credits the rest, up to the Swiss tax on that income; what is deducted in fact is still a gap.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
 
 ### Macro and structure

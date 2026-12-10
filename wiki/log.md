@@ -453,3 +453,18 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Not captured: the Federal Department of Finance's own ordinance on the same subject (SR 672.201.1), to which this one points for the rules of procedure and the list of rates.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Ordinance on crediting foreign taxes at source (SR 672.201), version of 1 January 2024
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is the version of 1 January 2024, the newest that Fedlex listed; the Federal Department of Finance's own ordinance on the procedure was not read; and the cantons' forms and tariffs are not in it.
+- Source page: [[swiss-foreign-tax-credit-ordinance-2024]]. Read in full.
+- [[withholding-tax]]: a new section on the Swiss credit for tax kept abroad (who can claim, the amount and its maximum, debt interest, the 100 francs, the deduction instead, where and by when to apply), and the gap on the credit is narrowed to its practice.
+- As the owner agreed, one point is recorded as the wiki's reading and not as the ordinance's statement: the credit can fall short of the foreign tax when the Swiss tax on that income is low, at a low tax rate or when debt interest such as a mortgage is set against the income.
+- Also recorded as the wiki's reading: that the 100 francs are per year, that tax above the agreed rate is outside the credit, and an illustration with invented figures.
+- Updated: [[sif-treaty-limits-foreign-taxes-2026]] and [[swiss-direct-federal-tax-act-2026]] (pointers), the overview, the index and [[source-suggestions-2026-12]].
+- No conflict callout was needed. One difference of wording is noted on the source page: the Federal Act on Direct Federal Tax gives its deduction for tax that can be neither reclaimed nor credited, and the ordinance gives a deduction to a person who does not apply for the credit as well.
+- Found while filing: Art. 24(2) of the ordinance points to Art. 9(2) for the cantonal tariffs, which are in Art. 9(3) in this version.
+- Still open: the department's ordinance on the procedure, the canton's form and tariff, how the share of debt interest is worked out, what becomes of foreign tax above the maximum amount; and, as before, what each state deducts, the agreements, the broker's part and funds set up abroad.
+- Next, as the owner agreed: the tax administration's overview of the effects of the agreement with the United States.
+- Five videos remain queued.
+

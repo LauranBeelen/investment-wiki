@@ -119,7 +119,7 @@ This section is this page's reading and not a statement in the source.
 
 - **What a state actually deducts.** The table gives what an agreement permits. What a state takes under its own law when a dividend is paid, and whether a payer or broker applies the agreed rate at once or the full domestic rate, is in it only where a note says a state levies nothing (paras. 108 and 125).
 - **Who the general rate is for.** The headings separate a general rate from a rate for a subsidiary with a required holding (para. 4). Read together with the holdings of 10 percent and more in that column, the general rate is the one for a private investor with a small holding. The overview does not say so in words.
-- **How the Swiss credit works.** The note names the credit and nothing more (para. 107): not who can claim it, on which form, up to what amount, or what happens to small amounts.
+- **How the Swiss credit works.** The note names the credit and nothing more (para. 107): not who can claim it, on which form, up to what amount, or what happens to small amounts. The Federal Council's ordinance on the credit was read afterwards: [[swiss-foreign-tax-credit-ordinance-2024]].
 - **Funds.** The table has no row or note on a fund as recipient, and none on whether a fund's distribution counts as a dividend. What a fund in Ireland or Luxembourg loses on the dividends it receives from third states depends on those states' agreements with Ireland or Luxembourg, which are not Swiss agreements and not in this table.
 - **Ireland and the United Kingdom.** The note that they levy no tax at source is one sentence without a date or a condition (para. 108). Whether it holds for every kind of payer and recipient is not said.
 - **Time limits and procedure** for a reclaim in the source state are on the pages for single states, which were not captured.
@@ -139,7 +139,7 @@ Nothing here contradicts the wiki's other sources. The comparison is this page's
 - **Ceilings only.** Rates an agreement permits, and not what is deducted or what a Swiss resident ends up paying.
 - **A summary.** No agreement was read. Where a note is short, the condition behind it is in the agreement.
 - **One date.** The position on 1 January 2026. The table marks nothing as not yet in force; the note that exists for that is not used in it (para. 105).
-- **The Swiss side in one sentence.** The rules on the credit are in a federal ordinance that was not read.
+- **The Swiss side in one sentence.** The rules on the credit are in a federal ordinance, read afterwards: [[swiss-foreign-tax-credit-ordinance-2024]].
 - **Two web pages without a date of their own** beyond the line that they were updated on 27 November 2026.
 - **The capture.** Cells were assigned to columns by their position on the page. The rows of six of the eight markets were compared by eye with the PDF; the rows of the United States and the United Kingdom were checked against the positions only. The PDF's text has stray spaces inside a few words, and two marks with a stray space, in the rows of Portugal and Spain (paras. 73 and 83).
 - **Translation.** The English renderings are this wiki's. Where a rendering matters, the German words and the paragraph number are given.
