@@ -422,3 +422,11 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Next, as the owner agreed: the federal overview of treaty limits on foreign taxes, status 1 January 2026, found on the tax administration's site.
 - Five videos remain queued.
 
+## [2026-12-10] ingest | queue the federal overview of treaty limits on foreign taxes
+
+- As the owner approved, the next source after the Withholding Tax Act is the overview of treaty limits on foreign taxes.
+- Captured: [[sif-treaty-limits-foreign-taxes-2026]], "Vertragliche Begrenzungen der ausländischen Steuern", status 1 January 2026, seven pages in German by the State Secretariat for International Finance, from the Federal Tax Administration's website. The table is captured row by row, 98 states and territories, with its 79 notes. The capture has the same letters and digits as the PDF's text, counted per character, less the repeated table headings and the footers. The PDF is in the Drive folder.
+- Captured with it, as Parts B and C: the text of the tax administration's page that lists the document, and of its page on the forms for reclaiming foreign tax at source, which says in three sentences how the table's rates are used. The takeaways note tells the owner that these two pages were added.
+- A first build of the capture lost the last two notes, because a note's line that begins with the word "Quellenstaat" was taken for a repeated table heading. A check against the whole PDF text was added and now passes.
+- Read in full.
+- Not filed: the takeaways note is with the owner.

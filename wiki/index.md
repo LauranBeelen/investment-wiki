@@ -78,6 +78,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[sif-treaty-limits-foreign-taxes-2026]]: the federal overview of the tax rates that Switzerland's double taxation agreements allow other states on dividends, interest and other income, status 1 January 2026, in German. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
