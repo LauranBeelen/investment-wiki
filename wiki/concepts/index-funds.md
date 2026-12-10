@@ -4,7 +4,7 @@ title: Index funds
 aliases: ["index fund", "ETF", "exchange-traded fund", "passive investing", "index investing", "expense ratio", "equal-weight index"]
 tags: [passive, funds, etf, costs]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 # Index funds
@@ -86,6 +86,7 @@ Other limits:
 
 - A total-market fund has a cost on the upside: a single stock that soars barely moves it ([[tilbury-68k-month-stocks|Tilbury 2023]], 12:55). Hormozi makes the general point that spreading bets also lowers the upside ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 12:53–13:25).
 - An index fund removes single-company risk and leaves market risk: the whole market fell by 50% in the financial crisis ([[crosshill-investing-2026-europe|Crosshill 2025]], 14:31, 15:01).
+- **Tax depends on the country, and a fund does not change it in Switzerland.** For Swiss direct federal tax a fund is looked through: its interest and dividends count as the investor's income every year whether the fund pays them out or keeps them, and the capital gain is tax-free for a private investor ([[estv-circular-25-collective-investment-schemes-2018|ESTV circular 25]], paras. 11, 41 and 43). The creators' remarks on tax are for the US and the UK. See [[etfs-for-european-investors]].
 
 ## In practice
 

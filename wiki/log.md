@@ -365,3 +365,16 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Captured and read: [[estv-circular-25-collective-investment-schemes-2018]], circular no. 25, 19 pages in German, in 161 paragraphs numbered at capture. The capture has the same letters and digits as the PDF's text from section 1 on. The decision tree of annex V is a graphic whose arrows are not in the text. The PDF is in the Drive folder.
 - Circular no. 24 was downloaded to see what it is, 43 pages with eight annexes, and was not captured or read. Whether to read it next is put to the owner.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | ESTV circular no. 25 on collective investment schemes and their investors (2018)
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is the administration's guidance and not the statute; it covers direct federal tax only; it is dated February 2018; and it leans on circular no. 24 and its annexes, which were not read.
+- Source page: [[estv-circular-25-collective-investment-schemes-2018]]. No new topic page.
+- Updated: [[etfs-for-european-investors]], [[monthly-index-fund-investing]], [[professional-securities-trading-switzerland]], [[index-funds]], [[swiss-direct-federal-tax-act-2026]], the overview, the index and [[source-suggestions-2026-12]].
+- As the owner agreed, the point on accumulating funds is no longer labelled the wiki's reading. The circular says outright that a fund's income is the investors' for distributing and accumulating funds alike, and that accumulated income is taxed when the fund credits it. It is cited as the administration's position.
+- Also from the circular: capital gains inside a fund stay tax-free when shown separately; the gain on selling units is tax-free and a loss not deductible; the taxable income is published in the administration's price list; foreign funds are treated like Swiss ones under four rules; a fund's own trading is not counted as the investor's.
+- No conflict callout was needed. The circular agrees with the act and confirms, for federal tax, a creator's sentence that accumulating ETFs do not shield a Swiss resident from dividend tax.
+- Found while filing and not in the takeaways note: the outcome boxes of the decision tree say that buying new units of a foreign fund is subject to the transfer duty, which matches circular no. 12; an individual cannot claim the partial taxation for large stakes on fund income; and the complete redemption of a foreign fund's units counts as a winding-up for Swiss income tax.
+- Still open: what happens when a foreign fund does not report its income, the price list itself, and the lists that decide which foreign funds qualify. As the owner confirmed, circular no. 24 is the next source.
+- Five videos remain queued.
+

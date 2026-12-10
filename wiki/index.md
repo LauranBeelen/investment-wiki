@@ -18,6 +18,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[interactive-brokers-support-pages-2026-12]]: Twenty-six pages of Interactive Brokers' guides, support answers and interface documentation, captured 9 December 2026: what triggers a stop, the per-order warnings it calls precautionary settings, the US day-trading rule and the rule change that replaces it, signing in by program, and maintenance windows. Tier 1 for the firm's own software and policies on that date; where it summarises a regulator's rule it is a summary.
 - [[estv-circular-36-securities-trading-2012]]: The Swiss Federal Tax Administration's circular no. 36 of 2012, in German: when trading one's own securities counts as a business for direct federal tax. Five conditions under which it never does, and how a case outside them is weighed. Guidance, not the statute; case law up to 2011.
 - [[estv-circular-12-transfer-duty-2011]]: The Swiss Federal Tax Administration's circular no. 12 of 2011, in German, with its schema on derivatives: the securities transfer duty owed when a Swiss securities dealer takes part in a trade, its rates, exemptions and procedure. Guidance, not the statute; nothing on a broker abroad.
+- [[estv-circular-25-collective-investment-schemes-2018]]: The Swiss Federal Tax Administration's circular no. 25 of 2018, in German: how funds and their investors are taxed for direct federal tax. The fund is looked through, accumulating funds are taxed like distributing ones, capital gains stay tax-free, foreign funds are treated like Swiss ones. Guidance, not the statute; leans on circular no. 24, not read.
 - [[swiss-stamp-duties-act-2024]]: The Swiss Federal Act on Stamp Duties in its version of 1 January 2024, in German, with three provisions of the 2010 version: the statute behind the securities transfer duty. Who counts as a securities dealer, the rates, the exceptions and who is liable. The rules, not the administration's practice; no sentence on a broker abroad.
 - [[swiss-direct-federal-tax-act-2026]]: The Swiss Federal Act on Direct Federal Tax in its version of 2 September 2026, in German, with eight articles of the versions published for 2028 and 2029: the statute behind circular no. 36. Tax-free private capital gains, taxable dividends and fund income, deductions, the 2026 tariff, pension contributions and payouts, the return and penalties. Read in part; federal tax only.
 
@@ -75,7 +76,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[estv-circular-25-collective-investment-schemes-2018]]: the Swiss Federal Tax Administration's circular no. 25 of 2018, in German, on how funds and their investors are taxed for direct federal tax. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 

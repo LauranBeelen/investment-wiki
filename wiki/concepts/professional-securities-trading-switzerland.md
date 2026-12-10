@@ -22,6 +22,7 @@ It rests on the administration's circular no. 36 of 27 July 2012 and, for the la
 - The statute does not define professional securities trading. Parliament tried in 1998 and left the matter to practice and case law ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 5).
 - The act, read in its version of 2 September 2026, has both rules in so many words, in Art. 16(3) and Art. 18(2) ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 75 and 94). Business assets are all assets that serve self-employment "ganz oder vorwiegend" (in English: wholly or mainly) ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 94). The German words for professional securities trading do not occur in the act, as [[swiss-direct-federal-tax-act-2026]] records.
 - Securities in this sense include shares, fund units, bonds, futures and derivatives, with options and swaps named ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 17).
+- **A fund's own trading is not the investor's.** The frequent transactions of a fund are not attributed to its investors as professional securities trading, provided the fund's management acts independently and the investors have "kein Weisungsrecht" (in English: no right to give instructions) over it ([[estv-circular-25-collective-investment-schemes-2018|ESTV circular 25]], para. 60). The investor's own buying and selling of fund units is judged like any other.
 
 ### Step one: a preliminary test
 
@@ -113,7 +114,7 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 - **How the five conditions are measured:** which purchase a sale is matched against for the six months, what counts toward the opening balances, and how the conditions apply to an account with a foreign broker in other currencies.
 - **Options that are neither a hedge nor a bet,** such as selling calls against shares one holds. The circular speaks only of hedging one's own positions.
 - **Software.** How trades placed by a program on the owner's instructions are looked at.
-- **The rest of Swiss investment tax.** For direct federal tax, dividends and fund income are on [[etfs-for-european-investors]] and pension saving on [[tax-advantaged-accounts]], both from the act. Wealth tax, the federal withholding tax and cantonal taxes are open.
+- **The rest of Swiss investment tax.** For direct federal tax, dividends and fund income are on [[etfs-for-european-investors]], from the act and a circular of 2018, and pension saving is on [[tax-advantaged-accounts]], from the act. Wealth tax, the federal withholding tax and cantonal taxes are open.
 
 ## Related
 
