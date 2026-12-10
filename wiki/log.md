@@ -653,3 +653,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: the contents name a form that the file does not contain, and two words in the table's column for the procedure stand on the lines of two rows.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | federal sheet on the effects of the agreement with Luxembourg (status 1 January 2022)
+
+- Filed [[sif-luxembourg-treaty-effects-2022]] at tier 1 with its limits: an old date, a disclaimer, a Swiss account of Luxembourg law, no sentence on private shareholders, nothing on funds and loose editing. The tier, the limits and the reading below were put to the owner in the takeaways note; the owner's reply was to move on.
+- [[withholding-tax]]: a new section on Luxembourg (a Luxembourg tax on dividends of 15 percent; relief in full for companies with a holding of 10 percent held for two years and for pension institutions, none for others; no Luxembourg tax named on interest from bonds and bank deposits; the Luxembourg form 901bis; a relief application before the year's first distribution and a refund application by 31 December of the following year); Luxembourg's row of the table by market rewritten; one reading under "In practice"; gaps and criticisms updated.
+- Carried as the wiki's own reading: an individual has nothing to reclaim in Luxembourg, because the Luxembourg tax equals what the agreement allows. It rests on the sheet's row for other recipients and on the ordinance's rule for the credit. The same position as for the Netherlands.
+- No conflict: the sheet agrees with the treaty overview on dividends, holdings, pension institutions and interest.
+- The fund question stays a gap: the sheet has nothing on funds set up in Luxembourg.
+- Pointers on [[interactive-brokers]] and on the treaty overview's page. Overview, index and suggestions updated.
+- With this, each state on the owner's list is read for shares held directly. A source on funds was proposed to the owner and is open; no fund was named.
