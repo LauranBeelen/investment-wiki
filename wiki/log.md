@@ -616,3 +616,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: the contents name pages 4 to 10 with translations of forms, which the file of three pages does not contain; three web addresses are divided at a line end with a hyphen, which is kept.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | federal sheet on the effects of the agreement with Japan (status 1 June 2023)
+
+- Filed [[sif-japan-treaty-effects-2023]] at tier 1, as the owner confirmed, with its limits: a date of 2023, a disclaimer, a Swiss account of Japanese law, a rate for listed shares that is only half-stated, no time limit for a refund and loose editing.
+- [[withholding-tax]]: a new section on Japan (a Japanese tax of 20 percent in the table and 15.315 percent on certain dividends of listed companies; 10 percent left by the agreement for an ordinary shareholder; relief as a rule at source, on an application on form 1 handed to the Japanese company or its paying agent before the due date; a refund on form 11 otherwise); Japan's row of the table by market rewritten; one reading under "In practice"; gaps and criticisms updated. With this the page has, for each of the seven markets the owner chose, what is deducted there.
+- Carried as the wiki's own reading, as the owner approved: on a listed share from which 15.315 percent was deducted, 5.315 points are above what the agreement leaves Japan. The sheet has both figures and not the sum.
+- No conflict: the sheet agrees with the treaty overview of 2026 on dividends, holdings, pension institutions, interest and royalties, and with the reclaim-forms page on what is refunded.
+- Pointers on [[interactive-brokers]], whose lists of voucher and reclaim requests do not name Japanese shares, and on the treaty overview's page. Overview, index and suggestions updated.
+- Next, as the owner agreed: the federal sheet on the agreement with Ireland.
