@@ -357,3 +357,11 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Found while filing and not in the takeaways note: [[funded-pensions]] and the source page of circular no. 36 were updated as well; the act names options only as something an employer grants to staff and has nothing on traded options, futures or short sales; it does not say whether a broker's commission or a custody fee is deductible; securities held at a broker abroad are not among the exceptions to unlimited liability; savings interest is deductible within a small capped amount; and the act never uses the word pillar.
 - Five videos remain queued.
 
+
+## [2026-12-10] ingest | queue ESTV circular no. 25 on collective investment schemes
+
+- The owner approved reading the tax administration's circular no. 24 on collective investment schemes, recommended as the document on how the income kept in a fund is taxed with the investor.
+- The administration's lists of circulars show two documents on funds. No. 24 of 20 November 2017 treats funds under the withholding tax and the stamp duties. No. 25 of 23 February 2018 treats funds and their investors for direct federal tax. The recommendation had named the wrong number for its own purpose.
+- Captured and read: [[estv-circular-25-collective-investment-schemes-2018]], circular no. 25, 19 pages in German, in 161 paragraphs numbered at capture. The capture has the same letters and digits as the PDF's text from section 1 on. The decision tree of annex V is a graphic whose arrows are not in the text. The PDF is in the Drive folder.
+- Circular no. 24 was downloaded to see what it is, 43 pages with eight annexes, and was not captured or read. Whether to read it next is put to the owner.
+- Not filed: the takeaways note is with the owner.

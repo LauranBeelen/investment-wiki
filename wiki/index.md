@@ -75,6 +75,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[estv-circular-25-collective-investment-schemes-2018]]: the Swiss Federal Tax Administration's circular no. 25 of 2018, in German, on how funds and their investors are taxed for direct federal tax. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
