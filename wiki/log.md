@@ -499,3 +499,17 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Not captured: two lessons on the broker's education site, which refused the request; the page on corporations for the W-8BEN-E; the customer agreement.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Interactive Brokers pages on tax for non-US persons (December 2026)
+
+- Filed as the owner approved: tier 1 with the same split as the two earlier sources from the broker. What the firm says it asks of customers, withholds and reports is the record of its statement on 10 December 2026; what it says about American tax law is a broker's summary. Limits on the source page: the pages are undated, their examples are from 2018 and their table of rates is headed 2012; each says it is not tax advice; Switzerland appears as one table row; and they are not the contract.
+- Source page: [[interactive-brokers-tax-pages-2026-12]]. Read in full.
+- [[withholding-tax]]: the section on the United States now has the broker's part (the W-8 at opening, 30 percent or the treaty rate, 15 percent for Switzerland in its table, the form's validity, what happens without a valid form, Form 1042-S and the dividend report, depository receipts), and the row for the United States is filled in.
+- [[interactive-brokers]]: five lines under "For a Swiss resident", and the gap narrowed to the dividends of other countries' shares.
+- As the owner agreed, two points are recorded as the wiki's reading: that these pages, which speak of customers outside the United States in general, apply to a Swiss resident's account with the UK company; and that after a lapsed form the extra tax comes back only through an American tax return and is outside the Swiss credit, which combines this source with the federal sheet and the ordinance.
+- As the owner agreed, the disagreement inside the pages is recorded without a choice: without a valid form one page says 30 percent as a non-US person, another 28 percent as a US person. It is on the source page under "Where the pages disagree with each other". No conflict callout between sources was needed; the rates match the two federal sources.
+- Updated: [[sif-usa-treaty-effects-2020]] (pointer), the overview, the index and [[source-suggestions-2026-12]].
+- Not captured: two lessons on the broker's education site, which refused the request.
+- Still open: what the broker deducts from the dividends of shares outside the United States and Canada; which of its papers a Swiss tax office accepts; any American source.
+- Next, as the owner agreed: the tax administration's leaflet on the credit for foreign taxes at source.
+- Five videos remain queued.
