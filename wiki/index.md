@@ -71,6 +71,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
+- [[estv-circular-24-collective-investment-schemes-2017]]: the Swiss Federal Tax Administration's circular no. 24 of 2017, in German, on funds under the withholding tax and the stamp duties, with the reporting rules for foreign funds. Read; waiting for the owner's reply to the takeaways note.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.

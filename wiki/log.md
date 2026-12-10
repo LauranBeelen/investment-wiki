@@ -378,3 +378,10 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Still open: what happens when a foreign fund does not report its income, the price list itself, and the lists that decide which foreign funds qualify. As the owner confirmed, circular no. 24 is the next source.
 - Five videos remain queued.
 
+## [2026-12-10] ingest | queue ESTV circular no. 24 on collective investment schemes
+
+- As the owner approved, the tax administration's circular no. 24 is the next source after circular no. 25.
+- Captured: [[estv-circular-24-collective-investment-schemes-2017]], Kreisschreiben Nr. 24 of 20 November 2017, 43 pages in German with its annexes, in 354 paragraphs numbered at capture. The capture has the same letters and digits as the PDF's text. Paragraph breaks come from the position of the lines in the PDF. Two charts are graphics whose arrows are not in the text. The PDF is in the Drive folder.
+- The list of countries of annex V is inside the circular's PDF. The file the list page offers separately as annex V is the same list in French, dated November 2017; no later list was found.
+- Read in full: sections 1, 2.1.1, 2.1.2, 2.1.7 to 2.1.10, 2.6, 2.7, 2.9 to 2.12, 2.14 to 2.16, all of section 3, and annexes V and VI. Skimmed: the procedural sections addressed to fund managers (2.1.3 to 2.1.6, 2.2 to 2.5, 2.8, 2.13) and the forms and treaty tables of annexes IA to IV.
+- Not filed: the takeaways note is with the owner.
