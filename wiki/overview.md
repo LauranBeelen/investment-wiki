@@ -7,7 +7,7 @@ updated: 2026-12-10
 
 # Overview
 
-The wiki rests on 48 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, four circulars of the Swiss Federal Tax Administration, three Swiss federal acts, one federal ordinance, and one federal overview of the tax rates in Switzerland's tax treaties. Another 5 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 48 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, four circulars of the Swiss Federal Tax Administration, three Swiss federal acts, one federal ordinance, and one federal overview of the tax rates in Switzerland's tax treaties. Another 5 videos and one federal overview of the effects of the tax agreement with the United States, status 1 January 2020, are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 

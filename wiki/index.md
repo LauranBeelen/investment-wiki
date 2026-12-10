@@ -80,6 +80,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[sif-usa-treaty-effects-2020]]: the federal overview of what the tax agreement with the United States does to the American tax on dividends and interest and how relief is obtained, status 1 January 2020, in German, with the tax administration's page for the United States. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 

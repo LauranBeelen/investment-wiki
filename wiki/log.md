@@ -468,3 +468,10 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Next, as the owner agreed: the tax administration's overview of the effects of the agreement with the United States.
 - Five videos remain queued.
 
+## [2026-12-10] ingest | queue the federal overview of the effects of the tax agreement with the United States
+
+- As the owner approved, the next source after the ordinance on the credit is the tax administration's overview of the effects of the agreement with the United States.
+- Captured: [[sif-usa-treaty-effects-2020]], the State Secretariat for International Finance's sheet "Vereinigte Staaten von Amerika", status 1 January 2020, 3 pages in German, with the Federal Tax Administration's page for the United States that lists it with the date 19 September 2022: 83 paragraphs numbered at capture, 35 for the sheet and 48 for the page. The capture of the sheet has the same letters and digits, in order, as the PDF's text. The PDF is in the Drive folder.
+- Not captured: the agreement and its protocol of 2009, the leaflet on the additional tax retention, the leaflet on the credit to which the sheet points, and the forms.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
