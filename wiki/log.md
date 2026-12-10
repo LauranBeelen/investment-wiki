@@ -625,3 +625,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - No conflict: the sheet agrees with the treaty overview of 2026 on dividends, holdings, pension institutions, interest and royalties, and with the reclaim-forms page on what is refunded.
 - Pointers on [[interactive-brokers]], whose lists of voucher and reclaim requests do not name Japanese shares, and on the treaty overview's page. Overview, index and suggestions updated.
 - Next, as the owner agreed: the federal sheet on the agreement with Ireland.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with Ireland
+
+- As the owner approved, the next source after the one on Japan is the federal sheet on the agreement with Ireland.
+- Captured: [[sif-ireland-treaty-effects-2022]], the sheet of two pages, status 1 January 2022, and the tax administration's page for Ireland, in 47 paragraphs numbered at capture. The PDF is in the Drive folder.
+- How the text was taken: from the PDF's characters with their positions, as for the sheets on the United Kingdom, France, the Netherlands and Japan. The capture has the same letters and digits as the PDF, less the page feet, and the table was compared by eye with an image of the page.
+- Recorded as printed: a garbled sentence on the rate in the first remark, and one web address divided at a line end after a hyphen, which is kept.
+- Read in full.
+- Not filed: the takeaways note is with the owner.

@@ -88,6 +88,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[sif-ireland-treaty-effects-2022]]: the federal sheet on the tax agreement with Ireland, status 1 January 2022, with the tax administration's page for Ireland, in German. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 

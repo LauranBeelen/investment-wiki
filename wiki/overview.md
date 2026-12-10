@@ -7,7 +7,7 @@ updated: 2026-12-10
 
 # Overview
 
-The wiki rests on 56 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, three sets of pages from a broker's website and support material, four circulars and one leaflet of the Swiss Federal Tax Administration, three Swiss federal acts, one federal ordinance, and seven federal overviews of Switzerland's tax treaties, one of the rates for all states and one each of the agreements with the United States, Germany, the United Kingdom, France, the Netherlands and Japan, the one on Germany filed with the leaflet it points to. Another 5 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 56 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, three sets of pages from a broker's website and support material, four circulars and one leaflet of the Swiss Federal Tax Administration, three Swiss federal acts, one federal ordinance, and seven federal overviews of Switzerland's tax treaties, one of the rates for all states and one each of the agreements with the United States, Germany, the United Kingdom, France, the Netherlands and Japan, the one on Germany filed with the leaflet it points to. Another 5 videos and the federal sheet on the tax agreement with Ireland are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 
