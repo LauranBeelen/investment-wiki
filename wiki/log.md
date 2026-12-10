@@ -598,3 +598,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: the contents name two forms that the file does not contain.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | federal sheet on the effects of the agreement with the Netherlands (status 1 January 2022)
+
+- Filed [[sif-netherlands-treaty-effects-2022]] at tier 1, as the owner confirmed, with its limits: an old date, a disclaimer, a Swiss account of Dutch law, no sentence on private shareholders and loose editing.
+- [[withholding-tax]]: a new section on the Netherlands (a Dutch dividend tax of 15 percent; relief in full for companies with holdings from 10 percent and for pension institutions and social insurance, none for others; no tax at source on interest; the Dutch form IB 92 Universeel and five years for a refund); the Netherlands' row of the table by market rewritten; one reading under "In practice"; gaps and criticisms updated.
+- Carried as the wiki's own reading, as the owner approved: an individual has nothing to reclaim in the Netherlands, because the Dutch tax equals what the agreement allows. It rests on the sheet's row for other recipients and on the credit leaflet's example, which has 15 percent of Dutch tax that cannot be reclaimed.
+- No conflict: the sheet agrees with the treaty overview, with the credit leaflet's example and with the table for funds in circular no. 24.
+- Pointers on [[interactive-brokers]], whose fee lists for vouchers and reclaims do not name Dutch shares, and on the pages of the credit leaflet, of circular no. 24 and of the treaty overview. Overview, index and suggestions updated.
+- Next, as the owner agreed: the federal sheet on the agreement with Japan.
