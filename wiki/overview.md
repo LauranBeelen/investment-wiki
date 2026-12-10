@@ -7,7 +7,7 @@ updated: 2026-12-10
 
 # Overview
 
-The wiki rests on 47 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, four circulars of the Swiss Federal Tax Administration, three Swiss federal acts, and one federal overview of the tax rates in Switzerland's tax treaties. Another 5 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 47 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, four circulars of the Swiss Federal Tax Administration, three Swiss federal acts, and one federal overview of the tax rates in Switzerland's tax treaties. Another 5 videos and one federal ordinance, on crediting foreign taxes at source, are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 

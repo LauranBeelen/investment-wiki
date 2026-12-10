@@ -446,3 +446,10 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Next, as the owner agreed: the Federal Council's ordinance on crediting foreign taxes at source.
 - Five videos remain queued.
 
+## [2026-12-10] ingest | queue the ordinance on crediting foreign taxes at source
+
+- As the owner approved, the next source after the overview of treaty limits is the Federal Council's ordinance on crediting foreign taxes at source.
+- Captured: [[swiss-foreign-tax-credit-ordinance-2024]], the Verordnung über die Anrechnung ausländischer Quellensteuern of 22 August 1967 in its version of 1 January 2024, the newest that Fedlex listed on the retrieval date, 26 articles in German, in 126 paragraphs numbered at capture. The capture has the same letters and digits, in order, as the web version's text. The PDF is in the Drive folder.
+- Not captured: the Federal Department of Finance's own ordinance on the same subject (SR 672.201.1), to which this one points for the rules of procedure and the list of rates.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
