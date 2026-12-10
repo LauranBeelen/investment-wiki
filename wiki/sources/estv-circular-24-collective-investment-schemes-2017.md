@@ -117,7 +117,7 @@ The income of a Swiss fund carries the federal withholding tax of 35 percent whe
 
 This section is this page's reading.
 
-- **The withholding tax in general.** The circular treats it for funds only. The rate and the refund for dividends of Swiss shares and for interest, and the conditions a resident has to meet for the refund, are in the Withholding Tax Act, which was not read.
+- **The withholding tax in general.** The circular treats it for funds only. The rate and the refund for dividends of Swiss shares and for interest, and the conditions a resident has to meet for the refund, are in the Withholding Tax Act, which had not been read when this page was filed and was read afterwards, in part: [[swiss-withholding-tax-act-2025]].
 - **Tax withheld abroad on what a foreign fund holds.** Section 2.11 is about Swiss funds. For a fund set up in Ireland or Luxembourg the circular says nothing on what other countries withhold from its dividends or on relief from it, apart from the net dividend yield for swap-based funds.
 - **Foreign shares held directly.** Nothing on what a Swiss resident can reclaim or credit on dividends of foreign shares.
 - **Which funds are in the price list,** and how the list is read.
@@ -140,7 +140,7 @@ No conflict with any source in the wiki.
 
 ## Limits
 
-- **Guidance, not law.** The circular states the administration's practice. Neither the Withholding Tax Act nor a court decision was read.
+- **Guidance, not law.** The circular states the administration's practice. No court decision was read. The Withholding Tax Act was read afterwards, in part, and nothing in the parts read contradicts the circular; the comparison is on [[swiss-withholding-tax-act-2025]].
 - **Dated November 2017.** It was on the list of circulars on 10 December 2026, which shows it has not been withdrawn. The treaty tables are as at 1 January 2017 and the list of countries is the one printed in 2017. The file the list page offers separately as annex V is the same list in French, created in November 2017; no later list was found.
 - **Written for fund managers.** Most of it tells those who run a fund how to book, declare and report. What an investor has to do is mostly outside it.
 - **Read in part,** as set out under The document. Nothing on this page rests on the skimmed sections except the bullets on holders abroad, pension schemes and funds of funds, each of which cites its paragraph.

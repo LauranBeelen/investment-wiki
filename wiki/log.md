@@ -408,3 +408,17 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Not captured: the ordinance that carries the act out, to which the act leaves several points.
 - Looked for on the tax administration's site and not found on the pages reached: an overview, country by country, of the tax other states withhold and of treaty relief. The search continues with the next source.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Swiss Federal Act on Withholding Tax (VStG), version of 1 January 2025
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is the statute in one version; it was read in full for what is taxed, the rate and the refund and skimmed for the rest; its ordinance was not read; and cantonal practice is not in it.
+- Source page: [[swiss-withholding-tax-act-2025]].
+- [[withholding-tax]] rewritten around the act: what is taxed, the rate, the deduction by the payer, and the refund to a resident (declaration, canton, earliest date, no interest, three years). The row for Swiss shares, bonds and bank deposits in its table of markets is filled.
+- The table of markets now follows the list the owner set: Switzerland, the United States, Germany, the United Kingdom, France, the Netherlands and Japan, with Ireland and Luxembourg as fund domiciles. The list is recorded on that page under the owner's heading.
+- Updated: [[estv-circular-24-collective-investment-schemes-2017]], [[swiss-direct-federal-tax-act-2026]], [[professional-securities-trading-switzerland]], [[etfs-for-european-investors]], the overview, the index and [[source-suggestions-2026-12]].
+- No conflict callout was needed. The act agrees with circular no. 24 on the rate, on fund income and on the refund path. The circular adds a latest date for accumulating funds that the act does not have.
+- Recorded as this wiki's reading and not as a statement of the act: that the dividend of a Swiss share arrives net of 35 percent wherever the share is held, and that dividends of foreign companies carry no Swiss withholding tax.
+- Still open: the ordinance; tax withheld abroad, market by market, and treaty relief; the credit for foreign tax; what the broker withholds; cantonal practice.
+- Next, as the owner agreed: the federal overview of treaty limits on foreign taxes, status 1 January 2026, found on the tax administration's site.
+- Five videos remain queued.
+

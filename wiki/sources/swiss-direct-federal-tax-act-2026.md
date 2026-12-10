@@ -192,7 +192,7 @@ No conflict. The circular quotes the act correctly on every point checked, and t
 
 - **Read in part.** The articles on individuals' income tax were read in full. Of the 240 articles, those on companies, on tax withheld at source, and most of procedure and penalties were read only where they touch securities. A provision in those parts that bears on an investor may have been missed.
 - **One version, and three more in view.** The text is as of 2 September 2026. The versions for 2028 and 2029 are cited only for the eight captured articles. A published version can still be changed before its date.
-- **The statute alone.** No ordinance was read, so nothing here says what the Federal Council has set for tied self-provision or for flat-rate deductions. The Collective Investment Schemes Act and the Withholding Tax Act, to which the act refers, were not read.
+- **The statute alone.** No ordinance was read, so nothing here says what the Federal Council has set for tied self-provision or for flat-rate deductions. The Collective Investment Schemes Act, to which the act refers, was not read. The Withholding Tax Act was read afterwards, in part: [[swiss-withholding-tax-act-2025]].
 - **Rules, not practice.** How the administration applies the act is in its circulars. No court decision was read.
 - **Federal tax only.** Cantons and communes levy their own income taxes and the tax on wealth under other law. Nothing here describes them.
 - **Two formulas missing.** Art. 22(3) prints two formulas as images, on the taxable share of life annuities. They are not in the capture.

@@ -22,6 +22,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[estv-circular-24-collective-investment-schemes-2017]]: The Swiss Federal Tax Administration's circular no. 24 of 2017, in German, read in part: funds under the withholding tax and the stamp duties. Swiss funds' income carries 35 percent whether paid out or kept, foreign funds' none; the list of countries whose supervision is accepted; how a foreign fund's taxable income is worked out and estimated when it cannot be. Guidance, written mainly for fund managers.
 - [[swiss-stamp-duties-act-2024]]: The Swiss Federal Act on Stamp Duties in its version of 1 January 2024, in German, with three provisions of the 2010 version: the statute behind the securities transfer duty. Who counts as a securities dealer, the rates, the exceptions and who is liable. The rules, not the administration's practice; no sentence on a broker abroad.
 - [[swiss-direct-federal-tax-act-2026]]: The Swiss Federal Act on Direct Federal Tax in its version of 2 September 2026, in German, with eight articles of the versions published for 2028 and 2029: the statute behind circular no. 36. Tax-free private capital gains, taxable dividends and fund income, deductions, the 2026 tariff, pension contributions and payouts, the return and penalties. Read in part; federal tax only.
+- [[swiss-withholding-tax-act-2025]]: The Swiss Federal Act on Withholding Tax in its version of 1 January 2025, in German, read in part: 35 percent off dividends and interest paid by Swiss issuers and banks and off the income of Swiss funds, deducted by the payer from everyone; the refund to a resident who declares the income, through the canton, without interest and within three years. Tier 1 for the statute's wording on that date; the ordinance and practice are not in it.
 
 ### Tier 2
 
@@ -77,7 +78,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[swiss-withholding-tax-act-2025]]: the Swiss Federal Act on Withholding Tax in its version of 1 January 2025, in German: what the tax is levied on, the rates, and how a resident claims it back. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
@@ -136,7 +136,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[risk-reward-ratio]]: What a trade is meant to make against what it may lose, and the win rate that requires. One seller's arithmetic and four traders' own figures, none with a record.
 - [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
 - [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
-- [[withholding-tax]]: Tax taken at source from dividends and interest. Switzerland's own, so far for funds only, and tax withheld abroad; a table of markets, most of them still gaps.
+- [[withholding-tax]]: Tax taken at source from dividends and interest. Switzerland's own, from its act: what is taxed, the rate, and how a resident gets it back. Tax withheld abroad: a table of the owner's markets, still gaps.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
 
 ### Macro and structure
