@@ -7,7 +7,7 @@ updated: 2026-12-10
 
 # Overview
 
-The wiki rests on 45 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, four circulars of the Swiss Federal Tax Administration, and two Swiss federal acts. Another 5 videos are captured and queued. The catalog is in [[index]].
+The wiki rests on 45 sources: one chairman's letter, 28 YouTube videos, six blog articles, one set of court filings, one company statement, two sets of pages from a broker's website and support material, four circulars of the Swiss Federal Tax Administration, and two Swiss federal acts. Another 5 videos and one federal act, the Withholding Tax Act in its version of 1 January 2025, are captured and queued. The catalog is in [[index]].
 
 ## How solid it is
 

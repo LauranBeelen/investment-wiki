@@ -399,3 +399,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Still open: the Withholding Tax Act; tax withheld abroad on a Swiss resident's dividends, market by market, and treaty relief; the price list itself; whether the 2017 rules on admitting foreign funds for distribution still stand. A row for these sources was added to [[source-suggestions-2026-12]].
 - Five videos remain queued.
 
+## [2026-12-10] ingest | queue the Swiss Federal Act on Withholding Tax
+
+- The owner named withholding tax on 10 December 2026 as a topic to look into for the most common markets. The Withholding Tax Act is the first source for it: the first gap on [[withholding-tax]] and the first item of the withholding-tax row in [[source-suggestions-2026-12]].
+- Captured: [[swiss-withholding-tax-act-2025]], the Bundesgesetz über die Verrechnungssteuer of 13 October 1965 in its version of 1 January 2025, the newest that Fedlex listed on the retrieval date, 83 articles in German, in 376 paragraphs numbered at capture. The capture has the same letters and digits, in order, as the web version's text. The PDF is in the Drive folder.
+- This act's web version sets its marginal headings in another way than the two acts captured before, and the conversion script first dropped them; the check caught it, and the script was extended before the capture was written.
+- Read in full: Art. 1 to 5, 9 to 16, 21 to 33 and 48 to 56 (what is taxed, the rates, the refund and how it is claimed). Skimmed: insurance benefits and gaming winnings, the notification procedure, authorities and the collection procedure, the settlement between Confederation and cantons, the penalties and the final provisions.
+- Not captured: the ordinance that carries the act out, to which the act leaves several points.
+- Looked for on the tax administration's site and not found on the pages reached: an overview, country by country, of the tax other states withhold and of treaty relief. The search continues with the next source.
+- Not filed: the takeaways note is with the owner.
