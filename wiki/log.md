@@ -644,3 +644,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - The fund question stays a gap: the sheet has nothing on funds set up in Ireland.
 - Pointer on [[interactive-brokers]]. Overview, index and suggestions updated.
 - Next, as the owner agreed: the federal sheet on the agreement with Luxembourg.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with Luxembourg
+
+- As the owner approved, the next source after the one on Ireland is the federal sheet on the agreement with Luxembourg.
+- Captured: [[sif-luxembourg-treaty-effects-2022]], the sheet of two pages, status 1 January 2022, and the tax administration's page for Luxembourg, in 45 paragraphs numbered at capture. The PDF is in the Drive folder.
+- How the text was taken: from the PDF's characters with their positions, as for the other sheets of the series. The capture has the same letters and digits as the PDF, less the page feet, and the table was compared by eye with an image of the page.
+- Recorded as printed: the contents name a form that the file does not contain, and two words in the table's column for the procedure stand on the lines of two rows.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
