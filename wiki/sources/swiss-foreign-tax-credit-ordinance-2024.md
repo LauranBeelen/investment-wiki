@@ -128,14 +128,14 @@ The ordinance sets out how Switzerland relieves a resident of the tax that a tre
 
 This section is this page's reading and not a statement in the source.
 
-- **A credit that falls short.** The credit is capped at the Swiss taxes that fall on the foreign income (para. 43). For an individual those are worked out at the person's own rates (para. 50), on the income after a share of debt interest and other deductions has been taken off (paras. 63–64). Read together, the credit is smaller than the foreign tax whenever the Swiss tax on that income is smaller: at a low tax rate, or when debt interest such as a mortgage is set against the income. The ordinance has no example and does not mention mortgages; it speaks of debt interest spread in proportion to the assets (para. 64). As the owner agreed, this is recorded as the wiki's reading.
+- **A credit that falls short.** The credit is capped at the Swiss taxes that fall on the foreign income (para. 43). For an individual those are worked out at the person's own rates (para. 50), on the income after a share of debt interest and other deductions has been taken off (paras. 63–64). Read together, the credit is smaller than the foreign tax whenever the Swiss tax on that income is smaller: at a low tax rate, or when debt interest such as a mortgage is set against the income. The ordinance has no example and does not mention mortgages; it speaks of debt interest spread in proportion to the assets (para. 64). As the owner agreed, this was recorded as the wiki's reading. The tax administration's leaflet, read afterwards, has an example in which debt interest cuts the credit to about 39 percent of the foreign tax ([[estv-leaflet-da-m-foreign-tax-credit-2020|ESTV leaflet DA-M]], paras. 55 and 67).
 - **What becomes of the shortfall.** The ordinance gives the deduction from gross income to a person who does not apply or has no claim under Art. 3 to 7 (para. 17). It has no sentence on the part of the foreign tax that lies above the maximum amount.
 - **Which rate exactly.** The wording is the rates applied in working out the income taxes owed for the year (para. 50). The ordinance gives no formula, and does not say in other words whether that is the rate on the person's whole income.
-- **Which assets and which values** count when debt interest is spread in proportion to the assets (para. 64).
+- **Which assets and which values** count when debt interest is spread in proportion to the assets (para. 64). The leaflet's example uses the tax value of the holding at 31 December over the person's total assets ([[estv-leaflet-da-m-foreign-tax-credit-2020|ESTV leaflet DA-M]], para. 62).
 - **Tax above the agreed rate.** The credit counts tax that cannot be reclaimed and that was levied in line with the agreement (para. 43). By that wording, tax that a state deducted above the agreed rate is outside the credit, whether the person reclaims it abroad or not. The ordinance does not say so in a sentence of its own.
 - **The 100 francs.** The threshold is on the taxes of all treaty states together (para. 38). Read with the rule that the amount is worked out for the income of one due year (para. 43), it is a threshold per year. A person below it has no claim under Art. 7 and so has the deduction of Art. 2(3) (para. 17).
-- **The form.** The application follows the canton's requirements (para. 72). The ordinance names no form and does not say whether the application is part of the tax return.
-- **The rates by state.** The ordinance names no state and no rate. It points to a list that the Federal Department of Finance publishes (para. 109). The overview of treaty limits on [[sif-treaty-limits-foreign-taxes-2026]] comes from an office of that department and uses the ordinance's name for the credit; neither document says that the overview is the list meant here.
+- **The form.** The application follows the canton's requirements (para. 72). The ordinance names no form and does not say whether the application is part of the tax return. The leaflet names form DA-1 for individuals, a supplementary sheet to the securities list ([[estv-leaflet-da-m-foreign-tax-credit-2020|ESTV leaflet DA-M]], para. 39).
+- **The rates by state.** The ordinance names no state and no rate. It points to a list that the Federal Department of Finance publishes (para. 109). The overview of treaty limits on [[sif-treaty-limits-foreign-taxes-2026]] comes from an office of that department and uses the ordinance's name for the credit; neither document says that the overview is the list meant here. The leaflet points for the states and rates to the department's Ordinance 1, SR 672.201.1, and its annex ([[estv-leaflet-da-m-foreign-tax-credit-2020|ESTV leaflet DA-M]], paras. 5, 7 and 51).
 - **Funds.** Nothing on collective investment schemes: not on foreign tax inside a fund, and not on a fund set up abroad.
 - **Brokers and vouchers.** Nothing on which papers prove the foreign tax, beyond the duty to inform (para. 84).
 - **How long it takes.** No time within which a canton has to decide.
@@ -144,7 +144,7 @@ This section is this page's reading and not a statement in the source.
 
 ## Against the other sources
 
-Nothing in the ordinance contradicts the wiki's other sources. The comparison is this page's.
+Nothing in the ordinance contradicted the wiki's other sources when it was filed. The tax administration's leaflet, read afterwards, differs on one point, which is marked below the table. The comparison is this page's.
 
 | Point | The ordinance, version of 1 January 2024 | The other source |
 |---|---|---|
@@ -161,6 +161,9 @@ Nothing in the ordinance contradicts the wiki's other sources. The comparison is
 
 The ordinance borrows its procedure from the Withholding Tax Act: the duty to inform, the powers of the authority, the remedies, the paying back and the revision are all by reference to that act (paras. 84, 87, 92, 101 and 105). The two differ in one word. The act counts by the calendar year, and the ordinance by the tax period. For the direct federal tax the tax period is the calendar year ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 269).
 
+> [!warning] Conflict
+> The tax administration's leaflet of October 2020 says that other expenses on dividends and interest are assumed to be 5 percent of the gross receipts, and does not say for whom ([[estv-leaflet-da-m-foreign-tax-credit-2020|ESTV leaflet DA-M]], para. 36). The ordinance sets that flat rate only for dividends and interest that flowed to companies, cooperatives, permanent establishments and the business assets of natural persons (Art. 11(4), para. 66). The ordinance is the stronger source: it is the legal text and the newer version, and the leaflet's own example for a private person applies no 5 percent ([[estv-leaflet-da-m-foreign-tax-credit-2020|ESTV leaflet DA-M]], para. 63). As the owner agreed, the wiki follows the ordinance.
+
 On the deduction, the ordinance and the Federal Act on Direct Federal Tax use different words. The act's deduction is for tax that can be neither reclaimed nor credited. The ordinance gives a deduction to a person who does not apply for the credit as well. Whether a private investor can choose the deduction although a credit would be available is a question between the two texts that neither answers in so many words.
 
 ## Limits
@@ -168,7 +171,7 @@ On the deduction, the ordinance and the Federal Act on Direct Federal Tax use di
 - **One version.** The text is as of 1 January 2024. Fedlex listed no newer consolidated version on 10 December 2026. A change passed since and not yet in force is not in it.
 - **The Federal Council's ordinance alone.** The Federal Department of Finance's own ordinance on the same subject, which Fedlex lists as SR 672.201.1 and to which Art. 24 points for the procedure, was not read. Neither was the federal act on which the ordinance rests.
 - **Federal rules.** The canton's form, its tariff if it has one, and how its office handles an application are not in the ordinance.
-- **Rules, not practice.** No worked example, no guidance and no court decision was read. How the share of debt interest is worked out in a real case is not known from this source.
+- **Rules, not practice.** No worked example, no guidance and no court decision was read. How the share of debt interest is worked out in a real case is not known from this source; the leaflet on [[estv-leaflet-da-m-foreign-tax-credit-2020]] has an example.
 - **No agreement was read.** Whether a tax was levied in line with an agreement depends on the agreement.
 - **History in footnotes only.** The footnotes say when a provision was changed and not what it said before.
 - **Translation.** The English renderings are this wiki's. Where a rendering matters, the German words and the paragraph number are given.

@@ -97,7 +97,7 @@ Percent, as at 1 January 2020. The table's columns are the kind of income, the A
 
 ### Relief from Swiss taxes
 
-- **The credit.** "Die Schweiz gewährt für die reduzierte amerikanische Quellensteuer auf Dividenden die Anrechnung ausländischer Quellensteuern" (in English: for the reduced American tax at source on dividends Switzerland grants the credit for foreign taxes at source), with a pointer to a leaflet named DA-M (para. 34).
+- **The credit.** "Die Schweiz gewährt für die reduzierte amerikanische Quellensteuer auf Dividenden die Anrechnung ausländischer Quellensteuern" (in English: for the reduced American tax at source on dividends Switzerland grants the credit for foreign taxes at source), with a pointer to a leaflet named DA-M (para. 34). That leaflet is on [[estv-leaflet-da-m-foreign-tax-credit-2020]]; the address the sheet gives for it no longer exists.
 
 ### The sheet's own caution
 
@@ -148,7 +148,7 @@ Nothing in the sheet contradicts the wiki's other sources. The comparison is thi
 - **One date, and not a recent one.** The position on 1 January 2020. Nothing in the wiki says whether the rates of American law or the procedure have changed since.
 - **A summary with a disclaimer.** Three pages, with a footnote that disclaims any guarantee and sends the reader to the American authorities for American law (para. 16).
 - **Swiss statements about American law.** The 30 percent, the forms and the three-year limit are American rules reported by a Swiss office. No American source was read.
-- **The agreement was not read,** and neither were its protocol, the mutual agreements, the ordinance or the two leaflets the sheet and the page point to.
+- **The agreement was not read,** and neither were its protocol, the mutual agreements, the ordinance or the leaflet on the additional retention that the page lists. The leaflet on the credit was read afterwards.
 - **A broker abroad is not a case of its own** in the sheet.
 - **The capture.** The table was compared by eye with the PDF. One sentence of the sheet has no verb and is left as printed (para. 24).
 - **Translation.** The English renderings are this wiki's. Where a rendering matters, the German words and the paragraph number are given.

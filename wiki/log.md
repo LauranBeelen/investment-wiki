@@ -522,3 +522,16 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - How the text was taken: pages 1 to 3 are printed in two columns, so the lines were taken with their positions and read column by column. The capture has the same letters and digits as the PDF, counted character by character, less the page feet; the annex's table was compared by eye with an image of the page.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Leaflet DA-M of the Federal Tax Administration on the credit for foreign taxes at source (October 2020)
+
+- Filed as the owner approved: tier 1 as the administration's own guidance, with limits. It is not law, its version mark is October 2020 and so it is older than the version of the ordinance the wiki read, its example uses invented figures, and it says nothing on any canton's form or tariff.
+- Source page: [[estv-leaflet-da-m-foreign-tax-credit-2020]]. Read in full.
+- [[withholding-tax]]: the section on the Swiss credit now has the form DA-1, how debt interest and costs are shared out, and the administration's example, in which CHF 140.10 is credited of CHF 361.50 of Dutch tax.
+- As the owner agreed, the wiki's own reading that the credit can fall short where debt interest is set against the income is replaced by the leaflet's example. The illustration with invented figures is gone from [[withholding-tax]]. What the example means for a mortgage stays labelled as the page's reading: the leaflet speaks of debt interest and total assets and names no kind of debt.
+- As the owner agreed, one difference is marked as a conflict on [[withholding-tax]], on the leaflet's page and on [[swiss-foreign-tax-credit-ordinance-2024]]: the leaflet states a flat 5 percent for other expenses on dividends and interest without saying for whom, and the ordinance limits it to companies and business assets. The ordinance is named as the stronger source.
+- The source page checks the example's arithmetic and records that its figures are rounded in ways the leaflet does not explain, by a few rappen.
+- Updated: [[swiss-foreign-tax-credit-ordinance-2024]] (four pointers and the conflict note), [[sif-usa-treaty-effects-2020]] (pointer), the overview, the index and [[source-suggestions-2026-12]].
+- Still open: what becomes of foreign tax above the maximum amount; how the tax rates are taken from a real assessment; which papers prove the foreign tax; the Finance Department's ordinance; the canton's form and tariff.
+- Next, as the owner agreed: the federal sheet on the agreement with Germany.
+- Five videos remain queued.
