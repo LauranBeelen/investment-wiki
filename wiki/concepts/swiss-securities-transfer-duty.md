@@ -4,7 +4,7 @@ title: Swiss securities transfer duty
 aliases: ["Umsatzabgabe", "Swiss stamp duty", "Swiss stamp tax", "transfer stamp duty", "Stempelabgabe", "Swiss securities turnover tax"]
 tags: [switzerland, tax, stamp-duty, costs, etf, brokers, options]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Swiss securities transfer duty
@@ -78,6 +78,7 @@ What a dealer declares for its own client ([[estv-circular-12-transfer-duty-2011
 - **Reinvested distributions** are subject only when they go into a foreign fund ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 112).
 - **Switching between the sub-funds of an umbrella fund** counts as a free redemption and a taxed purchase ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 68).
 - The funds themselves, Swiss and foreign, are exempt investors for their own half ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], para. 154; [[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 34–35).
+- **A later circular says the same from the fund's side.** Units of a Swiss fund: issue exempt, trading subject, redemption exempt ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], paras. 57 and 59–60). Units of a foreign fund: issue subject, with the fund exempt and "die halbe Abgabe für die andere Gegenpartei, den Anleger, grundsätzlich geschuldet" (in English: the half duty for the other party, the investor, in principle owed); trading subject; redemption exempt ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], paras. 294 and 298–299). A switch between classes inside one sub-fund of a foreign fund is subject only on any extra amount invested ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], para. 306). The circular is of November 2017 and, like the one of 2011, is written for those who owe the duty, the dealers and the funds.
 
 ## Evidence
 
@@ -141,6 +142,8 @@ By the act's list a resident person is a securities dealer only where the activi
 
 - [[swiss-stamp-duties-act-2024]]: the statute.
 - [[estv-circular-12-transfer-duty-2011]]: the administration's guidance for dealers.
+- [[estv-circular-24-collective-investment-schemes-2017]]: the administration's guidance on funds under the stamp duties.
+- [[withholding-tax]]: the other federal levy that touches a fund holding.
 - [[professional-securities-trading-switzerland]]: the other Swiss tax question with an official source.
 - [[etfs-for-european-investors]]: funds, share classes and brokers for a European resident.
 - [[interactive-brokers]]: the planned broker and its commissions.

@@ -114,7 +114,7 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 - **How the five conditions are measured:** which purchase a sale is matched against for the six months, what counts toward the opening balances, and how the conditions apply to an account with a foreign broker in other currencies.
 - **Options that are neither a hedge nor a bet,** such as selling calls against shares one holds. The circular speaks only of hedging one's own positions.
 - **Software.** How trades placed by a program on the owner's instructions are looked at.
-- **The rest of Swiss investment tax.** For direct federal tax, dividends and fund income are on [[etfs-for-european-investors]], from the act and a circular of 2018, and pension saving is on [[tax-advantaged-accounts]], from the act. Wealth tax, the federal withholding tax and cantonal taxes are open.
+- **The rest of Swiss investment tax.** For direct federal tax, dividends and fund income are on [[etfs-for-european-investors]], from the act and two circulars, and pension saving is on [[tax-advantaged-accounts]], from the act. The federal withholding tax is on [[withholding-tax]], so far for funds only. Wealth tax and cantonal taxes are open.
 
 ## Related
 

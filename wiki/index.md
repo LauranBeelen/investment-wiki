@@ -19,6 +19,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[estv-circular-36-securities-trading-2012]]: The Swiss Federal Tax Administration's circular no. 36 of 2012, in German: when trading one's own securities counts as a business for direct federal tax. Five conditions under which it never does, and how a case outside them is weighed. Guidance, not the statute; case law up to 2011.
 - [[estv-circular-12-transfer-duty-2011]]: The Swiss Federal Tax Administration's circular no. 12 of 2011, in German, with its schema on derivatives: the securities transfer duty owed when a Swiss securities dealer takes part in a trade, its rates, exemptions and procedure. Guidance, not the statute; nothing on a broker abroad.
 - [[estv-circular-25-collective-investment-schemes-2018]]: The Swiss Federal Tax Administration's circular no. 25 of 2018, in German: how funds and their investors are taxed for direct federal tax. The fund is looked through, accumulating funds are taxed like distributing ones, capital gains stay tax-free, foreign funds are treated like Swiss ones. Guidance, not the statute; leans on circular no. 24, not read.
+- [[estv-circular-24-collective-investment-schemes-2017]]: The Swiss Federal Tax Administration's circular no. 24 of 2017, in German, read in part: funds under the withholding tax and the stamp duties. Swiss funds' income carries 35 percent whether paid out or kept, foreign funds' none; the list of countries whose supervision is accepted; how a foreign fund's taxable income is worked out and estimated when it cannot be. Guidance, written mainly for fund managers.
 - [[swiss-stamp-duties-act-2024]]: The Swiss Federal Act on Stamp Duties in its version of 1 January 2024, in German, with three provisions of the 2010 version: the statute behind the securities transfer duty. Who counts as a securities dealer, the rates, the exceptions and who is liable. The rules, not the administration's practice; no sentence on a broker abroad.
 - [[swiss-direct-federal-tax-act-2026]]: The Swiss Federal Act on Direct Federal Tax in its version of 2 September 2026, in German, with eight articles of the versions published for 2028 and 2029: the statute behind circular no. 36. Tax-free private capital gains, taxable dividends and fund income, deductions, the 2026 tariff, pension contributions and payouts, the return and penalties. Read in part; federal tax only.
 
@@ -71,7 +72,6 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
-- [[estv-circular-24-collective-investment-schemes-2017]]: the Swiss Federal Tax Administration's circular no. 24 of 2017, in German, on funds under the withholding tax and the stamp duties, with the reporting rules for foreign funds. Read; waiting for the owner's reply to the takeaways note.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
@@ -135,6 +135,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[risk-reward-ratio]]: What a trade is meant to make against what it may lose, and the win rate that requires. One seller's arithmetic and four traders' own figures, none with a record.
 - [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
 - [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
+- [[withholding-tax]]: Tax taken at source from dividends and interest. Switzerland's own, so far for funds only, and tax withheld abroad; a table of markets, most of them still gaps.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
 
 ### Macro and structure

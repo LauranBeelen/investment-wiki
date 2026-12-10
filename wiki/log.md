@@ -385,3 +385,17 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - The list of countries of annex V is inside the circular's PDF. The file the list page offers separately as annex V is the same list in French, dated November 2017; no later list was found.
 - Read in full: sections 1, 2.1.1, 2.1.2, 2.1.7 to 2.1.10, 2.6, 2.7, 2.9 to 2.12, 2.14 to 2.16, all of section 3, and annexes V and VI. Skimmed: the procedural sections addressed to fund managers (2.1.3 to 2.1.6, 2.2 to 2.5, 2.8, 2.13) and the forms and treaty tables of annexes IA to IV.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | ESTV circular no. 24 on collective investment schemes under the withholding tax and the stamp duties (2017)
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is the administration's guidance and not the statute; it is dated November 2017 and its lists are as at 2017; it is written mainly for fund managers; and it was read in part.
+- Source page: [[estv-circular-24-collective-investment-schemes-2017]].
+- New topic page: [[withholding-tax]]. The takeaways note recommended waiting with it until the Withholding Tax Act is read. The owner replied that withholding tax is an important topic to look into for the most common markets, so the page was made now. It collects what the sources say, so far for funds only, has a table of markets in which most cells are gaps, and records the owner's remark under My view.
+- Updated: [[etfs-for-european-investors]], [[swiss-securities-transfer-duty]], [[monthly-index-fund-investing]], [[professional-securities-trading-switzerland]], [[estv-circular-25-collective-investment-schemes-2018]], the overview, the index and [[source-suggestions-2026-12]].
+- As the owner agreed, the wiki records that Ireland and Luxembourg were on the administration's list of accepted fund supervision as printed in November 2017, with the date and with no statement about any particular fund.
+- Closed by this source: what happens when a foreign fund's figures cannot be established (assessment at discretion on a market return); which annex holds the list of countries (annex V; the reference to annex VI in circular no. 25 is a slip); the withholding tax on fund income.
+- No conflict callout was needed.
+- Found while filing and not in the takeaways note: the callout at the top of [[etfs-for-european-investors]] still said that every claim on the page came from creator videos, which stopped being true when the Switzerland section gained official sources; it now says so only for the rest of the page. Also added from the circular: the value of a foreign fund's unit for the tax on wealth is its net asset value on 31 December, and Luxembourg's subscription tax counts as a fee within the 1.5 percent cap.
+- Still open: the Withholding Tax Act; tax withheld abroad on a Swiss resident's dividends, market by market, and treaty relief; the price list itself; whether the 2017 rules on admitting foreign funds for distribution still stand. A row for these sources was added to [[source-suggestions-2026-12]].
+- Five videos remain queued.
+

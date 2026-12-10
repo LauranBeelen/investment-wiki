@@ -19,7 +19,7 @@ updated: 2026-12-10
 
 # Swiss Federal Tax Administration, circular no. 25: taxation of collective investment schemes and their investors (2018)
 
-**Tier 1 because:** it is the federal tax administration's own published statement of how funds and the people who hold them are taxed for direct federal tax. It was read in full, and it stood on the administration's list of circulars for direct federal tax on 10 December 2026. **Conflicts of interest:** none. As the owner confirmed, the tier comes with limits. It is guidance and neither the statute nor a court ruling. It covers direct federal tax only. It is dated 23 February 2018. And it leans on its companion, circular no. 24 on funds under the withholding tax and the stamp duties, and on that circular's annexes, none of which were read.
+**Tier 1 because:** it is the federal tax administration's own published statement of how funds and the people who hold them are taxed for direct federal tax. It was read in full, and it stood on the administration's list of circulars for direct federal tax on 10 December 2026. **Conflicts of interest:** none. As the owner confirmed, the tier comes with limits. It is guidance and neither the statute nor a court ruling. It covers direct federal tax only. It is dated 23 February 2018. And it leans on its companion, circular no. 24 on funds under the withholding tax and the stamp duties, which had not been read when this page was filed and was read afterwards: [[estv-circular-24-collective-investment-schemes-2017]].
 
 The source is in German. Quotations give the German words, followed by an English rendering that is this wiki's translation and not the source.
 
@@ -120,12 +120,12 @@ For direct federal tax most funds are looked through. A contractual fund, a SICA
 
 This section is this page's reading.
 
-- **ETFs.** The term does not occur. The circular speaks of funds by legal form and payout policy, and an exchange listing plays no part in its rules. Whether a particular fund is looked through follows from the four rules and from two lists that were not read: FINMA's list of foreign funds approved for distribution and the list of accepted countries in an annex of circular no. 24.
-- **A fund that does not report.** The circular says where the taxable income is published and that reporting to the price list meets the fund's duty (paras. 41 and 57). It does not say how an investor is taxed when a foreign fund reports nothing. It refers to circular no. 24 for the reporting rules (para. 13).
+- **ETFs.** The term does not occur. The circular speaks of funds by legal form and payout policy, and an exchange listing plays no part in its rules. Whether a particular fund is looked through follows from the four rules and from two lists: FINMA's list of foreign funds approved for distribution, which was not read, and the list of accepted countries in annex V of circular no. 24, read afterwards ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], para. 348).
+- **A fund that does not report.** The circular says where the taxable income is published and that reporting to the price list meets the fund's duty (paras. 41 and 57). It does not say how an investor is taxed when a foreign fund reports nothing. It refers to circular no. 24 for the reporting rules (para. 13), and that circular answers: assessment at discretion on a market return ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], para. 325).
 - **The price list itself** is named and not described: where it is, how it is read, and how complete it is for funds listed abroad.
 - **Foreign tax inside a fund.** Nothing on tax that other countries withhold from the dividends a fund receives, or on fund domicile.
 - **Other taxes.** Nothing on cantonal and communal taxes or on the tax on wealth, apart from the sentence that the list also carries taxable values (para. 59).
-- **Its companion.** How the withholding tax and the stamp duties treat funds is the subject of circular no. 24.
+- **Its companion.** How the withholding tax and the stamp duties treat funds is the subject of circular no. 24; see [[estv-circular-24-collective-investment-schemes-2017]] and [[withholding-tax]].
 
 ## Against the other sources
 
@@ -145,14 +145,14 @@ No conflict. Until this circular was read, the point on accumulating funds stood
 - **Guidance, not law.** The circular states the administration's practice. No court decision was read.
 - **Direct federal tax only.** Cantonal and communal taxes and the tax on wealth are outside it.
 - **Dated February 2018.** It was on the list of circulars on 10 December 2026, which shows it has not been withdrawn. The act has been amended since; the provisions it cites read the same in the act's version of 2 September 2026 as far as [[swiss-direct-federal-tax-act-2026]] records them.
-- **Half of a pair.** It refers to circular no. 24 for the de minimis rule, the booking rules for Swiss funds, the reporting of foreign funds, the list of countries and the templates (paras. 13, 39, 123 and 148–155). None of that was read.
+- **Half of a pair.** It refers to circular no. 24 for the de minimis rule, the booking rules for Swiss funds, the reporting of foreign funds, the list of countries and the templates (paras. 13, 39, 123 and 148–155). None of that had been read when this page was filed. Circular no. 24 was read afterwards, in part; its page is [[estv-circular-24-collective-investment-schemes-2017]].
 - **Annex V only in part.** The decision tree's boxes are in the capture and its arrows are not, and the boxes on the right are cut off in the PDF's text layer. Nothing here rests on the paths through the tree.
-- **A slip in the original.** The explanation in annex IV points to annex VI of circular no. 24 for the list of countries, and the legend of annex V points to annex V (paras. 123 and 140).
+- **A slip in the original.** The explanation in annex IV points to annex VI of circular no. 24 for the list of countries, and the legend of annex V points to annex V (paras. 123 and 140). Circular no. 24 itself has the list as its annex V, so the first reference is the slip ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], para. 281).
 - **No ETF by name, no fund by name.** It gives rules, not a list of which funds qualify.
 - **Translation.** The English renderings are this wiki's. Where a rendering matters, the German words and the paragraph number are given.
 
 ## Feeds into
 
-- Concepts: [[etfs-for-european-investors]], [[index-funds]], [[professional-securities-trading-switzerland]]
+- Concepts: [[etfs-for-european-investors]], [[index-funds]], [[professional-securities-trading-switzerland]], [[withholding-tax]]
 - Strategies: [[monthly-index-fund-investing]]
 - Analyses: [[source-suggestions-2026-12]]

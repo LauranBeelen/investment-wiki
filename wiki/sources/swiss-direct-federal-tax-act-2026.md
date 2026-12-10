@@ -201,7 +201,7 @@ No conflict. The circular quotes the act correctly on every point checked, and t
 
 ## Feeds into
 
-- Concepts: [[etfs-for-european-investors]], [[funded-pensions]], [[housing-as-an-investment]], [[leverage]], [[professional-securities-trading-switzerland]], [[tax-advantaged-accounts]]
+- Concepts: [[etfs-for-european-investors]], [[funded-pensions]], [[housing-as-an-investment]], [[leverage]], [[professional-securities-trading-switzerland]], [[tax-advantaged-accounts]], [[withholding-tax]]
 - Entities: [[interactive-brokers]]
 - Strategies: [[monthly-index-fund-investing]]
 - Analyses: [[source-suggestions-2026-12]]
