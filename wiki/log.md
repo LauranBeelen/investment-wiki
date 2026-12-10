@@ -563,3 +563,11 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: the table's remarks column points to three numbered remarks on dividends and the text has two.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | federal sheet on the effects of the agreement with the United Kingdom (status 1 January 2025)
+
+- Filed [[sif-uk-treaty-effects-2025]] at tier 1, as the owner confirmed, with its limits: one date, a disclaimer, a Swiss account of British law, no time limits, and a table that counts a remark the text does not have.
+- [[withholding-tax]]: a new section on the United Kingdom (no British tax at source on the dividends of UK-resident companies; 20 percent on what UK property companies pay out of exempt profits, relieved to 15 by refund only, on a form that passes through the canton and the Federal Tax Administration; 20 percent on interest with many exceptions); the United Kingdom's row of the table by market rewritten; one reading under "In practice"; gaps and criticisms updated; British stamp duty listed as a gap.
+- Conflict recorded, as the owner agreed: the treaty overview of 2026 says in one note that the United Kingdom levies no tax at source, and the sheet has 20 percent on property companies' distributions and on interest. The callout stands on [[withholding-tax]], on the sheet's page and on [[sif-treaty-limits-foreign-taxes-2026]], and names the sheet as the stronger source on this point.
+- Pointers on [[interactive-brokers]] and on the page of circular no. 24, whose table for funds has six years for Great Britain. Overview, index and suggestions updated.
+- Next, as the owner agreed: the federal sheet on the agreement with France.
