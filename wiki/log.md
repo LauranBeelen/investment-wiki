@@ -554,3 +554,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - [[interactive-brokers]]: the broker's voucher for German shares put beside the tax certificate that the leaflet asks for, with the statement that neither source says the one is the other, as the owner agreed.
 - Pointers on the source pages of the credit leaflet, the treaty overview, the broker's website and circular no. 24. Overview, index and suggestions updated.
 - Nothing in the source contradicts the wiki. Next, as the owner agreed: the federal sheet on the agreement with the United Kingdom.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with the United Kingdom
+
+- As the owner approved, the next source after the one on Germany is the federal sheet on the agreement with the United Kingdom.
+- Captured: [[sif-uk-treaty-effects-2025]], the sheet of four pages, status 1 January 2025, and the tax administration's page for the United Kingdom, in 144 paragraphs numbered at capture. The PDF is in the Drive folder.
+- How the text was taken: from the PDF's characters with their positions, because the usual extraction of this file puts spaces inside words. The capture has the same letters and digits as the PDF, less the page feet, and the table was compared by eye with an image of the page.
+- Recorded as printed: the table's remarks column points to three numbered remarks on dividends and the text has two.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
