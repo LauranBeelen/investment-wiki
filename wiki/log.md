@@ -545,3 +545,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: one item of the leaflet is headed as being about a seat in Germany and carries the wording of the item on abuse.
 - Read in full.
 - Not filed: the takeaways note is with the owner, who is asked to confirm that the sheet and the leaflet are filed as one source.
+
+## [2026-12-10] ingest | federal sheet on the agreement with Germany, with the leaflet on relief from German tax (R-D-M)
+
+- Filed [[sif-germany-treaty-effects-2023]] at tier 1, as the owner confirmed: the sheet of 1 December 2023, the leaflet of February 2024 and the tax administration's page for Germany as one source, with its limits (two dates and neither recent, a disclaimer, a Swiss account of German law, a slip in the print).
+- [[withholding-tax]]: a new section on Germany (26.375 percent deducted, 15 left to Germany, relief by refund or exemption from the German Federal Central Tax Office, online, within four years, with a certificate of residence and the German custodian's tax certificate; who gets no relief; German funds); the Germany row of the table by market filled in; the exception for Germany added to the rules of the credit; three readings under "In practice"; gaps and criticisms rewritten.
+- The 11.375 points: the takeaways note called this the wiki's own reading. While filing, the figure turned up in a source already held, a footnote in circular no. 24's annex for Swiss funds as at 1 January 2017. It is now cited from there, and only its application to an individual's dividend is labelled as the wiki's reading.
+- [[interactive-brokers]]: the broker's voucher for German shares put beside the tax certificate that the leaflet asks for, with the statement that neither source says the one is the other, as the owner agreed.
+- Pointers on the source pages of the credit leaflet, the treaty overview, the broker's website and circular no. 24. Overview, index and suggestions updated.
+- Nothing in the source contradicts the wiki. Next, as the owner agreed: the federal sheet on the agreement with the United Kingdom.
