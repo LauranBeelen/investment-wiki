@@ -513,3 +513,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Still open: what the broker deducts from the dividends of shares outside the United States and Canada; which of its papers a Swiss tax office accepts; any American source.
 - Next, as the owner agreed: the tax administration's leaflet on the credit for foreign taxes at source.
 - Five videos remain queued.
+
+## [2026-12-10] ingest | queue the tax administration's leaflet on the credit for foreign taxes at source (DA-M)
+
+- As the owner approved, the next source after the broker's pages on tax is the leaflet to which the federal sheet on the agreement with the United States points for the Swiss credit.
+- Captured: [[estv-leaflet-da-m-foreign-tax-credit-2020]], 4 pages in German with the version mark October 2020, in 73 paragraphs numbered at capture. The PDF is in the Drive folder.
+- Found on the tax administration's page of leaflets on withholding tax, which lists it with the date 9 October 2023. The address that the federal sheet gives for the leaflets no longer exists.
+- How the text was taken: pages 1 to 3 are printed in two columns, so the lines were taken with their positions and read column by column. The capture has the same letters and digits as the PDF, counted character by character, less the page feet; the annex's table was compared by eye with an image of the page.
+- Read in full.
+- Not filed: the takeaways note is with the owner.

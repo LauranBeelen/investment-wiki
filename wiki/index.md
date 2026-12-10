@@ -82,6 +82,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[estv-leaflet-da-m-foreign-tax-credit-2020]]: the tax administration's leaflet on the credit for foreign taxes at source (DA-M), version of October 2020, in German, with a worked example. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
