@@ -490,3 +490,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Still open: what the broker does; anything after 1 January 2020 and any American source; American funds; the two leaflets; the agreement itself.
 - Next, as the owner agreed: Interactive Brokers' own pages on the W-8BEN and on tax withheld from American dividends.
 - Five videos remain queued.
+
+## [2026-12-10] ingest | queue Interactive Brokers' pages on tax for non-US persons
+
+- As the owner approved, the next source after the sheet on the agreement with the United States is the broker's own pages on the W-8BEN and on tax withheld from American dividends.
+- Captured: [[interactive-brokers-tax-pages-2026-12]], nine pages as they stood on 10 December 2026, in 247 paragraphs numbered at capture: four pages of the UK company's site (the W-8 forms, year-end tax forms, year-end reports, tax residency) and five support answers (tax withheld on American dividends, the table of dividend rates, withholding for non-US residents, renewing the W-8BEN, depository receipts).
+- How the four pages of the UK site were taken: by the id of their content section. A first attempt without it wrote the site's menu and not the content; that file was deleted before anything was committed.
+- Not captured: two lessons on the broker's education site, which refused the request; the page on corporations for the W-8BEN-E; the customer agreement.
+- Read in full.
+- Not filed: the takeaways note is with the owner.

@@ -81,6 +81,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[interactive-brokers-tax-pages-2026-12]]: nine pages of Interactive Brokers' own sites on tax for customers outside the United States: the W-8BEN, tax withheld on American dividends, its table of rates, and its tax forms and reports. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
