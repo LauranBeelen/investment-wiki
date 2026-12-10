@@ -589,3 +589,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Conflict recorded, which the takeaways note did not name: the tax administration's page on the reclaim forms limits a refund to the part of the tax above the agreed maximum, 15 percent for France, and the sheet has a refund down to 12.8 percent. The callout stands on [[withholding-tax]], on the sheet's page and on [[sif-treaty-limits-foreign-taxes-2026]], and names the sheet as the stronger source for France.
 - Pointers on [[interactive-brokers]], on the page of circular no. 24, whose table for funds has 30 percent, the same forms and two years for France, and on the page of the broker's website. Overview, index and suggestions updated.
 - Next, as the owner agreed: the federal sheet on the agreement with the Netherlands.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with the Netherlands
+
+- As the owner approved, the next source after the one on France is the federal sheet on the agreement with the Netherlands.
+- Captured: [[sif-netherlands-treaty-effects-2022]], the sheet of two pages, status 1 January 2022, and the tax administration's page for the Netherlands, in 60 paragraphs numbered at capture. The PDF is in the Drive folder.
+- How the text was taken: from the PDF's characters with their positions, as for the sheets on the United Kingdom and France. The capture has the same letters and digits as the PDF, less the page feet, and the table was compared by eye with an image of the page.
+- Recorded as printed: the contents name two forms that the file does not contain.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
