@@ -475,3 +475,18 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Not captured: the agreement and its protocol of 2009, the leaflet on the additional tax retention, the leaflet on the credit to which the sheet points, and the forms.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Federal sheet on the effects of the tax agreement with the United States (SIF), status 1 January 2020
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It states the position on 1 January 2020; its own footnote disclaims any guarantee and sends the reader to the American authorities for American law; it is a three-page summary and not the agreement; and the leaflet and forms in its contents list are not in the file.
+- Source page: [[sif-usa-treaty-effects-2020]], with the tax administration's page for the United States as its second part.
+- [[withholding-tax]]: a new section on the United States (30 percent under American law, 15 under the agreement, the W-8BEN before the first payment, the additional Swiss retention at Swiss intermediaries, the refund in the United States, the Swiss credit), a fuller row for the United States, and the three layers for an American dividend.
+- [[interactive-brokers]]: a gap line on tax withheld on dividends.
+- As the owner agreed, two points are recorded as the wiki's reading and not as the sheet's statement: that the Swiss retention and the American tax add up to 30 percent, and that an account at Interactive Brokers, held with its UK company and its American company, is not at a Swiss intermediary, so that the Swiss retention does not arise by the sheet's wording. Whether such an account gets 15 percent at payment or has 30 deducted stays open.
+- Found while filing, in a source already ingested: the broker's price page lists fees for a withholding tax voucher request for dividends on the shares of nine states and for a reclaim request for French and Spanish shares ([[interactive-brokers-website-2026-12]]). Carried to [[interactive-brokers]] and [[withholding-tax]].
+- Also noted: the page lists a separate agreement of 1951 on estate and inheritance taxes, on which nothing was read.
+- Updated: [[sif-treaty-limits-foreign-taxes-2026]] (pointer), the overview, the index and [[source-suggestions-2026-12]].
+- No conflict callout was needed. The sheet's rates match the overview of 2026.
+- Still open: what the broker does; anything after 1 January 2020 and any American source; American funds; the two leaflets; the agreement itself.
+- Next, as the owner agreed: Interactive Brokers' own pages on the W-8BEN and on tax withheld from American dividends.
+- Five videos remain queued.

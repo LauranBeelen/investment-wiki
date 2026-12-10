@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [broker, fees, market-data, orders, paper-trading, api, switzerland]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Interactive Brokers website: pages on accounts, fees, market data, orders, routing, paper trading and the API (December 2026)
@@ -141,6 +141,15 @@ Two plans. "Fixed" is described as "All-inclusive pricing that includes all exch
 - **Francs.** Nothing on the first CHF 100,000, then a negative rate of −0.404% (paras. 2530–2531).
 - **Not combined.** Balances in several accounts are not added together, and the threshold applies to each currency (para. 2490).
 
+### Tax vouchers and reclaims
+
+From the UK company's page of other fees, as captured on 9 December 2026. Added on 10 December 2026, when the wiki took up withholding tax.
+
+- **Voucher requests.** The page lists a fee for a withholding tax voucher request for dividends paid on the shares of nine states: nothing per line for Austrian, Belgian, Danish, Norwegian, Swedish, Swiss and United Kingdom shares, EUR 15 per line for Finnish shares and EUR 30 per line for German shares (paras. 1519–1528). Requests are processed only if they are made through the Client Portal (para. 1536).
+- **Reclaim requests.** EUR 125 per line for French shares and EUR 50 per line for Spanish shares (paras. 1529–1531).
+- **Priced a second time.** A note under the reporting fees gives EUR 30.00 per request for a voucher on German shares and EUR 50.00 per request for a voucher on French shares (paras. 1849–1850).
+- **Not said:** what a voucher contains, what a reclaim request covers, anything on American shares, and anything on the American form W-8BEN. See [[withholding-tax]].
+
 ### Funds and the European rule on key information documents
 
 - A product that needs a key information document and has none "will be restricted from trading for EEA and UK retail clients". The rule is stated for "retail investors domiciled in the EEA and the UK" (para. 2687).
@@ -209,12 +218,12 @@ Two plans. "Fixed" is described as "All-inclusive pricing that includes all exch
 - **Thirty pages of a very large site.** Commissions for options, futures, bonds and mutual funds were not captured. Of the order type catalogue, nine sections were.
 - **Not reached.** The firm's knowledge base and user guides, where the stop trigger method and the account's precautionary settings would be described.
 - **The firm on itself.** Nothing here is checked against the regulator's register, a court record or an independent measure of execution quality.
-- **Nothing Swiss.** Apart from the statement on which company serves Swiss residents and the prices for Swiss shares and Swiss data, the pages say nothing specific to Switzerland: no tax, no duty, no Swiss regulator.
+- **Nothing Swiss.** Apart from the statement on which company serves Swiss residents, the prices for Swiss shares and Swiss data, and a tax voucher for dividends on Swiss shares, the pages say nothing specific to Switzerland: no tax, no duty, no Swiss regulator.
 - **Footnotes without numbers.** The fee pages' footnotes were captured as lists without their numbers, so a few cannot be tied to one market. The wiki cites only those that name what they apply to.
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[etfs-for-european-investors]], [[investment-industry-incentives]], [[leverage]], [[llm-trading-agents]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[swiss-securities-transfer-duty]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[etfs-for-european-investors]], [[investment-industry-incentives]], [[leverage]], [[llm-trading-agents]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[swiss-securities-transfer-duty]], [[withholding-tax]]
 - Entities: [[interactive-brokers]]
 - Strategies: [[low-float-momentum-pullback]]
 - Analyses: [[source-suggestions-2026-12]]
