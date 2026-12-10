@@ -430,3 +430,19 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - A first build of the capture lost the last two notes, because a note's line that begins with the word "Quellenstaat" was taken for a repeated table heading. A check against the whole PDF text was added and now passes.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Federal overview of treaty limits on foreign taxes (SIF), status 1 January 2026
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is a summary of the agreements and not the agreements; it gives ceilings and not what a state deducts; its notes are short; and it states the position on one date.
+- Source page: [[sif-treaty-limits-foreign-taxes-2026]]. As the owner agreed, the two pages of the tax administration's website stay part of this source.
+- As the owner decided, only the eight markets on the owner's list were carried to [[withholding-tax]], for dividends and interest: the United States, Germany, the United Kingdom, France, the Netherlands, Japan, Ireland and Luxembourg. The other 90 rows are on the source page in summary and in the capture.
+- [[withholding-tax]]: the section on tax withheld by other countries now starts from the overview (what a treaty permits, the reclaim of the excess in the other state, the credit in Switzerland), and each market has its own row.
+- Updated: [[etfs-for-european-investors]], the overview, the index and [[source-suggestions-2026-12]].
+- No conflict callout was needed. The wiki carried no rates for these markets before.
+- Recorded as the overview's statement and no more: that Ireland and the United Kingdom levy no tax at source. What Irish law does is listed as a gap.
+- Recorded as this wiki's reading: that the general rate is the one for a private investor, and the three layers of a foreign dividend (deducted, permitted, credited).
+- Found while filing: the forms page does not name the Netherlands. The capture's header lists one mark printed with a stray space; the row of Spain has a second.
+- Still open: what each state deducts under its own law; the agreements; the rules on the Swiss credit; the broker's part; funds set up in Ireland and Luxembourg.
+- Next, as the owner agreed: the Federal Council's ordinance on crediting foreign taxes at source.
+- Five videos remain queued.
+
