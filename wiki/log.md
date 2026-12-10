@@ -607,3 +607,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - No conflict: the sheet agrees with the treaty overview, with the credit leaflet's example and with the table for funds in circular no. 24.
 - Pointers on [[interactive-brokers]], whose fee lists for vouchers and reclaims do not name Dutch shares, and on the pages of the credit leaflet, of circular no. 24 and of the treaty overview. Overview, index and suggestions updated.
 - Next, as the owner agreed: the federal sheet on the agreement with Japan.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with Japan
+
+- As the owner approved, the next source after the one on the Netherlands is the federal sheet on the agreement with Japan.
+- Captured: [[sif-japan-treaty-effects-2023]], the sheet of three pages, status 1 June 2023, and the tax administration's page for Japan, in 72 paragraphs numbered at capture. The PDF is in the Drive folder.
+- How the text was taken: from the PDF's characters with their positions, as for the sheets on the United Kingdom, France and the Netherlands. The capture has the same letters and digits as the PDF, less the page feet, and the table was compared by eye with an image of the page.
+- Recorded as printed: the contents name pages 4 to 10 with translations of forms, which the file of three pages does not contain; three web addresses are divided at a line end with a hyphen, which is kept.
+- Read in full.
+- Not filed: the takeaways note is with the owner.
