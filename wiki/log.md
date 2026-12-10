@@ -580,3 +580,12 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: the contents on page 1 do not match the sheet's headings word for word, and a title in section II names paragraph 1 of an article where the text under it names paragraph 2.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | federal sheet on the effects of the agreement with France (status 1 January 2022)
+
+- Filed [[sif-france-treaty-effects-2022]] at tier 1, as the owner confirmed, with its limits: an old date, a disclaimer, a Swiss account of French law, no rate for a natural person who has handed in no form, an additional agreement in force since 2025 that it cannot reflect, and loose editing.
+- [[withholding-tax]]: a new section on France (12.8 percent of French tax on a natural person's dividend where a certificate of residence on form 5000, confirmed by the canton, was handed in before the due date; otherwise a higher deduction and a refund down to 12.8 with forms 5000 and 5001; the route through the canton; the limit of 31 December of the second year; the papers); France's row of the table by market rewritten; one reading under "In practice"; gaps and criticisms updated; a French tax on share purchases listed as a gap.
+- The comparison with the broker's prices is carried as the wiki's own reading, as the owner approved: on the assumption that 25 percent is deducted, which is the sheet's rate for legal persons, the excess is 12.2 points, and the broker's EUR 125 and EUR 50.00 equal that excess on dividends of about EUR 1,025 and EUR 410.
+- Conflict recorded, which the takeaways note did not name: the tax administration's page on the reclaim forms limits a refund to the part of the tax above the agreed maximum, 15 percent for France, and the sheet has a refund down to 12.8 percent. The callout stands on [[withholding-tax]], on the sheet's page and on [[sif-treaty-limits-foreign-taxes-2026]], and names the sheet as the stronger source for France.
+- Pointers on [[interactive-brokers]], on the page of circular no. 24, whose table for funds has 30 percent, the same forms and two years for France, and on the page of the broker's website. Overview, index and suggestions updated.
+- Next, as the owner agreed: the federal sheet on the agreement with the Netherlands.

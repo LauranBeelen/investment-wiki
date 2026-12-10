@@ -146,7 +146,7 @@ Two plans. "Fixed" is described as "All-inclusive pricing that includes all exch
 From the UK company's page of other fees, as captured on 9 December 2026. Added on 10 December 2026, when the wiki took up withholding tax.
 
 - **Voucher requests.** The page lists a fee for a withholding tax voucher request for dividends paid on the shares of nine states: nothing per line for Austrian, Belgian, Danish, Norwegian, Swedish, Swiss and United Kingdom shares, EUR 15 per line for Finnish shares and EUR 30 per line for German shares (paras. 1519–1528). Requests are processed only if they are made through the Client Portal (para. 1536).
-- **Reclaim requests.** EUR 125 per line for French shares and EUR 50 per line for Spanish shares (paras. 1529–1531).
+- **Reclaim requests.** EUR 125 per line for French shares and EUR 50 per line for Spanish shares (paras. 1529–1531). The French entry carries the numbers 5000/5001 (para. 1530). A federal sheet names them as the French certificate of residence and the form for dividends, and gives the procedure and the time limit for a refund: [[sif-france-treaty-effects-2022]].
 - **Priced a second time.** A note under the reporting fees gives EUR 30.00 per request for a voucher on German shares and EUR 50.00 per request for a voucher on French shares (paras. 1849–1850).
 - **Not said:** what a voucher contains, what a reclaim request covers, anything on American shares, and anything on the American form W-8BEN. See [[withholding-tax]]. A federal leaflet asks for the German custodian's tax certificate with a reclaim of German tax; whether the voucher for German shares is that paper is in neither source: [[sif-germany-treaty-effects-2023]].
 
