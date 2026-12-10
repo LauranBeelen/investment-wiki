@@ -83,6 +83,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+- [[sif-germany-treaty-effects-2023]]: the federal sheet on the tax agreement with Germany, status 1 December 2023, with the leaflet it points to on relief from German tax on dividends (R-D-M, February 2024) and the tax administration's page for Germany, in German. Read; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 

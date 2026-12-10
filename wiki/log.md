@@ -535,3 +535,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Still open: what becomes of foreign tax above the maximum amount; how the tax rates are taken from a real assessment; which papers prove the foreign tax; the Finance Department's ordinance; the canton's form and tariff.
 - Next, as the owner agreed: the federal sheet on the agreement with Germany.
 - Five videos remain queued.
+
+## [2026-12-10] ingest | queue the federal sheet on the agreement with Germany, with the leaflet R-D-M
+
+- As the owner approved, the next source after the leaflet on the credit is the federal sheet on the agreement with Germany.
+- The sheet turned out to be one page, status 1 December 2023, that says nothing on German dividends itself and points to a leaflet of the Federal Tax Administration, which its contents list names as its third item. The leaflet (R-D-M, February 2024, 4 pages) was therefore captured with it, as one source in three parts: the sheet, the leaflet, and the tax administration's page for Germany.
+- Captured: [[sif-germany-treaty-effects-2023]], in 183 paragraphs numbered at capture. Both PDFs are in the Drive folder.
+- How the text was taken: the sheet from its layout text; the leaflet, which is printed in two columns, from its lines with their positions. Both have the same letters and digits as their PDFs, less the page feet; the leaflet's table was compared by eye with an image of the page.
+- Recorded as printed: one item of the leaflet is headed as being about a seat in Germany and carries the wording of the item on abuse.
+- Read in full.
+- Not filed: the takeaways note is with the owner, who is asked to confirm that the sheet and the leaflet are filed as one source.
