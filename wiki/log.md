@@ -2,7 +2,7 @@
 type: meta
 title: Log
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Log
@@ -344,3 +344,16 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - The four versions were compared article by article. 2027 changes only indexed franc amounts and one procedural paragraph. 2028 lengthens the carry-forward of business losses from seven years to ten. 2029 ends the taxation of the rental value of a home one lives in and rewrites the deduction for private debt interest. Eight articles of the 2028 and 2029 versions were added to the capture as paragraphs 975 to 1018. They are not in force; whether and how to cite them is put to the owner in the takeaways note.
 - The three PDFs, the versions of 2 September 2026, 1 January 2028 and 1 January 2029, are in the Drive folder.
 - Read in part: the articles on the income tax of natural persons in full; the parts on companies, on tax withheld at source, on procedure and on penalties only where they touch securities. Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | Swiss Federal Act on Direct Federal Tax (version of 2 September 2026)
+
+- Filed as the owner approved: tier 1, with the limits stated on the source page. It is the statute and not the administration's practice; it was read in part, for the income tax of individuals; it is the federal income tax only.
+- Source page: [[swiss-direct-federal-tax-act-2026]]. No new topic page. [[housing-as-an-investment]] has a new Switzerland section.
+- Updated: [[professional-securities-trading-switzerland]], [[leverage]], [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[funded-pensions]], [[housing-as-an-investment]], [[monthly-index-fund-investing]], [[interactive-brokers]], [[estv-circular-36-securities-trading-2012]], the overview, the index and [[source-suggestions-2026-12]].
+- Settled by the act for direct federal tax: capital gains on private assets are tax-free by statute; dividends, interest and fund income are taxable; what is deductible for private securities; the cap on private debt interest; the seven-year carry-forward of business losses; pension contributions, payouts and lump sums; the tariff for 2026.
+- As the owner agreed, the eight articles of the versions published for 2028 and 2029 are cited, each time marked as not in force on 9 December 2026: losses carried forward ten years from 2028; from 2029 no taxed rental value for one's own home and a new rule for private debt interest.
+- As the owner agreed, two points are recorded as the wiki's readings and not as facts, with no verdict on anyone's own situation: that a fund's income is the investor's whether or not it is paid out, and that under the 2029 wording a person without let Swiss property could deduct no private debt interest, margin interest included.
+- No conflict callout was needed. The act and circular no. 36 agree on every point checked; the comparison is a table on the source page. The act puts an end date on the circular's 50,000 francs.
+- Found while filing and not in the takeaways note: gains on bonds that pay their interest mainly in one sum are taxable income, an exception to the exemption; the act names options only as something an employer grants to staff and has nothing on traded options, futures or short sales; it does not say whether a broker's commission or a custody fee is deductible; securities held at a broker abroad are not among the exceptions to unlimited liability; savings interest is deductible within a small capped amount; and the act never uses the word pillar.
+- Five videos remain queued.
+

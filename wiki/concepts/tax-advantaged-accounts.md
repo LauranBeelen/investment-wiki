@@ -4,7 +4,7 @@ title: Tax-advantaged accounts
 aliases: ["tax-sheltered accounts", "tax wrappers", "ISA", "Roth IRA", "401(k)", "TFSA", "NISA", "retirement accounts"]
 tags: [accounts, tax, retirement, country-specific, switzerland]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Tax-advantaged accounts
@@ -79,18 +79,19 @@ What the sources say about the Swiss case, in full:
 - Tilbury's on-screen list of other countries' accounts is not in the transcript, so it is unknown whether Switzerland appears on it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:50–09:21).
 - An official circular on the securities transfer duty lists, among Swiss pension institutions, "Bankstiftungen, die im Rahmen der Säule 3a Gelder zur Altersvorsorge entgegennehmen" (in English: bank foundations that take in money for old-age provision under pillar 3a) ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 5). That shows such foundations exist. The circular says nothing on what pillar 3a is, who may pay in, the limits or the tax treatment. The act behind the circular speaks of institutions of occupational pension provision and of tied pension provision (*gebundene Vorsorge*) and names their carriers by pointing to other laws ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 104–105). It does not describe them either.
 - An official circular on federal income tax says capital gains on private assets are tax-free for direct federal tax unless the trading counts as a business ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 3). The exemption it describes attaches to private assets and not to a type of account (this page's reading). See [[professional-securities-trading-switzerland]].
+- The Federal Act on Direct Federal Tax, in its version of 2 September 2026, has the tax side of pension saving. Contributions to occupational pension schemes and to "anerkannten Formen der gebundenen Selbstvorsorge" (in English: recognised forms of tied self-provision) are deducted from income, and the Federal Council sets the recognised forms and the deductible amounts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 200). The act itself gives no amount. Payouts are taxable income, lump sums included ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 141). A lump sum is taxed apart from other income, at one fifth of the ordinary tariff ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 256–259). The act never uses the word pillar, so it does not say whether tied self-provision is what the circular calls pillar 3a, and it does not say what such a scheme may hold. See [[swiss-direct-federal-tax-act-2026]].
 - No other source mentions Swiss accounts, pensions or investment taxes.
 
 Gaps, not filled in here:
 
-- Whether Switzerland has a tax-advantaged account for an individual's own investments, what may be held in it, its limits and its withdrawal rules. One official source names pillar 3a without describing it.
+- What the recognised forms of tied self-provision are, who may pay in, the yearly amounts, what may be held in them and the withdrawal rules. The act leaves forms and amounts to the Federal Council, and that ordinance was not read. One circular names pillar 3a without describing it.
 - How the Swiss workplace pension works for an employee, and whether there is an employer match in the sense the UK and US sources use.
-- How dividends and wealth are taxed in an ordinary Swiss brokerage account, and how cantons treat capital gains. The federal rule on capital gains is on [[professional-securities-trading-switzerland]].
+- How wealth is taxed, and how cantons tax dividends and capital gains. For direct federal tax, dividends and fund income are taxable and private capital gains are not; see [[etfs-for-european-investors]] and [[professional-securities-trading-switzerland]].
 - Whether a Swiss resident can open or keep any of the foreign accounts in the table.
 
 ## Synthesis
 
-The sources agree on a general shape (employer plan up to the match, then an individual sheltered account, then a taxable account) and fill it in only for the US and the UK. That shape comes from US and UK creators and is repeated between their videos, so it should not be assumed to carry over to another country's system. For the wiki's owner the page is mostly a record of what does not apply. Rests on [[doac-nischa-shah-interview|Shah interview 2025]], the Tilbury pages, [[yang-investing-2026-beginners-guide|Yang 2025]], [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]] and [[fink-2026-chairmans-letter|Fink 2026]].
+The sources agree on a general shape (employer plan up to the match, then an individual sheltered account, then a taxable account) and fill it in only for the US and the UK. That shape comes from US and UK creators and is repeated between their videos, so it should not be assumed to carry over to another country's system. For the wiki's owner the page is mostly a record of what does not apply. The one Swiss source with rules, the Act on Direct Federal Tax, shows a different shape for federal tax: private capital gains are tax-free whatever the account, and the relief it gives is a deduction for pension contributions with tax at payout (this page's reading). Rests on [[doac-nischa-shah-interview|Shah interview 2025]], the Tilbury pages, [[yang-investing-2026-beginners-guide|Yang 2025]], [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]] and [[fink-2026-chairmans-letter|Fink 2026]].
 
 ## Gaps
 
@@ -104,6 +105,7 @@ The sources agree on a general shape (employer plan up to the match, then an ind
 - [[financial-order-of-operations]]: where the account step sits in the sequence.
 - [[etfs-for-european-investors]]: tax on funds by country, including the one Swiss statement.
 - [[professional-securities-trading-switzerland]]: the federal rule on capital gains, and when trading counts as a business.
+- [[swiss-direct-federal-tax-act-2026]]: the federal rules on pension contributions, payouts and lump sums.
 - [[funded-pensions]]: the pension systems behind employer accounts.
 - [[capital-market-participation]]: accounts as a policy tool, in Fink's letter.
 - [[monthly-index-fund-investing]]: the strategy the creators run inside these accounts.

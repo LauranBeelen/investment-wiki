@@ -4,7 +4,7 @@ title: Housing as an investment
 aliases: ["rent versus buy", "renting versus buying", "property versus shares", "real estate versus stocks", "house price to income"]
 tags: [housing, real-estate, rent-vs-buy, personal-finance]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 # Housing as an investment
@@ -63,13 +63,22 @@ Fink makes the related point that rising housing costs and tighter lending have 
 - **Crosshill's 7 to 11%** has no source and ignores borrowing, costs and taxes, which he says himself vary by region ([[crosshill-investing-2026-europe|Crosshill 2025]], 05:40).
 - **Absolutes.** Wealth Rebuilds says demand for land "will never fall" and that on a mortgaged rental "your rent will take care of the expenses and mortgage payments" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 08:49–09:20, 10:53). Tilbury introduces property as an asset that "pays you every month you own it" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 47:08). None is supported.
 - **"Predictable."** Shah calls shares "a lot more predictable" than property and later in the same video says markets fall ([[nischa-what-id-buy-2026|Shah Jul 2026]], 05:39, 12:53).
-- **Country.** Shah's flat, stamp duty and the "nine out of 12 regions" are British. Grantham's ratios are for England. Yang's example, Fink's footnote and Hormozi's remark are American. Crosshill speaks to Europe and gives no country data. No source says anything about Swiss house prices, rents, mortgages or the tax treatment of a home.
+- **Country.** Shah's flat, stamp duty and the "nine out of 12 regions" are British. Grantham's ratios are for England. Yang's example, Fink's footnote and Hormozi's remark are American. Crosshill speaks to Europe and gives no country data. No source says anything about Swiss house prices, rents or mortgage terms. On the tax treatment of a home one federal statute is read; see the Switzerland section.
 
 ## In practice
 
 - **Property without buying a building.** Tilbury and Wealth Rebuilds point to REITs, companies that own many properties and trade like shares, and name US and global REIT funds ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 48:11–49:12; [[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 10:21–10:53).
 - **In a budget.** Tilbury wants housing kept to half of the "essentials" share of income, by renegotiating rent, sharing or letting a room ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 23:53–24:24). See [[budget-rules]].
 - **Deposit money.** Savings for a house within one to five years stay out of shares. See [[financial-order-of-operations]].
+
+## Switzerland
+
+One source, the Federal Act on Direct Federal Tax, and only for that tax. It was read for securities, and its articles on property only as far as cited here.
+
+- **Today,** by the version of 2 September 2026. The rental value of a home its owner lives in (*Eigenmietwert*) counts as taxable income ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 139). Against it the owner deducts upkeep, insurance and management costs ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 192), and private debt interest up to taxable investment and property income plus 50,000 francs ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 200). The act speaks of private debt interest in general and does not name mortgages.
+- **As published for 1 January 2029,** not in force on 9 December 2026. The rental value is no longer income ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 981–984). The deductions for upkeep, insurance and management remain for let or leased property only ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 985–988). Private debt interest is deductible only in the ratio of Swiss real estate that the taxpayer does not use themselves to total assets ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). A first-time buyer of a home they live in may deduct interest on it up to 10,000 francs for a married couple and 5,000 francs for others in the first tax year, and the limit falls by a tenth of that maximum every later year ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 1012–1014).
+- **For rent against buy.** The taxed rental value and the interest deduction both belong in the full cost of owning that Shah's comparison asks for, and both change with the 2029 version (this page's reading). No source works the comparison out for Switzerland.
+- **Not in any source:** cantonal and communal taxes on a home, the tax on wealth, tax on the gain when a home is sold, and Swiss prices, rents and mortgage terms.
 
 ## Synthesis
 
@@ -80,7 +89,7 @@ No source in the wiki compares property and shares with data over a common perio
 - Long-run returns on housing against shares from a primary or academic source, by country, with rent and costs counted.
 - A price-to-income series with a named source. Grantham's figures need one, and the ratio could become an indicator page.
 - The studies Shah cites on renting against buying in UK regions.
-- The Swiss case: prices, rents, mortgage rules and how an owner-occupied home is taxed.
+- The Swiss case: prices, rents and mortgage rules, cantonal taxes on a home, and how the change published for 2029 will be applied. The federal rules are in the Switzerland section.
 - A video by Humphrey Yang on renting against buying is captured but not yet ingested, so nothing from it is used here.
 
 ## Related
@@ -92,3 +101,4 @@ No source in the wiki compares property and shares with data over a common perio
 - [[market-bubbles]]: Grantham's wider valuation argument; see also [[jeremy-grantham]].
 - [[nischa-shah]]: her portfolio and the interview title.
 - [[beginner-investing-videos-compared]]
+- [[swiss-direct-federal-tax-act-2026]]: the federal income tax on a home's rental value and on debt interest, today and as published for 2029.

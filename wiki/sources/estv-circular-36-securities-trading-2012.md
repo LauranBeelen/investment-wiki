@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [switzerland, tax, capital-gains, day-trading, leverage, options, official]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Swiss Federal Tax Administration, circular no. 36: when private securities trading counts as a business (2012)
@@ -103,9 +103,9 @@ One more rule applies whoever places the trades. It makes no difference whether 
 
 ## Limits
 
-- **Guidance, not law.** The circular states the administration's practice and its reading of the case law. The statute and the court decisions it cites were not read.
+- **Guidance, not law.** The circular states the administration's practice and its reading of the case law. The statute was read afterwards in its version of 2 September 2026, and a comparison is on [[swiss-direct-federal-tax-act-2026]]: the circular gives the act's rules correctly on every point checked. The court decisions it cites were not read.
 - **Direct federal tax only.** Every provision it cites is from the DBG. Cantonal and communal taxes are not mentioned.
-- **Dated.** July 2012, on case law up to the end of 2011 (para. 1). It was on the list of circulars in force on 9 December 2026. Decisions since 2011 are not in it.
+- **Dated.** July 2012, on case law up to the end of 2011 (para. 1). It was on the list of circulars in force on 9 December 2026. Decisions since 2011 are not in it. The cap on private debt interest in para. 45 follows the act's wording of today; a version of the act published for 1 January 2029, not in force on 9 December 2026, replaces that wording ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989).
 - **No figures outside the test.** How much borrowed money is substantial and what volume of derivatives is large is not quantified. The five conditions are the only numbers.
 - **How the conditions are measured** is not spelled out: for example which purchase a sale is matched against for the six months, or what counts toward the balances at the start of the period.
 - **Only this tax, only this question.** Nothing on what else follows from being classed as self-employed, and nothing on wealth tax, tax on dividends and fund income, or withholding tax.

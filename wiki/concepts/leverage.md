@@ -4,7 +4,7 @@ title: Leverage
 aliases: ["borrowing to invest", "margin", "margin call", "margin debt", "gearing"]
 tags: [risk, debt, margin, property]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Leverage
@@ -60,7 +60,7 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 - **Tier.** Apart from the Buffett lecture (tier 2), one remark by Grantham (tier 3) and one sentence from a regulator's complaint (tier 1, as allegation) and one broker's own margin terms (tier 1 for those terms), every statement is from a tier 4 source.
 - **Self-interest.** The source most favourable to leverage presents fund management as the way to get "mega rich", and his firm raises money for such deals ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 20:43, 24:51).
 - **Country.** Margin terms and mortgage terms differ by broker and by country. Crosshill speaks of Europe in general and gives no terms. Tilbury's offers and examples are for the US and the UK. No source gives terms for Switzerland.
-- **Borrowing changes the tax picture in Switzerland.** For direct federal tax, the administration calls the use of borrowed money the strongest sign that a person trades securities as a business, in which case capital gains are income and not tax-free ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 4 and 6). Its safe harbour requires that the investments are not financed with debt, or that the taxable income from the securities exceeds the debt interest that falls on them ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 13). Private debt interest is deductible only up to gross investment income plus 50,000 francs ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 45). The circular is guidance from 2012 and covers that one tax. See [[professional-securities-trading-switzerland]].
+- **Borrowing changes the tax picture in Switzerland.** For direct federal tax, the administration calls the use of borrowed money the strongest sign that a person trades securities as a business, in which case capital gains are income and not tax-free ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 4 and 6). Its safe harbour requires that the investments are not financed with debt, or that the taxable income from the securities exceeds the debt interest that falls on them ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 13). Private debt interest is deductible only up to gross investment income plus 50,000 francs ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 45). The circular is guidance from 2012 and covers that one tax. The act has the same cap in Art. 33(1)(a), in its version of 2 September 2026, and sets no cap for interest on business debts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 169). A version of the act published for 1 January 2029, not in force on 9 December 2026, drops the cap: private debt interest would be deductible only in the ratio of Swiss real estate that the taxpayer does not use themselves to total assets ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). By this wiki's reading of that wording, a person who owns no such property could deduct no private debt interest, interest on a margin loan included. The act does not say so in those words, and how the administration will apply it is not known. See [[professional-securities-trading-switzerland]].
 
 ## Synthesis
 
@@ -78,7 +78,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 - A margin debt series with a named source, which could become an indicator page.
 - Evidence on the outcomes of investors who borrow to invest.
 - The planned broker's margin requirements by product. Its practice on forced sales, its loan rates and its summary of the US day-trading rules are read; see [[interactive-brokers]].
-- How borrowing against securities or property works for a Swiss resident: the terms, and the tax beyond the federal test on [[professional-securities-trading-switzerland]].
+- How borrowing against securities or property works for a Swiss resident: the terms, and the tax beyond direct federal tax. The federal rules on deducting debt interest, today and as published for 2029, are under "Criticisms and limits"; how the 2029 wording will be applied is open.
 - Leverage through options and other derivatives, which are in the wiki's scope and which no source yet explains.
 
 ## Related
@@ -90,4 +90,5 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 - [[financial-order-of-operations]]: clearing expensive debt before investing.
 - [[day-trading]]: borrowed money in small accounts, and a US rule on them.
 - [[professional-securities-trading-switzerland]]: borrowed money as the strongest sign of trading as a business, for Swiss federal tax.
+- [[swiss-direct-federal-tax-act-2026]]: the federal rule on deducting debt interest, and its replacement published for 2029.
 - [[warren-buffett]], [[mark-tilbury]], [[ross-cameron]].

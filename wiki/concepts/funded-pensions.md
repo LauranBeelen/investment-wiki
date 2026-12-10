@@ -4,7 +4,7 @@ title: Pay-as-you-go and funded pensions
 aliases: ["funded pensions", "pay-as-you-go", "PAYG", "pension reform"]
 tags: [retirement, policy, capital-flows]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-10
 ---
 
 # Pay-as-you-go and funded pensions
@@ -34,7 +34,7 @@ Funded systems create large pools of long-term money that is invested in public 
 
 ## Switzerland
 
-No source yet. The letter does not mention the Swiss pension system, and the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) are not open to a Swiss resident.
+The letter does not mention the Swiss pension system, and the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) are not open to a Swiss resident. The one Swiss source is the Federal Act on Direct Federal Tax, in its version of 2 September 2026, and it has only the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). How the three are organised and funded, and what they pay, is in no source. See [[tax-advantaged-accounts]].
 
 ## Criticisms and limits
 

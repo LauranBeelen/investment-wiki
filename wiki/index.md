@@ -2,7 +2,7 @@
 type: meta
 title: Index
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Index
@@ -19,6 +19,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[estv-circular-36-securities-trading-2012]]: The Swiss Federal Tax Administration's circular no. 36 of 2012, in German: when trading one's own securities counts as a business for direct federal tax. Five conditions under which it never does, and how a case outside them is weighed. Guidance, not the statute; case law up to 2011.
 - [[estv-circular-12-transfer-duty-2011]]: The Swiss Federal Tax Administration's circular no. 12 of 2011, in German, with its schema on derivatives: the securities transfer duty owed when a Swiss securities dealer takes part in a trade, its rates, exemptions and procedure. Guidance, not the statute; nothing on a broker abroad.
 - [[swiss-stamp-duties-act-2024]]: The Swiss Federal Act on Stamp Duties in its version of 1 January 2024, in German, with three provisions of the 2010 version: the statute behind the securities transfer duty. Who counts as a securities dealer, the rates, the exceptions and who is liable. The rules, not the administration's practice; no sentence on a broker abroad.
+- [[swiss-direct-federal-tax-act-2026]]: The Swiss Federal Act on Direct Federal Tax in its version of 2 September 2026, in German, with eight articles of the versions published for 2028 and 2029: the statute behind circular no. 36. Tax-free private capital gains, taxable dividends and fund income, deductions, the 2026 tariff, pension contributions and payouts, the return and penalties. Read in part; federal tax only.
 
 ### Tier 2
 
@@ -74,7 +75,6 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
-- [[swiss-direct-federal-tax-act-2026]]: the Swiss Federal Act on Direct Federal Tax (DBG) as in force on 9 December 2026, in German, with eight articles of the versions published for 2028 and 2029. Read for income from securities; waiting for the owner's reply to the takeaways note.
 
 ## Concepts
 
@@ -121,7 +121,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[classical-chart-patterns]]: Head and shoulders, rectangles and triangles as one futures trader uses them, with what he specifies set apart from what he withholds. Not testable as stated.
 - [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. Two traders' accounts; the conflict with the rule-based view is marked.
 - [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
-- [[professional-securities-trading-switzerland]]: When a Swiss resident's trading of their own securities counts as a business for direct federal tax, so that gains are income: the administration's five-condition test and its weighing outside it, set against the styles on this wiki.
+- [[professional-securities-trading-switzerland]]: When a Swiss resident's trading of their own securities counts as a business for direct federal tax, so that gains are income: the administration's five-condition test and its weighing outside it, the statute's rules on losses and debt interest, set against the styles on this wiki.
 - [[order-book]]: Bid, ask and spread, depth, market makers, routing, dark pools and the list of trades, as one day trader describes them, with one broker's own account of its routing and its data prices. No measurement.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
 - [[backtesting-pitfalls]]: How a test on past prices misleads, one practitioner's checks, and the method lessons from a set of published tests.

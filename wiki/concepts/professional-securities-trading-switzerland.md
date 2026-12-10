@@ -4,14 +4,14 @@ title: Professional securities trading (Switzerland)
 aliases: ["gewerbsmässiger Wertschriftenhandel", "Wertschriftenhändler", "Swiss professional trader status", "private asset management (Switzerland)", "Swiss tax on capital gains", "quasi securities trading"]
 tags: [switzerland, tax, capital-gains, day-trading, leverage, options, trader]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Professional securities trading (Switzerland)
 
 In Swiss direct federal tax, professional securities trading (*gewerbsmässiger Wertschriftenhandel*) is the label for buying and selling securities in a way that counts as self-employment (*selbständige Erwerbstätigkeit*). A person on that side of the line pays income tax on capital gains. A person on the other side, who manages private assets (*private Vermögensverwaltung*), realises them tax-free. This page records where the federal tax administration draws the line.
 
-It rests on one source, the administration's circular no. 36 of 27 July 2012. The circular is guidance and neither the statute nor a court ruling. It covers direct federal tax only, and it rests on case law up to the end of 2011 ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 1). The source is in German; the English renderings are this wiki's.
+It rests on the administration's circular no. 36 of 27 July 2012 and, for the law behind it, on the Federal Act on Direct Federal Tax in its version of 2 September 2026. The circular is guidance and neither the statute nor a court ruling. It covers direct federal tax only, and it rests on case law up to the end of 2011 ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 1). The act was read in part and gives the rules, not how they are applied. Both sources are in German; the English renderings are this wiki's.
 
 ## How it works
 
@@ -20,6 +20,7 @@ It rests on one source, the administration's circular no. 36 of 27 July 2012. Th
 - All income is taxable unless a provision exempts it. One provision does: capital gains from the sale of private assets (*Privatvermögen*) are tax-free ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 3).
 - Income from self-employment is taxable, and it includes all capital gains on business assets (*Geschäftsvermögen*) ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 4).
 - The statute does not define professional securities trading. Parliament tried in 1998 and left the matter to practice and case law ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 5).
+- The act, read in its version of 2 September 2026, has both rules in so many words, in Art. 16(3) and Art. 18(2) ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 75 and 94). Business assets are all assets that serve self-employment "ganz oder vorwiegend" (in English: wholly or mainly) ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 94). The German words for professional securities trading do not occur in the act, as [[swiss-direct-federal-tax-act-2026]] records.
 - Securities in this sense include shares, fund units, bonds, futures and derivatives, with options and swaps named ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 17).
 
 ### Step one: a preliminary test
@@ -56,9 +57,11 @@ Every case outside the test is judged on all its circumstances. Any one sign can
 
 - **Gains are income.** The gain is the proceeds less the cost and the selling costs, and the taxpayer has to prove the cost ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 40).
 - **Losses count too.** Losses on business assets are deductible when they have been recorded, which takes books or at least statements of assets, income and withdrawals ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 41).
+- **For how long a loss counts.** Losses from the seven business years before the tax period can be deducted as far as they could not be used in those years ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 188). A version of the act published for 1 January 2028, not in force on 9 December 2026, makes it ten years and leaves losses from before tax period 2020 under the seven-year rule ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 975 and 979). The act has no carry-forward for losses on private assets.
 - **Per tax period, at the sale.** The securities are business assets in the period in which the signs are met, and the question is assessed when sales happen ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 42–43).
-- **Debt interest.** Private debt interest is deductible up to gross investment income plus 50,000 francs; business debt interest without limit ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 45).
+- **Debt interest.** Private debt interest is deductible up to gross investment income plus 50,000 francs; business debt interest without limit ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 45). The act has the same cap in Art. 33(1)(a) and sets none for interest on business debts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 169). A version of the act published for 1 January 2029, not in force on 9 December 2026, replaces the private cap with a ratio of Swiss real estate that the taxpayer does not use themselves to total assets ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). See [[leverage]].
 - **Advance rulings** are given "nur in eindeutigen Fällen" (in English: only in clear cases) ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 44).
+- **Books.** A self-employed person closes accounts every tax period, encloses them with the return and keeps books and vouchers for ten years ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 274, 593 and 600).
 
 ## Evidence
 
@@ -72,6 +75,7 @@ Every case outside the test is judged on all its circumstances. Any one sign can
 - **The test is a safe harbour and not a definition.** Meeting it settles the matter in the taxpayer's favour. Failing it settles nothing ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 9 and 15).
 - **One tax.** The circular cites only the Federal Act on Direct Federal Tax. It does not mention cantonal or communal taxes, and it says nothing on what else follows from being classed as self-employed.
 - **Its date.** July 2012. It stood on the administration's list of circulars on 9 December 2026, and decisions since 2011 are not in it.
+- **A rule with an end date.** The 50,000 francs in the circular follow the act's wording of today. In the version of the act published for 1 January 2029 that wording is gone ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). The circular predates the change, and whether it will be revised is not known.
 - **A cut both ways.** On the business side losses are deductible ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 41). The circular quotes a Federal Councillor saying this is a risk for the treasury ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 51).
 
 ## Synthesis
@@ -99,6 +103,7 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 - The cost of securities sold ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 40).
 - What borrowed money was used for. Without proof, interest is split in proportion to assets ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 46).
 - On the business side, records of assets and liabilities, income and expenses, and private withdrawals and contributions, complete enough for the authorities to check ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 41).
+- With the return, on either side: "Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden" (in English: lists of all securities, claims and debts) ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 592).
 
 ## Gaps
 
@@ -108,11 +113,12 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 - **How the five conditions are measured:** which purchase a sale is matched against for the six months, what counts toward the opening balances, and how the conditions apply to an account with a foreign broker in other currencies.
 - **Options that are neither a hedge nor a bet,** such as selling calls against shares one holds. The circular speaks only of hedging one's own positions.
 - **Software.** How trades placed by a program on the owner's instructions are looked at.
-- **The rest of Swiss investment tax:** dividends, income kept inside funds, wealth tax and withholding tax. See [[etfs-for-european-investors]] and [[tax-advantaged-accounts]].
+- **The rest of Swiss investment tax.** For direct federal tax, dividends and fund income are on [[etfs-for-european-investors]] and pension saving on [[tax-advantaged-accounts]], both from the act. Wealth tax, the federal withholding tax and cantonal taxes are open.
 
 ## Related
 
 - [[estv-circular-36-securities-trading-2012]]: the source.
+- [[swiss-direct-federal-tax-act-2026]]: the statute behind the circular, with the versions published for 2028 and 2029.
 - [[swiss-securities-transfer-duty]]: the other Swiss levy the wiki has an official source for. Its "securities dealer" is a separate term with its own list in the Stamp Duties Act, and has nothing to do with the test on this page.
 - [[day-trading]], [[low-float-momentum-pullback]]: the style the foreground signs describe.
 - [[leverage]]: borrowed money, the sign the circular calls strongest.

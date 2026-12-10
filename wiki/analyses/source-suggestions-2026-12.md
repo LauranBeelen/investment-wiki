@@ -4,7 +4,7 @@ title: Source suggestions, December 2026
 question: "Which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
 tags: [sources, reading-list, gaps]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-10
 ---
 
 # Source suggestions, December 2026
@@ -97,6 +97,7 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Federal Tax Administration (ESTV). Read on 2026-12-09: circular no. 36 on when private trading counts as a business ([[estv-circular-36-securities-trading-2012]]) and circular no. 12 on the securities transfer duty ([[estv-circular-12-transfer-duty-2011]]). Still to read: circular no. 24 on collective investment schemes and circular no. 15 on bonds and derivatives, both cited by no. 12; the administration's material on how the income of funds is taxed; the official price list of taxable values | 1 | [[etfs-for-european-investors]], [[tax-advantaged-accounts]], [[professional-securities-trading-switzerland]], [[swiss-securities-transfer-duty]] |
 | Federal Social Insurance Office: the three-pillar pension system and pillar 3a limits | 1 | [[tax-advantaged-accounts]], [[funded-pensions]] |
 | The Federal Act on Stamp Duties. Read on 2026-12-09 in its version of 1 January 2024 ([[swiss-stamp-duties-act-2024]]). Still to read for the question on a broker abroad: the ordinance on stamp duties (SR 641.101), the Banking Act's definition of a bank, and any publication of the administration on the transfer duty later than circular no. 12 of 2011 | 1 | [[swiss-securities-transfer-duty]]: a source that says outright what the statute's wording implies |
+| The Federal Act on Direct Federal Tax. Read in part on 2026-12-10 in its version of 2 September 2026 ([[swiss-direct-federal-tax-act-2026]]). Still to read: the Federal Council's ordinance on tied self-provision, for forms and amounts; the Withholding Tax Act; the federal act that harmonises cantonal taxes, for wealth tax and cantonal income tax; and what the administration publishes on the 2029 change to debt interest | 1 | [[tax-advantaged-accounts]], [[etfs-for-european-investors]], [[leverage]], [[housing-as-an-investment]] |
 | Federal Supreme Court decisions on professional securities trading since 2011, starting from those the circular cites (2C_868/2008, 2C_766/2010, 2C_385/2011). Added 2026-12-09 | 1 | [[professional-securities-trading-switzerland]]: whether practice has moved since 2012 |
 | The tax administration of the owner's canton: its guidance on professional securities trading and on tax on investment income and wealth. Added 2026-12-09 | 1 | [[professional-securities-trading-switzerland]], [[tax-advantaged-accounts]]: cantonal taxes, which the federal circular does not cover |
 | A Swiss broker's price list and tax information, for how the transfer duty reaches a client's statement. Added 2026-12-09 | 1 for its own terms | [[swiss-securities-transfer-duty]] |
