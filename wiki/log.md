@@ -634,3 +634,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Recorded as printed: a garbled sentence on the rate in the first remark, and one web address divided at a line end after a hyphen, which is kept.
 - Read in full.
 - Not filed: the takeaways note is with the owner.
+
+## [2026-12-10] ingest | federal sheet on the effects of the agreement with Ireland (status 1 January 2022)
+
+- Filed [[sif-ireland-treaty-effects-2022]] at tier 1, as the owner confirmed, with its limits: an old date, a disclaimer, a Swiss account of Irish law, a main point that is hedged with no exception named, nothing on funds and loose editing.
+- [[withholding-tax]]: a new section on Ireland (an Irish tax on dividends of 25 percent that Irish law does not levy where the recipient is resident in a treaty state; as a rule nothing from a Swiss resident and then no Swiss credit; 15 under the agreement where the tax is levied; Irish forms, no time limit given); the row for Ireland and Luxembourg split in two and Ireland's rewritten; one reading under "In practice"; gaps and criticisms updated.
+- Conflict recorded, as the owner agreed, on [[withholding-tax]], on the sheet's page and on the treaty overview's page: the overview's note for eight states says Ireland levies no tax at source, and the sheet has a tax of 25 percent that is not levied on residents of treaty states. The sheet is named the stronger source on the detail; the overview is the newer. For the ordinary dividend to a Swiss resident the two agree.
+- Carried as the wiki's own reading: what the table's pairs of figures mean, and that where 25 percent was deducted 10 points are for a refund in Ireland and 15 for the Swiss credit.
+- The fund question stays a gap: the sheet has nothing on funds set up in Ireland.
+- Pointer on [[interactive-brokers]]. Overview, index and suggestions updated.
+- Next, as the owner agreed: the federal sheet on the agreement with Luxembourg.
