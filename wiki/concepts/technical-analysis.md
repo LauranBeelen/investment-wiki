@@ -4,7 +4,7 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Technical analysis
@@ -26,6 +26,8 @@ Mark Tilbury gives the same short list for beginners: trend, support and resista
 
 One creator tutorial builds a full setup from three of these tools: swing structure to define the trend, a broken support or resistance level as the place to trade, and a double top or bottom as the trigger ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11). It is the only source in the wiki that states an entry, a stop and a target together, and it shows no test. See [[pullback-to-broken-swing-level]].
 
+A second creator's beginner course builds another from three: the 200-period moving average as the test of trend, support, a trend line or a moving average as the "area of value", and a reversal candle as the trigger ([[rayner-stock-trading-course|Teo course 2019]], 58:48–1:00:22). It states an entry and a size rule and no exit, and its author says the charts are chosen. See [[trend-pullback-with-candle-trigger]].
+
 ### Candlestick charts, in a day trader's book
 
 Ross Cameron's book of 2024 has a chapter on candlesticks, the chart he says day traders use most ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:31:11). It is a glossary of shapes and what each is said to mean. It is tier 4, and no evidence is offered for any shape.
@@ -37,6 +39,8 @@ Ross Cameron's book of 2024 has a chapter on candlesticks, the chart he says day
 
 The last statement is the reverse of Grimes's standard below, that a level "can't be both really important and invisible" in data. Grimes is the stronger source, tier 3 with published tests against an untested list.
 
+A second creator teaches four of the same shapes as entry triggers: the hammer and the bullish engulfing pattern to buy, the shooting star and the bearish engulfing pattern to sell ([[rayner-stock-trading-course|Teo course 2019]], 54:42–57:47). He buys at the open of the next candle, where Cameron waits for the next candle to break the hammer's high ([[rayner-stock-trading-course|Teo course 2019]], 1:01:53). He warns: "you don't just want to blindly trade them" ([[rayner-stock-trading-course|Teo course 2019]], 58:18). He shows no count for any shape, and no source in the wiki tests one.
+
 ## Evidence
 
 The creator videos show none. Two practitioners describe tests in interviews, and one of them, Adam Grimes, publishes result tables on his blog. A third, Peter Brandt, describes fifty years of practice and no test.
@@ -45,6 +49,7 @@ The creator videos show none. Two practitioners describe tests in interviews, an
 - Statements that most short-term traders lose are just as unsupported. One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
 
 - The tutorial with the full setup shows three winning examples and claims about 50% winners at two to one, from its author's own trading and with no sample ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 31:18, 40:37). He says of chart examples on YouTube that people cherry-pick them and "i do it too" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 11:58).
+- The beginner course shows five charts and says outright that they were picked: "all the charts that i'm sharing with you right now they are cherry pick i repeat they are cherry picks" ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). It gives no win rate at all.
 - Grimes says of day traders that "the statistics overwhelmingly say you're not going to make money", and names no statistics ([[rayner-adam-grimes-interview|Grimes 2023]], 1:40:31). See [[day-trading]].
 - A tester of trading rules says that when he began checking what he read in magazines and on websites, around 2000, a lot of it "really didn't test out" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 22:47). He goes on to describe families of price-based rules that he says do pass his tests, on [[mean-reversion-trading]] and [[trend-following-and-breakouts]]. He gives neither the rules nor the results.
 
@@ -72,6 +77,8 @@ The patterns he does trade are on [[price-action-patterns]]. He says they cannot
 > The glossary video presents moving averages and Fibonacci retracement as levels where price tends to turn, and calls one Fibonacci level "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). Tilbury lists moving averages among a beginner's tools ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 28:29). Grimes says his tests found no edge in either ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57, 1:58:15).
 >
 > Grimes is the stronger source: tier 3 against tier 4, and he describes tests where the videos assert. He also earns his living teaching chart reading, so the statement costs him something. For moving averages his blog posts now supply the tests: in his data no average is special, and the small effect around one in stocks is mean reversion that appears just as well without the average ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 11–13). See [[moving-averages]]. For Fibonacci levels his posts show where about 82,000 market pullbacks ended, with no clustering at the ratios and the same picture in randomly generated prices ([[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], paras. 9–12). See [[fibonacci-levels]]. That covers where pullbacks stop, not whether trading the levels pays.
+>
+> A beginner course of 2019 is a fourth voice on the videos' side. Its author likes "to use the 50ma" as a place to buy and shows a chart where price tends to "bounce off the 50" ([[rayner-stock-trading-course|Teo course 2019]], 51:04). He says his charts are chosen ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). It is tier 4 and changes nothing in the weighing. In 2023 the same man tells Grimes that Grimes was "instrumental" to his development as a trader ([[rayner-adam-grimes-interview|Grimes 2023]], 00:00).
 >
 > Two things this conflict does not cover. Cesar Alvarez uses a 200-day average as a switch for the whole market, not as a level to buy at; that question is open and is marked on [[moving-averages]]. And Grimes himself uses Keltner channels, which are drawn around a moving average, to gauge momentum ([[rayner-adam-grimes-interview|Grimes 2023]], 1:25:29–1:26:00).
 
@@ -114,7 +121,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
 - A published test of the classical chart patterns with exact definitions. A candidate is listed on [[source-suggestions-2026-12]].
-- Queued sources that may help: course-style videos from two trading channels. They are listed in [[index]] and have not been read.
+- A test of candle shapes as entry signals. No source in the wiki has one. A candidate is listed on [[source-suggestions-2026-12]].
 
 ## Related
 
@@ -129,6 +136,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 - [[price-action-patterns]], [[discretionary-trading]], [[day-trading]]: one chart trader's patterns, his case for judgment, and the odds of the shortest time frame.
 - [[classical-chart-patterns]], [[peter-brandt]]: a futures trader's use of the classical shapes.
 - [[pullback-to-broken-swing-level]]: a creator's setup with a stated entry, stop and target, kept as an untested idea.
+- [[trend-pullback-with-candle-trigger]]: a second creator's setup, with a trend test and a size rule and no exit, kept as an untested idea.
 - [[moving-averages]]: the uses of one tool and the only tests of it in the wiki.
 - [[fibonacci-levels]]: the claim and the one set of data on it.
 - [[ross-cameron]]: a day trader's candlestick glossary and list of patterns.

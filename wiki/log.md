@@ -663,3 +663,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - The fund question stays a gap: the sheet has nothing on funds set up in Luxembourg.
 - Pointers on [[interactive-brokers]] and on the treaty overview's page. Overview, index and suggestions updated.
 - With this, each state on the owner's list is read for shares held directly. A source on funds was proposed to the owner and is open; no fund was named.
+
+## [2026-12-11] ingest | Rayner Teo, "The Ultimate Stock Trading Course (for Beginners)" (April 2019)
+
+- Filed as tier 4, as the owner approved: creator content from a seller of trading courses, with no test and no record. 97 minutes of automatic captions; slides and charts are not in the capture.
+- [[rayner-stock-trading-course]] written from the queued stub: terms and four orders, fundamentals in outline, a framework of trend (200-period moving average), area of value (support, trend line or moving average) and entry trigger (reversal candle), a size rule of 1% of the account at risk, a worked example and three styles of trading. The author says his charts are picked; there is no rule for selling.
+- New strategy page [[trend-pullback-with-candle-trigger]], status `idea`, as the owner approved. Its trend test, market filter, entry and size rule are exact; the area, the trigger shapes, the stop distance and the exit are open. Compared there with [[pullback-to-broken-swing-level]].
+- Conflicts marked. On [[order-types]]: the course states the loss at a stop as a fixed sum and calls a market order guaranteed; the planned broker's own definitions say neither is. The broker is the stronger source. On [[technical-analysis]] and [[moving-averages]]: the course teaches the 50-period average as a place to buy and the 200 as a trend test; it is added to the existing callouts as a tier 4 voice that changes nothing in the weighing.
+- Also updated: [[rayner-teo]] (what he teaches, what he sold in 2019, the contrast with a guest he credits), [[position-sizing]], [[risk-reward-ratio]], [[short-selling]] (the first outline of the steps in the wiki, tier 4), [[day-trading]], [[trend-following-and-breakouts]], [[backtesting-pitfalls]], [[paper-trading]], [[finance-video-red-flags]], [[value-investing]].
+- The course's claim that stocks with a low price-to-book ratio are proven to outperform is recorded as unsupported and put on [[source-suggestions-2026-12]] as a gap, as the owner agreed, with a candidate source for candle shapes beside it.
+- Overview, index and suggestions updated: 59 sources, 4 videos queued, five strategy pages, all with status `idea`.

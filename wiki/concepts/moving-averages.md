@@ -4,7 +4,7 @@ title: Moving averages
 aliases: ["moving average", "200-day moving average", "50-day moving average", "simple moving average", "SMA", "death cross", "golden cross", "moving average crossover"]
 tags: [trading, technical-analysis, trend-following, backtest]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # Moving averages
@@ -24,6 +24,7 @@ Those posts are the first sources in the wiki that show result tables for any tr
 | The centre of a channel | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:25:29 | Grimes gauges momentum by whether price reaches the outer band of a Keltner channel drawn around an average |
 | A rough measure of trend, for exits | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:49:43–1:50:44, 2:00:03 | Brandt wants price above rising 8-day and 18-day averages while he holds a long trade, and exits half of it when either turns. He withholds the exact rule |
 | A pullback to buy | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 4:17:21–4:17:53 | "Moving average retracements" are on a day trader's list of patterns with "the highest likelihood of resolving in the right direction". Not defined and not tested. Grimes's tests of averages as levels, below, found nothing special |
+| A trend test, a place to buy and a market filter, in one course | [[rayner-stock-trading-course\|Teo course 2019]], 46:25–46:56, 51:04–51:35, 1:35:01 | Buy only above the 200-period average; buy where price comes back to the 50; buy stocks only while the S&P 500 is above its 200-day average. Charts chosen by the author, no test. See [[trend-pullback-with-candle-trigger]] |
 
 ## What the tests show
 
@@ -78,9 +79,10 @@ He repeated one rule from an academic paper by Brock, Lakonishok and LeBaron: tr
 
 ## Synthesis
 
-Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-interview]] and [[rayner-cesar-alvarez-interview]]. This is the wiki's reading, not a source's.
+Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-interview]] and [[rayner-cesar-alvarez-interview]], with [[rayner-stock-trading-course]] for what a course teaches. This is the wiki's reading, not a source's.
 
 - **As a level and as a crossover signal, the only tests in the wiki find nothing.** The creator videos that teach these uses show no test at all. This is as settled as anything in the wiki's trading pages, which is not very: one author, no costs, no replication.
+- **One course teaches both contested uses on charts its author chose.** Rayner Teo's beginner course of 2019 buys where price returns to the 50-period average and uses the 200 as the test of trend, for a stock and for the index ([[rayner-stock-trading-course|Teo course 2019]], 51:04, 46:25–46:56, 1:35:01). He says the charts are "cherry picks" ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). It is tier 4 and adds a voice, not evidence. As a level, it stands against the tests above. As a trend test, it sits on Alvarez's side of the conflict below.
 - **As a switch for the whole market, the question is open.** The one table leans the switch's way, with a higher return and a much lower volatility above the average. Its author says the return gap is indistinguishable from chance. Both can be true: a p-value of 0.39 means the data cannot rule out luck, not that the gap is zero.
 - **The table does not test a switch.** It sorts days. It does not simulate holding the index above the average and cash below, with trading costs, dividends and interest on the cash.
 - **Volatility is the part nobody argues about.** 12.3% against 22.2% is a large difference and Grimes does not discuss it. Whether lower volatility is worth a possibly lower return is a different question from whether the average predicts returns.
@@ -90,6 +92,8 @@ Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-in
 > Cesar Alvarez keeps a 200-day moving average rule on an index fund as one of his strategies and as the fallback if his others stop working ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:25:55, 1:56:23). Adam Grimes writes that there is "no strong effect from price crossing the 200 day moving average" and "really appears to be no effect at all" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 18).
 >
 > Neither is clearly stronger. Both are tier 3. Grimes shows a table and Alvarez shows nothing, but Grimes's table does not test the rule Alvarez describes, and its figures lean Alvarez's way. Alvarez himself calls the rule "brain dead" and uses it as a low bar, not as an edge. What would settle it is a simulation of the rule with costs, or published research on trend rules for indexes; see "Gaps".
+>
+> A third voice adds no evidence. A beginner course of 2019 teaches the rule for single stocks and for the index, and says it keeps a trader on the right side of the market "more often than not" ([[rayner-stock-trading-course|Teo course 2019]], 47:26, 1:35:01). It is tier 4, shows no count, and its author says his charts are chosen.
 
 ## Criticisms and limits
 

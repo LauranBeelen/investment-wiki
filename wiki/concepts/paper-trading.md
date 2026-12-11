@@ -4,7 +4,7 @@ title: Paper trading
 aliases: ["paper account", "paper trading account", "trading simulator", "simulated trading", "demo account", "paper track record"]
 tags: [trader, testing, simulators, brokers, day-trading]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Paper trading
@@ -51,6 +51,7 @@ Ross Cameron sells day-trading courses and a simulator. See [[ross-cameron]].
 
 - **Cameron in 2016.** The simulator shows whether the last 30 days would have been profitable with real money, and after two such months "you're ready to transition to real money" ([[cameron-level-2-market-data|Cameron Dec 2016]], 52:32).
 - **Cameron in 2024.** One simulated trade a day until "five or six green weeks in a row", then real money ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:22:03–4:22:34, 4:24:42).
+- **Teo in 2019.** "do it on demo paper trade first", and move to the live market once confident ([[rayner-stock-trading-course|Teo course 2019]], 1:24:45). He sets no test for being ready.
 - **A tutorial on a trading agent** lists paper trading first and real money in phases among its guardrails, then runs on an account that was already live ([[herk-claude-24-7-trader|Herk 2026]], 07:42, 13:25). See [[llm-trading-agents]].
 - **Firms that charge for the trial.** Peter Brandt warns about firms that offer to fund traders: the applicant pays a monthly fee to trade a paper account on trial ([[rayner-peter-brandt-interview|Brandt 2024]], 59:35–1:00:06). See [[investment-industry-incentives]].
 

@@ -2,7 +2,7 @@
 type: meta
 title: Index
 created: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Index
@@ -80,12 +80,12 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[cameron-how-to-day-trade-audiobook]]: Ross Cameron's book "How to Day Trade: The Plain Truth", read aloud, April 2024. A stock screen, twenty risk rules and his own history. No entry, stop or target, and it closes with a membership pitch.
 - [[cameron-level-2-market-data]]: Ross Cameron on the order-book display, order routing, dark pools and halts, December 2016, with recordings of five of his own winning trades. States an entry and a stop. Says it is a partial lesson, and ends in a pitch for his simulator.
 - [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, about $65,000, January 2021. Size raised to recover, a broker-held loss limit he had gone round, positions too large to sell at once. He calls his strategy sound. Unverified and from memory.
+- [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, April 2019. Terms and orders, a framework of trend, pullback and candle trigger, and 1% of the account at risk per trade. Charts picked by the author, no rule for selling, no test.
 
 ### Queued
 
 Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
-- [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, 2019.
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
@@ -146,7 +146,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[trend-following-and-breakouts]]: Buying new highs or stocks above a moving average, with exits and ranking as one practitioner recalls them, and breakouts from chart patterns as a futures trader describes them.
 - [[position-sizing]]: How much per trade. Equal sizes, size as the risk control, risk per trade as a share of capital, and the limits different sources use.
 - [[risk-reward-ratio]]: What a trade is meant to make against what it may lose, and the win rate that requires. One seller's arithmetic and four traders' own figures, none with a record.
-- [[short-selling]]: What trading short is like, from one practitioner. Mechanics and costs are a gap.
+- [[short-selling]]: What trading short is like, from one practitioner, and the steps as one creator outlines them. Costs and the broker's side are a gap.
 - [[volatility-funds]]: Funds that follow the VIX up or in reverse. One trader's use of them and his warnings.
 - [[withholding-tax]]: Tax taken at source from dividends and interest. Switzerland's own, from its act: what is taxed, the rate, and how a resident gets it back. Tax withheld abroad: what the treaties permit each of the owner's markets, how the excess is reclaimed, and how Switzerland credits the rest, up to the Swiss tax on that income, with the form and the tax administration's worked example. What is deducted in fact is covered for the United States, from a federal sheet of 2020 and the broker's own pages, for Germany, from a federal sheet of 2023 and a leaflet of 2024 with the reclaim procedure, for the United Kingdom, from a federal sheet of 2025, for France, the Netherlands, Ireland and Luxembourg, from federal sheets of 2022, and for Japan, from a federal sheet of 2023. What a fund set up in Ireland or Luxembourg loses on the dividends it receives is a gap.
 - [[llm-trading-agents]]: How an LLM trading agent is wired, why the one example proves nothing, and this project's rules against its settings.
@@ -174,7 +174,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[peter-brandt]]: Futures trader who uses classical chart patterns; what he says about sizing, stops and decay, and why his record is still a claim.
 - [[ross-cameron]]: Day trader and founder of Warrior Trading, which sells day-trading courses. The US regulator's case of 2022 against them, what the order bars and what the company told its customers. His own account of the business, his results and his rules, from four of his own recordings, 2016 to 2024, including his account of his largest losing day.
 - [[larry-connors]]: Trading educator and publisher of mean reversion strategies, known here only at second hand.
-- [[rayner-teo]]: Trading creator and interview host; three interviews read, one video queued.
+- [[rayner-teo]]: Trading creator and interview host; three interviews and his own beginner course read.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
 - [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
 - [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.
@@ -198,6 +198,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[strategy-rotation-by-recent-performance]]: Trade only the recently best of a list of strategies. Status `idea`; the ranking formula and the strategies are not given.
 - [[pullback-to-broken-swing-level]]: Enter on a double bottom where price returns to a level the trend broke. Status `idea`; from a tier 4 tutorial, untested, and the trend step is not yet a rule.
 - [[low-float-momentum-pullback]]: Buy the first new high after a pause in a small company's share that is up on news. Status `idea`; one course seller's screen, entry and stop from two recordings, untested and not yet precise enough to code.
+- [[trend-pullback-with-candle-trigger]]: Buy a stock above its 200-period moving average when a reversal candle appears at support or at a shorter average, with 1% of the account at risk. Status `idea`; from a tier 4 course, untested, and with no rule for selling.
 
 ## Indicators
 

@@ -4,7 +4,7 @@ title: Order types
 aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
 tags: [orders, brokers, execution]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Order types
@@ -17,6 +17,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 
 - Buys now, at the latest available price ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:15). Tilbury compares it to a supermarket: "pay whatever price is on the tag right now" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 39:47).
 - If the market is closed, the order goes through when it opens. US-listed stocks trade 9:30 a.m. to 4:00 p.m. Eastern time, UK-listed stocks 8:00 a.m. to 4:30 p.m. UK time ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:50).
+- A creator's beginner course on trading sets four orders side by side, each with a use and a drawback: the market order, the limit order, the buy stop and the stop loss ([[rayner-stock-trading-course|Teo course 2019]], 25:51–32:32). Of the market order it says "you know for sure that you'll be in the trade okay guaranteed", at the cost of a worse price when the share moves fast ([[rayner-stock-trading-course|Teo course 2019]], 26:22). See the conflict under "When a stop or an order does not hold".
 
 ### Limit order
 
@@ -59,6 +60,7 @@ A stop order is an instruction to send a market order once the price reaches a s
   - **Break-even fast.** His "driving ambition" is a stop at his entry price within a week, and on half of each trade within a day or two ([[rayner-peter-brandt-interview|Brandt 2024]], 1:27:16, 1:35:40).
   - **A time exit.** Any trade showing a loss on Friday is closed before the weekend ([[rayner-peter-brandt-interview|Brandt 2024]], 1:28:17).
 - A creator's trend-continuation setup enters at the close of a confirming candle and puts the stop below the low of a double bottom. In one example the stop sits a further average true range lower, which he describes as the average movement of the last 14 candles ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 35:27–36:00, 38:35–39:06). See [[pullback-to-broken-swing-level]].
+- A second creator's setup buys at the open of the candle after a reversal candle, with the stop "a distance below" that candle's low. The distance is not given ([[rayner-stock-trading-course|Teo course 2019]], 1:01:53). His buy stop is an order that buys only once the price has risen to a set level, used to enter a breakout, with the risk that the price falls straight back ([[rayner-stock-trading-course|Teo course 2019]], 28:57–30:29). See [[trend-pullback-with-candle-trigger]].
 - Ross Cameron, a day trader who sells courses, sets a maximum loss before every trade. His book says four things about stops ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]]). The amounts are on [[position-sizing]].
   - **Where it goes.** A stop "should not be arbitrary or based on a hunch". It sits at "a recent level of support or resistance" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:52:21). How to find such levels "goes beyond the scope of this book".
   - **Resting orders for those who cannot sell.** A trader who cannot bring himself to take a loss by hand can leave an automatic stop order with the broker ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:00:37–3:01:07).
@@ -90,6 +92,11 @@ One day trader's account, at tier 4, of three ways an order fails to do what it 
 - **Orders that never fill.** In fast shares some of his buy orders were not executed at all "because the market jumped over my order", and those included some of what would have been the best trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:06:53).
 
 The last two are why his automated system failed after a good backtest. See [[backtesting-pitfalls]]. Brandt says of futures that news can make a market cascade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:46:06).
+
+> [!warning] Conflict
+> A beginner course tells its viewers that with the right number of shares, if the stop is hit, "you will lose a thousand dollars on the trade which is one percent of your trading account" ([[rayner-stock-trading-course|Teo course 2019]], 1:22:42). It also calls a market order a way to be in the trade "guaranteed" ([[rayner-stock-trading-course|Teo course 2019]], 26:22). The broker planned for the trader says of its own orders that a stop order "is not guaranteed a specific execution price and may execute significantly away from its stop price" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2841), and that a market order "may increase the likelihood of a fill" while it "provides no price protection" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2811).
+>
+> The broker is the stronger source. It describes its own orders, which makes it tier 1 for them, against a tier 4 lecture that simplifies for beginners. The course's arithmetic gives the planned loss. The actual loss can be larger when the price jumps past the stop, as with the halts above.
 
 ### One broker's own definitions
 

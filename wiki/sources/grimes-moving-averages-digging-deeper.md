@@ -109,5 +109,6 @@ Excess return in basis points (table 16.17, after para. 12):
 ## Feeds into
 
 - Concepts: [[backtesting-pitfalls]], [[mean-reversion-trading]], [[moving-averages]], [[technical-analysis]]
-- Entities: [[adam-grimes]]
+- Entities: [[adam-grimes]], [[rayner-teo]]
+- Strategies: [[trend-pullback-with-candle-trigger]]
 - Analyses: [[source-suggestions-2026-12]]

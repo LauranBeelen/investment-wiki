@@ -4,12 +4,12 @@ title: Short selling
 aliases: ["shorting", "short position", "going short"]
 tags: [trading, risk, short-term]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Short selling
 
-Betting that a stock will go down ([[tilbury-next-recession|Tilbury 2024]], 12:59). No ingested source explains the mechanics of borrowing and selling shares. What the wiki holds is one practitioner's account of what trading short is like, and one creator's passing remark.
+Betting that a stock will go down ([[tilbury-next-recession|Tilbury 2024]], 12:59). The only explanation of the mechanics in the wiki is a creator's, in a beginner course, and it is an outline. Beyond that the wiki holds one practitioner's account of what trading short is like, and what two creators say in passing.
 
 ## What sources say
 
@@ -31,6 +31,15 @@ Ross Cameron, a day trader who sells courses, treats shorting as something to pu
 - **Short sellers talk their position.** They "will trash a stock" in interviews, on social media and in chat rooms, because they gain if it falls ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:24:14).
 - **A forced exit, seen from the buying side.** In a video of 2016 he describes a share that is up 100% on the day. Those who sold it short the day before are "down big time" and start to buy back, and "their broker may even be covering for them because they've hit a margin call", buying at whatever price is offered ([[cameron-level-2-market-data|Cameron Dec 2016]], 31:15). That buying adds to the other buyers and can produce "extreme moves parabolic moves" ([[cameron-level-2-market-data|Cameron Dec 2016]], 31:45). He trades on it. See [[low-float-momentum-pullback]].
 
+Rayner Teo's beginner course is the one source that says how a short sale is done. It is tier 4.
+
+- **The steps.** The trader borrows shares from the broker and sells them. Later he buys the same number in the market and returns them. If the price fell in between, the difference is his profit; if it rose, it is his loss ([[rayner-stock-trading-course|Teo course 2019]], 18:37–20:40).
+- **The broker does the handling.** The trader does not see the borrowing and the proceeds as separate steps ([[rayner-stock-trading-course|Teo course 2019]], 20:10).
+- **The loss** is "technically unlimited" and can exceed the deposit ([[rayner-stock-trading-course|Teo course 2019]], 20:40). That agrees with Alvarez and Cameron above.
+- **Not for his beginners.** His own setup is taught for buying only, since short selling "is more advanced" ([[rayner-stock-trading-course|Teo course 2019]], 59:20).
+
+He says nothing about what borrowing costs, about margin or about a broker closing the position.
+
 Alvarez's answer to the open-ended loss is a smaller position. Cameron's is to stay out at first. Neither gives figures.
 
 ## Evidence
@@ -40,12 +49,12 @@ None beyond Alvarez's own account, which carries no figures, and Cameron's one e
 ## Criticisms and limits
 
 - **A seller's description.** Alvarez's claim that short edges last longer is also an argument for subscribing to his short signals.
-- **Costs are missing.** Neither source mentions what it costs to borrow shares or to hold a short position.
+- **Costs are missing.** No source mentions what it costs to borrow shares or to hold a short position.
 - **Inverse funds are a different thing.** Funds that rise when a market or a volatility index falls do not involve borrowing shares, and have risks of their own. See [[volatility-funds]].
 
 ## Gaps
 
-- How short selling works at a broker: borrowing, fees, margin and forced buy-ins. The pages read from Interactive Brokers' website on 9 December 2026 did not include its pages on borrowing shares. See [[interactive-brokers]].
+- How short selling works at a broker: borrowing, fees, margin and forced buy-ins. The one outline of the steps, above, is a creator's and covers none of these. The pages read from Interactive Brokers' website on 9 December 2026 did not include its pages on borrowing shares. See [[interactive-brokers]].
 - Whether and how a Swiss resident can short US stocks, and how the results are taxed. The federal circular on trading as a business does not mention short sales; see [[professional-securities-trading-switzerland]].
 - Any measured record of a short strategy.
 

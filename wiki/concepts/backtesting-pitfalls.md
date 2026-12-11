@@ -4,7 +4,7 @@ title: Backtesting pitfalls
 aliases: ["backtest", "backtesting", "overfitting", "curve fitting", "look-ahead bias", "out-of-sample testing", "strategy verification"]
 tags: [systematic, testing, trader]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Backtesting pitfalls
@@ -93,6 +93,8 @@ A creator tutorial shows what a setup looks like when it is presented with examp
 - **An outcome shown after an edit.** The one trade presented as live is already open when the recording starts, and its result appears after a cut ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:04–02:35).
 
 A second seller does the same with recordings. Ross Cameron's video of 2016 replays five of his own trades, all profitable, taken "at some point over the last few months" ([[cameron-level-2-market-data|Cameron Dec 2016]], 28:09). One of his rules rests on "I know statistically that we get a quick snap", with no count ([[cameron-level-2-market-data|Cameron Dec 2016]], 39:05). See [[low-float-momentum-pullback]].
+
+A third says it of himself. Rayner Teo's beginner course shows five charts for its setup and tells the viewer: "i've purposely picked those charts right that show see you winning trades because i find that it's easier to explain the concept" ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). He points out one losing signal ([[rayner-stock-trading-course|Teo course 2019]], 1:05:29). Saying so does not turn the examples into a test. See [[trend-pullback-with-candle-trigger]].
 
 ## A backtest that assumed every order filled
 

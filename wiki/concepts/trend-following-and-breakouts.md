@@ -4,7 +4,7 @@ title: Trend following and breakouts
 aliases: ["trend following", "breakout trading", "momentum trading"]
 tags: [trading, systematic, momentum]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-11
 ---
 
 # Trend following and breakouts
@@ -63,6 +63,8 @@ He does not state the rule. The usual reading, hold the fund while its price is 
 A second practitioner bears on this. Adam Grimes says there is "no statistical edge to a moving average" and that he has not entered a trade at one in 15 years ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57–1:10:28). He is speaking of a moving average as a level to buy at on a single chart. Alvarez uses one as a switch for the whole market, which is a different claim, and the Grimes interview does not address it. The conflict over moving averages as levels is on [[technical-analysis]].
 
 His blog gives the one table the wiki has on the switch itself. From 1961 to 2014 the S&P 500 returned an annualized 11.0% on days above its 200-day average and 2.1% on days below, with standard deviations of 12.3% and 22.2%. He calls the gap in returns statistically insignificant and says it has faded in recent decades, which he does not show ([[grimes-200-day-moving-average|Grimes Oct 2014a]], paras. 11–14, table). The table sorts days; it does not simulate the rule Alvarez describes. The two men's statements are set against each other on [[moving-averages]].
+
+A creator's beginner course states the rule outright, for someone picking stocks: "if the s p 500 is above the 200 day moving average then you look to be a buyer", and below it hold cash ([[rayner-stock-trading-course|Teo course 2019]], 1:35:01). It is tier 4 and comes with no test. The same course describes buying a breakout as buying high to sell higher, without rules ([[rayner-stock-trading-course|Teo course 2019]], 10:21–10:53). Its own setup is on [[trend-pullback-with-candle-trigger]].
 
 ## Evidence
 

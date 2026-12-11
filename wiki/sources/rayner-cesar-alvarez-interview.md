@@ -172,6 +172,6 @@ A recorded conversation. No chart, table, backtest or account statement is shown
 
 - Concepts: [[backtesting-pitfalls]], [[discretionary-trading]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[llm-trading-agents]], [[mean-reversion-trading]], [[moving-averages]], [[order-types]], [[position-sizing]], [[short-selling]], [[strategy-decay]], [[systematic-investing]], [[technical-analysis]], [[time-in-the-market]], [[trend-following-and-breakouts]], [[volatility-funds]]
 - Entities: [[cesar-alvarez]], [[larry-connors]], [[rayner-teo]]
-- Strategies: [[strategy-rotation-by-recent-performance]]
+- Strategies: [[strategy-rotation-by-recent-performance]], [[trend-pullback-with-candle-trigger]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: the stock and bond rotation as a strategy of its own; options that expire the same day; his comparison of 1999 with 2020.

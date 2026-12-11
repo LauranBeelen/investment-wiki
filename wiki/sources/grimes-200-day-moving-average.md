@@ -94,4 +94,5 @@ S&P 500 cash index against its 200-day simple moving average, 1961 to October 20
 
 - Concepts: [[backtesting-pitfalls]], [[moving-averages]], [[strategy-decay]], [[trend-following-and-breakouts]]
 - Entities: [[adam-grimes]]
+- Strategies: [[trend-pullback-with-candle-trigger]]
 - Analyses: [[source-suggestions-2026-12]]

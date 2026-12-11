@@ -4,7 +4,7 @@ title: Day trading
 aliases: ["day trader", "intraday trading", "swing trading", "swing trader"]
 tags: [trading, risk, behaviour]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Day trading
@@ -42,6 +42,8 @@ A creator who sells day-trading education frames it differently:
 - His book of the same year puts the odds more strongly. It sets out to describe "how very hard it is to become a good day trader" and says a reader's chances of long-term success are "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). Its reasons why most people fail are wrong impressions, unwillingness to put in the time, and lack of aptitude ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:28:04). It gives no figure and no source.
 - In 2016, before the regulator's case, he put a number on it: "inevitably 90% of Traders will fail", for lack of "the strategy the framework and the support". He gave no source, and went on: "all you have to do is focus on your metrics" ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33–54:04).
 - In January 2021, on the day of his largest loss: "Trading is not easy. Trading even for someone who's been doing it for a long time can be very difficult" ([[cameron-biggest-red-day|Cameron Jan 2021]], 01:47). He lost about $65,000 that day against a goal of $10,000 ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50, 52:50). See [[cameron-rules-against-practice]].
+- Rayner Teo, who sells trading courses, sets day trading beside two slower styles in a beginner course. For it: "you can actually you know be profitable on most months right if you're good at it", and a living can be made. Against it: stress, hours at the screen, and a year of salary given up if it fails ([[rayner-stock-trading-course|Teo course 2019]], 1:26:18–1:26:49). Earlier in the course he says short-term traders make "two percent four percent five percent a month" and that this "is possible" ([[rayner-stock-trading-course|Teo course 2019]], 05:43–06:15). He shows no record for either statement.
+- In the same course a swing trader holds for days to weeks on charts of one hour to one day, and a position trader for weeks to years on daily and weekly charts ([[rayner-stock-trading-course|Teo course 2019]], 1:26:49–1:29:54).
 
 ### One seller's stock screen
 

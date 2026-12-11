@@ -4,7 +4,7 @@ title: Position sizing
 aliases: ["equal weighting", "position limits", "Kelly formula", "risk parity", "bet size"]
 tags: [trading, systematic, risk, trader]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Position sizing
@@ -45,6 +45,13 @@ Peter Brandt, a futures trader, does size the unit. On a $1,000,000 account he w
 - He states that a trader who risks 4% of capital on a trade will go broke, however good, and attributes this to probability theory ([[rayner-peter-brandt-interview|Brandt 2024]], 1:06:22). See "Criticisms and limits".
 - His results have the opposite shape to the one Grimes aims for. He is wrong on 45% to 50% of trades, and 10% to 15% of them produce 80% to 90% of the year's net profit ([[rayner-peter-brandt-interview|Brandt 2024]], 1:21:01, 1:41:23–1:42:27).
 - After entry he cuts the amount at risk as fast as he can. See [[order-types]] and [[classical-chart-patterns]].
+
+Rayner Teo's beginner course teaches the same calculation for shares, at tier 4. Risk 1% of the account, and divide that sum by the distance from entry to stop to get the number of shares ([[rayner-stock-trading-course|Teo course 2019]], 1:15:27–1:15:59, 1:18:02).
+
+- With $100,000 and an entry at $100, a stop at $80 gives 50 shares, a stop at $90 gives 100 and a stop at $50 gives 20 ([[rayner-stock-trading-course|Teo course 2019]], 1:14:57–1:17:01).
+- He says most traders risk 1% to 2%, and that half a percent is fine ([[rayner-stock-trading-course|Teo course 2019]], 1:18:02).
+- His argument is an invented run of ten trades at 50% winners and two to one. A trader who risks half the account each time is gone after two losses, and one who risks 1% ends 5% ahead ([[rayner-stock-trading-course|Teo course 2019]], 1:11:49–1:13:54). He introduces it with "let me prove it to you" ([[rayner-stock-trading-course|Teo course 2019]], 1:11:19).
+- In his worked example the rule buys 500 shares at $47 with a stop at $45. That is a position of $23,500, or 23.5% of the account ([[rayner-stock-trading-course|Teo course 2019]], 1:21:42–1:22:12; this page's arithmetic).
 
 ### Size within a day: one day trader's rule
 
@@ -92,6 +99,7 @@ His unit differs from the others on this page. They size a trade against the acc
 |---|---|---|
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 43:00 | 10% a position, 20% a strategy | Rule-based stock strategies, his own account |
 | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:34:01 | 0.6% to 0.8% of capital lost if the stop is hit | Futures, his own account. The size of the position follows from the distance to the stop |
+| [[rayner-stock-trading-course\|Teo course 2019]], 1:18:02 | 1% of the account lost if the stop is hit; 1% to 2% called usual | A creator's beginner course on shares. The number of shares follows from the distance to the stop |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]], 41:40 | An amount small enough to lose without emotion; no figure | A creator's tutorial on a trading setup |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]], 37:41, 39:44 | A quarter of full size until $1,000 ahead on the day; a maximum loss of $5,000 a day | Day trading shares of small companies, his own account. No account size given |
 | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]], 2:59:04, 3:00:06 | A day's loss capped at the day's profit target; one trade's loss at about a quarter of it | Day trading, his own rules. Tied to a daily target and not to the account |
@@ -100,11 +108,11 @@ His unit differs from the others on this page. They size a trade against the acc
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 09:52, 10:22 | About 20% of a portfolio in individual stocks; "closer to 5% if that" for a newer investor | A long-term investor's cap on all stock picks together |
 | [[buffett-lecture-investor-center\|Buffett lecture]], 28:15 | Few and large: a lifetime "punch card" of 20 decisions | Long-term ownership of businesses |
 
-These are not the same question. Alvarez and Herk size individual trades inside a trading account. Brandt limits what a trade can lose if its stop is hit, not how much money is in it, so his figure cannot be set beside theirs: with a stop 5% away from the entry, a loss of 0.7% of capital corresponds to a position of 14% of capital (this page's arithmetic). Cameron limits the size of a day's first trades and what the day can lose, in dollars. Shah caps the whole stock-picking part of a portfolio, which is on [[asset-allocation]]. Buffett argues for concentration, which is on [[value-investing]].
+These are not the same question. Alvarez and Herk size individual trades inside a trading account. Brandt and Teo limit what a trade can lose if its stop is hit, not how much money is in it, so their figures cannot be set beside the others'. For Brandt: with a stop 5% away from the entry, a loss of 0.7% of capital corresponds to a position of 14% of capital (this page's arithmetic). Cameron limits the size of a day's first trades and what the day can lose, in dollars. Shah caps the whole stock-picking part of a portfolio, which is on [[asset-allocation]]. Buffett argues for concentration, which is on [[value-investing]].
 
 ## Evidence
 
-None is shown. Alvarez reports the direction of his tests and no figures. Herk's limits are suggestions in a tutorial, with no test. Shah's and Buffett's are judgments. Brandt describes his own practice and shows no record. Cameron reports a winning streak and figures read from his own screen.
+None is shown. Alvarez reports the direction of his tests and no figures. Herk's limits are suggestions in a tutorial, with no test. Shah's and Buffett's are judgments. Brandt describes his own practice and shows no record. Cameron reports a winning streak and figures read from his own screen. Teo's case for 1% is an invented sequence of ten trades.
 
 ## Criticisms and limits
 
@@ -113,6 +121,8 @@ None is shown. Alvarez reports the direction of his tests and no figures. Herk's
 - **His sizing for shorts rests on what he can bear**, not on a calculation.
 - **"Risk 4% and you go broke" is stated as a law.** Brandt gives no derivation ([[rayner-peter-brandt-interview|Brandt 2024]], 1:06:22). Whether a run of losses ruins an account also depends on how often the trader wins and by how much, which the remark leaves out (unsourced). It is recorded as his rule of thumb. By his own account he risked more than that for years and survived, which he puts down partly to luck ([[rayner-peter-brandt-interview|Brandt 2024]], 1:05:52–1:06:54).
 - **A stop does not cap the loss.** Brandt's limit assumes the stop is filled near its price. He says himself that news can make a market cascade ([[rayner-peter-brandt-interview|Brandt 2024]], 1:46:06). The interview does not discuss a price that jumps past a stop.
+- **The same assumption, taught as fact.** Teo tells beginners that if the stop is hit "you will lose a thousand dollars on the trade which is one percent of your trading account" ([[rayner-stock-trading-course|Teo course 2019]], 1:22:42). The planned broker says a stop order "is not guaranteed a specific execution price and may execute significantly away from its stop price" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2841). The conflict is marked on [[order-types]].
+- **One percent at risk can be a large position.** Teo's own example puts 23.5% of the account into one share, and five such positions would exceed the account (this page's arithmetic). The course sets no limit on the number of open positions or on their total.
 - **Halts.** Cameron gives the mechanism for shares: a halted stock cannot be sold, and "it could reopen far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). See [[order-types]].
 - **A winning streak says nothing about size.** More than 40 winning days in a row is a count. What those days made, against the losing day that ends the run, is not given ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41).
 - **"Statistically" green.** Cameron says that if he keeps 60% to 70% accuracy after an early loss, "over the next 10 trades statistically I'll be able to finish the day green as long as I don't increase my size" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 48:48). Whether a day ends ahead depends on the size of wins and losses as well as their number. On his own figures for losing days, half the trades win and the average loss is more than twice the average win ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06). He makes the claim conditional on staying disciplined, which by his own account is what fails on those days.

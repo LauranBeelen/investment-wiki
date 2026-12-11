@@ -4,7 +4,7 @@ title: Value investing
 aliases: ["Buffett's method", "circle of competence", "quality at a fair price", "cigar butt investing", "20-punch card"]
 tags: [buffett, stock-selection, fundamental-analysis, long-term]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-11
 ---
 
 # Value investing
@@ -118,7 +118,7 @@ This reading rests on the Buffett lecture, compared with Fin Tek 2025, Tilbury S
 
 - Berkshire's annual reports and shareholder letters, including the "economic principles" he points to (30:19) and the report with the Aesop passage (20:53).
 - Benjamin Graham's own writing, for the cheap-stock method Buffett says he started with.
-- Returns: Berkshire's audited record, and studies of value strategies against an index.
+- Returns: Berkshire's audited record, and studies of value strategies against an index. A beginner trading course asserts that stocks with a low price-to-book ratio are "proven" to outperform the market and names no study ([[rayner-stock-trading-course|Teo course 2019]], 39:12). The claim is unsupported here until such a study is read; a candidate is on [[source-suggestions-2026-12]].
 - Buffett's statements on index funds, from a primary source.
 - An official recording or transcript of this talk, to fix its date and the garbled figures.
 - How and why Berkshire came to hold Apple.

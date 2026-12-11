@@ -4,12 +4,12 @@ title: Reward-to-risk ratio
 aliases: ["risk-reward ratio", "profit to loss ratio", "profit loss ratio", "break-even win rate", "R multiple"]
 tags: [trading, risk, systematic, trader]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Reward-to-risk ratio
 
-What a trade is meant to make, set against what it is allowed to lose, together with the share of winning trades that the ratio then requires. Four sources in the wiki use the idea under different names: "profit to loss ratio", "two to one" and "R". None of them shows a record, so this page holds the arithmetic and each trader's own description of his results.
+What a trade is meant to make, set against what it is allowed to lose, together with the share of winning trades that the ratio then requires. Five sources in the wiki use the idea under different names: "profit to loss ratio", "two to one", "R" and the R multiple. None of them shows a record, so this page holds the arithmetic and each trader's own description of his results.
 
 ## How it works
 
@@ -44,6 +44,8 @@ Ross Cameron, a day trader who sells courses, sets it out in his book with one s
 
 Adam Grimes measures every trade in "R", the amount first risked, and states stops and targets as multiples of it ([[rayner-adam-grimes-interview|Grimes 2023]], 1:32:14–1:32:44). See [[position-sizing]] for how the unit is sized.
 
+Rayner Teo's beginner course calls the same unit the R multiple and prefers it to dollars and percent, because those do "not take into consideration your risk per trade" ([[rayner-stock-trading-course|Teo course 2019]], 13:59). His example sets a trade with no stop, $100 at risk for a gain of $50, against one with a $5 stop and a gain of $10, and calls the second the better trade ([[rayner-stock-trading-course|Teo course 2019]], 14:31–17:05). The comparison holds per unit of risk. It does not say which trade was more likely to work (this page's reading).
+
 ### What each source reports
 
 | Source | Ratio | Share of winners | Record shown |
@@ -53,6 +55,7 @@ Adam Grimes measures every trade in "R", the amount first risked, and states sto
 | [[cameron-level-2-market-data\|Cameron Dec 2016]], 49:27 | 2 to 1 planned: "I risk 100 to make 200" | Not stated | None |
 | [[cameron-biggest-red-day\|Cameron Jan 2021]], 46:37, 54:52 | Not stated. His largest winning trade of 2020 was about $120,000 and his largest loser $58,000 | Loses "30% of the time" | Read from his own screen |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]], 40:37 | A target at 2 to 1 | About half | None |
+| [[rayner-stock-trading-course\|Teo course 2019]], 1:11:19–1:11:49 | 2 to 1, in an invented example | Half, in the same example | None. He gives no figure for his own trading |
 | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:34:19, 1:16:04 | Often out of the whole position at 1 R | "A little bit more than 50%" | None in the interview |
 | [[rayner-peter-brandt-interview\|Brandt 2024]], 1:21:01, 1:41:23–1:42:27 | Not stated as a ratio. 10% to 15% of his trades give 80% to 90% of the year's profit | Wrong on 45% to 50% | None |
 
@@ -70,7 +73,7 @@ None. Every figure above is a trader's statement about himself. The arithmetic i
 - **The two numbers pull against each other.** Selling winners early raises accuracy and lowers the ratio, as he says ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:11:35–3:12:38).
 - **No sample size.** He says the ratio and the success rate "will indicate whether a strategy is sustainable" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:45:04–2:45:35), and does not say over how many trades. His own test for a beginner is five or six winning weeks at one trade a day. See [[backtesting-pitfalls]].
 - **"Statistically."** The book compares a run of losses to a salesperson's: "After a string of rejections, a sale statistically is right around the corner" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:37:15). A past run does not change the odds of the next trade (unsourced). A similar claim in his video of 2024 is on [[position-sizing]]. In a video of 2016 he says of one entry "I know statistically that we get a quick snap", and shows no count ([[cameron-level-2-market-data|Cameron Dec 2016]], 39:05).
-- **Three of the four sell courses.** Cameron, Grimes and the author of the Trading Channel tutorial all teach for money. See [[finance-video-red-flags]].
+- **Four of the five sell courses.** Cameron, Grimes, Teo and the author of the Trading Channel tutorial all teach for money. See [[finance-video-red-flags]].
 
 ## In practice
 

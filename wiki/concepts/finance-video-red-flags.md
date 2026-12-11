@@ -4,7 +4,7 @@ title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
 tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Finance video red flags
@@ -30,6 +30,7 @@ A finance video has three layers that can each say something different: the titl
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]] | "Before it's too late" | She says it is not a view that America is doomed (08:18) |
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | "Trading Strategies That Work" | The guest declines to give the rules of any strategy he trades (31:35) |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | "The Only Day Trading Strategy You Will Ever Need"; the description calls it "rules-based and profitable" | He says repeatedly that the trend step cannot be made objective (04:13, 08:21, 18:13, 33:22), and no result is shown |
+| [[rayner-stock-trading-course\|Teo course 2019]] | "The Ultimate Stock Trading Course"; the description promises "A stock trading formula that works" and "high probability trading opportunities" | A framework shown on charts its author calls cherry-picked (1:03:26), with no count of trades, no result and no rule for selling (1:01:53–1:02:25) |
 | [[cameron-why-i-make-youtube-videos\|Cameron Sep 2024]] | "If I'm REALLY a Profitable Day Trader...Why do I Make YouTube Videos?" | He says why he uploads, and that advertising pays him little (14:35). What the courses and memberships earn, which the question implies, is not said |
 | [[cameron-how-to-day-trade-audiobook\|Cameron book 2024]] | "How to Day Trade: The Plain Truth"; chapter 1 says it "is not a thinly disguised sales pitch" (01:04) | A stock screen and risk rules, with no entry, stop or target. Indicators are "beyond the scope of this book" (3:41:36–3:42:07), the plan goes to members (4:19:26), and the close asks for membership (4:29:50) |
 
@@ -56,6 +57,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A "secret checklist" sign-up inserted into someone else's lecture ([[buffett-lecture-investor-center|Buffett lecture]], 08:52).
 - The guest's own funds as the answer to "where should I put $1,000?" ([[doac-cathie-wood-interview|Wood 2025]], 59:24).
 - A mentorship programme with weekly trade alerts, pitched at the end of a strategy tutorial and placed first in its description, which also seeks "500 new or struggling traders" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 43:12–44:14).
+- Two free guides sent to the viewer's email address, offered in the last minute of a beginner course whose description lists three paid programmes ([[rayner-stock-trading-course|Teo course 2019]], 1:36:02–1:36:34, description).
 - Advertisements and videos that lead to a free two-hour webinar, which ends in an offer of programmes at $997 and $4,297 that renew automatically ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 50, 55, 69, 72–73).
 - A two-week trial of the seller's broadcast, software and course chapters, offered in the middle and at the end of a video about why he makes videos, and placed first in its description at $19 ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 22:55, 59:07).
 - A book whose list of necessary equipment matches what the author's company sells: a simulator, scanners, a chat room and a broker guide on the company's site ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:50:56–1:55:05). It opens with an offer of bonus downloads and closes by asking for membership and contact details ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 00:00, 4:29:50–4:30:52).
@@ -102,6 +104,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - A win rate of "a little bit more than 50%", hedge fund clients "whose names you would know" and a correctly called top in gold, with nothing shown and nobody named ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:04, 1:39:28, 2:00:57).
 - The same guest says it of his own field: there are "a lot of people who are claiming to make money who don't actually make money" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:54:36). The mail-order course that started him promised millions from a few hundred dollars, which he calls "essentially scam marketing" ([[rayner-adam-grimes-interview|Grimes 2023]], 21:02).
 - A trade presented as live whose outcome appears after an edit, said to have made "over a couple of thousand dollars", and a win rate near 50% at two to one quoted from the author's own trading ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 02:35, 40:37).
+- Income from trading given as a range with nobody named: "two percent four percent five percent a month", and day traders who are profitable in most months ([[rayner-stock-trading-course|Teo course 2019]], 05:43, 1:26:18).
 - The seller's results shown and the buyers' unknown. Advertising cited "Verified Profits" and the founder's broker statements, while the company's small print said "We do not track the typical results of our current or past students" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32, 37 and 53). The regulator alleged that most of those students lost money ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 82 and 85).
 - Seven years of a seller's own profits recited year by year and called "audited". The captions name no auditor, and the statements are shown only on screen ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31, 30:49–31:20). Nothing is said about buyers' results.
 - A winning streak offered as the result of a rule: more than 40 winning days in a row, with no figure for what the days made ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 37:41).
@@ -158,6 +161,7 @@ This page's reading: a method described this way cannot be shown wrong by a stud
 ### Arithmetic that does not hold
 
 - $1,000 at 4.7% for ten years stated as $475 of interest ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42).
+- $7.93 billion of a company worth $793 billion said to make its buyer a 10% owner, as the captions have it. The division gives 1% ([[rayner-stock-trading-course|Teo course 2019]], 03:08).
 - A return from a price-to-earnings ratio "over 30" to "16 to 20" called "a 50% drop" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41, 08:13).
 - A $60 dividend growing 6% a year said to reach "$17" in ten years, as captioned ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 16:15).
 - "Over the next 10 trades statistically I'll be able to finish the day green", argued from an accuracy of 60% to 70% alone. A day's result also depends on the size of wins and losses, and on his own figures his losing days have losses more than twice the wins ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06, 48:48). See [[position-sizing]].
@@ -169,6 +173,7 @@ This page's reading: a method described this way cannot be shown wrong by a stud
 - The sample is the 23 videos the owner happened to supply. It says nothing about how common each pattern is.
 - The items from the FTC's complaint are allegations about one company, which settled without admitting them. They show that the patterns exist and that a regulator acted on them, and no more.
 - A red flag lowers trust in a claim; it does not make the claim false. Much of the beginner advice in these videos is ordinary and may well be supported by better sources. It is simply not supported by these.
+- Candour is not evidence either. One course says outright that its charts are picked and that losing trades are certain ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). That is more than most of these videos say, and its method is still untested.
 - Higher-tier sources have conflicts too. The Fink letter is written by the head of an asset manager, and the Grantham and Wood interviews each come from a firm with a position to defend.
 - Captions lose everything shown only on screen, including disclosures.
 

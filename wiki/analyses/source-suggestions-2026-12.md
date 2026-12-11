@@ -4,7 +4,7 @@ title: Source suggestions, December 2026
 question: "Which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
 tags: [sources, reading-list, gaps]
 created: 2026-12-08
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 
 # Source suggestions, December 2026
@@ -54,7 +54,7 @@ Queued, with transcripts captured:
 | [[rayner-cesar-alvarez-interview]] | 2:00 | A system tester on which rules survive testing; closest to the systematic approach. Read on 2026-12-08 |
 | [[rayner-adam-grimes-interview]] | 2:06 | A trader who writes about the statistics behind chart patterns. Read on 2026-12-08 |
 | [[rayner-peter-brandt-interview]] | 2:16 | A veteran chart trader on risk and on how often he is wrong. Read on 2026-12-08 |
-| [[rayner-stock-trading-course]] | 1:37 | The channel's full beginner course, as a statement of what is taught |
+| [[rayner-stock-trading-course]] | 1:37 | The channel's full beginner course, as a statement of what is taught. Read on 2026-12-11: a framework of trend, pullback and candle trigger with 1% at risk per trade and no exit, on charts the author says he picked. Kept as the idea page [[trend-pullback-with-candle-trigger]] |
 | [[trading-channel-day-trading-strategy]] | 0:45 | One complete rule set, which could become a strategy page to test. Read on 2026-12-08: the rule set is not complete, and it is kept as the idea page [[pullback-to-broken-swing-level]]. Nothing further from this channel is queued |
 | [[cameron-how-to-day-trade-audiobook]] | 4:31 | His whole method in one place, as a book reading. Read on 2026-12-08: a stock screen and risk rules with no entry, stop or target. The trading plan is kept for members |
 | [[cameron-level-2-market-data]] | 0:55 | Order-book mechanics; relevant to how orders fill. Read on 2026-12-09: a partial lesson by his own account. The mechanics are on [[order-book]], and its entry and stop are on the idea page [[low-float-momentum-pullback]] |
@@ -124,6 +124,8 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Nick Maggiulli, "Just Keep Buying" and his articles | 3 | The one named source in the beginner videos |
 | Morningstar's "Mind the Gap" studies | 2 | [[investor-behaviour]]: fund returns against investor returns |
 | Barber and Odean, "Trading Is Hazardous to Your Wealth" (2000), and the studies of day traders' results | 2 | [[technical-analysis]]: the "most traders lose" claims |
+| Fama and French, "The Cross-Section of Expected Stock Returns" (1992), and later work on whether the effect has lasted. Added 2026-12-11, as the owner agreed | 2 | [[value-investing]]: the claim in [[rayner-stock-trading-course]] that stocks with a low price-to-book ratio are proven to outperform. No ingested source supports or tests it |
+| A published test of candlestick patterns with exact definitions. One candidate, title from memory and to be checked: Marshall, Young and Rose, "Candlestick Technical Trading Strategies: Can They Create Value for Investors?" (2006). Added 2026-12-11 | 2 | [[technical-analysis]] and [[trend-pullback-with-candle-trigger]]: the candle shapes two creators teach as entry triggers, which nothing in the wiki tests |
 | John Bogle, "The Little Book of Common Sense Investing"; Burton Malkiel, "A Random Walk Down Wall Street" | 2 | [[index-funds]] |
 | William Bernstein, "The Four Pillars of Investing"; David Swensen, "Unconventional Success" | 2 | [[asset-allocation]], [[bonds]] |
 

@@ -8,7 +8,7 @@ instruments: [stocks, etfs]
 horizon: intraday to days
 tags: [trading, technical-analysis, trend, pullback, day-trading]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-11
 ---
 
 # Pullback to a broken swing level
@@ -33,6 +33,7 @@ How the wiki's practitioners bear on it:
 
 - Adam Grimes trades pullbacks within a trend as his main trade, by judgment, and says exact rules for them are "impossible" to give ([[rayner-adam-grimes-interview|Grimes 2023]], 56:24–56:56, 1:04:40–1:05:44). See [[price-action-patterns]].
 - Peter Brandt takes the opposite entry, buying the breakout itself with a resting order and not the return to it ([[rayner-peter-brandt-interview|Brandt 2024]], 1:22:33). See [[classical-chart-patterns]].
+- A second creator teaches a setup of the same family: a fall back to support, a trend line or a moving average in a stock that is above its 200-period average, entered on a reversal candle ([[rayner-stock-trading-course|Teo course 2019]], 58:48–1:00:22). The two are set side by side on [[trend-pullback-with-candle-trigger]].
 
 ## Rules
 
@@ -95,6 +96,7 @@ Before a test, the open points under "Rules" have to be settled. How tests misle
 ## Related
 
 - [[trading-channel-day-trading-strategy]]: the source.
+- [[trend-pullback-with-candle-trigger]]: a second creator's pullback setup, compared there.
 - [[price-action-patterns]]: pullbacks as a discretionary trader describes them.
 - [[classical-chart-patterns]]: the breakout entry, and the classical shapes the double bottom belongs to.
 - [[technical-analysis]]
