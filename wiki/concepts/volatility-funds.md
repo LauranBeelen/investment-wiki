@@ -9,7 +9,7 @@ updated: 2026-12-17
 
 # Volatility funds
 
-Exchange-traded funds whose price follows the VIX, an index of expected stock market volatility (unsourced), either upward (long volatility) or in reverse (short volatility). The one source that discusses them is a trader who uses them and warns most people off. No ingested source explains what the VIX measures or how these funds are built. One source read since explains that the price of an option reveals the market's own estimate of how much a share will swing ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 18); it does not mention the VIX. See [[options]].
+Exchange-traded funds whose price follows the VIX, an index of expected stock market volatility that the Chicago Board Options Exchange computes from the prices of options on the S&P 500 ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 14), either upward (long volatility) or in reverse (short volatility). The one source that discusses them is a trader who uses them and warns most people off. What the index measures is on [[volatility]]. No ingested source explains how these funds are built. One source read since explains that the price of an option reveals the market's own estimate of how much a share will swing ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 18); it does not mention the VIX. See [[options]].
 
 ## What the source says
 

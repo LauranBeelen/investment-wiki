@@ -4,7 +4,7 @@ title: Swiss securities transfer duty
 aliases: ["Umsatzabgabe", "Swiss stamp duty", "Swiss stamp tax", "transfer stamp duty", "Stempelabgabe", "Swiss securities turnover tax"]
 tags: [switzerland, tax, stamp-duty, costs, etf, brokers, options]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 # Swiss securities transfer duty
@@ -64,6 +64,7 @@ What a dealer declares for its own client ([[estv-circular-12-transfer-duty-2011
 ### What is outside it
 
 - **Options.** The act taxes a closed list of securities, and options are not on it ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], para. 103). Its list of exceptions names "der Handel mit Bezugsrechten" (in English: trading in subscription rights) and no options ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], para. 126). The administration's list is wider: "Der Handel mit Bezugsrechten, Anrechten und Optionen" (in English: trading in subscription rights, entitlements and options) ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 25). It adds that the issue of and the trade in pure derivatives is in general free of the duty ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 88).
+- **The administration's circular on derivatives says the same.** Options and futures are not taxable securities for the stamp duties, and the transfer duty is owed only where the exercise of an option or the settlement of a future delivers taxable securities ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9). Some packaged products on shares are taxable in the secondary market, among them options with a strike price below half the share's value at issue and a term of more than a year ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 22).
 - **Exercising an option is different.** For a trade that grants a choice, the act lets the duty arise when the trade is fulfilled ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], para. 142). By the circular, exercise can trigger the duty when shares or other taxable securities are delivered, calculated on the exercise price ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 90 and 92). When a standardised option is exercised against an exchange, the exchange's half falls away ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], para. 165) and the dealer still owes the client's half ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 93).
 - **Structured products** have to be checked one by one. The circular's schema sorts them and was captured without its arrows ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 88 and 118).
 - **Money-market paper,** which is debt with a term of 12 months or less ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 31 and 126; [[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 16 and 28).
@@ -88,7 +89,7 @@ The two sources are the statute and the administration's own explanation of it. 
 
 - **Dates.** The act is read as of 1 January 2024; a change passed since and not yet in force would not show. The circular is of March 2011 and stood on the administration's list on 9 December 2026. The rates and the four letters of the list of dealers are the same in both. Two sentences of the act, on banks and central counterparties as dealers and on foreign counterparties, have a wording of 2016 that the circular predates ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 112 and 169).
 - **A dealer's view.** The circular says what a bank or broker declares. What reaches the client's statement is left to the dealer, since the law has no rule on who bears the duty ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 12).
-- **Not complete.** The circular says so of itself ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 1), and it refers to two further circulars, on derivatives and on collective investment schemes, which were not read ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 35 and 88). The ordinance to the act and the Banking Act, whose term for a bank the act borrows, were not read either.
+- **Not complete.** The circular says so of itself ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 1), and it refers to two further circulars, on derivatives and on collective investment schemes. The first has since been read in its version of 2017 ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9), and the second was not read ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 35 and 88). The ordinance to the act and the Banking Act, whose term for a bank the act borrows, were not read either.
 - **No private investor in either.** Neither source addresses a resident who trades through a broker abroad.
 
 ## In practice

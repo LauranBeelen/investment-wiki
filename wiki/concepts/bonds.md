@@ -28,6 +28,8 @@ A bond is a loan to a government or a company that pays a fixed rate of interest
 ### Government and corporate
 
 - Companies issue bonds as well as governments ([[doac-grantham-bubble-warning|Grantham 2026]], 04:40–05:10; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:27). The one comparison in the sources is the host's reading of a 10-year Apple bond at 4.7% beside a 10-year US Treasury at 4.46% ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42). No source explains the difference.
+- **Why the weaker borrower pays more.** Miller, writing in 1990 after a wave of defaults on high-yield bonds: "The high nominal yields, in short, were essentially risk premiums." ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 3). The yield promised is more than the holder can expect once defaults are counted, and debt that ranks behind other debt carries more of the company's risk and pays more ([[miller-nobel-lecture-1990|Miller lecture 1990]], pp. 3–5). He concedes that the record was too short in 1990 to say whether buyers had judged the odds correctly ([[miller-nobel-lecture-1990|Miller lecture 1990]], pp. 3–4). Tier 2, argument with no default rates.
+- **One investor in such bonds.** During 2002 Berkshire's holdings of high-yield bonds "sextupled, reaching $8.3 billion by yearend", and Buffett says he expects occasional large losses in them ([[berkshire-letter-2002|Buffett letter 2002]], p. 15). Of 2008 he writes that the year was "devastating as well for corporate and municipal bonds" ([[berkshire-letter-2008|Buffett letter 2008]], p. 2), while US government bonds rose so far that he speaks of "the U.S. Treasury bond bubble of late 2008" ([[berkshire-letter-2008|Buffett letter 2008]], p. 15).
 - An anonymous video calls government securities "one of the safest ways" to invest, but only those of stable governments with investment-grade credit ratings. It says "the government of any nation is always the last to default" and then gives Greece's 2009 debt crisis as the cautionary case ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 06:13–06:46). Its own example cuts against its absolute.
 
 ### Yields quoted
@@ -84,6 +86,16 @@ All of these are US channels or US dollar funds. No source says whether a reside
 - **As an asset class.** Crosshill names bonds with real estate and stocks as the three largest investment categories in the world, and says the best long-run returns are "a tie between real estate and stocks" ([[crosshill-investing-2026-europe|Crosshill 2025]], 04:39).
 - **Not for the emergency fund.** Tilbury excludes long-term bonds from it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 17:40). See [[financial-order-of-operations]].
 
+### Swiss federal tax on bonds held as private assets
+
+From the tax administration's circular no. 15 of 3 October 2017 (tier 1; guidance for direct federal tax, withholding tax and stamp duties, with no rates and nothing cantonal).
+
+- **Interest is income.** Periodic interest is taxable investment income when it falls due. A discount at issue or a premium at redemption is taxed at redemption ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 7).
+- **Accrued interest** (*Marchzinsen*) received on selling a bond between two interest dates is not taxable income ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 7).
+- **Bonds that pay mostly through a discount.** Where most of the yield at issue is a discount or a redemption premium, which is always so for a zero-coupon bond, each holder is taxed on the whole difference between what was paid and what the sale or redemption brings, in francs. Changes in interest rates and in the exchange rate then become taxable income ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], pp. 4 and 8). Losses on such bonds can be set only against gains on other such bonds in the same tax period ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 8).
+- **A dollar example.** In the circular's third example a holder ends with a loss of 60.60 francs on such a bond although it rose in dollars ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 17).
+- The Swiss tax term for a bond is wider than this page's opening definition: it includes zero-coupon bonds and Treasury bills ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], pp. 3–4).
+
 ## Synthesis
 
 The mechanics (coupon, maturity, a market price that moves against yields) are consistent between Grantham and Tilbury and are not disputed by any source. What the wiki lacks is any measure of the thing bonds are bought for. "Stable", "safe" and "steady" are asserted by Tilbury and Wealth Rebuilds without a figure, and Tilbury himself says bonds and shares can fall together. The practical content is American throughout: Grantham's host, Tilbury and Wealth Rebuilds all point to US Treasuries.
@@ -92,8 +104,8 @@ The mechanics (coupon, maturity, a market price that moves against yields) are c
 
 - Returns and worst falls of government bond funds by maturity, from primary data.
 - What inflation and rising interest rates have done to bondholders, year by year. One paper gives period averages only.
-- Why corporate bonds yield more than government bonds, and how credit ratings work.
-- The Swiss case: bonds in francs, which bond funds a Swiss resident can buy, how bond interest is taxed, and what holding dollar bonds means for someone who spends francs.
+- How credit ratings work, and default rates and returns of corporate bonds from data. Why they yield more is argued, without figures, under "Government and corporate".
+- The Swiss case: bonds in francs, which bond funds a Swiss resident can buy, how bond interest is taxed by the cantons (the federal rules are under "In practice"), and what holding dollar bonds means for someone who spends francs.
 
 ## Related
 

@@ -43,6 +43,18 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 - Investors borrow after prices have risen. Looking "in the rearview mirror", they say "I made money last year, I'm going to make more money this year, so this time I'll borrow" ([[buffett-lecture-investor-center|Buffett lecture]], 48:11). See [[investor-behaviour]].
 - In an undated clip inside a creator's video: "Anything can happen in markets", and that is why he does not ever "borrow money against securities". The captions read "they don't ever" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 02:04). The clip is his words but too short to carry weight alone.
 - In writing, in the letter for 2017: Berkshire's own shares fell 59.1% in 1973 to 1975, 37.1% in October 1987, 48.9% from 1998 to 2000 and 50.7% in 2008 to 2009. He calls the table "the strongest argument I can muster against ever using borrowed money to own stocks" ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). His reasons: nobody can tell how far shares can fall in a short time, and a borrower's judgement suffers in a fall even when the loan itself is not under threat ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). This is the dated, written statement that the clip above lacks.
+- In the letter for 2005: "Except for token amounts, we shun debt". He names three exceptions, among them short-term financing of holdings of US government securities ([[berkshire-letter-2005|Buffett letter 2005]], pp. 18–19).
+- On leverage hidden in derivatives, in the letter for 2002: contracts called total-return swaps let a party hold a share position with no money down, and "make a joke of margin requirements". Derivatives "severely curtail the ability of regulators to curb leverage" ([[berkshire-letter-2002|Buffett letter 2002]], p. 14). In 2008 he reports that only a small part of Berkshire's own contracts can require it to post collateral ([[berkshire-letter-2008|Buffett letter 2008]], p. 17). See [[options]].
+
+### A company's debt: Miller's account
+
+Merton Miller's prize lecture of 1990 is about the debt of companies and what it costs society, and only in passing about an investor's own borrowing (tier 2 for his account of his own field; argument with no data, and one side of a policy dispute of 1990).
+
+- **The proposition.** He gives the central message of the work he shared the prize for as "the value of the firm was independent of its capital structure" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 1). Investors pay nothing extra for a company's borrowing "because they could always leverage up their own holdings by borrowing on personal account" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 1).
+- **What borrowing does to the shares.** In his example a company financed half by debt has assets earning 20% and bonds paying 10%, so the shares earn 30%. If the assets earn a quarter less, 15%, the return on the shares falls by a third ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 4). Borrowing serves "merely to partition that risk among the firm's security holders" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 4): the total risk is the same and the shares carry more of it, for which their higher expected return is the pay ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 5).
+- **Default.** It means "that the stockholders have now lost their entire stake in the firm" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 6). He counts the costs of distress as mainly private and not social ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 2).
+- **Where the gain in buyouts came from.** The tax deduction for interest cannot explain the premiums of more than 40% paid in the buyouts of the 1980s, which he credits to reorganising the businesses ([[miller-nobel-lecture-1990|Miller lecture 1990]], pp. 1–2). He gives no source for the figure.
+- **Limits.** His premise that an investor can borrow on personal account as a company can leaves out the forced sale, which the rest of this page documents (this page's reading).
 
 ### Margin debt as a market signal
 
@@ -73,6 +85,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 - The one source that describes using borrowed money on shares is a day trader who sells courses. He reports the gain from his own use and no losing case, and his book tells beginners to stay off margin for their first 6 to 12 months of profit.
 - Buffett, Fin Tek's host, Tilbury and Grantham each tie more borrowing to the late stage of a rising market. These are statements. The wiki holds no series that would show it.
 - Keeping a mortgage while investing is leverage in effect, though Shah does not call it that.
+- Miller and Buffett answer different questions and do not conflict. Miller argues that a company's borrowing leaves the total risk unchanged and that its costs fall on private parties; he grants that it makes the shares riskier and that default wipes the shareholders out ([[miller-nobel-lecture-1990|Miller lecture 1990]], pp. 4 and 6). Those private costs are the ones Buffett declines to bear.
 
 ## Gaps
 
@@ -80,7 +93,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 - Evidence on the outcomes of investors who borrow to invest.
 - The planned broker's margin requirements by product. Its practice on forced sales, its loan rates and its summary of the US day-trading rules are read; see [[interactive-brokers]].
 - How borrowing against securities or property works for a Swiss resident: the terms, and the tax beyond direct federal tax. The federal rules on deducting debt interest, today and as published for 2029, are under "Criticisms and limits"; how the 2029 wording will be applied is open.
-- Leverage through options and other derivatives. What an option is and what decides its value is now on [[options]]. The one source read presents options as a way to pass risk on and says nothing about using them to magnify it.
+- Leverage through options and other derivatives, from data. Buffett's letters describe it and one dealer's losses; see [[options]]. No source measures what private investors who use options or futures for leverage have earned.
 
 ## Related
 

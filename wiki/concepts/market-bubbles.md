@@ -119,6 +119,12 @@ Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree a
 > [!warning] Conflict
 > Shiller says the market as a whole moves far more than later dividends justify, and calls it a bubble when enthusiasm for rising prices spreads from person to person ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], pp. 2 and 11). Fama says nobody has shown that falls can be predicted and that the word has no content ([[fama-nobel-lecture-2013|Fama lecture 2013]], pp. 11–12). Neither is the stronger source. Both are tier 2, each is one side's own account, and the committee honoured both in the same year. What the two share is that neither offers a way to tell when a fall will come. The practitioners on this page who name a level or a date for one go beyond what either laureate supports (this page's reading).
 
+### Three statements made close to the events
+
+- **February 2003, three weeks before the low.** Buffett found shares still not cheap after three years of falls: "the hangover may prove to be proportional to the binge" ([[berkshire-letter-2002|Buffett letter 2002]], p. 15).
+- **February 2009.** The S&P 500 with dividends had lost 37.0% in the calendar year 2008 ([[berkshire-letter-2008|Buffett letter 2008]], p. 1). He expected the economy to be "in shambles throughout 2009" and added "that conclusion does not tell us whether the stock market will rise or fall" ([[berkshire-letter-2008|Buffett letter 2008]], p. 3). In the same letter he calls the rush into government bonds a bubble ([[berkshire-letter-2008|Buffett letter 2008]], p. 15).
+- **A dissent on debt and crashes.** Miller, in 1990, denies that company debt brought on the Depression: the US money supply fell 30% between 1930 and 1932, and "bankruptcies did not bring on the Great Depression" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 7). That is in tension with the sign "borrowing to buy shares" above, and not a contradiction: he writes about the debt of companies and the sources above about investors' borrowing.
+
 ## Criticisms and limits
 
 - Grantham's episodes are all bubbles that burst. Markets that stayed expensive for a long time are not discussed.

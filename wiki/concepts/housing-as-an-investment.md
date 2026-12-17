@@ -68,6 +68,13 @@ What the creators and commentators say:
 >
 > The working paper by Jordà and others is tier 2 and the strongest source here. It shows that both creators can be right about their own period and neither about property in general. With rent counted, a country's housing and its shares returned about the same over 1870 to 2015, which is Crosshill's tie; his range of 7 to 11% is close to the paper's figures before inflation, 10.81% for shares and 11.22% for housing ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 15, 26). Since 1980, the period of Shah's flat, shares have been ahead in all 16 countries ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 24). For the United States and for Switzerland shares were ahead in every period the paper shows. The paper does not confirm Shah's own result: hers is one flat with a mortgage and no rent counted, the paper's a national average without one.
 
+### Buying a home: Buffett's letter for 2008
+
+- Written during the US housing collapse (tier 2 for his view; Berkshire owns a maker of manufactured homes that also lends to their buyers). A home should be bought for "enjoyment and utility" and not for profit, and should fit the buyer's income ([[berkshire-letter-2008|Buffett letter 2008]], p. 11).
+- His rule for lending: "an honest-to-God down payment of at least 10%" and monthly payments the borrower's income can comfortably carry ([[berkshire-letter-2008|Buffett letter 2008]], p. 11).
+- People seldom give up a home because it is worth less than the loan. They do so when they cannot make the payments ([[berkshire-letter-2008|Buffett letter 2008]], p. 11). His evidence is his own lender's book: 198,888 borrowers with a median credit score of 644 against 723 nationally, and 3.6% of loans behind on payments at the end of 2008 ([[berkshire-letter-2008|Buffett letter 2008]], p. 10).
+- Nothing in the letter compares the return on a home with that on shares, or renting with buying.
+
 ### Rent against buy: the 5% rule and the 8.71% rule
 
 Two creator videos state the same rule with different inputs. The later one is taken first because it is worked through below. Yang sets the rent of a comparable home against what an owner pays and never gets back. His example is a $500,000 home in the United States, bought in May 2023 with 20% down and a 30-year loan ([[yang-renting-vs-buying|Yang May 2023]], 01:34–06:15):

@@ -4,7 +4,7 @@ title: Professional securities trading (Switzerland)
 aliases: ["gewerbsmässiger Wertschriftenhandel", "Wertschriftenhändler", "Swiss professional trader status", "private asset management (Switzerland)", "Swiss tax on capital gains", "quasi securities trading"]
 tags: [switzerland, tax, capital-gains, day-trading, leverage, options, trader]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 # Professional securities trading (Switzerland)
@@ -105,6 +105,8 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 - What borrowed money was used for. Without proof, interest is split in proportion to assets ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 46).
 - On the business side, records of assets and liabilities, income and expenses, and private withdrawals and contributions, complete enough for the authorities to check ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 41).
 - With the return, on either side: "Verzeichnisse über sämtliche Wertschriften, Forderungen und Schulden" (in English: lists of all securities, claims and debts) ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 592).
+
+**Futures and options on the private side.** The administration's circular no. 15 of 2017 states the rule for private assets: gains from futures and options are tax-free and the corresponding losses are disregarded ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 8). It does not mention professional securities trading, business assets or circular no. 36. Whether a person's assets are private is decided by the test on this page and not by that circular.
 
 ## Gaps
 

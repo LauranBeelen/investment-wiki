@@ -29,6 +29,8 @@ The survey sorts the evidence by horizon and by what is being compared.
 - Most event studies find that news is in the price at once. The main exception the survey names is the drift in prices after earnings announcements, found by Ball and Brown in 1968 ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 15).
 - Single shares tend to reverse over a day, while over three to twelve months winners go on winning; the two findings stand side by side ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 43).
 
+- **Size, not direction.** Engle's prize lecture agrees that returns over days are almost unpredictable and adds that the size of the moves is not: quiet and violent periods cluster ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 5). See [[volatility]].
+
 ### Professional managers
 
 - Studies of mutual funds since Jensen in 1968 generally find no positive risk-adjusted return after fees. In a study by Fama and French of 2010 the active funds taken together are close to the market portfolio, so that as a group they give their investors less than the market after costs ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 45).

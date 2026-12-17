@@ -21,6 +21,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[estv-circular-12-transfer-duty-2011]]: The Swiss Federal Tax Administration's circular no. 12 of 2011, in German, with its schema on derivatives: the securities transfer duty owed when a Swiss securities dealer takes part in a trade, its rates, exemptions and procedure. Guidance, not the statute; nothing on a broker abroad.
 - [[estv-circular-25-collective-investment-schemes-2018]]: The Swiss Federal Tax Administration's circular no. 25 of 2018, in German: how funds and their investors are taxed for direct federal tax. The fund is looked through, accumulating funds are taxed like distributing ones, capital gains stay tax-free, foreign funds are treated like Swiss ones. Guidance, not the statute; leans on circular no. 24, not read.
 - [[estv-circular-24-collective-investment-schemes-2017]]: The Swiss Federal Tax Administration's circular no. 24 of 2017, in German, read in part: funds under the withholding tax and the stamp duties. Swiss funds' income carries 35 percent whether paid out or kept, foreign funds' none; the list of countries whose supervision is accepted; how a foreign fund's taxable income is worked out and estimated when it cannot be. Guidance, written mainly for fund managers.
+- [[estv-circular-15-bonds-and-derivatives-2017]]: Circular no. 15 of the Swiss Federal Tax Administration, 2017, in German: how bonds, options, futures and combined products held privately are treated for direct federal tax, withholding tax and stamp duties.
 - [[swiss-stamp-duties-act-2024]]: The Swiss Federal Act on Stamp Duties in its version of 1 January 2024, in German, with three provisions of the 2010 version: the statute behind the securities transfer duty. Who counts as a securities dealer, the rates, the exceptions and who is liable. The rules, not the administration's practice; no sentence on a broker abroad.
 - [[swiss-direct-federal-tax-act-2026]]: The Swiss Federal Act on Direct Federal Tax in its version of 2 September 2026, in German, with eight articles of the versions published for 2028 and 2029: the statute behind circular no. 36. Tax-free private capital gains, taxable dividends and fund income, deductions, the 2026 tariff, pension contributions and payouts, the return and penalties. Read in part; federal tax only.
 - [[swiss-withholding-tax-act-2025]]: The Swiss Federal Act on Withholding Tax in its version of 1 January 2025, in German, read in part: 35 percent off dividends and interest paid by Swiss issuers and banks and off the income of Swiss funds, deducted by the payer from everyone; the refund to a resident who declares the income, through the canton, without interest and within three years. Tier 1 for the statute's wording on that date; the ordinance and practice are not in it.
@@ -66,6 +67,10 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[sharpe-nobel-lecture-1990]]: William Sharpe's prize lecture: the capital asset pricing model, beta and the market portfolio in his own account. Theory, no evidence.
 - [[sharpe-the-sharpe-ratio-1994]]: Sharpe's article of 1994 on the ratio named after him: definition, what it is for and what it misses. Algebra, no data.
 - [[berkshire-letter-2005]]: Buffett's letter for 2005: the parable of the family and its helpers on what investors pay in costs, and the wind-down of General Re's derivatives.
+- [[berkshire-letter-2002]]: Buffett's letter for 2002: derivatives as he saw them while closing a dealer, junk bonds, and mutual fund boards.
+- [[berkshire-letter-2008]]: Buffett's letter for 2008: the index puts Berkshire sold, his objection to the option formula for long terms, and lessons from the housing collapse.
+- [[miller-nobel-lecture-1990]]: Merton Miller's prize lecture: a company's debt divides its risk and does not add to it; junk bonds and the costs of default. Argument, no data.
+- [[engle-nobel-lecture-2003]]: Robert Engle's prize lecture: volatility clusters and can be forecast, value at risk, the VIX and the options skew, shown on the S&P 500.
 
 ### Tier 3
 
@@ -143,6 +148,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[time-in-the-market]]: The claim that staying invested beats timing; "missing the best days"; long flat periods as the counter-evidence.
 - [[market-efficiency-and-return-predictability]]: What research finds about predicting prices: little at short horizons after costs, more at long ones, and the value, size and momentum patterns.
 - [[sharpe-ratio]]: Return above a benchmark against the variability of that difference: definition, how to read a figure, and what the measure misses. One source, no data.
+- [[volatility]]: How widely returns vary: why it can be forecast when direction cannot, the VIX, value at risk and the skew in option prices. One source, one index.
 - [[investor-behaviour]]: Temperament, panic selling, extrapolation, what trading cost households at one broker, the gap between fund and investor returns.
 - [[global-diversification]]: US-only against global funds, country leadership over time, home bias.
 - [[stock-return-skew]]: Few stocks make most of the gain; fallen giants; growing industries that paid investors little.

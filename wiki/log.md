@@ -779,3 +779,16 @@ Second research stretch, asked for by the owner on 17 December 2026 for 90 minut
 - A correction to a source page: the survey of 2013 gives Odean's result with p-values of about 0.07. In the study itself those numbers are standard errors of estimates marked as significant. The survey's page now says so.
 - Against the wiki's earlier wording: Taiwan's equity funds earned more than their benchmark after expenses in 1995 to 2005, with weak support. It is recorded on [[index-funds]] and [[market-efficiency-and-return-predictability]] beside the US fund studies, as a different market and not as a conflict.
 - Left out: the letter's derivatives and debt passages wait for the fifth batch, which has two more letters on the subject. No page for the capital asset pricing model of its own; it is a section of [[asset-allocation]]. The equations of Sharpe's article are images and were not read.
+
+## [2026-12-17] ingest | Fifth research batch (five sources)
+
+Second research stretch, continued. Filed without the per-source note, under "Research stretches".
+
+- Sources: [[estv-circular-15-bonds-and-derivatives-2017]] (tier 1), [[berkshire-letter-2002]], [[berkshire-letter-2008]], [[miller-nobel-lecture-1990]], [[engle-nobel-lecture-2003]] (all tier 2). The five PDFs are in the Drive folder. The derivatives and debt passages of [[berkshire-letter-2005]], held back from the fourth batch, are filed here.
+- New page: [[volatility]]. Changed: [[options]], [[leverage]], [[bonds]], [[volatility-funds]], [[market-bubbles]], [[housing-as-an-investment]], [[market-efficiency-and-return-predictability]], [[investment-industry-incentives]], [[professional-securities-trading-switzerland]], [[swiss-securities-transfer-duty]], [[withholding-tax]], [[source-suggestions-2026-12]], [[overview]], [[index]].
+- Judgment calls. Tiers: the circular is tier 1 as the administration's own guidance, and the page says it is guidance and not the statute; the two lectures are tier 2 under the rule for prize lectures; the letters are tier 2 for Buffett's reasoning and Berkshire's own unaudited figures.
+- New conflict, on [[options]]: the Nobel committee's text of 1997 (derivatives move risk to those able to carry it) against Buffett's letters (true for one firm, dangerous for the system). The pricing account is left to the committee's text; on whether derivatives lower risk overall the letters are rated stronger, as later and first-hand, with Buffett's own stake stated.
+- Not a conflict: Miller on company debt against Buffett's refusal to borrow. They answer different questions; recorded in the synthesis of [[leverage]].
+- Two "(unsourced)" marks on the VIX are replaced by a citation to Engle's lecture.
+- Swiss gaps closed for direct federal tax: gains and losses on options and futures held privately, option premiums, and how bond interest and discount bonds are taxed. Still open: the cantons, and contracts held at a broker abroad.
+- Left out: Engle's lecture on [[position-sizing]] and [[asset-allocation]]; the 2008 letter's remark on cash on [[inflation-and-cash]]; the circular's rules for combined and structured products beyond one line; Myron Scholes's prize lecture, whose file is a scan with no text.
