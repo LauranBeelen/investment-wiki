@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [person, youtube, finance-creator, united-states]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Humphrey Yang
 
 ## What it is
 
-A US finance YouTuber who introduces himself as "a former financial advisor" and makes beginner videos on investing and personal finance ([[yang-investing-2026-beginners-guide|Yang 2025]], 00:00). One of his videos is ingested, a 26 minute beginner's guide uploaded on 28 November 2025. It is tier 4: creator content with affiliate links. Everything below about him is his own account, and everything he says about accounts and brokers assumes the United States.
+A US finance YouTuber who introduces himself as "a former financial advisor" and makes beginner videos on investing and personal finance ([[yang-investing-2026-beginners-guide|Yang 2025]], 00:00). Two of his videos are ingested: a 26 minute beginner's guide uploaded on 28 November 2025 and a 15 minute video on renting against buying a home uploaded on 31 May 2023. Both are tier 4: creator content with affiliate links. Everything below about him is his own account, and everything he says about accounts and brokers assumes the United States.
 
 ## Key facts
 
@@ -22,6 +22,7 @@ A US finance YouTuber who introduces himself as "a former financial advisor" and
 - He began investing on about $55,000 a year, with $100 to $200 a month plus every bonus and tax refund ([[yang-investing-2026-beginners-guide|Yang 2025]], 14:53).
 - He has a Roth IRA at Robinhood, a traditional IRA holding $0, and an investing account with $1,483 of buying power at the time of recording, shortly before the upload ([[yang-investing-2026-beginners-guide|Yang 2025]], 17:56, 21:00). On camera he buys one share of VOO, an S&P 500 ETF, at $610.47 ([[yang-investing-2026-beginners-guide|Yang 2025]], 23:38).
 - Affiliate links: the description links "My Favorite High Yield Savings Accounts" and "Sign up for Vanguard Brokerage Account", and says some of its links pay him a commission. It does not say which. It also promotes his newsletter, Discord community, free templates and second channel ([[yang-investing-2026-beginners-guide|Yang 2025]], description).
+- In May 2023 the description of the renting video listed links to two investing apps and a bank under "FREE STOCKS", said that some of its links pay him a commission, and said "I am not a Financial Advisor" ([[yang-renting-vs-buying|Yang May 2023]], description).
 - He reads out no sponsorship. He names Robinhood three times as a broker to use and runs the whole demonstration in its app; the description does not say whether Robinhood pays him ([[yang-investing-2026-beginners-guide|Yang 2025]], 06:38, 17:25, 24:10).
 
 > [!warning] Conflict
@@ -29,7 +30,7 @@ A US finance YouTuber who introduces himself as "a former financial advisor" and
 
 ## What sources say
 
-What the one ingested video argues ([[yang-investing-2026-beginners-guide|Yang 2025]]):
+What the beginner's guide argues ([[yang-investing-2026-beginners-guide|Yang 2025]]):
 
 - Cash loses buying power and returns compound, so money should be invested (01:03–02:36). See [[inflation-and-cash]] and [[compounding]].
 - Shares are his choice over property, commodities and collectibles because they are accessible, liquid and have "predictable returns over time" (03:06–03:36).
@@ -47,11 +48,25 @@ Points to treat with care:
 - Maggiulli is the only named source, and his charts are not in the captions. The other figures have none (11:17–12:50).
 - The video does not cover an emergency fund, debt or bonds, which the other beginner videos put first. See [[financial-order-of-operations]].
 
-Two more of his videos are captured and queued, not yet read: "Stock Market for Beginners 2026/2027 – The Ultimate Investing Guide" (uploaded 31 January 2025) and "Renting vs. Buying a Home: The 8.71% Rule" (uploaded 31 May 2023). Nothing on this page comes from them.
+What the renting video argues:
+
+- An owner's yearly cost that is never recovered can be stated as one share of the home's price, 8.71% on his figures of May 2023, and set against the rent of a comparable home ([[yang-renting-vs-buying|Yang May 2023]], 06:15–07:20).
+- The method is Ben Felix's 5% rule, redone for mortgage rates of 6.5% to 7.5% ([[yang-renting-vs-buying|Yang May 2023]], 00:31).
+- He lists the rule's flaws himself: renters may not invest the difference, a mortgage forces saving, the interest falls as the loan is repaid, the owner ends with an asset, and conditions change ([[yang-renting-vs-buying|Yang May 2023]], 08:21–10:24).
+- He concludes that renting looked better for a short stay at those rates, and buying for a stay of more than five to eight years ([[yang-renting-vs-buying|Yang May 2023]], 14:30–15:00).
+
+Points to treat with care in it:
+
+- The rule credits the rise in the home's value against the down payment only. With the whole home counted, his own figures give a lower break-even rent. The working is on [[housing-as-an-investment]] and is that page's arithmetic.
+- No figure has a source, and one sum is misstated: "$34,320" for 8.71% of $400,000 ([[yang-renting-vs-buying|Yang May 2023]], 06:48).
+- The alternative to buying in the rule is to put the down payment into shares, and the description carries paid links to investing apps ([[yang-renting-vs-buying|Yang May 2023]], 03:38, description).
+
+One more of his videos is captured and queued, not yet read: "Stock Market for Beginners 2026/2027 – The Ultimate Investing Guide" (uploaded 31 January 2025). Nothing on this page comes from it.
 
 ## Related
 
 - [[dollar-cost-averaging]], [[time-in-the-market]], [[order-types]]: where his video is used most.
 - [[monthly-index-fund-investing]]: the strategy his video describes.
+- [[housing-as-an-investment]]: his rent-or-buy rule, set out and checked.
 - [[finance-video-red-flags]]: affiliate links and promises of near-certain wealth.
 - [[beginner-investing-videos-compared]]: his video beside the other creators'.

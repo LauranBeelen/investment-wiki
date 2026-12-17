@@ -2,7 +2,7 @@
 type: meta
 title: Index
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Index
@@ -81,13 +81,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[cameron-level-2-market-data]]: Ross Cameron on the order-book display, order routing, dark pools and halts, December 2016, with recordings of five of his own winning trades. States an entry and a stop. Says it is a partial lesson, and ends in a pitch for his simulator.
 - [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, about $65,000, January 2021. Size raised to recover, a broker-held loss limit he had gone round, positions too large to sell at once. He calls his strategy sound. Unverified and from memory.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, April 2019. Terms and orders, a framework of trend, pullback and candle trigger, and 1% of the account at risk per trade. Charts picked by the author, no rule for selling, no test.
+- [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 8.71% of a home's price a year, May 2023. American inputs with no source; the rise in value of the part bought with the loan is left out.
 
 ### Queued
 
 Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 - [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
-- [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 2023.
 - [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
 - [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
 
@@ -107,7 +107,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[asset-allocation]]: Stock and bond mix by age and horizon, three-fund and target-date portfolios, core and satellite, cash, gold.
 - [[bonds]]: How a bond works and where the sources place bonds.
 - [[order-types]]: Market, limit, recurring, fractional and stop orders as the sources demonstrate them, and as one broker defines them.
-- [[housing-as-an-investment]]: Rent against buy, property against shares, price to income.
+- [[housing-as-an-investment]]: Rent against buy with one rule of thumb worked through, property against shares, price to income.
 
 ### Markets, valuation and behaviour
 
@@ -177,7 +177,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[rayner-teo]]: Trading creator and interview host; three interviews and his own beginner course read.
 - [[mark-tilbury]]: Finance creator; sponsors by date and how his rules changed across five videos.
 - [[nischa-shah]]: Finance creator; background as stated, products, portfolio split.
-- [[humphrey-yang]]: Finance creator; affiliate links and what the one ingested video argues.
+- [[humphrey-yang]]: Finance creator; affiliate links and what his two ingested videos argue.
 
 ### Companies and institutions
 

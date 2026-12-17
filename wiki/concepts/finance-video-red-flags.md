@@ -4,7 +4,7 @@ title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
 tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Finance video red flags
@@ -162,6 +162,8 @@ This page's reading: a method described this way cannot be shown wrong by a stud
 
 - $1,000 at 4.7% for ten years stated as $475 of interest ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42).
 - $7.93 billion of a company worth $793 billion said to make its buyer a 10% owner, as the captions have it. The division gives 1% ([[rayner-stock-trading-course|Teo course 2019]], 03:08).
+- The yearly cost of a $400,000 home under a rule of 8.71% given as "$34,320". The rule gives $34,840, which is what his own monthly figure of $2,903 comes from ([[yang-renting-vs-buying|Yang May 2023]], 06:48; this page's arithmetic).
+- A rule stated to two decimals, 8.71%, that is a sum of inputs rounded by eye: 5 points from 5.22, 1% from a range of 1% to 2%, and a loan rate of 7% from a range of 6.5% to 7.5% ([[yang-renting-vs-buying|Yang May 2023]], 00:31, 02:06–02:36, 04:40, 06:15). See [[housing-as-an-investment]].
 - A return from a price-to-earnings ratio "over 30" to "16 to 20" called "a 50% drop" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41, 08:13).
 - A $60 dividend growing 6% a year said to reach "$17" in ten years, as captioned ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 16:15).
 - "Over the next 10 trades statistically I'll be able to finish the day green", argued from an accuracy of 60% to 70% alone. A day's result also depends on the size of wins and losses, and on his own figures his losing days have losses more than twice the wins ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06, 48:48). See [[position-sizing]].

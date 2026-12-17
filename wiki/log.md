@@ -673,3 +673,13 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Also updated: [[rayner-teo]] (what he teaches, what he sold in 2019, the contrast with a guest he credits), [[position-sizing]], [[risk-reward-ratio]], [[short-selling]] (the first outline of the steps in the wiki, tier 4), [[day-trading]], [[trend-following-and-breakouts]], [[backtesting-pitfalls]], [[paper-trading]], [[finance-video-red-flags]], [[value-investing]].
 - The course's claim that stocks with a low price-to-book ratio are proven to outperform is recorded as unsupported and put on [[source-suggestions-2026-12]] as a gap, as the owner agreed, with a candidate source for candle shapes beside it.
 - Overview, index and suggestions updated: 59 sources, 4 videos queued, five strategy pages, all with status `idea`.
+
+## [2026-12-17] ingest | Humphrey Yang, "Renting vs. Buying a Home: The 8.71% Rule" (May 2023)
+
+- Filed as tier 4: creator content with affiliate links and no source for any figure. Filed without waiting for a reply to the note, under the owner's direction of 2026-12-17 to keep building for a set time; the tier and the scope are as the note proposed.
+- [[yang-renting-vs-buying]] written from the queued stub: the rule's three parts on a $500,000 home (property tax 1.11%, maintenance 1%, cost of capital 6.6%), the rule itself, the flaws he lists and his conclusion.
+- [[housing-as-an-investment]]: new section on the rule. The wiki's own arithmetic, labelled as such, shows that the rule credits the rise in value against the down payment only; with the whole home counted, his figures give a break-even rent of 7.18% of the price with no inflation, 5.58% at 2% and 4.78% at 3%, before the insurance and transaction costs he also leaves out. A judgment call: the correction is this page's, not a source's, and stays marked that way until a source confirms or corrects it.
+- His two return figures added to the table of property against shares and to its Conflict callout as an unsourced tier 4 voice.
+- Also updated: [[humphrey-yang]] (two videos read, one queued), [[finance-video-red-flags]] (a misstated sum, and a rule to two decimals from rounded inputs).
+- Gaps recorded: Ben Felix's video on the 5% rule, and sourced figures for the two returns.
+- Overview, index and suggestions updated: 60 sources, 3 videos queued.

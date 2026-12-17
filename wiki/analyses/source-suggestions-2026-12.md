@@ -4,7 +4,7 @@ title: Source suggestions, December 2026
 question: "Which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
 tags: [sources, reading-list, gaps]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Source suggestions, December 2026
@@ -61,7 +61,7 @@ Queued, with transcripts captured:
 | [[cameron-biggest-red-day]] | 1:02 | A loss, described by the trader; rare in this genre. Read on 2026-12-09: about $65,000 in a day, with his own rules set aside. Compared with those rules on [[cameron-rules-against-practice]] |
 | [[cameron-why-i-make-youtube-videos]] | 1:00 | His own account of the conflict of interest. Read on 2026-12-08: he says advertising pays little and memberships fund the company, and gives no figure for what they earn |
 | [[yang-stock-market-for-beginners]] | 0:52 | The channel's main guide; probably repeats what is already here |
-| [[yang-renting-vs-buying]] | 0:15 | One explicit rule for [[housing-as-an-investment]] |
+| [[yang-renting-vs-buying]] | 0:15 | One explicit rule for [[housing-as-an-investment]]. Read on 2026-12-17: 8.71% of the price a year, from American figures of May 2023 with no source. Worked through there, the rule overstates the cost of owning on its own inputs. It reworks a video by Ben Felix that is not captured |
 | [[nischa-financial-literacy-54-minutes]] | 0:55 | Her summary of the checklist; probably repeats what is already here |
 | [[nischa-how-to-invest-for-beginners]] | 0:19 | Her October 2026 guide; a check on whether her advice moved |
 
