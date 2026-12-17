@@ -763,3 +763,7 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - **Layout and checks:** rows for `tools/pdf_capture.py`, `tools/check_quotes.py` and `tools/source_stats.py`, the capture folders by kind, page locators for PDF captures, the rule that words in quotation marks before a citation are the source's exact words, and the quotation check in the ingest and lint steps.
 - Not written in, because it was not put to the owner: which tier a prize lecture or a working draft gets. Both were filed as tier 2 with their ties recorded on the source pages.
 
+## [2026-12-17] schema | Tier of prize lectures and working drafts
+
+- Approved by the owner on 2026-12-17. `CLAUDE.md`, under "Source credibility", now says that a working draft by identifiable academic authors and a prize lecture are tier 2, that the source page says which of the two it is, and that the author's ties go on the source page as conflicts of interest. This is how today's batches were already filed; no page changes.
+

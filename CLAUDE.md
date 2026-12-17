@@ -68,6 +68,12 @@ Every source page carries a `tier` and one line saying why, plus any conflict of
 
 A tier 4 source can point to something worth checking. It never supports a claim on its own.
 
+For research sources:
+
+- A working draft of a paper by identifiable academic authors is tier 2, as a working paper is. The source page says that it is a draft.
+- A prize lecture is tier 2 for the laureate's account of their own field. It is argument and review and not a new test, and the source page says so.
+- In both cases the author's ties go on the source page as conflicts of interest, for example a fund company they advise or part-own, or a firm built on their work.
+
 For video and podcast sources:
 
 - Finance creator content is tier 4, whatever the creator's stated background.
