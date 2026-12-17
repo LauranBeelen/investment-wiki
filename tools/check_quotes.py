@@ -51,7 +51,9 @@ def norm(text: str, join_hyphens: bool) -> str:
         text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1\2", text)
     else:
         text = re.sub(r"(\w)-\s*\n\s*(\w)", r"\1-\2", text)
-    return re.sub(r"\s+", " ", text).strip().lower()
+    # A quotation inside a quotation is written with single marks on a wiki page and
+    # may stand in double marks in the source. The two are compared as one.
+    return re.sub(r"\s+", " ", text).strip().lower().replace('"', "'")
 
 
 def load(root: pathlib.Path) -> tuple[dict[str, dict[int, str]], dict[str, dict[int, str]]]:
