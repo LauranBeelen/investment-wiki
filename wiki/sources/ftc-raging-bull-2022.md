@@ -30,7 +30,7 @@ Three press releases of the US Federal Trade Commission (FTC) on its case agains
 
 The FTC sued Raging Bull in December 2020, alleging deceptive earnings claims in the sale of stock and options trading services (para. 13) and subscriptions that were hard to cancel (para. 16). Three companies, Jason Bond and Jeff Bishop settled for $2.425 million and limits on their marketing and billing (paras. 17–19). The agency later sent customers nearly $2.4 million (para. 38).
 
-The case against Dennis went on (para. 20) and also ended in a settlement: a permanent injunction, with no payment mentioned (para. 60). No trial is reported, and the releases do not say whether any defendant admitted or denied the allegations.
+The case against Dennis went on (para. 20) and also ended in a settlement: a proposed permanent injunction, with no payment mentioned (para. 60). No trial is reported, and the releases do not say whether any defendant admitted or denied the allegations.
 
 ## Key claims
 

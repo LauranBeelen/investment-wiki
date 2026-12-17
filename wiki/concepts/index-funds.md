@@ -108,7 +108,7 @@ Barber, Odean and Zheng studied US equity mutual funds from 1970 to 1999 and the
 That most private investors are best served by low-cost index funds is widely held among the sources in this wiki. Those who say it, by kind of voice:
 
 - **Researchers:** Sharpe by arithmetic, Fama, Thaler, and Barber and Odean's survey (all above), and Andrew Lo, for whom an index fund "is the right answer" for those without the time ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 57:31). Shiller, who disputes efficiency, grants the fact about fund results (above).
-- **Investors with a record:** Buffett in four letters and Swensen (above). Howard Marks: "index investing is a fine thing for the average amateur investor" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 51:17). Marks's firm sells active management, so he says it against his own trade (this page's reading).
+- **Investors with a record:** Buffett in his letters from 1993 to 2016 and Swensen (above). Howard Marks: "index investing is a fine thing for the average amateur investor" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 51:17). Marks's firm sells active management, so he says it against his own trade (this page's reading).
 - **The founder of the first index fund for the public,** John Bogle (above), who has the opposite stake.
 - **An academic with ties to fund companies:** Burton Malkiel (above).
 - **A manager who sells the opposite:** Joel Greenblatt, citing Buffett: "the vast majority of people should index and I agree with him" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 00:37). He adds that neither of them does so himself.
