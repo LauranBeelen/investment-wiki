@@ -71,7 +71,9 @@ def load(root: pathlib.Path) -> tuple[dict[str, dict[int, str]], dict[str, dict[
         # A capture made of several parts numbers its paragraphs afresh in each part,
         # so a bare number does not say which paragraph is meant. Those are left out.
         if numbers and len(set(numbers)) == len(numbers):
-            paras[slug] = {int(cut[i]): cut[i + 1] for i in range(1, len(cut) - 1, 2)}
+            # A block quotation inside a paragraph is wrapped over several lines, each
+            # starting with a quotation mark of its own. The marks are not part of the text.
+            paras[slug] = {int(cut[i]): re.sub(r"(?m)^>[ \t]?", "", cut[i + 1]) for i in range(1, len(cut) - 1, 2)}
     return pages, paras
 
 
