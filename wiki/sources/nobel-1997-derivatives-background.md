@@ -109,4 +109,5 @@ For a call, as the text describes it in words (para. 18):
 ## Feeds into
 
 - Concepts: [[options]], [[volatility-funds]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

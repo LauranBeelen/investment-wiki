@@ -130,4 +130,5 @@ The first 13 are those he says he set down in 1983 at the Blue Chip merger (p. 1
 
 - Concepts: [[intrinsic-value]], [[value-investing]]
 - Entities: [[berkshire-hathaway]], [[warren-buffett]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

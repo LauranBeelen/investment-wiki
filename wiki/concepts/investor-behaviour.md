@@ -9,7 +9,7 @@ updated: 2026-12-17
 
 # Investor behaviour
 
-Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. One academic study measures a neighbouring thing, what frequent trading cost households at one broker. The Synthesis section sorts out which parts have more behind them.
+Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. Three academic sources measure neighbouring things: what frequent trading cost households at one broker, which shares investors sell, and, in a survey of the research, how private investors fare in several countries. For single shares the measured habit runs against the claim on the selling side: investors sell what has risen and keep what has fallen. The Synthesis section sorts out which parts have more behind them.
 
 ## How it works
 
@@ -62,7 +62,7 @@ The wiki's first measured figures on this page, from a study of 66,465 household
 
 - **The average household.** It earned 18.7% a year before trading costs and 16.4% after, against 17.9% for the market index ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 14).
 - **By how much they traded.** Before costs the five groups, sorted by turnover, all earned between 18.5% and 18.7% a year. After costs the fifth that traded most, turning over 21.49% of the portfolio a month, earned 11.4%, and the fifth that traded least, 0.19% a month, earned 18.5% ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], pp. 21–22).
-- **What was picked was not the problem.** The shortfall came from the cost and the frequency of trading. After costs the average household trailed the portfolio it held at the start of each year, left untouched, by 0.194% a month ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 15).
+- **What was picked was not the problem.** The shortfall came from the cost and the frequency of trading. After costs the average household trailed the portfolio it held at the start of each year, left untouched, by 0.194% a month ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 15). That holds for this sample; other samples differ, and the conflict note under the survey below sets them side by side.
 - **How much they traded.** The average household turned over more than 75% of its shares a year ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 9).
 - **How many beat the index.** After costs 43.4% of 62,439 households did, against 49.3% before costs, from 1991 to 1996 ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 19).
 - **The authors' explanation.** Overconfidence, which they say explains it "at least partly": "People are overconfident, and overconfidence leads to too much trading." ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 28). It is inferred from the trading and not measured.
@@ -82,6 +82,19 @@ One study measures what investors do with shares that are up and shares that are
 - **Explanations tested.** Rebalancing does not explain it: the pattern holds when only sales of a whole position are counted ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 16). Nor does avoiding the cost of trading low-priced shares: investors also bought more of the shares they held at a loss than of those held at a gain ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 20). The paper cannot tell reluctance to take a loss from a mistaken belief that the losers will come back ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 21).
 
 Limits. One broker, 1987 to 1993. Accounts that closed are missing, and taxed and tax-sheltered accounts cannot be told apart ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 6). It tests no rule for selling, so it does not show that a stop-loss or any other rule would have done better. The December pattern follows US tax law of the time. For Swiss direct federal tax, gains on private assets are tax-free, so that motive does not carry over as it stands (this page's reading; see [[professional-securities-trading-switzerland]]).
+
+### What a survey of the research adds
+
+The same two authors reviewed the research on private investors in a handbook chapter of 2013 ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]]). It is second-hand, covers single shares and not funds, counts every return before tax, and uses no sample later than 2009.
+
+- **The verdict.** The average private investor in shares does worse than the market both before and after costs ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 3). Individuals as a group "would be better off had they invested in a low-cost index fund" ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 15).
+- **Not only costs.** At a US discount broker from 1987 to 1993 the shares individuals bought trailed the shares they sold by 23 basis points a month over the following twelve months, before costs ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 8). In Taiwan from 1995 to 1999 a portfolio that copied individuals' trades lost 75 basis points a month before costs. After commissions and the tax on sales, individuals as a group earned 3.8 percentage points less than the market, a loss equal to 2.2% of Taiwan's GDP ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 9).
+- **Selling winners, in other samples.** At a US broker from 1991 to 1996 a share up 18% to 22% since it was bought was sold at 1.77 times the rate of a share down by as much ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], pp. 21–22). In Taiwan from 1995 to 1999 individuals were nearly four times as likely to sell a winner as a loser ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 24).
+- **More trading than any need explains.** Yearly turnover was 250% for the most active fifth at the US broker, 300% in Taiwan and 500% in China, which the authors find hard to square with trading for any purpose but speculation ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 15).
+- **Few holdings.** Investors at the US broker held four stocks on average ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 29). Why that matters is on [[asset-allocation]].
+
+> [!warning] Conflict
+> The household study above found that heavy and light traders earned the same before costs, so that costs and not the choice of shares made the difference ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], pp. 21–22). The survey reports other samples, in the United States and in Taiwan, in which the shares individuals chose lost before costs as well ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], pp. 8–9), and it calls costs one component of the shortfall ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 15). The statements are about different samples and both stand. For the general claim the survey is the stronger source, because it draws on several studies and countries: costs explain part of what private investors lose, and in some samples their choices explain part too.
 
 ### Panic selling, as each creator describes it
 
@@ -159,7 +172,8 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 | Statement | What stands behind it |
 |---|---|
 | Share prices can go nowhere for decades while the economy grows | Dated index levels from Buffett. Specific and checkable, but from memory, price only and not yet checked against data |
-| Households that trade more keep less | One study of 66,465 US households at one broker, 1991 to 1996 (tier 2). Before costs heavy and light traders earned the same; costs made the difference. One country, one period, tax not counted |
+| Households that trade more keep less | One study of 66,465 US households at one broker, 1991 to 1996 (tier 2). Before costs heavy and light traders earned the same; costs made the difference. One country, one period, tax not counted. In other samples, in the US and in Taiwan, individuals' choices lost before costs as well (a survey, tier 2) |
+| Private investors in shares as a group trail the market | A survey of the research (tier 2): studies from the United States, Taiwan and Finland among others. Before tax, single shares only, no sample after 2009 |
 | Investors sell winners sooner than losers | One study of 10,000 accounts at one discount broker, 1987 to 1993 (tier 2). The winners sold then beat the losers kept by 3.4 points over a year. No selling rule is tested |
 | Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
 | Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
@@ -181,7 +195,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 - Buffett's 1979 Forbes article, for the pension fund figures.
 - Index data with dividends for the periods Buffett and Grantham cite.
 - Academic work on extrapolation, momentum and career risk.
-- The same measurement for another country, another period and today's commissions, and with tax counted.
+- The studies the survey names, read directly, for other countries and periods; the same measurement at today's commissions; and any of it with tax counted.
 
 ## Related
 

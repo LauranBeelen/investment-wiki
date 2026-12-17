@@ -125,4 +125,5 @@ Homes are his second case. With Karl Case he built a repeat-sales index because 
 ## Feeds into
 
 - Concepts: [[housing-as-an-investment]], [[index-funds]], [[market-bubbles]], [[market-efficiency-and-return-predictability]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

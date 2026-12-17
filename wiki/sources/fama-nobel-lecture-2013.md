@@ -128,4 +128,5 @@ His two checks of well-known warnings, in his figures (p. 13):
 ## Feeds into
 
 - Concepts: [[index-funds]], [[market-bubbles]], [[market-efficiency-and-return-predictability]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.
