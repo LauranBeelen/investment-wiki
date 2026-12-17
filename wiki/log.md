@@ -792,3 +792,15 @@ Second research stretch, continued. Filed without the per-source note, under "Re
 - Two "(unsourced)" marks on the VIX are replaced by a citation to Engle's lecture.
 - Swiss gaps closed for direct federal tax: gains and losses on options and futures held privately, option premiums, and how bond interest and discount bonds are taxed. Still open: the cantons, and contracts held at a broker abroad.
 - Left out: Engle's lecture on [[position-sizing]] and [[asset-allocation]]; the 2008 letter's remark on cash on [[inflation-and-cash]]; the circular's rules for combined and structured products beyond one line; Myron Scholes's prize lecture, whose file is a scan with no text.
+
+## [2026-12-17] ingest | Sixth research batch (five sources)
+
+Second research stretch, continued. Filed without the per-source note, under "Research stretches".
+
+- Sources: [[berkshire-letter-1996]], [[barber-odean-zheng-out-of-sight-fund-expenses-2005]] and [[yale-swensen-guest-lecture-2011]] (tier 2), [[yale-shiller-options-markets-2011]] and [[booth-review-fama-thaler-are-markets-efficient]] (tier 3). One PDF is in the Drive folder; the letter was a web page and three are video transcripts with manual captions.
+- Changed: [[index-funds]] (the 1996 advice, a study of fund fees, Swensen, Fama and Thaler), [[asset-allocation]] (Swensen's account), [[investment-industry-incentives]], [[market-efficiency-and-return-predictability]] (Fama and Thaler in conversation), [[market-bubbles]], [[options]] (value at expiry), [[volatility]] (the VIX in Shiller's words), [[investor-behaviour]], [[value-investing]], [[leverage]], [[warren-buffett]], [[berkshire-hathaway]], [[source-suggestions-2026-12]], [[overview]], [[index]].
+- Judgment calls. Swensen's lecture is tier 2 for his own account, as a genuine recording on the university's channel of an investor with a long record; the studies he retells stay second-hand and are marked so. Shiller's course lecture is tier 3 and not tier 2: it is teaching from memory and not a prize lecture. The Fama and Thaler conversation is tier 3; its captions have no speaker labels, and the source page grades each attribution.
+- New conflicts. On [[index-funds]]: Buffett's advice of index funds for large and small investors alike against Swensen's of active management for the few institutions with the staff; neither rated stronger, and for a private investor they agree. On [[options]]: Shiller's spoken dating of the option formula against the Nobel committee's text; the written text is rated stronger.
+- A tension recorded without a callout: Fama's spoken "very quick but not complete" on earnings news against his lecture of 2013.
+- Corroboration. Low-cost index funds for most investors is now said by Buffett (1993, 1996, 2013, 2016), Sharpe's arithmetic, Swensen, Fama and Thaler, beside the creators. Recorded as widely held, with the strongest support being the arithmetic and the ten-year bet; the fund studies themselves are still not read.
+- Left out: the 1996 letter on float and on the Class B shares; the fund study's regressions beyond their direction; Shiller's worked option quotation of 2002.

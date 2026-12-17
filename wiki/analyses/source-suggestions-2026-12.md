@@ -110,6 +110,10 @@ Added on 2026-12-17, after the owner asked for research across credible sources 
 | [[miller-nobel-lecture-1990]], [[engle-nobel-lecture-2003]] | The Nobel Prize's own site | Read in the fifth batch, tier 2 | [[leverage]], [[bonds]], [[volatility]], [[volatility-funds]] |
 | [[estv-circular-15-bonds-and-derivatives-2017]] | The Swiss Federal Tax Administration's own site | Read in the fifth batch, tier 1 | [[options]], [[bonds]], [[swiss-securities-transfer-duty]], [[withholding-tax]] |
 | Myron Scholes, prize lecture of 1997 | The Nobel Prize's own site | Not read: the file is a scan with no text | [[options]] |
+| [[berkshire-letter-1996]] | Berkshire Hathaway's own site | Read in the sixth batch, tier 2 | [[index-funds]], [[value-investing]] |
+| [[barber-odean-zheng-out-of-sight-fund-expenses-2005]] | The author's page at his university | Read in the sixth batch, tier 2 | [[index-funds]], [[investment-industry-incentives]], [[investor-behaviour]] |
+| [[yale-swensen-guest-lecture-2011]], [[yale-shiller-options-markets-2011]] | YouTube, the university's own channel | Read in the sixth batch, tier 2 for Swensen's own account and tier 3 for the course lecture | [[asset-allocation]], [[index-funds]], [[options]], [[volatility]] |
+| [[booth-review-fama-thaler-are-markets-efficient]] | YouTube, the business school's own channel | Read in the sixth batch, tier 3 | [[market-efficiency-and-return-predictability]], [[market-bubbles]] |
 | Shiller, "Irrational Exuberance" (book), or Campbell and Shiller's paper of 1988 | A book for the Drive folder; no open copy from the author or publisher looked for yet | Not read | [[s-and-p-500-pe-ratio]], [[market-bubbles]]: the cyclically adjusted price-earnings ratio, which his prize lecture does not mention |
 | Fama and French, "Luck versus Skill in the Cross-Section of Mutual Fund Returns", Journal of Finance, 2010 | Not looked for yet | Not read | [[index-funds]]: the size of the shortfall, which neither the survey nor Fama's lecture gives |
 | A source on what buyers and sellers of options have earned, and a broker's or exchange's description of contract terms | Not looked for yet | Not read | [[options]] |
@@ -117,12 +121,12 @@ Added on 2026-12-17, after the owner asked for research across credible sources 
 | US Securities and Exchange Commission, "Day Trading: Your Dollars at Risk" and "Margin Rules for Day Trading" | `www.sec.gov`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder, saved as PDF | [[day-trading]] |
 | Dimson, Marsh and Staunton, UBS Global Investment Returns Yearbook 2026, public summary edition | `www.ubs.com`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder | [[long-run-asset-returns]], [[global-diversification]] |
 | Pedersen, "Sharpening the Arithmetic of Active Management", Financial Analysts Journal, 2018 | `www.aqr.com` is allowed, but its PDF links give only an abstract, for this paper and for its papers on trend following and on value and momentum; the publisher's version is on Copenhagen Business School's repository, a host not yet allowed | Not read | [[index-funds]]: the reply to Sharpe |
-| Other Berkshire Hathaway chairman's letters, 1977 to 2025 (seven are read: 1987, 1992, 1993, 2011, 2013, 2016, 2017) | Berkshire Hathaway's own site, reachable | Not captured | [[value-investing]], [[intrinsic-value]], [[margin-of-safety]] |
+| Other Berkshire Hathaway chairman's letters, 1977 to 2025 (eleven are read: 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2016, 2017) | Berkshire Hathaway's own site, reachable | Not captured | [[value-investing]], [[intrinsic-value]], [[margin-of-safety]] |
 | Bessembinder, "Do Stocks Outperform Treasury Bills?", Journal of Financial Economics, 2018 | The journal is behind a paywall; his school has a summary page | Not read | [[stock-return-skew]] |
 | McLean and Pontiff, "Does Academic Research Destroy Stock Return Predictability?", Journal of Finance, 2016 | Drafts on university seminar pages; no copy from the authors' own pages found | Not read | [[strategy-decay]] |
 | Fama and French, "The Cross-Section of Expected Stock Returns", Journal of Finance, 1992 | No copy from the authors or the publisher found outside the paywall | Not read; its result is summarized in the Nobel committee's survey | [[value-investing]] |
 | [[felix-renting-vs-buying-5-percent-rule]] | YouTube | Read, tier 4 | [[housing-as-an-investment]] |
-| Robert Shiller's Yale course "Financial Markets", recorded lectures | YouTube, reachable | Not captured | Most concept pages; a university course by a recognized academic |
+| Robert Shiller's Yale course "Financial Markets", recorded lectures | YouTube, reachable | Two of the lectures are read, on options and Swensen's guest lecture; the rest are not captured | Most concept pages; a university course by a recognized academic |
 
 Three things this wave showed about the pipeline:
 

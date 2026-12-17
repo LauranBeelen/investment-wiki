@@ -78,7 +78,7 @@ These remarks are about US corporate tax, not personal tax.
 
 ### In his shareholder letters
 
-Seven of Berkshire's yearly letters are read, for 1987, 1992, 1993, 2011, 2013, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
+Eleven of Berkshire's yearly letters are read, for 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
 
 - **On index funds.** For the investor who is not a professional he recommends a low-cost S&P 500 index fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
 - **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
@@ -110,7 +110,7 @@ None of the following is a statement by Buffett about the present. The compariso
 
 ## Gaps
 
-- The rest of his shareholder letters and Berkshire's annual reports, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19). Three letters are read: 2013, 2016 and 2017.
+- The rest of his shareholder letters and Berkshire's annual reports, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19). Eleven letters are read; they are listed above.
 - The 1979 Forbes article.
 - A primary source for what he has said about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes. His words on index funds are now read in the letters.
 - The date and place of the lecture.

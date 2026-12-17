@@ -152,5 +152,6 @@ The longest passage is on derivatives (pp. 15–20). He calls them dangerous, be
 ## Feeds into
 
 - Concepts: [[bonds]], [[housing-as-an-investment]], [[leverage]], [[market-bubbles]], [[options]]
+- Entities: [[berkshire-hathaway]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

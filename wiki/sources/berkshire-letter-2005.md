@@ -123,5 +123,6 @@ Other passages cover the $404 million lost so far in closing General Re's deriva
 ## Feeds into
 
 - Concepts: [[index-funds]], [[investment-industry-incentives]], [[leverage]], [[options]]
+- Entities: [[berkshire-hathaway]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

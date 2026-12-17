@@ -66,6 +66,8 @@ Jeremy Grantham extends the argument to professionals. "The stock market hinges 
 > [!warning] Conflict
 > Shah presents the dead-account-holders result as a Fidelity finding (50:25). Fin Tek's host tells the same story, with people who forgot their accounts in second place, and says "it's apocryphal as far as I can tell" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 17:02, 17:33). Both sources are tier 4 and neither names a document. The host's doubt is the stronger position, because it does not depend on a study that nobody has cited. Until a Fidelity publication is found, the story is an illustration and not evidence, and the broader claim about fund and investor returns is unverified.
 
+- A named study, still second-hand. Swensen tells students of a Morningstar study of US equity funds over ten years in which the return investors earned, weighted by when their money was in the fund, was below the fund's own return in all 17 categories ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 32:52). He adds the ten largest internet funds around the bubble of 2000: they returned 1.5% a year over six years, while their investors lost $9.9 billion of the $13.7 billion they put in ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 34:30). Tier 2 for his words; the study is not named by title or year and has not been read.
+- Chasing past returns, measured. At one US discount broker from 1991 to 1996, households that sold one fund and bought another within three weeks bought funds that had beaten the market by 8.25% in the year before and sold funds that had beaten it by 0.55% ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 22). Tier 2. It shows what they chased and not what they then earned.
 - The interview's host offers two anecdotes of his own. He sold his first investment after three or four months at a small loss and it then rose for years. His best investment was one whose password he lost. He adds that he had needed the money the first time, having no emergency fund ([[doac-nischa-shah-interview|Shah interview 2025]], 52:30–53:33).
 - The "missed best days" statistic is used by four sources to make the same point. It is one-sided and is covered on [[time-in-the-market]].
 
@@ -235,7 +237,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 | Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
 | Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
 | Missing the best days costs most of the return | The one statistic here with a footnoted source and period ([[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1). It is one-sided and comes from an asset manager. See [[time-in-the-market]] |
-| Fund investors earn less than their funds | A name (Fidelity) with no document. Unverified |
+| Fund investors earn less than their funds | A name (Fidelity) with no document, and a Morningstar study as Swensen retells it. Not yet read first-hand |
 | Panic selling is how most people lose money | Assertion, illustrated by recoveries picked afterwards |
 | Temperament matters more than brains | Buffett's judgement, backed by his anecdotes. An opinion from a strong source |
 | "The biggest risk is your own behaviour"; "close your eyes" | Assertion only. The second comes from the seller of the fund |

@@ -117,5 +117,6 @@ General Re Securities is a dealer that came with the purchase of General Re. Ber
 ## Feeds into
 
 - Concepts: [[bonds]], [[investment-industry-incentives]], [[leverage]], [[market-bubbles]], [[options]]
+- Entities: [[berkshire-hathaway]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

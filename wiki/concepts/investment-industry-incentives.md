@@ -51,6 +51,14 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 - **Fund boards.** In the letter for 2002 he writes of mutual fund directors' two main jobs, choosing the manager and bargaining over the fee: "their record has been absolutely pathetic" ([[berkshire-letter-2002|Buffett letter 2002]], p. 16). In the same letter, traders in derivatives are paid on profits that a model reports ([[berkshire-letter-2002|Buffett letter 2002]], p. 12).
 - For the arithmetic behind it see [[index-funds]]. For a measured case of who gained from whom, see the Taiwan study on [[investor-behaviour]].
 
+### Fees that buyers do not see: a study of US funds
+
+- From 1993 to 1999 US equity funds that charged more for marketing and distribution drew more new money, while funds with higher other expenses drew less ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 15). The authors conclude that the money follows advertising and selling effort ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 5).
+- A US rule of 1980 lets a fund take up to 1.25% of assets a year for selling and marketing; the average such fee, weighted by assets, was 0.202% in 1999 ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], pp. 13 and 16).
+- The authors suggest that fund managers "have figured out that investors are sensitive to load fees but less so to operating expenses" ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 24).
+- In the fund supermarkets of the 1990s, where a broker sold other firms' funds without a commission, the fund companies paid the broker ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 16). That is about funds and not about shares.
+- Tier 2, US funds to 1999. The marketing fee stands in for advertising, which the study did not measure directly. See [[index-funds]].
+
 ### Creators: sponsors, affiliate links and their own products
 
 - Mark Tilbury's recommended broker follows his sponsor. It is Trading 212 in 2023, 2025 and March 2026, Public in 2024 and eToro in September 2026 (locators in the table). In March 2026 he says Trading 212 is the broker he uses ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17). Six months later he recommends eToro, the sponsor of that video ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54). See [[mark-tilbury]] and [[trading-212]].

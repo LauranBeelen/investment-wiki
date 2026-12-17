@@ -71,6 +71,9 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[berkshire-letter-2008]]: Buffett's letter for 2008: the index puts Berkshire sold, his objection to the option formula for long terms, and lessons from the housing collapse.
 - [[miller-nobel-lecture-1990]]: Merton Miller's prize lecture: a company's debt divides its risk and does not add to it; junk bonds and the costs of default. Argument, no data.
 - [[engle-nobel-lecture-2003]]: Robert Engle's prize lecture: volatility clusters and can be forecast, value at risk, the VIX and the options skew, shown on the S&P 500.
+- [[berkshire-letter-1996]]: Buffett's letter for 1996: an index fund with minimal fees for most investors, the circle of competence, and paying too much for a good business.
+- [[barber-odean-zheng-out-of-sight-fund-expenses-2005]]: Barber, Odean and Zheng on US mutual funds, 1970 to 1999: buyers avoid the sales charge they can see and overlook yearly expenses; marketing draws money.
+- [[yale-swensen-guest-lecture-2011]]: David Swensen's guest lecture at Yale, 2011: asset allocation as the main source of return, why timing and selection lose, and index funds for individuals. Tier 2 for his own account.
 
 ### Tier 3
 
@@ -86,6 +89,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[grimes-testing-fibonacci-part-1]]: Adam Grimes's blog, November 2013. Where about 83,000 pullbacks ended, in stocks, futures, currencies and random data: no clustering at Fibonacci ratios. No statistical test.
 - [[grimes-fibonacci-conclusions-part-2]]: Adam Grimes's blog, November 2013. What he takes from that test, and his speculation on why the ratios stay popular. No new data.
 - [[rayner-peter-brandt-interview]]: Peter Brandt, futures trader of fifty years, interviewed by an admirer, early 2024. Classical chart patterns, under 1% of capital at risk per trade, break-even stops, and his statement that patterns fail more than they did. No record shown.
+- [[yale-shiller-options-markets-2011]]: Robert Shiller's Yale course lecture on options, 2011: payoffs at expiry, put-call parity, implied volatility and the VIX.
+- [[booth-review-fama-thaler-are-markets-efficient]]: Eugene Fama and Richard Thaler in a filmed conversation, 2016: where they agree (funds do not beat the market) and where they do not (bubbles, why cheap shares return more).
 
 ### Tier 4
 

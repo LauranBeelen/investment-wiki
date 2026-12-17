@@ -37,6 +37,7 @@ The survey sorts the evidence by horizon and by what is being compared.
 - This is the empirical counterpart of the argument from arithmetic on [[index-funds]] ([[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]], paras. 4–6).
 - **What risk-adjusted means here.** A return is set against the return the risk taken should have earned. In the capital asset pricing model that risk is beta, how strongly a holding moves with the market, and expected return rises in line with it ([[sharpe-nobel-lecture-1990|Sharpe lecture 1990]], p. 8). Jensen's measure is of this kind and rests on a market index, which the Sharpe ratio does not ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 37). See [[sharpe-ratio]] and [[asset-allocation]].
 - **One market where funds did earn more.** Taiwan's equity mutual funds earned 0.43% a month above a four-factor benchmark from 1995 to 2005, after expenses, with weak statistical support (t = 1.90) ([[barber-lee-liu-odean-how-much-do-investors-lose-2009|Barber et al. 2009]], p. 19). The authors tie it to the losses of individuals, who did nine tenths of the trading there ([[barber-lee-liu-odean-how-much-do-investors-lose-2009|Barber et al. 2009]], pp. 6 and 19).
+- **Where managers differ most.** Swensen offers a practitioner's yardstick for how efficient a market is: the yearly gap between managers in the top and the bottom quarter over ten years. By his figures it was 0.5 points in bonds, 2 in large US shares, 4 in foreign shares, 7.1 in absolute return, 9.3 in real estate, 13.7 in buyouts and 43.2 in venture capital ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 44:08–45:10). The table has no named source, and it shows how far results spread and not that the better managers can be picked in advance.
 
 ### Long horizons
 
@@ -82,6 +83,17 @@ The prize lectures of Fama and Shiller, read after the survey. Each is one side'
 
 Their dispute over bubbles is set out, with a conflict note, on [[market-bubbles]].
 
+### Fama and Thaler in conversation, 2016
+
+A filmed conversation published by their business school's magazine (tier 3: spoken and unreviewed, with figures from memory. The captions carry no speaker labels, and the source page says how each line was attributed).
+
+- **Two questions in one.** Thaler splits the hypothesis into whether an investor can beat the market and whether prices are right. On the first he says he and Fama are in "virtually complete agreement" ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 01:32, 03:04).
+- **Fama's wording.** The hypothesis is "a very simple statement that prices reflect all available information" ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 01:00). He does not claim it holds exactly: "the question is how inefficient are they" ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 21:23).
+- **What troubles Fama.** Prices respond to earnings news "very quick but not complete", and momentum "gives me the biggest problems" ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 20:53–21:23). His lecture of 2013 describes the response to news as quick and complete ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 4); the spoken version is the weaker source and the later one.
+- **Cheap shares.** Fama holds that they are riskier and calls the cause an open question; Thaler says such companies look frightening and agrees that the bet is risky ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 21:56–25:33).
+- **A stake.** Thaler: "we're both affiliated with Asset Management firms and both of our firms invest at least partially in small value stocks" ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 27:10).
+- Their exchange on bubbles is on [[market-bubbles]], and what both advise on funds is on [[index-funds]].
+
 ## Criticisms and limits
 
 - **One survey, second-hand.** None of the papers it names has been read. It was written to explain a prize, and it reports almost no magnitudes: no size for the value, size or momentum premium, for the shortfall of funds or for costs.
@@ -110,7 +122,7 @@ The survey draws a line the creator videos do not. Over days and weeks, prices a
 - The papers themselves, for the sizes: Fama and French 1992 and 1993 on value and size, Jegadeesh and Titman 1993 on momentum, Fama and French 2010 on mutual funds. None is in the wiki.
 - What happened to these patterns after publication and after costs. A candidate is listed on [[source-suggestions-2026-12]].
 - Evidence for markets outside the United States, and for Switzerland.
-- The reply to the efficient-markets view from practitioners with long records.
+- More replies to the efficient-markets view from practitioners with long records. Buffett's is above and Swensen's is on [[asset-allocation]].
 
 ## Related
 

@@ -20,6 +20,10 @@ An option is a right, without an obligation, to buy or sell something at a price
 - **An option** is one-sided. Options "give the right, but not the obligation, to buy or sell something at a pre-specified price in the future" ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 7). The holder uses the right when it pays and lets it lapse when it does not.
 - **A call** is the right to buy, and a **put** the right to sell, at the price fixed in the contract, the strike price. A put limits its holder's loss ([[nobel-1997-derivatives-background|Nobel committee 1997]], paras. 14 and 28).
 - **European and American.** A European option can be used only on one date. An American option can be used at any time up to a date ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 14).
+- **Worth on the last day.** A call is worth nothing if the share stands below the exercise price, and otherwise "just equals the stock price minus the exercise price" ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 25:32–26:34). A call is in the money when the share stands above the exercise price and out of the money below it; a put is the reverse ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 26:34, 28:45–29:16).
+- **Calls, puts and the share hang together.** The share price equals the call price minus the put price, plus the present value of the exercise price and of the dividends paid before the exercise date ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 31:26–32:30).
+- **Before the last day** a call is worth at least the share price minus the exercise price, so its holder does better selling it than exercising it early ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 35:39, 37:47–38:19).
+- **Why options exist, in Shiller's view:** they put a price on outcomes that matter for decisions, they catch attention, and a put gives peace of mind as insurance does ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 10:31, 13:36, 15:43–16:17). The last four bullets are from a Yale course lecture (tier 3).
 
 > [!warning] Conflict
 > The Nobel committee's text of 1997 presents derivatives as a way to move risk to those willing and able to carry it ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 7). Buffett, writing in February 2003, grants the point for a single firm, "on a micro level, what they say is often true", and denies it for the system: "the macro picture is dangerous and getting more so" ([[berkshire-letter-2002|Buffett letter 2002]], p. 13). His reasons are that the risk ends up with a few dealers, that contracts with no market are valued by the holder's own model, and that a fall in a firm's credit rating brings demands for collateral just when it can least meet them ([[berkshire-letter-2002|Buffett letter 2002]], pp. 12–13). Both sources are tier 2 and neither brings data. The committee's text was written to honour the pricing work, before the failures the letters describe. The letters are one participant's account: Buffett was closing a derivatives dealer at a loss and by 2008 was himself a large seller of such contracts. For how an option is valued the committee's text stands. On whether derivatives lower risk overall the letters are the stronger source, because they are later and report losses at first hand.
@@ -55,6 +59,9 @@ The source holds no data. What it reports as history:
 - Who uses options, as of 1997: portfolio managers who buy puts against large falls in share prices, companies that want less risk, and banks that design and value new products ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 32).
 - The same reasoning values other things. A share is like an option on the whole firm, since the shareholders may repay the firm's loans but need not. Insurance against an issuer's bankruptcy is close to a put on its bond. The freedom to stop and restart a project is an option as well ([[nobel-1997-derivatives-background|Nobel committee 1997]], paras. 25, 27 and 28).
 
+> [!warning] Conflict
+> On the date of the formula. Shiller, lecturing from memory, says it was "derived in the late 70's, or maybe the early 70's" ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 51:20) and "in response to the founding of the CBOE" ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 58:00). The Nobel committee's text has the exchange open in April 1973, one month before the formula was published (above). The committee's text is the stronger source: it is written, tier 2 and specific, and the lecture is spoken and tier 3.
+
 ### Losses and dangers: Buffett's letters for 2002, 2005 and 2008
 
 Tier 2 for his reasoning and for Berkshire's own figures, which are unaudited in the letters. He writes as an owner of a derivatives dealer he could not sell and, in 2008, as a seller of options.
@@ -73,8 +80,9 @@ Tier 2 for his reasoning and for Berkshire's own figures, which are unaudited in
 - **Dated October 1997, and written to honour the work.** It names no case in which the method failed or derivatives caused losses, and it cannot know anything later.
 - **The assumptions.** Continuous adjustment at no cost ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 16). The text calls the original assumptions "somewhat restrictive" and lists what later work relaxed: interest rates and volatility that vary at random, jumps in prices, and transaction costs ([[nobel-1997-derivatives-background|Nobel committee 1997]], para. 24).
 - **The hedge is approximate.** It holds for small price moves and has to be redone as prices change ([[nobel-1997-derivatives-background|Nobel committee 1997]], paras. 15–16).
+- **Normal distributions.** Shiller says the formula "assumes normality of distributions, and so, it's not always reliable" ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 1:08:50). Engle's figures on how often extreme returns occur are on [[volatility]].
 - **The formula itself is not on this page.** It stood in two images that the capture did not take. Only the text's description in words is used.
-- **Few sources.** The pricing logic rests on the committee's text alone. Buffett's letters add criticism and one dealer's losses, a Swiss circular adds the federal tax treatment, and Engle's lecture the volatility input. None reports what buyers or sellers of listed options have earned. One creator says that most options traders lose, with no figure; see [[day-trading]].
+- **Few sources.** The pricing logic rests on the committee's text alone. Buffett's letters add criticism and one dealer's losses, a Swiss circular adds the federal tax treatment, Engle's lecture the volatility input, and a Yale lecture by Shiller the value at expiry. None reports what buyers or sellers of listed options have earned. One creator says that most options traders lose, with no figure; see [[day-trading]].
 
 ## In practice
 
@@ -94,7 +102,7 @@ One tier 2 source gives the wiki the vocabulary and the logic: an option is a on
 ## Gaps
 
 - What buyers and sellers of options have earned, from data: studies of private investors' option trading, and of strategies such as selling calls against shares held.
-- What an option is worth at expiry for each basic position, with a worked example from a source. The background text gives the logic and no payoff tables.
+- A worked payoff table for combinations of options. The value of a single call and put on the last day is now under "What an option is".
 - Contract terms and costs: contract size, exercise and assignment, margin for sold options, and the planned broker's commissions and rules.
 - Cases in which hedging by formula failed. One dealer's losses and Buffett's criticism are above; no source describes a hedge that broke down.
 - Swiss tax on options at cantonal level and for contracts held at a broker abroad. The federal treatment for private assets is under "In practice".

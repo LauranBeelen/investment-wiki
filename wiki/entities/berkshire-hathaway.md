@@ -53,13 +53,17 @@ How he says it is run:
 
 ### From the shareholder letters and the owner's manual
 
-Figures Buffett reports in the letters for 1992, 2011, 2013 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
+Figures Buffett reports in the letters for 1992, 1996, 2002, 2005, 2008, 2011, 2013 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
 
 | Claim | As of | Source |
 |---|---|---|
 | Book value per share grew from $19 to $134,973 in the 49 years since present management took over, 19.7% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 2 |
 | Over the same years, 1965 to 2013, the S&P 500 with dividends included returned 9.8% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1 |
 | The share price fell 59.1% from March 1973 to January 1975, 37.1% in October 1987, 48.9% from June 1998 to March 2000 and 50.7% from September 2008 to March 2009 | Letter dated February 2018 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 9 |
+| Book value per share grew from $19 to $19,011 over 32 years, 23.8% a year compounded | Letter dated February 1997 | [[berkshire-letter-1996\|Buffett letter 1996]], para. 4 |
+| In 2002 book value per share rose 10.0% while the S&P 500 with dividends lost 22.1% | Letter dated February 2003 | [[berkshire-letter-2002\|Buffett letter 2002]], p. 1 |
+| In 2005 book value per share rose 6.4%; from 1965 to 2005 it grew 21.5% a year against 10.3% for the S&P 500 with dividends | Letter dated February 2006 | [[berkshire-letter-2005\|Buffett letter 2005]], p. 1 |
+| In 2008 book value per share fell 9.6% while the S&P 500 with dividends lost 37.0%; from 1965 to 2008 the rates are 20.3% and 8.9% a year | Letter dated February 2009 | [[berkshire-letter-2008\|Buffett letter 2008]], p. 1 |
 | The stake of his ten-year bet was moved from Treasury bonds into 11,200 Berkshire B shares in 2012 | 2012 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 12 |
 | Book value per share was $19.46 in 1964, when the company was an unprofitable textile business | 1964 | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 5 |
 | About 377,000 employees, 26 of them at headquarters | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 5 |
