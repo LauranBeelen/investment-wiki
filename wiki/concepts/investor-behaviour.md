@@ -19,6 +19,7 @@ Investor behaviour is what investors do with their holdings: when they buy, when
 - People get excited when others are excited, greedy when others are greedy and fearful when others are fearful, and he expects that to continue ([[buffett-lecture-investor-center|Buffett lecture]], 49:13).
 - In an undated clip he says "If you're emotional about investments, you're not going to do well" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00).
 - A script attributed to Buffett (unverified) repeats that temperament matters more than IQ ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 26:40). It is not his statement and adds no evidence.
+- Howard Marks adds two points about judging oneself: "you can't tell from an outcome whether a decision was good or bad" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 10:41), and doing something different from the crowd is not enough, because "in being different, you have to be better" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 49:06). Tier 3, assertion with no data.
 
 ### Mr. Market
 

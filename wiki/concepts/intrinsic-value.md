@@ -62,6 +62,20 @@ All the figures are from memory. In the 1950 examples he speaks in multiples of 
 - The underlying reason is that he cannot tell who will win ([[buffett-lecture-investor-center|Buffett lecture]], 15:40, 16:12). This is the circle of competence on [[value-investing]].
 - Looking back on the boom: "in the case of the internet companies there weren't any birds in the bush" ([[buffett-lecture-investor-center|Buffett lecture]], 22:28).
 
+### A teacher's account: Damodaran
+
+Aswath Damodaran, who teaches valuation at New York University, in a talk at Google (tier 3: an academic expert in an unreviewed talk; the slides are not in the capture and every figure is spoken).
+
+- **Four questions.** What cash the existing business produces, what value growth will add, how risky the cash is, and when the business will be mature ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 12:53–13:53). Buffett's three questions above have no separate place for growth or for maturity (this page's reading).
+- **Growth is not value.** "Growth, by itself, can be worth a lot, can be worth nothing, or can destroy value" ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 13:23). That agrees with Buffett's letter for 1992 on [[value-investing]].
+- **A test for any story about a company.** "If it does not affect the cash flows and it does not affect risk, it cannot affect values." ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 22:18–22:51).
+- **The discount rate matters less than the cash.** Analysts, he says, spend most of their time on the rate. For Twitter he used about 11% and calls the question "the small stuff" beside the estimate of revenue ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 41:00–41:30).
+- **Two worked outlines.** Twitter before it first sold shares: 6% of a market of $200 billion, a 25% margin and an 11% discount rate gave $18 a share against an offer price of $26 ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 37:22–42:35). Apple in March 2013: a spread of simulated values with the share price of $450 at about its tenth percentile ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 31:39–33:11). The steps between inputs and result were on slides and are not in the capture.
+- **Pricing is not valuing.** "What sets prices? It's demand and supply, mood and moment." Value comes from cash flows, growth and risk ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 46:11). That price comes back to value is, in his words, "almost an article of faith" ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 56:41).
+
+> [!warning] Conflict
+> Buffett stays away from a company whose future cash he cannot estimate ([[buffett-lecture-investor-center|Buffett lecture]], 20:22). Damodaran says of young companies that the answer is to "make your best estimates" and not to give up ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 34:14–35:18). They agree on one point: a person who cannot value a company should not invest in it ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 34:14). They differ on whether a rough estimate counts as valuing. Buffett's is the stronger source for what an investor with a long record does (tier 2, his own practice). Damodaran's is a teacher's method (tier 3). Neither shows that one rule has earned more.
+
 ## Evidence
 
 - Buffett presents the definition as logic and does not test it. The lecture contains no worked valuation apart from the $10 billion example, and no discount rate beyond "the proper discount rate" and "present interest rates" ([[buffett-lecture-investor-center|Buffett lecture]], 17:17, 20:22). He refers listeners to Berkshire's annual reports, which are not in the wiki.
@@ -122,7 +136,7 @@ This reading rests on the Buffett lecture and Grantham 2026, with Tilbury Sep 20
 - Buffett, Grantham and Tilbury all separate price from value. They differ on what follows. Buffett decides by value and ignores the price action. Grantham explains prices by crowd behaviour and career risk, and still judges the market against a past level of earnings multiples.
 - Tilbury's remark about gold is Grantham's "what the other guy will pay" applied to an asset with no cash to discount. Taken together the sources suggest a split: the discounting argument applies to assets that pay cash, and the next-buyer argument is all that is left for those that do not. No source in the wiki states the split in these words.
 - Cathie Wood's target for Tesla, with 90% of the value from a robotaxi business that had not launched, is a valuation built on "how much" and "when" ([[doac-cathie-wood-interview|Wood 2025]], 14:39). Buffett's third question, "how sure", is the one her interview answers only with "no promises" ([[doac-cathie-wood-interview|Wood 2025]], 1:04:41). See [[disruptive-innovation-investing]].
-- The wiki holds no worked discounted cash flow, no source on choosing a discount rate, and no evidence on how well such estimates have predicted returns.
+- The wiki now holds two worked outlines from one talk, for Twitter and for Apple, with one discount rate stated and no method for choosing it. It still has no evidence on how well such estimates have predicted returns.
 
 ## Gaps
 

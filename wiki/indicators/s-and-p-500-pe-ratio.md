@@ -24,6 +24,8 @@ The price of the index divided by the earnings of its companies: how many dollar
 - Grantham speaks of "the US market" and does not name the S&P 500. Fin Tek's host names the S&P 500 and describes the ratio loosely as the average stock's price against the average profits of US companies ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41).
 - No source names a data series, so `data_source` is empty.
 
+**One defined version.** The cyclically adjusted price-earnings ratio, CAPE, is "the real, that is, inflation-adjusted, value of the S&P 500 divided by the real earnings of companies in the index averaged over the most recent 10 years" ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 6). The definition is from an economic letter of the Federal Reserve Bank of San Francisco of November 2017 (tier 2; a short research note, not a peer-reviewed paper), which credits the measure to Campbell and Shiller.
+
 ## Readings quoted by sources
 
 | As of | Market | Reading | Source |
@@ -40,10 +42,13 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 > [!warning] Conflict
 > The two sources do not line up. Grantham compares today with 2000 and says the present market is priced higher. Fin Tek's host says the last comparable readings were in 2021 and 2008, and gives "over 30" eight months before Grantham's "35 or 40". Neither defines the earnings measure, so the gap may come from different definitions as much as from different dates. Grantham is the stronger source: tier 3, a professional recalling figures he has worked with, though from memory. Fin Tek is tier 4 and reads from a chart it does not name. A defined series from a primary source is needed before any of these readings is used.
 
+**Readings with a definition.** The CAPE averaged around 30 in the third quarter of 2017. Its earlier peaks were 43 in 2000 and 31 in 1929 ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 11). These are the only readings on this page whose measure is stated.
+
 ## Why it matters
 
 - It is Grantham's main evidence that the US market is in a bubble, "arguably" the biggest wave of valuation it has seen ([[doac-grantham-bubble-warning|Grantham 2026]], 01:33, 10:21, 15:02). See [[market-bubbles]].
 - A high ratio has gone with lower returns over the following five years. Humphrey Yang reports this from a chart by the writer Nick Maggiulli ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:47–12:19). Yang is a tier 4 source retelling an article the wiki has not ingested, and the data behind the chart is not described.
+- The same link from a central bank's letter, still second-hand: "Campbell and Shiller found that higher values of the CAPE ratio predicted lower future real returns on stocks over subsequent 10-year periods." ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 6). The letter gives no size, sample or period for it and does not test it.
 - Grantham offers one worked case. In 2000 his firm's ten-year forecast for US equities was minus 2% a year, and the result was minus 3 ([[doac-grantham-bubble-warning|Grantham 2026]], 09:50–10:21). This is his own account of his firm's record.
 - Fin Tek's host uses the ratio as one of four signs that the market was expensive in October 2025 ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41–08:13).
 
@@ -55,6 +60,8 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 - **Not for timing.** Grantham gives no date and says his firm was two and a quarter years early in 1998–99 ([[doac-grantham-bubble-warning|Grantham 2026]], 15:33). Yang notes that the market was widely called 50% overpriced in 2012 and stood at nearly 4.5 times that level by November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50–13:20).
 - **For a single company the ratio needs context.** A company growing its earnings 30% a year can reasonably trade on a higher multiple ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38–35:10). Cathie Wood sold Nvidia when its price relative to earnings reached "very heady levels" ([[doac-cathie-wood-interview|Wood 2025]], 06:16–06:47).
 - **Interest rates change what counts as cheap.** Warren Buffett says that at interest rates of 15% a buyer must get two dollars back within five years for each dollar paid, while at 3% two dollars in 20 years still makes sense. Around 1950 he found sound businesses at two times earnings when rates were 2.5% ([[buffett-lecture-investor-center|Buffett lecture]], 21:26–21:57, 50:14). He is speaking of single businesses, not of the index. See [[intrinsic-value]].
+- **The economy may explain part of a high level.** Lansing fits the CAPE to four series: an estimate of the natural rate of interest, its change over five years, the growth of potential output and core inflation ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 20). Together they account for 70% of the ratio's variance over five decades. In the third quarter of 2017 the ratio stood about 8% above the fitted value, against about 40% in early 2000 ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 21). The fit is made after the fact, the letter shows no coefficients and no test on later data, and its chart shows wide misses before 1990 (the source page's reading of the chart).
+- **What the level implied for returns, in his reading.** Returns since March 2009 "have been driven in large part by the approximate doubling of the CAPE ratio". His model put the ratio at 26.3 ten years on, about 13% lower, so that returns would be lower than since 2009, other things equal ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 23). He forecasts no figure for returns.
 
 ## Caveats
 
@@ -70,7 +77,7 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 
 - A named, defined series with its history: which earnings, which index, how often published.
 - Maggiulli's article and its data, read directly.
-- A study of how well the starting ratio has predicted returns over 5, 10 and 20 years. Shiller's prize lecture, read on 17 December 2026, does not mention any price-earnings ratio; the cyclically adjusted ratio needs another source.
+- A study of how well the starting ratio has predicted returns over 5, 10 and 20 years. Shiller's prize lecture does not mention any price-earnings ratio, and the Federal Reserve letter of 2017 reports Campbell and Shiller's finding in one sentence with no figures. Their paper of 1998 is the one to read.
 - Readings for markets outside the US.
 
 ## Related

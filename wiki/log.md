@@ -804,3 +804,14 @@ Second research stretch, continued. Filed without the per-source note, under "Re
 - A tension recorded without a callout: Fama's spoken "very quick but not complete" on earnings news against his lecture of 2013.
 - Corroboration. Low-cost index funds for most investors is now said by Buffett (1993, 1996, 2013, 2016), Sharpe's arithmetic, Swensen, Fama and Thaler, beside the creators. Recorded as widely held, with the strongest support being the arithmetic and the ten-year bet; the fund studies themselves are still not read.
 - Left out: the 1996 letter on float and on the Class B shares; the fund study's regressions beyond their direction; Shiller's worked option quotation of 2002.
+
+## [2026-12-17] ingest | Seventh research batch (four sources)
+
+Second research stretch, continued. Filed without the per-source note, under "Research stretches".
+
+- Sources: [[frbsf-lansing-stock-market-valuation-2017]] and [[modigliani-nobel-lecture-1985]] (tier 2), [[google-talk-damodaran-valuation-four-lessons]] and [[google-talk-howard-marks-most-important-thing]] (tier 3). One PDF is in the Drive folder.
+- Changed: [[s-and-p-500-pe-ratio]] (a defined measure and three readings), [[market-bubbles]], [[market-efficiency-and-return-predictability]], [[intrinsic-value]] (Damodaran's account), [[margin-of-safety]], [[asset-allocation]], [[investor-behaviour]], [[funded-pensions]] (the life-cycle account), [[tax-advantaged-accounts]], [[source-suggestions-2026-12]], [[overview]], [[index]].
+- Judgment calls. The Federal Reserve letter is tier 2 as a research note from a central bank by a named economist; the page says it is short, not peer-reviewed, and a fit after the fact. Its statement that the ratio predicts returns is recorded as second-hand. The two talks are tier 3: Damodaran as an academic in an unreviewed talk, Marks as a professional investor whose record is not shown, promoting his book.
+- New conflicts. On [[intrinsic-value]]: Buffett stays away from what he cannot estimate, Damodaran says to estimate anyway; Buffett's source rated stronger for practice, and neither shows results. On [[funded-pensions]]: Modigliani's denial that savers are short-sighted against the later research surveyed by the Nobel committee; the later research rated stronger.
+- Not obtained: Robert Merton's prize lecture (a scan), and two recordings with no captions to download (John Bogle at MIT, Cliff Asness at the Hoover Institution). Listed on [[source-suggestions-2026-12]].
+- Left out: Marks on yield-chasing private investors and his firm's stated returns, which the reader could not reconcile; Modigliani's macroeconomics.

@@ -41,6 +41,20 @@ From the Nobel committee's survey of Richard Thaler's work ([[nobel-2017-thaler-
 - Sweden's Premium Pension system lets people choose funds for part of their public pension. A study of 2004 uses it to show that the way the choice is set up shapes the outcome; the paper gives no figures ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
 - The paper says nothing about Switzerland. How defaults work in workplace plans is on [[tax-advantaged-accounts]].
 
+## The life-cycle account: Modigliani
+
+Franco Modigliani's prize lecture of 1985 (tier 2 for his account of his own theory; argument and review of studies to 1985, almost all American, and no new test).
+
+- **Why people save.** Spending at any age "will depend only on his life resources", so what is saved in a year reflects the gap between that year's income and the lifetime average ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 4).
+- **The shape over a life.** A generation's wealth peaks at about ages 60 to 65 ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 11). After that "dissaving in old age appears to be at best modest", unless claims on pensions and social security are counted as wealth ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], pp. 12–13).
+- **Why people die with wealth.** Nobody knows the date of their death, and annuities outside group pension schemes "are extremely rare" ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 15). He puts the inherited share of all wealth at about a fifth ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 13).
+- **State pensions and private saving.** Social security pushes private saving both up and down, and "its systematic effect on saving has so far proven elusive" ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 18).
+- **Interest rates.** He finds the saving rate, provisionally, "largely independent of the interest rate" ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 10).
+- The lecture says nothing on how savings should be divided between shares and bonds at any age, and nothing on Switzerland.
+
+> [!warning] Conflict
+> Modigliani denies that households are short-sighted savers: "such myopia is not supported empirically" ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 12). The research surveyed by the Nobel committee in 2017 rests on the opposite view, that people plan to save and then do not, and reports that compulsory and automatic plans raise total saving ([[nobel-2017-thaler-background|Nobel committee 2017]], pp. 15 and 17). Both are tier 2. The later research is the stronger source on this point: it reports tests on data from after 1985, while the lecture is a review by the author of the theory under dispute.
+
 ## Switzerland
 
 The letter does not mention the Swiss pension system, and the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) are not open to a Swiss resident. The one Swiss source is the Federal Act on Direct Federal Tax, in its version of 2 September 2026, and it has only the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). How the three are organised and funded, and what they pay, is in no source. See [[tax-advantaged-accounts]].

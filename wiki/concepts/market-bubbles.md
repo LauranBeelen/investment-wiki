@@ -126,6 +126,17 @@ Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree a
 - **February 2009.** The S&P 500 with dividends had lost 37.0% in the calendar year 2008 ([[berkshire-letter-2008|Buffett letter 2008]], p. 1). He expected the economy to be "in shambles throughout 2009" and added "that conclusion does not tell us whether the stock market will rise or fall" ([[berkshire-letter-2008|Buffett letter 2008]], p. 3). In the same letter he calls the rush into government bonds a bubble ([[berkshire-letter-2008|Buffett letter 2008]], p. 15).
 - **A dissent on debt and crashes.** Miller, in 1990, denies that company debt brought on the Depression: the US money supply fell 30% between 1930 and 1932, and "bankruptcies did not bring on the Great Depression" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 7). That is in tension with the sign "borrowing to buy shares" above, and not a contradiction: he writes about the debt of companies and the sources above about investors' borrowing.
 
+### Bubble or economy? One central bank economist in 2017
+
+- With the cyclically adjusted price-earnings ratio near 30, a level passed only at the peaks of 1929 and 2000, Lansing asks whether the economy explains it ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 11). After each of the four earlier run-ups since 1881 a fall took the ratio below its long-run average ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 8).
+- His verdict: against 2000, the level of 2017 "appears far less anomalous in light of the prevailing macroeconomic environment" ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 21). Tier 2, a fit after the fact; see [[s-and-p-500-pe-ratio]].
+- The Federal Reserve's own committee was divided in mid-2017: a few members judged share prices high against standard measures, and a couple saw support for them in the economy ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 11).
+
+### Practitioners on price against timing
+
+- Howard Marks: "overpriced is not the same as going down tomorrow" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 16:27). His example of paying too much for good companies is the favourite growth shares of 1968 to 1973, bought at 80 and 90 times earnings ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 32:50–33:20). The figures are from memory. Tier 3; his firm sells active management.
+- Aswath Damodaran separates pricing from valuing and says that the belief that price returns to value is "almost an article of faith" ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 56:41). Tier 3. See [[intrinsic-value]].
+
 ## Criticisms and limits
 
 - Grantham's episodes are all bubbles that burst. Markets that stayed expensive for a long time are not discussed.

@@ -74,6 +74,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[berkshire-letter-1996]]: Buffett's letter for 1996: an index fund with minimal fees for most investors, the circle of competence, and paying too much for a good business.
 - [[barber-odean-zheng-out-of-sight-fund-expenses-2005]]: Barber, Odean and Zheng on US mutual funds, 1970 to 1999: buyers avoid the sales charge they can see and overlook yearly expenses; marketing draws money.
 - [[yale-swensen-guest-lecture-2011]]: David Swensen's guest lecture at Yale, 2011: asset allocation as the main source of return, why timing and selection lose, and index funds for individuals. Tier 2 for his own account.
+- [[frbsf-lansing-stock-market-valuation-2017]]: An economic letter of the Federal Reserve Bank of San Francisco, 2017: the cyclically adjusted price-earnings ratio defined, its level in 2017, and how much of it the economy explains.
+- [[modigliani-nobel-lecture-1985]]: Franco Modigliani's prize lecture: the life-cycle account of saving, what the old do with their wealth, bequests and state pensions. Argument and review.
 
 ### Tier 3
 
@@ -91,6 +93,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[rayner-peter-brandt-interview]]: Peter Brandt, futures trader of fifty years, interviewed by an admirer, early 2024. Classical chart patterns, under 1% of capital at risk per trade, break-even stops, and his statement that patterns fail more than they did. No record shown.
 - [[yale-shiller-options-markets-2011]]: Robert Shiller's Yale course lecture on options, 2011: payoffs at expiry, put-call parity, implied volatility and the VIX.
 - [[booth-review-fama-thaler-are-markets-efficient]]: Eugene Fama and Richard Thaler in a filmed conversation, 2016: where they agree (funds do not beat the market) and where they do not (bubbles, why cheap shares return more).
+- [[google-talk-damodaran-valuation-four-lessons]]: Aswath Damodaran's talk on valuation: four questions behind any value, pricing against valuing, and two worked outlines.
+- [[google-talk-howard-marks-most-important-thing]]: Howard Marks's talk on his book: risk as the spread of outcomes, why forecasts and being different are not enough, and index funds for the amateur.
 
 ### Tier 4
 
