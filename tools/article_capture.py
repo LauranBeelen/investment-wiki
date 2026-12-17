@@ -88,9 +88,17 @@ class Page(html.parser.HTMLParser):
 
     def _close(self):
         if self.current:
-            text = re.sub(r"\s+", " ", "".join(self.current[1])).strip()
-            if text:
-                self.blocks.append((self.current[0], text))
+            raw = "".join(self.current[1])
+            if self.current[0] == "pre":
+                # Preformatted text has no paragraph tags. A blank line is the only
+                # paragraph break it has, so each run of lines becomes one paragraph.
+                parts = re.split(r"\r?\n[ \t]*\r?\n", raw)
+            else:
+                parts = [raw]
+            for part in parts:
+                text = re.sub(r"\s+", " ", part).strip()
+                if text:
+                    self.blocks.append((self.current[0] if len(parts) == 1 else "p", text))
         self.current = None
 
     def _text(self, data):

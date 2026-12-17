@@ -722,3 +722,9 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - What the sources did not contain, against expectation: Fama's lecture gives no fund results and no sizes for any pattern; Shiller's lecture never mentions the cyclically adjusted price-earnings ratio; the owner's manual never uses the word dividend. Each is listed as a gap.
 - Judgment calls. The two lectures are rated tier 2 as each laureate's account of his own research, with their ties recorded: Fama's to a fund company, Shiller's to firms built on his indices. The owner's manual is rated tier 2, like the letters, as the company describing itself. Statements on the options page about Swiss tax and the planned broker come from sources already in the wiki.
 - Overview and index updated: 77 sources, tier 2 at 17, 3 videos still queued. `tools/source_stats.py` gives the same counts.
+
+## [2026-12-17] setup | Article capture handles pages published as preformatted text
+
+- `tools/article_capture.py` took a page whose whole text sits in one preformatted block as a single paragraph, which left nothing to cite. Berkshire Hathaway's letters for 1977 to 1997 are published that way. The tool now treats a blank line inside such a block as a paragraph break: the letter for 1992 comes out as 160 numbered paragraphs instead of 2. Pages built from ordinary paragraph tags are captured as before.
+- Captured with it for a third batch, not yet read at this entry: the letters for 1987, 1992 and 1993. Captured as PDFs: the letter for 2011 and the Nobel committee's background paper of 2017 on Richard Thaler's work.
+
