@@ -4,7 +4,7 @@ title: Value investing
 aliases: ["Buffett's method", "circle of competence", "quality at a fair price", "cigar butt investing", "20-punch card"]
 tags: [buffett, stock-selection, fundamental-analysis, long-term]
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Value investing
@@ -63,9 +63,27 @@ Every point in this section is from the lecture, with its timestamp.
 - He publishes his principles in Berkshire's annual report so that shareholders, whom he calls partners, know how he thinks before they come in ([[buffett-lecture-investor-center|Buffett lecture]], 30:19, 32:26).
 - A marriage lasts when both sides have low expectations, and he wants shareholders "on the low side on expectations coming in" ([[buffett-lecture-investor-center|Buffett lecture]], 32:57, 33:27).
 
+### In writing: two purchases, from the letter for 2013
+
+Buffett's letter to Berkshire's shareholders for 2013, dated February 2014, sets out the same method on paper ([[berkshire-letter-2013|Buffett letter 2013]]):
+
+- **Two purchases.** A 400-acre farm in Nebraska in 1986 for $280,000, and a share of a retail property in New York in 1993. He bought each after a bust, at an estimated yield of about 10% on the price, and says the earnings of both had tripled by 2014 ([[berkshire-letter-2013|Buffett letter 2013]], pp. 16–17).
+- **Look at what the asset earns.** "If you instead focus on the prospective price change of a contemplated purchase, you are speculating" ([[berkshire-letter-2013|Buffett letter 2013]], p. 17).
+- **Forecasts.** "Forming macro opinions or listening to the macro or market predictions of others is a waste of time" ([[berkshire-letter-2013|Buffett letter 2013]], p. 17).
+- **Daily prices.** A farm has no daily quotation and shares do. For owners who react to the quotations, "liquidity is transformed from the unqualified benefit it should be to a curse" ([[berkshire-letter-2013|Buffett letter 2013]], p. 18).
+- **When he buys.** He and Munger buy only where they can estimate earnings five or more years ahead, and the price is reasonable against "the bottom boundary of our estimate". He says they usually cannot make the estimate ([[berkshire-letter-2013|Buffett letter 2013]], p. 18).
+- **For everyone else** he recommends an index fund. See [[index-funds]].
+- **Where he learned it.** From Graham's book The Intelligent Investor, chiefly its chapters 8 and 20 ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). The book is not in the wiki.
+
+Both purchases are successes he chose to tell, and in both he had a partner or a relative who ran the asset.
+
 ## Evidence
 
 The lecture is a talk, not a study. Its support is Buffett's account of his own purchases and mistakes, counts of failed companies quoted from memory, and stories about businesses Berkshire owns ([[buffett-lecture-investor-center|Buffett lecture]], 11:29, 22:58, 1:02:46). It gives no return figure for the method. The only such figure in the wiki is a creator's unsourced statement that Berkshire stock averaged 20% a year from 1965 ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). See [[berkshire-hathaway]].
+
+Berkshire's own letter gives a different measure. Book value per share compounded at 19.7% a year from 1965 to 2013, against 9.8% for the S&P 500 with dividends; Berkshire's figure is after tax and the index's before ([[berkshire-letter-2013|Buffett letter 2013]], p. 1). That is book value and not the share price, it is the company's own yardstick, and the letter is not audited. Berkshire trailed the index in ten of those 49 years, four of them between 2009 and 2013 ([[berkshire-letter-2013|Buffett letter 2013]], pp. 1–2).
+
+On cheap shares in general, a survey of the research reports that shares with a low price against book value have had higher average returns, in US data and elsewhere, and names the studies. It gives no size and leaves open whether the extra return is pay for risk ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 40–42). See [[market-efficiency-and-return-predictability]].
 
 ### What lower-tier sources add or repeat
 
@@ -116,10 +134,9 @@ This reading rests on the Buffett lecture, compared with Fin Tek 2025, Tilbury S
 
 ## Gaps
 
-- Berkshire's annual reports and shareholder letters, including the "economic principles" he points to (30:19) and the report with the Aesop passage (20:53).
+- The rest of Berkshire's shareholder letters and its annual reports, including the "economic principles" he points to (30:19) and the report with the Aesop passage (20:53). The letters for 2013, 2016 and 2017 are read.
 - Benjamin Graham's own writing, for the cheap-stock method Buffett says he started with.
-- Returns: Berkshire's audited record, and studies of value strategies against an index. A beginner trading course asserts that stocks with a low price-to-book ratio are "proven" to outperform the market and names no study ([[rayner-stock-trading-course|Teo course 2019]], 39:12). The claim is unsupported here until such a study is read; a candidate is on [[source-suggestions-2026-12]].
-- Buffett's statements on index funds, from a primary source.
+- Returns: Berkshire's audited accounts, and the studies of value strategies themselves. A beginner trading course asserts that stocks with a low price-to-book ratio are "proven" to outperform the market and names no study ([[rayner-stock-trading-course|Teo course 2019]], 39:12). A survey of the research supports the direction, names the studies, gives no size and does not call it proven ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 40–42). The studies are not read.
 - An official recording or transcript of this talk, to fix its date and the garbled figures.
 - How and why Berkshire came to hold Apple.
 

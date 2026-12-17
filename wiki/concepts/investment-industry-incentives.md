@@ -4,7 +4,7 @@ title: Investment industry incentives
 aliases: ["career risk", "benchmark hugging", "research as marketing", "conflicts of interest in finance", "sponsored recommendations"]
 tags: [incentives, conflicts-of-interest, asset-management, creators]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 # Investment industry incentives
@@ -136,6 +136,7 @@ He also recalls what a trade cost a customer when he began: $50 a contract for a
 - **Grantham's show of hands.** In 1998–99 he spoke at what the captions give as "the annual bash of the Society of Analysts". Of 1,200 people in the room, 400 raised a hand as full-time stock market experts. All 400 agreed that a fall from the then 31 times earnings to "a more normal 17" within ten years would guarantee a major bear market, and fewer than 1% thought the fall would not happen. The people speaking for the large firms on the same stage told him not to get excited. He calls this "a huge betrayal of trust" and says the same is happening now ([[doac-grantham-bubble-warning|Grantham 2026]], 12:26–15:02).
 - **His firm's lost clients** (15:33, above).
 - **Institutions follow the crowd as well.** Warren Buffett says pension funds put a record low 9% of their net new money into stocks in 1978, when stocks were far cheaper than earlier in the decade ([[buffett-lecture-investor-center|Buffett lecture]], 48:42–49:13). See [[investor-behaviour]].
+- **Fees in layers, in Buffett's letter for 2016.** In his ten-year bet the hedge funds charged, by his estimate, a little under the usual 2% of assets a year plus 20% of profits, and the funds-of-funds that picked them charged on top. He estimates that "roughly 60%" of the gains over nine years went to the two layers of managers ([[berkshire-letter-2016|Buffett letter 2016]], p. 22). He gives a reason advisers do not suggest the cheap alternative: for a consultant, telling clients year after year to keep adding to an S&P 500 index fund "would be career suicide", while fees flow for recommending small changes of manager ([[berkshire-letter-2016|Buffett letter 2016]], p. 24). His estimate that wealthy investors and institutions wasted more than $100 billion in a decade looking for better advice is, in his words, "admittedly very rough" ([[berkshire-letter-2016|Buffett letter 2016]], p. 24). He is a party to the bet. Nothing in the letters shows him being paid for recommending index funds (this page's reading). See [[index-funds]] and "Career risk" above.
 - **The host's own case.** Wood's interviewer says her research is how he came to her fund ([[doac-cathie-wood-interview|Wood 2025]], 1:37:46).
 - **The creator table** rests on what each video and its description show. That part can be checked by anyone who opens them.
 - **The course seller's figures** come from a regulator's complaint and are allegations ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 25, 28 and 72–73). The founder's own account of the business is tier 4 and puts no figure on it ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 14:35–15:39).

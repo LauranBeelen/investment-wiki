@@ -4,7 +4,7 @@ title: Trend following and breakouts
 aliases: ["trend following", "breakout trading", "momentum trading"]
 tags: [trading, systematic, momentum]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Trend following and breakouts
@@ -75,6 +75,8 @@ None is shown.
 - He observes that momentum now builds and fades faster than in 1999, which he puts down to faster information ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 27:59–28:29).
 - Grimes trades continuation by judgment instead of by rule: a strong move, a reluctant pause, an entry as the move resumes. He gives no rules and no results. See [[price-action-patterns]].
 - Brandt says false breakouts are now standard and that he has to trade more patterns to find the ones that work ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23–1:55:56). He is wrong on 45% to 50% of his trades and says 10% to 15% of them carry the year ([[rayner-peter-brandt-interview|Brandt 2024]], 1:21:01, 1:41:23–1:42:27). No record is shown.
+
+**An academic relative.** A survey of the research reports that winners of the past 3 to 12 months outperform over the following year, a pattern the standard three-factor model does not capture, while single shares tend to reverse from one day to the next ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 43). Both can hold at once because the horizons differ. The survey tests no breakout rule and no 200-day rule, and gives no size or cost. See [[market-efficiency-and-return-predictability]].
 
 ## Criticisms and limits
 

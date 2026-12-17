@@ -86,6 +86,34 @@ Left out on purpose: forex courses (outside the wiki's scope), daily trade recap
 
 **A note on Peter Brandt's record.** A web search on 2026-12-08 found the following. His website, which the interview's description links, sells a yearly "Factor" membership; an undated checkout page listed it at $247 a year. The same site gives an annual compounded return of 41.6% for his trading. A press piece repeats 41% "at last audit" and names no auditor. Jack Schwager's book "Unknown Market Wizards" is reported to give 58% a year over 27 years, with very high volatility. These are pointers, not wiki facts: none of them has been read, the figures disagree, and no audit has been seen. Until one of the sources listed under "Sixth" below is read, the record on [[peter-brandt]] stays a claim and [[rayner-peter-brandt-interview]] stays tier 3.
 
+Added on 2026-12-17, after the owner asked for research across credible sources of every kind and allowed nine hosts: the first wave of papers and primary sources that Claude looked for itself. Each was found by web search and taken only from its author, publisher or institution. "Read" means filed on that day; the reasons for the choice are the gaps named on the pages in the last column.
+
+| Source | Where it was found | Status | Bears on |
+|---|---|---|---|
+| [[sharpe-arithmetic-of-active-management-1991]] | The author's page at Stanford, reprinted with permission | Read, tier 2 | [[index-funds]] |
+| [[barber-odean-trading-is-hazardous-2000]] | The authors' copy on a Berkeley faculty page | Read, tier 2 | [[investor-behaviour]], [[index-funds]], [[day-trading]] |
+| [[barber-lee-liu-odean-day-trading-skill]] | Draft on the same faculty page | Read, tier 2 | [[day-trading]] |
+| [[barber-lee-liu-odean-day-traders-learn]] | Draft on the same faculty page | Read, tier 2 | [[day-trading]], [[investor-behaviour]] |
+| [[jorda-rate-of-return-on-everything-2017]] | Federal Reserve Bank of San Francisco, working paper | Read, tier 2 | [[housing-as-an-investment]], [[long-run-asset-returns]] |
+| [[berkshire-letter-2013]], [[berkshire-letter-2016]], [[berkshire-letter-2017]] | Berkshire Hathaway's own site | Read, tier 2 | [[value-investing]], [[index-funds]] |
+| [[nobel-2013-understanding-asset-prices]] | The Nobel Prize's own site | Read, tier 2 | [[market-efficiency-and-return-predictability]], [[technical-analysis]], [[value-investing]] |
+| Bailey, Borwein, López de Prado and Zhu, "Pseudo-Mathematics and Financial Charlatanism", Notices of the American Mathematical Society, May 2014 | `www.ams.org`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder | [[backtesting-pitfalls]] |
+| US Securities and Exchange Commission, "Day Trading: Your Dollars at Risk" and "Margin Rules for Day Trading" | `www.sec.gov`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder, saved as PDF | [[day-trading]] |
+| Dimson, Marsh and Staunton, UBS Global Investment Returns Yearbook 2026, public summary edition | `www.ubs.com`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder | [[long-run-asset-returns]], [[global-diversification]] |
+| Pedersen, "Sharpening the Arithmetic of Active Management", Financial Analysts Journal, 2018 | `www.aqr.com` is allowed, but its PDF links give only an abstract, for this paper and for its papers on trend following and on value and momentum; the publisher's version is on Copenhagen Business School's repository, a host not yet allowed | Not read | [[index-funds]]: the reply to Sharpe |
+| Other Berkshire Hathaway chairman's letters, 1977 to 2025 | Berkshire Hathaway's own site, reachable | Not captured | [[value-investing]], [[intrinsic-value]], [[margin-of-safety]] |
+| Bessembinder, "Do Stocks Outperform Treasury Bills?", Journal of Financial Economics, 2018 | The journal is behind a paywall; his school has a summary page | Not read | [[stock-return-skew]] |
+| McLean and Pontiff, "Does Academic Research Destroy Stock Return Predictability?", Journal of Finance, 2016 | Drafts on university seminar pages; no copy from the authors' own pages found | Not read | [[strategy-decay]] |
+| Fama and French, "The Cross-Section of Expected Stock Returns", Journal of Finance, 1992 | No copy from the authors or the publisher found outside the paywall | Not read; its result is summarized in the Nobel committee's survey | [[value-investing]] |
+| Ben Felix, video on the 5% rule for renting against buying | YouTube, reachable | Not captured | [[housing-as-an-investment]] |
+| Robert Shiller's Yale course "Financial Markets", recorded lectures | YouTube, reachable | Not captured | Most concept pages; a university course by a recognized academic |
+
+Three things this wave showed about the pipeline:
+
+- Sites of regulators, banks and societies often refuse a script even when their host is allowed. For those, the route is the Drive folder.
+- Journal articles are best taken from the author's own page or from the working-paper series of a central bank or university. Where neither exists the article waits for a copy the owner supplies.
+- Books are not fetched from sites that share them without the rights holder's permission. A book comes from the Drive folder, from its publisher's or author's open edition, or from the public domain.
+
 ### Suggested sources (unsourced)
 
 Ordered by how much each would repair. Tier is the tier the source would probably get. "Free" means published openly by its author or institution; books would go into the Drive folder.
@@ -190,5 +218,5 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 ## Gaps
 
 - This page is a reading list from general knowledge. Each item needs to be located and ingested before anything it says enters the wiki.
-- The network of this cloud environment allows only YouTube and package registries. Papers and official sites have to come through the Drive folder, or their hosts have to be added to the allowed list.
+- The network of this cloud environment reaches only the hosts the owner has allowed: on 2026-12-17 YouTube, one trader's blog, the sites of two regulators, one broker, the Swiss federal administration, and nine sites of authors and publishers of research. Anything else comes through the Drive folder or needs its host added.
 - The order above is Claude's judgment of what repairs the most. The owner's priorities may differ.

@@ -51,7 +51,7 @@ Points to treat with care:
 What the renting video argues:
 
 - An owner's yearly cost that is never recovered can be stated as one share of the home's price, 8.71% on his figures of May 2023, and set against the rent of a comparable home ([[yang-renting-vs-buying|Yang May 2023]], 06:15–07:20).
-- The method is Ben Felix's 5% rule, redone for mortgage rates of 6.5% to 7.5% ([[yang-renting-vs-buying|Yang May 2023]], 00:31).
+- The method is Ben Felix's 5% rule, redone for mortgage rates of 6.5% to 7.5% ([[yang-renting-vs-buying|Yang May 2023]], 00:31). Felix's video is read: it names a source for its returns, which Yang's does not, and leaves out the same step ([[felix-renting-vs-buying-5-percent-rule|Felix 2019]], 03:39).
 - He lists the rule's flaws himself: renters may not invest the difference, a mortgage forces saving, the interest falls as the loan is repaid, the owner ends with an asset, and conditions change ([[yang-renting-vs-buying|Yang May 2023]], 08:21–10:24).
 - He concludes that renting looked better for a short stay at those rates, and buying for a stay of more than five to eight years ([[yang-renting-vs-buying|Yang May 2023]], 14:30–15:00).
 

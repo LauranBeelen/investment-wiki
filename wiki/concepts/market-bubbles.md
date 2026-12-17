@@ -4,7 +4,7 @@ title: Market bubbles
 aliases: ["bubbles", "asset bubble", "stock market bubble", "dot-com bubble", "AI bubble"]
 tags: [valuation, market-history, behaviour, ai]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Market bubbles
@@ -102,6 +102,8 @@ The statements below were made over about a year, and nobody in them answers any
 > - **They are a year apart** and do not address the same question. He talks about what the whole market costs. She talks about how large a few technologies will become.
 
 The comparison is worked through, topic by topic, in [[grantham-versus-wood-on-valuation]].
+
+**Why a bubble can last.** A survey of the research gives the academic account. Share prices have varied far more than later dividends can justify, in Shiller's study of the S&P index from 1871 to 1979 ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 18–19). Those who bet against a mispricing lose capital when it widens and can be forced out before it closes, and some ride it: hedge funds held technology shares in the late 1990s ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 34–37). The other reading of high prices, which the survey keeps open, is that investors at times accept lower returns ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 31). See [[market-efficiency-and-return-predictability]].
 
 ## Criticisms and limits
 

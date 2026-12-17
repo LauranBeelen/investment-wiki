@@ -4,7 +4,7 @@ title: Bonds
 aliases: ["bond", "fixed income", "government bonds", "Treasuries", "Treasury bills", "corporate bonds", "bond funds"]
 tags: [bonds, fixed-income, allocation]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Bonds
@@ -51,6 +51,10 @@ No source shows a return series, a default rate or a price fall for any bond or 
 - Stocks and bonds "often move in opposite directions", though both can fall together ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 25:55).
 - Treasuries return more than a bank account and less than stocks, because their risk is low ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 07:16–07:47). Said in April 2023, with no yield quoted.
 
+**Long-run returns.** Across 16 countries from 1870 to 2015, government bonds returned 2.50% a year after inflation and bills 0.98%, against 6.89% for shares ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 15). Swiss bonds returned 2.41% a year from 1900 and 3.35% after 1980 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 8, 19). Safe did not mean steady in buying power: the average of bonds and bills lost 0.82% a year after inflation from 1950 to 1980 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 45). Through most of the period the returns on safe and risky assets rose and fell together, and only from the 1990s did they move in opposite directions ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 46), which qualifies the statement that bonds cushion a fall in shares. See [[long-run-asset-returns]].
+
+**One case, from Buffett's letter for 2017.** The two sides of his ten-year bet put their stakes into US Treasury bonds that pay no interest and were bought at a discount, to return 4.56% a year if held to the end ([[berkshire-letter-2017|Buffett letter 2017]], p. 11). By November 2012 the price had risen so far that the five years left would return 0.88% a year. The two sides sold the bonds and bought Berkshire shares, and the winning charity received $2,222,279 instead of $1 million ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). The case shows the mechanism described above under price against face value: a bond that has risen has less left to give. He draws a wider claim from it. Over a day, a week or a year shares are far riskier than short-term US bonds, but as the horizon lengthens a diversified holding of US shares becomes "progressively less risky than bonds", provided the shares are bought at a sensible multiple of earnings relative to interest rates ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). It is one case, told by the winner, and the shares were his own company's. The long-run averages above point the same way and say nothing about one investor's horizon (this page's reading).
+
 ## Criticisms and limits
 
 - **The host's arithmetic is wrong.** From a yield of 4.7% he works out that $1,000 "will make 475 dollars" over ten years, and Grantham agrees ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42). 4.7% of $1,000 for ten years is $470. The sum also treats the interest as simple, with no reinvestment and no tax, as the source page records.
@@ -85,7 +89,7 @@ The mechanics (coupon, maturity, a market price that moves against yields) are c
 ## Gaps
 
 - Returns and worst falls of government bond funds by maturity, from primary data.
-- What inflation and rising interest rates have done to bondholders.
+- What inflation and rising interest rates have done to bondholders, year by year. One paper gives period averages only.
 - Why corporate bonds yield more than government bonds, and how credit ratings work.
 - The Swiss case: bonds in francs, which bond funds a Swiss resident can buy, how bond interest is taxed, and what holding dollar bonds means for someone who spends francs.
 

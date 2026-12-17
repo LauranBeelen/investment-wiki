@@ -4,7 +4,7 @@ title: Leverage
 aliases: ["borrowing to invest", "margin", "margin call", "margin debt", "gearing"]
 tags: [risk, debt, margin, property]
 created: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 # Leverage
@@ -42,6 +42,7 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 - Starting out with about $10,000 and more ideas than money, he sold what he liked least to buy something better, because "I never like to borrow money" ([[buffett-lecture-investor-center|Buffett lecture]], 29:48).
 - Investors borrow after prices have risen. Looking "in the rearview mirror", they say "I made money last year, I'm going to make more money this year, so this time I'll borrow" ([[buffett-lecture-investor-center|Buffett lecture]], 48:11). See [[investor-behaviour]].
 - In an undated clip inside a creator's video: "Anything can happen in markets", and that is why he does not ever "borrow money against securities". The captions read "they don't ever" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 02:04). The clip is his words but too short to carry weight alone.
+- In writing, in the letter for 2017: Berkshire's own shares fell 59.1% in 1973 to 1975, 37.1% in October 1987, 48.9% from 1998 to 2000 and 50.7% in 2008 to 2009. He calls the table "the strongest argument I can muster against ever using borrowed money to own stocks" ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). His reasons: nobody can tell how far shares can fall in a short time, and a borrower's judgement suffers in a fall even when the loan itself is not under threat ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). This is the dated, written statement that the clip above lacks.
 
 ### Margin debt as a market signal
 

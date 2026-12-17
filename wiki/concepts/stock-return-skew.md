@@ -4,7 +4,7 @@ title: Stock return skew
 aliases: ["skew of stock returns", "few stocks make most of the gains", "fallen giants", "concentration of wealth creation", "growing industries and investor returns"]
 tags: [stock-picking, diversification, index-funds, market-history]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Stock return skew
@@ -107,7 +107,7 @@ The skew argument is the strongest-sounding part of the creators' case for index
 
 - The original research behind Crosshill's figures, which he does not name, and what it measures.
 - The same statistics for markets outside the US.
-- A first-hand source for Buffett's advice on index funds.
+- The study behind the claim that a few stocks make most of the gain. A candidate is listed on [[source-suggestions-2026-12]]. Buffett's advice on index funds is now sourced, on [[index-funds]].
 
 ## Related
 

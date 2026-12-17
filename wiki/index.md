@@ -39,6 +39,15 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 ### Tier 2
 
 - [[buffett-lecture-investor-center]]: Warren Buffett speaking to business students in the early 2000s, re-uploaded by a third party. Tier 2 for his own words. His method, his mistakes, a century of Dow history.
+- [[sharpe-arithmetic-of-active-management-1991]]: William Sharpe's short article of 1991: before costs the average actively managed dollar earns the market return, after costs less. Logic, no data.
+- [[barber-odean-trading-is-hazardous-2000]]: Barber and Odean's study of 66,465 households at a US discount broker, 1991 to 1996. The more they traded, the less they kept.
+- [[barber-lee-liu-odean-day-trading-skill]]: Working draft on every day trader in Taiwan, 1992 to 2006: most lose after costs, fewer than 1% stay profitable.
+- [[barber-lee-liu-odean-day-traders-learn]]: Working draft on the same data, dated 2017: day traders who lose go on trading. Visibly unfinished.
+- [[jorda-rate-of-return-on-everything-2017]]: Working paper with yearly returns on shares, housing, bonds and bills for 16 countries, 1870 to 2015, Switzerland included.
+- [[nobel-2013-understanding-asset-prices]]: The Nobel committee's survey of the research on whether asset prices can be predicted, written for the 2013 prize to Fama, Hansen and Shiller.
+- [[berkshire-letter-2013]]: Buffett's letter for 2013: two purchases as worked examples, and his advice to buy a low-cost S&P 500 index fund.
+- [[berkshire-letter-2016]]: Buffett's letter for 2016: the ten-year bet of an index fund against five funds-of-funds after nine years, and what the fees took.
+- [[berkshire-letter-2017]]: Buffett's letter for 2017: the bet's final result, shares against bonds over long horizons, and four falls in Berkshire's own shares.
 
 ### Tier 3
 
@@ -82,6 +91,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[cameron-biggest-red-day]]: Ross Cameron on his largest losing day, about $65,000, January 2021. Size raised to recover, a broker-held loss limit he had gone round, positions too large to sell at once. He calls his strategy sound. Unverified and from memory.
 - [[rayner-stock-trading-course]]: Rayner Teo's beginner stock trading course, April 2019. Terms and orders, a framework of trend, pullback and candle trigger, and 1% of the account at risk per trade. Charts picked by the author, no rule for selling, no test.
 - [[yang-renting-vs-buying]]: Humphrey Yang's rent-or-buy rule, 8.71% of a home's price a year, May 2023. American inputs with no source; the rise in value of the part bought with the loan is left out.
+- [[felix-renting-vs-buying-5-percent-rule]]: Ben Felix's rent-or-buy rule, 5% of a home's price a year, 2019. Canadian, names its return source; like Yang's rule it leaves out the rise in value of the part bought with the loan.
 
 ### Queued
 
@@ -99,20 +109,22 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[budget-rules]]: Rule-of-thumb income splits by source, and how they changed between videos.
 - [[inflation-and-cash]]: What the sources say inflation does to cash, and where they say to hold it.
 - [[compounding]]: Compounding illustrations and the return assumptions behind them.
+- [[long-run-asset-returns]]: What shares, housing, bonds and bills returned in 16 countries from 1870 to 2015, with the Swiss figures, set beside the return figures the creators use.
 - [[tax-advantaged-accounts]]: Account types by country as the sources name them. Switzerland is mostly a gap.
-- [[index-funds]]: What they are, costs, active against passive, market-cap against equal weight, funds named by source.
+- [[index-funds]]: What they are, costs, active against passive with the arithmetic, the fund studies and Buffett's ten-year bet, market-cap against equal weight, funds named by source.
 - [[etfs-for-european-investors]]: UCITS funds, accumulating against distributing, selection, brokers, tax by country. The Swiss case and its gaps.
 - [[swiss-securities-transfer-duty]]: The Swiss stamp duty on trades in shares, bonds and fund units through a securities dealer, from the statute and a circular of 2011: who counts as a dealer, rates, who owes it, what is exempt. For a broker abroad it records the wiki's reading of the statute and what that leaves open.
 - [[dollar-cost-averaging]]: Investing on a schedule against a lump sum.
 - [[asset-allocation]]: Stock and bond mix by age and horizon, three-fund and target-date portfolios, core and satellite, cash, gold.
 - [[bonds]]: How a bond works and where the sources place bonds.
 - [[order-types]]: Market, limit, recurring, fractional and stop orders as the sources demonstrate them, and as one broker defines them.
-- [[housing-as-an-investment]]: Rent against buy with one rule of thumb worked through, property against shares, price to income.
+- [[housing-as-an-investment]]: Rent against buy with two rules of thumb worked through, property against shares with long-run data for 16 countries, price to income.
 
 ### Markets, valuation and behaviour
 
 - [[time-in-the-market]]: The claim that staying invested beats timing; "missing the best days"; long flat periods as the counter-evidence.
-- [[investor-behaviour]]: Temperament, panic selling, extrapolation, the gap between fund and investor returns.
+- [[market-efficiency-and-return-predictability]]: What research finds about predicting prices: little at short horizons after costs, more at long ones, and the value, size and momentum patterns.
+- [[investor-behaviour]]: Temperament, panic selling, extrapolation, what trading cost households at one broker, the gap between fund and investor returns.
 - [[global-diversification]]: US-only against global funds, country leadership over time, home bias.
 - [[stock-return-skew]]: Few stocks make most of the gain; fallen giants; growing industries that paid investors little.
 - [[market-bubbles]]: Historical bubbles, signs of one, and the 2025 to 2026 AI valuation debate.
@@ -135,7 +147,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[price-action-patterns]]: Four chart patterns as one trader describes them. No rules, so nothing to test.
 - [[classical-chart-patterns]]: Head and shoulders, rectangles and triangles as one futures trader uses them, with what he specifies set apart from what he withholds. Not testable as stated.
 - [[discretionary-trading]]: Trading by judgment against trading by rules, and the mixed forms between. Two traders' accounts; the conflict with the rule-based view is marked.
-- [[day-trading]]: The shortest time frame. One practitioner calls it the hardest and says the statistics are against it; no measurement yet.
+- [[day-trading]]: The shortest time frame. What practitioners and sellers say, and what two studies of every day trader in Taiwan measured.
 - [[professional-securities-trading-switzerland]]: When a Swiss resident's trading of their own securities counts as a business for direct federal tax, so that gains are income: the administration's five-condition test and its weighing outside it, the statute's rules on losses and debt interest, set against the styles on this wiki.
 - [[order-book]]: Bid, ask and spread, depth, market makers, routing, dark pools and the list of trades, as one day trader describes them, with one broker's own account of its routing and its data prices. No measurement.
 - [[systematic-investing]]: Investing by tested rules, as an asset manager and as one trader describe it. No rule or result in the wiki yet.
@@ -166,7 +178,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 ### People
 
-- [[warren-buffett]]: What he says in the lecture, and how other videos use his name.
+- [[warren-buffett]]: What he says in the lecture and in three shareholder letters, and how other videos use his name.
 - [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.
@@ -181,7 +193,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 ### Companies and institutions
 
-- [[berkshire-hathaway]]: Facts Buffett states in the lecture, dated early 2000s, and later unverified figures.
+- [[berkshire-hathaway]]: Facts Buffett states in the lecture and in his letters, and later unverified figures.
 - [[blackrock]]: Asset manager behind iShares and Aladdin. Company-reported figures for 2025 and targets for 2030.
 - [[ark-invest]]: Cathie Wood's firm: funds, holdings and conflicts as stated in the interview. No performance data.
 - [[interactive-brokers]]: The broker planned for the trader, from its own website and support pages as of 9 December 2026 and its pages on tax as of 10 December 2026: the UK company that serves Swiss residents, custody in the US, commissions, data prices, margin, stop triggers, the day-trading rule, paper trading, the programming interfaces, signing in, and the American tax form and the tax withheld on American dividends. Swiss tax, tax withheld on other countries' shares, a loss limit held by the broker and the contract are gaps.
@@ -212,4 +224,4 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[grantham-versus-wood-on-valuation]]: Two investors, opposite conclusions about the same market; how to weigh them.
 - [[buffett-videos-compared]]: Which of three "Buffett" videos is really him, and what the other two share with his own words.
 - [[cameron-rules-against-practice]]: One course seller's stated rules set beside what he says he did on his largest losing day, and what that means for limits in this project.
-- [[source-suggestions-2026-12]]: Where the wiki stands after the first batch, the channel shortlists, and what to ingest next.
+- [[source-suggestions-2026-12]]: Where the wiki stands, the channel shortlists, the first research wave of 17 December 2026, and what to read next.

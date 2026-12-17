@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [person, investor, value-investing, berkshire-hathaway]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Warren Buffett
@@ -76,6 +76,20 @@ These remarks are about US corporate tax, not personal tax.
 - He thinks well of Alan Greenspan. The Fed's "brake is better than its gas pedal", and Japan had rates at zero with no growth in five years ([[buffett-lecture-investor-center|Buffett lecture]], 53:22, 54:25, 55:28).
 - Foreign holders cannot "dump the dollar" as a group, since a sale only passes the asset to someone else ([[buffett-lecture-investor-center|Buffett lecture]], 56:30, 57:01).
 
+### In his shareholder letters
+
+Three of Berkshire's yearly letters are read, for 2013, 2016 and 2017 (tier 2). They are his own writing, dated, and published by the company.
+
+- **On index funds.** For the investor who is not a professional he recommends a low-cost S&P 500 index fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
+- **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
+- **On exceptions.** He says he has identified early "only ten or so professionals" whom he expected to beat the S&P over long stretches, and that "the great majority of managers who attempt to over-perform will fail" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23).
+- **On borrowing.** Berkshire's own shares have fallen by 37% to 59% four times, which he calls his strongest argument against owning shares with borrowed money ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). See [[leverage]].
+- **On shares against bonds.** Over long horizons he holds that US shares bought at a sensible price are less risky than bonds ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). See [[bonds]].
+- **On his own method.** Two purchases outside the stock market, a farm and a share of a retail property, told as worked examples of buying on expected income ([[berkshire-letter-2013|Buffett letter 2013]], pp. 16–17). See [[value-investing]].
+- **Berkshire's record as he reports it** is on [[berkshire-hathaway]].
+
+Each letter also promotes Berkshire, whose shares he owns. On index funds he argues against his own trade, which is this page's reading of why those passages carry weight.
+
 ### How he is used in other sources
 
 None of the following is a statement by Buffett about the present. The comparison is on [[buffett-videos-compared]].
@@ -83,16 +97,16 @@ None of the following is a statement by Buffett about the present. The compariso
 - **Fin Tek's clips.** A creator's video titled as Buffett's advice "for 2026" plays eight short clips. None is dated in the video. The host places one "around the time of the dot[-com] bubble" and another on "an old DVD from like 2004", and two are word for word the lecture above. Every clip is old and general. The application to the market of October 2025 is the host's ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:31, 09:14, 16:30).
 - **What that host says about him**, none of it with a reference: Berkshire stock has averaged 20% a year since he took control in 1965. He warned in 1998 of a "lost decade" for US stocks. In 2001 he called the ratio of total market value to GDP "probably the best single measure of where valuations stand" and later softened it. His 1983 letter says "a hyperactive stock market is the pickpocket of enterprise". He took the Mr. Market story from Benjamin Graham ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00, 04:06, 10:47, 11:19, 17:02). The host also credits margin of safety to Charlie Munger and then illustrates it with Buffett's words. See [[margin-of-safety]] and [[buffett-indicator]].
 - **The Insider Whales script.** A 36-minute monologue written in the first person as Buffett, laying out a $10,000 portfolio of an S&P 500 fund, Berkshire, Apple and Coca-Cola. It is a script attributed to Buffett (unverified), and nothing in it is cited here as his view. The reasons are recorded on its source page: no occasion or audience, a contradiction about whether Berkshire pays a dividend, a narrator whose age does not fit the plan, staged questions addressed to "Warren", a written style with none of the lecture's false starts, and stale figures ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 07:51, 13:38, 21:56). In the lecture he refuses to name anything he is buying ([[buffett-lecture-investor-center|Buffett lecture]], 09:24).
-- **Invoked for index funds.** Call to Leap says Buffett "says that most people should be investing in index funds" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 03:07). Crosshill says he said a "no nothing investor", as captioned, can beat most professionals with an index fund ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:56). Neither gives a reference, and the lecture does not mention index funds. See [[index-funds]].
+- **Invoked for index funds.** Call to Leap says Buffett "says that most people should be investing in index funds" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 03:07). Crosshill says he said a "no nothing investor", as captioned, can beat most professionals with an index fund ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:56). Neither gives a reference, and the lecture does not mention index funds. His letters do; see "In his shareholder letters" above and [[index-funds]].
 - **Tilbury** uses him three ways. Defensive companies such as Coca-Cola are "the kinds of companies value investors like Warren Buffett love". He held $347.7 billion of cash and equivalents as of Q1 2025, which Tilbury reads as a sign of few opportunities. He "dumped all of his airline stocks when COVID hit", offered as proof that holding for ever is wrong ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 11:26, 17:44; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:02:09). No source is named for any of the three.
 - **Hormozi** lists him as the only one of the Forbes top 11 who got there by investing, and uses him to argue that the path is slow: a first stock bought as a child, little fame before 60, and most of his wealth made "from like age 80 to 95". He adds that Buffett's returns fell as his capital grew. All of it is from memory and hedged ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 00:30, 14:27–15:31).
 - **The lecture's uploader** offers "Buffett's SECRET Investment Checklist" through a sign-up link. The checklist is the uploader's product, not Buffett's ([[buffett-lecture-investor-center|Buffett lecture]], 08:52). See [[finance-video-red-flags]].
 
 ## Gaps
 
-- Berkshire's annual reports and his shareholder letters, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19).
+- The rest of his shareholder letters and Berkshire's annual reports, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19). Three letters are read: 2013, 2016 and 2017.
 - The 1979 Forbes article.
-- A primary source for what he has said about index funds, about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes.
+- A primary source for what he has said about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes. His words on index funds are now read in the letters.
 - The date and place of the lecture.
 - His present role at Berkshire. No ingested source states it.
 

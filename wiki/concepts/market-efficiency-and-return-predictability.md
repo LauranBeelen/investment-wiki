@@ -1,0 +1,96 @@
+---
+type: concept
+title: Market efficiency and return predictability
+aliases: ["efficient markets", "efficient market hypothesis", "return predictability", "random walk", "value premium", "size premium", "momentum effect", "limits to arbitrage"]
+tags: [markets, academic, valuation, factors, behaviour]
+created: 2026-12-17
+updated: 2026-12-17
+---
+
+# Market efficiency and return predictability
+
+Whether prices already hold what is known, and so whether anything known today tells an investor what returns will be. The question sits under most of this wiki: under chart trading, under picking cheap shares, under holding an index fund, and under warnings about bubbles. This page records what one academic survey says the research has found. The survey is the scientific background that the committee for the 2013 economics prize published for the award to Eugene Fama, Lars Peter Hansen and Robert Shiller. It is tier 2 and second-hand: it reports other people's studies, mostly on US data up to 2013, and gives few magnitudes.
+
+## How it works
+
+The survey sorts the evidence by horizon and by what is being compared.
+
+- **Days and weeks.** Returns are close to unpredictable. What predictability there is, is too small to trade on after costs.
+- **Years.** Returns are partly predictable from valuation: when prices are high against dividends or earnings, returns over the following years have tended to be lower.
+- **Across shares.** Some groups of shares have earned more than others for long periods: cheap against book value, small, and recent winners.
+- **Why it is not traded away.** Either the extra return is pay for risk, or it is mispricing that those who could correct it cannot afford to bet against for long.
+
+## Evidence
+
+### Short horizons
+
+- Short-horizon stock returns are slightly predictable, but "hardly any unexploited trading profits remain, once transaction costs are taken into account" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 16).
+- An early test of trading rules, by Fama and Blume in 1966, found departures from a random walk too small for a rule built on them to survive trading costs ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 13).
+- Most event studies find that news is in the price at once. The main exception the survey names is the drift in prices after earnings announcements, found by Ball and Brown in 1968 ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 15).
+- Single shares tend to reverse over a day, while over three to twelve months winners go on winning; the two findings stand side by side ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 43).
+
+### Professional managers
+
+- Studies of mutual funds since Jensen in 1968 generally find no positive risk-adjusted return after fees. In a study by Fama and French of 2010 the active funds taken together are close to the market portfolio, so that as a group they give their investors less than the market after costs ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 45).
+- This is the empirical counterpart of the argument from arithmetic on [[index-funds]] ([[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]], paras. 4–6).
+
+### Long horizons
+
+- Shiller's result of 1981: the real level of the S&P Composite index from 1871 to 1979 varied far more than the dividends later paid can justify if the rate for discounting them is constant ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 18–19).
+- In a table the survey takes from a textbook of 2001, the ratio of dividends to price explains 15% of the variation in excess returns over one year and 60% over five. The survey does not state the market or the period, and flags that such figures are biased upward in small samples ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 20).
+- There are two readings. Either the return investors require changes over time, or prices swing with fads and are at times simply wrong. The survey says no agreed model explains it ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 31).
+
+### Across shares: value, size and momentum
+
+| Pattern | What the survey reports | Papers it names | Locator |
+|---|---|---|---|
+| Value | Shares with a high ratio of book value to market value, that is, a low price-to-book ratio, have had higher average returns | Rosenberg, Reid and Lanstein 1985; Fama and French 1992 and 1993 | pp. 40–41 |
+| Size | Small companies have had higher average returns. The premium has largely disappeared in more recent data | Banz 1981 | pp. 40–41, 43 |
+| Momentum | Winners of the past 3 to 12 months outperform over the following year. The three-factor model does not capture it, and the survey says risk "seems unlikely" to explain it | Jegadeesh and Titman 1993 | p. 43 |
+
+All rows: [[nobel-2013-understanding-asset-prices|Nobel committee 2013]]. The survey gives no size for any of the three premia.
+
+- **Risk or mispricing.** The value premium is read by Fama and French (1995) as pay for the risk of distress, and by Lakonishok, Shleifer and Vishny (1994) as mispricing. The committee's own summary is that the higher returns "come with higher risk" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 42, 44).
+
+### Why mispricing can last
+
+- Those who trade against a mispricing lose capital when it widens, and may be forced out before it closes. Some ride it instead: hedge funds held technology shares in the late 1990s ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 34–37).
+- Shares added to an index rise on inclusion, a study of 1986 by Shleifer found, which bears on what index buying does to prices ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 36).
+
+## Criticisms and limits
+
+- **One survey, second-hand.** None of the papers it names has been read. It was written to explain a prize, and it reports almost no magnitudes: no size for the value, size or momentum premium, for the shortfall of funds or for costs.
+- **Mostly the United States, to 2013.** It says the value pattern was also found outside the United States and in earlier US data ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 41, 51). Nothing concerns Switzerland, and tax is not discussed.
+- **A pattern in past averages is not a strategy.** The survey does not say what the patterns earned after costs, how long they failed for, or what happened after they were published. See [[strategy-decay]] and [[backtesting-pitfalls]].
+- **It tests no chart tool.** Moving averages, chart patterns and candle shapes are not in it. See [[technical-analysis]].
+- **Its own slips.** The source page lists three places where the document mislabels something.
+
+## In practice
+
+What it changes on other pages:
+
+- **[[technical-analysis]].** Past prices are not worthless: they carry information over 3 to 12 months. Over days, what they carry does not survive costs.
+- **[[value-investing]].** A trading course's claim that shares with a low price-to-book ratio are proven to outperform has a basis in the direction of the finding. The size of the effect, whether it is pay for risk, and whether it persists are not settled by this source.
+- **[[index-funds]].** The finding that active funds as a group trail after fees is supported at tier 2, without any of the percentages creators quote.
+- **[[time-in-the-market]] and [[market-bubbles]].** High valuations have gone with lower returns over the following years, and they say little about when. That active investors cannot easily correct a mispricing is the survey's reason bubbles can last.
+- **[[trend-following-and-breakouts]].** The momentum finding is the academic relative of trend rules. The survey tests no breakout rule and no 200-day rule.
+
+## Synthesis
+
+The survey draws a line the creator videos do not. Over days and weeks, prices are close enough to unpredictable that costs eat what is left, which fits what the wiki's one set of published chart tests found ([[moving-averages]]) and what the studies of day traders found ([[day-trading]]). Over years, valuation tells something about returns, and across shares cheapness and recent strength have paid, which gives the value investor and the trend follower each a foothold. Neither foothold comes with a number here, and both readings of it, risk and mispricing, remain open. Rests on [[nobel-2013-understanding-asset-prices|Nobel committee 2013]] alone for the research, with [[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]] for the arithmetic.
+
+## Gaps
+
+- The papers themselves, for the sizes: Fama and French 1992 and 1993 on value and size, Jegadeesh and Titman 1993 on momentum, Fama and French 2010 on mutual funds. None is in the wiki.
+- What happened to these patterns after publication and after costs. A candidate is listed on [[source-suggestions-2026-12]].
+- Evidence for markets outside the United States, and for Switzerland.
+- The reply to the efficient-markets view from practitioners with long records.
+
+## Related
+
+- [[index-funds]]: active against passive.
+- [[technical-analysis]], [[moving-averages]], [[trend-following-and-breakouts]]: price history as a signal.
+- [[value-investing]], [[intrinsic-value]]: buying below value.
+- [[market-bubbles]], [[time-in-the-market]]: valuation and later returns.
+- [[investor-behaviour]]: the behavioural reading.
+- [[strategy-decay]], [[backtesting-pitfalls]]: why a past pattern may not pay.

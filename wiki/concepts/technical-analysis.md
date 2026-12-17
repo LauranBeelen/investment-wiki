@@ -4,7 +4,7 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Technical analysis
@@ -100,13 +100,15 @@ He adds that the patterns work less well than they did: "charts don't work as we
 
 Set beside Grimes: both treat indicator settings as beside the point. Grimes found no moving-average length special in his tests ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11), and Brandt refuses the argument. They differ on trend lines, which Brandt rejects and Grimes uses for entries ([[rayner-adam-grimes-interview|Grimes 2023]], 1:08:21). Grimes tested and published; Brandt reports practice. Neither supports the glossary's presentation of every tool as usable.
 
+**What the research says about price history.** A survey by the committee for the 2013 economics prize separates horizons. Over days and weeks returns are close to unpredictable, and an early test of trading rules found nothing that survived costs ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 13, 16). Over 3 to 12 months, shares that have risen most go on to do better over the following year ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 43). So past prices are not empty of information, which qualifies the flat dismissals above, but the survey tests no moving average, chart pattern or candle shape. See [[market-efficiency-and-return-predictability]].
+
 ## Criticisms and limits
 
 - **Buffett leaves charts out entirely.** In valuing a business he asks how much cash it will pay, when, and how sure he is; analyst recommendations, volume and the chart "do not enter into it" ([[buffett-lecture-investor-center|Buffett lecture]], 18:50, 19:21). He says of people trading online in bull markets that "you can't make any money over time doing that" ([[buffett-lecture-investor-center|Buffett lecture]], 28:45). See [[value-investing]].
 - **Long-term creators set it aside.** Tilbury says it suits active traders and that day-to-day prices should not matter much to a long-term investor; he looks at "the occasional chart" only to choose when to buy ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 31:02; [[tilbury-68k-month-stocks|Tilbury 2023]], 07:43).
 - **The tools cannot be proven wrong as stated.** Every claim in the glossary is carried by "could", "may" or "possible". Several tools are said to work only in trending markets or only in sideways ones, with no way given to tell which is which in advance, and many give opposite signals on the same chart ([[data-trader-every-trading-strategy|Data Trader 2024]], 08:08, 08:46).
 - **A chart trader's verdict on the tradition.** Grimes calls much of what technical analysis hands down "this mish mash of stuff that a lot of it just doesn't work" ([[rayner-adam-grimes-interview|Grimes 2023]], 2:04:05). He says people defend Fibonacci levels to him with stories of winning trades, which is not proof ([[rayner-adam-grimes-interview|Grimes 2023]], 1:58:48).
-- **No costs.** No source mentions spreads, commissions or taxes on frequent trading.
+- **No costs.** No chart source mentions spreads, commissions or taxes on frequent trading. Two academic sources do. A survey of the research finds short-term returns slightly predictable, but "hardly any unexploited trading profits remain" once costs are counted ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 16). At one US broker from 1991 to 1996 a round trip in shares cost about 4% in commission and spread ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 8).
 - **Model-driven trading does not rescue it.** The author of an LLM trading tutorial reads the model's published benchmark as saying nothing about timing trades from charts ([[herk-claude-24-7-trader|Herk 2026]], 09:44).
 
 > [!warning] Conflict
@@ -119,6 +121,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 ## Gaps
 
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
+- The momentum studies the survey names, first of all Jegadeesh and Titman 1993, for sizes, costs and what happened after publication.
 - Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
 - A published test of the classical chart patterns with exact definitions. A candidate is listed on [[source-suggestions-2026-12]].
 - A test of candle shapes as entry signals. No source in the wiki has one. A candidate is listed on [[source-suggestions-2026-12]].

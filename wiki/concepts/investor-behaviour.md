@@ -4,12 +4,12 @@ title: Investor behaviour
 aliases: ["investor behavior", "behavioural finance", "panic selling", "temperament", "behaviour gap", "extrapolation"]
 tags: [behaviour, psychology, market-timing, long-term]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 # Investor behaviour
 
-Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. The Synthesis section sorts out which parts have more behind them.
+Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. One academic study measures a neighbouring thing, what frequent trading cost households at one broker. The Synthesis section sorts out which parts have more behind them.
 
 ## How it works
 
@@ -55,6 +55,21 @@ Jeremy Grantham extends the argument to professionals. "The stock market hinges 
 
 - The interview's host offers two anecdotes of his own. He sold his first investment after three or four months at a small loss and it then rose for years. His best investment was one whose password he lost. He adds that he had needed the money the first time, having no emergency fund ([[doac-nischa-shah-interview|Shah interview 2025]], 52:30–53:33).
 - The "missed best days" statistic is used by four sources to make the same point. It is one-sided and is covered on [[time-in-the-market]].
+
+### What trading cost households at one broker
+
+The wiki's first measured figures on this page, from a study of 66,465 households with accounts at one large US discount broker, February 1991 to January 1997 ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]]):
+
+- **The average household.** It earned 18.7% a year before trading costs and 16.4% after, against 17.9% for the market index ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 14).
+- **By how much they traded.** Before costs the five groups, sorted by turnover, all earned between 18.5% and 18.7% a year. After costs the fifth that traded most, turning over 21.49% of the portfolio a month, earned 11.4%, and the fifth that traded least, 0.19% a month, earned 18.5% ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], pp. 21–22).
+- **What was picked was not the problem.** The shortfall came from the cost and the frequency of trading. After costs the average household trailed the portfolio it held at the start of each year, left untouched, by 0.194% a month ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 15).
+- **How much they traded.** The average household turned over more than 75% of its shares a year ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 9).
+- **How many beat the index.** After costs 43.4% of 62,439 households did, against 49.3% before costs, from 1991 to 1996 ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 19).
+- **The authors' explanation.** Overconfidence, which they say explains it "at least partly": "People are overconfident, and overconfidence leads to too much trading." ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 28). It is inferred from the trading and not measured.
+
+Three limits. It is one broker in one country in a market that rose about 18% a year, so the heavy traders trailed and still gained. Commissions were those of the early 1990s. Tax is not counted. The study says nothing on selling in a panic.
+
+**Day traders who lose go on trading.** On the Taiwan Stock Exchange from 1992 to 2006, traders with 50 or more days of day trading and a losing record traded again within twelve months 95.3% of the time, against 96.4% of those with a winning record, and traders with a losing record did 72% of all day-trading volume ([[barber-lee-liu-odean-day-traders-learn|Barber et al. learning 2017]], pp. 4 and 17). The authors offer overconfidence as the reason and do not test it. One course seller presents the same persistence as a virtue: successful traders "refuse to give up" ([[cameron-biggest-red-day|Cameron Jan 2021]], 09:07). See [[day-trading]].
 
 ### Panic selling, as each creator describes it
 
@@ -132,6 +147,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 | Statement | What stands behind it |
 |---|---|
 | Share prices can go nowhere for decades while the economy grows | Dated index levels from Buffett. Specific and checkable, but from memory, price only and not yet checked against data |
+| Households that trade more keep less | One study of 66,465 US households at one broker, 1991 to 1996 (tier 2). Before costs heavy and light traders earned the same; costs made the difference. One country, one period, tax not counted |
 | Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
 | Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
 | Missing the best days costs most of the return | The one statistic here with a footnoted source and period ([[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1). It is one-sided and comes from an asset manager. See [[time-in-the-market]] |
@@ -141,7 +157,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 | "The biggest risk is your own behaviour"; "close your eyes" | Assertion only. The second comes from the seller of the fund |
 | "You haven't lost anything unless you sell"; "the stock market always wins" | Assertion, and contradicted by Buffett and Grantham |
 
-- The direction of the claims is consistent across tiers 2, 3 and 4. The size of any effect is not established by anything in the wiki.
+- The direction of the claims is consistent across tiers 2, 3 and 4. For buying high and selling in a fall, the size of any effect is not established by anything in the wiki. For trading too much there is one measurement, at one US broker from 1991 to 1996: 2.3 points a year between the average household's return before and after trading costs ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 14; this page's arithmetic).
 - The tier 4 sources are not independent of each other. The dead-account-holders story appears in two of them with opposite labels.
 - Buffett and Grantham describe crowd behaviour as something an investor can stand apart from. The creator videos turn the same idea into a rule never to sell. The stronger sources do not say that.
 
@@ -152,6 +168,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 - Buffett's 1979 Forbes article, for the pension fund figures.
 - Index data with dividends for the periods Buffett and Grantham cite.
 - Academic work on extrapolation, momentum and career risk.
+- The same measurement for another country, another period and today's commissions, and with tax counted.
 
 ## Related
 

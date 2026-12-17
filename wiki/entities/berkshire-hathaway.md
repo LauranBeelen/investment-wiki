@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [company, holding-company, buffett, us-equities]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Berkshire Hathaway
@@ -51,6 +51,19 @@ How he says it is run:
 - It uses low-income housing tax credits, a small part of its value, and will not reincorporate in Bermuda ([[buffett-lecture-investor-center|Buffett lecture]], 35:03, 36:08).
 - It stays out of internet and technology companies ([[buffett-lecture-investor-center|Buffett lecture]], 15:40). This had changed by 2024: see below.
 
+### From the shareholder letters
+
+Figures Buffett reports in the letters for 2013 and 2017 (tier 2; the company reporting on itself).
+
+| Claim | As of | Source |
+|---|---|---|
+| Book value per share grew from $19 to $134,973 in the 49 years since present management took over, 19.7% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 2 |
+| Over the same years, 1965 to 2013, the S&P 500 with dividends included returned 9.8% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1 |
+| The share price fell 59.1% from March 1973 to January 1975, 37.1% in October 1987, 48.9% from June 1998 to March 2000 and 50.7% from September 2008 to March 2009 | Letter dated February 2018 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 9 |
+| The stake of his ten-year bet was moved from Treasury bonds into 11,200 Berkshire B shares in 2012 | 2012 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 12 |
+
+The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year for the share, in the next table, is a different measure and still has no source. Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
+
 ### Later figures, from tier 4 sources
 
 None of these names a filing. Each is attributed and dated, and none can stand alone.
@@ -89,8 +102,8 @@ Berkshire's annual report, a tier 1 source, would settle all of these. Nothing b
 - Current market value, cash, debt, employees and headquarters staff.
 - The list of businesses owned and of shares held, with dates, including when Apple was bought.
 - Dividend and buyback policy today.
-- The long-run return of the stock against the S&P 500, to check the 20% a year figure.
-- Book value and the price-to-book ratio.
+- The long-run return of the share, as opposed to book value, against the S&P 500, to check the 20% a year figure.
+- Book value today and the price-to-book ratio. Book value per share at the end of 2013 is in the table above.
 - Tickers and share classes. No ingested source gives them.
 - Who runs the company now.
 - The "economic principles" section Buffett refers to.

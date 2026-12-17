@@ -4,7 +4,7 @@ title: Global diversification
 aliases: ["US versus global funds", "home bias", "country diversification", "international diversification", "world fund", "S&P 500 only"]
 tags: [diversification, global, us-equities, home-bias]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Global diversification
@@ -65,6 +65,8 @@ Companies the sources name as missing from a US-only fund: TSMC, Samsung, Toyota
 
 Thin. No source gives the returns of US and non-US shares over a stated period. "14 years" of US dominance, "much cheaper" and "since the beginning of last year" come with no figures. The 1900 market shares are read from a chart with no named source. The Japanese episode is told from memory by Tilbury and Grantham, and their accounts agree in outline.
 
+**Long-run data by country.** A working paper with yearly returns for 16 rich countries gives the first sourced figures on this page ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]]). Over each country's own sample, to 2015, shares returned between 3.25% a year after inflation in France and 9.98% in Finland; the United States is at 8.39% and Switzerland at 6.71% ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 24). That supports the argument that no country can be counted on to lead. It also qualifies the case for a world fund: over the two decades to 2015 share returns in different countries came to move together, and "A well-diversified global equity portfolio has become less of a hedge against country-specific risk" ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 23). Housing returns in different countries did not converge in the same way. See [[long-run-asset-returns]].
+
 ## Criticisms and limits
 
 > [!warning] Conflict
@@ -92,10 +94,10 @@ The move toward world funds appears in the two UK creators' 2026 videos, three m
 ## Gaps
 
 - Country weights of a world index and of the funds named, with dates, from the fund or index provider.
-- Long-run returns by country, including the source of the 1900 chart.
+- The source of the 1900 chart, and long-run returns for countries outside the 16 in the one paper read, which are all rich countries that survived as markets.
 - Dated valuations of US and non-US markets, to test Grantham's "much cheaper".
 - Currency risk for an investor who spends Swiss francs, and what hedged share classes do.
-- The Swiss home market: no source covers it.
+- The Swiss home market today: its companies, its weight in a world index and its valuation. Long-run Swiss returns are on [[long-run-asset-returns]].
 
 ## Related
 

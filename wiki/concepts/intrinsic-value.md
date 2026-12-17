@@ -4,7 +4,7 @@ title: Intrinsic value
 aliases: ["discounted cash flow", "DCF", "present value of future cash", "bird in the hand", "valuation multiples"]
 tags: [valuation, buffett, discounting, fundamental-analysis]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Intrinsic value
@@ -99,6 +99,7 @@ Index-level readings and how to interpret them are on [[s-and-p-500-pe-ratio]].
 ## Criticisms and limits
 
 - **It needs knowledge nobody has.** The definition starts "if you were all knowing about the future". The lecture gives no method for estimating the cash or choosing the rate.
+- **He says so in writing.** In his letter for 2013 he calls it "a subjective figure" that cannot be stated precisely for Berkshire "nor, in fact, for any other stock", and reports book value per share as a rough stand-in ([[berkshire-letter-2013|Buffett letter 2013]], pp. 2 and 6).
 - **By his own account it mostly cannot be done.** He says there are "all kinds of companies" he cannot answer the question for ([[buffett-lecture-investor-center|Buffett lecture]], 20:22).
 - **It moves with interest rates.** His own example gives a different answer at 15% and at 3%. The lecture does not say which rate to use when rates are changing.
 - **Garbled and old figures.** Coca-Cola's market value and the bubble question are damaged in the captions, and every price is about two decades old. A passage on how little very distant years count is unclear in the captions ([[buffett-lecture-investor-center|Buffett lecture]], 18:50).
@@ -110,6 +111,7 @@ How Buffett says he applies it. This is a description, not a recommendation.
 
 - Multiply the shares by the price to get what the whole company costs, then ask what it would have to pay its owners to justify that ([[buffett-lecture-investor-center|Buffett lecture]], 52:21).
 - Where the cash cannot be estimated, he does not buy ([[buffett-lecture-investor-center|Buffett lecture]], 20:22).
+- The same test in the letter for 2013: he and Munger buy only where they can estimate earnings five or more years ahead and the price is reasonable against "the bottom boundary of our estimate" ([[berkshire-letter-2013|Buffett letter 2013]], p. 18).
 
 ## Synthesis
 

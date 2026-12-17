@@ -4,7 +4,7 @@ title: Margin of safety
 aliases: ["safety margin", "margin for error"]
 tags: [valuation, buffett, risk, thinly-sourced]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Margin of safety
@@ -25,6 +25,7 @@ The clips are Buffett's words, but they arrive through a tier 4 video that cut t
 
 - **The lecture never uses the phrase.** A search of the caption text of Buffett's talk to students finds neither "margin of safety" nor "margin". What he asks there is "how sure are you", the third of his three questions about a business ([[buffett-lecture-investor-center|Buffett lecture]], 19:21, 21:26, 21:57). See [[intrinsic-value]].
 - **Nothing else.** No other ingested source defines the term or says how large a margin should be.
+- **The letter for 2013 does not use the phrase either.** It says he learned most of what he thinks about investing from Graham's book The Intelligent Investor, chiefly chapters 8 and 20, and does not say what they contain ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). The nearest thing in the letter is his test of price: reasonable against "the bottom boundary of our estimate" of future earnings ([[berkshire-letter-2013|Buffett letter 2013]], p. 18).
 
 ## Criticisms and limits
 

@@ -105,7 +105,7 @@ For renting:
 None beyond arithmetic on figures he states.
 
 - No source is named for the return on shares, the rise in home prices, the property tax rate or the maintenance figure. The first two are introduced with "according to the data" (03:38).
-- The method is another creator's. Felix's video has not been read, so the wiki cannot say what Yang changed beyond what he says himself.
+- The method is another creator's. Felix's video was read on 2026-12-17 and is on [[felix-renting-vs-buying-5-percent-rule]]. Yang keeps its three parts and its 20% down payment, raises the mortgage rate from about 3% to 7%, replaces Felix's worldwide returns from a named yearbook with American figures that have no source, and leaves out Felix's adjustment for tax on the investor's returns.
 - The one example of appreciation is a single house he chose.
 
 ## Limits
@@ -122,6 +122,6 @@ None beyond arithmetic on figures he states.
 
 ## Feeds into
 
-- Concepts: [[finance-video-red-flags]], [[housing-as-an-investment]]
+- Concepts: [[finance-video-red-flags]], [[housing-as-an-investment]], [[long-run-asset-returns]]
 - Entities: [[humphrey-yang]]
 - Analyses: [[source-suggestions-2026-12]]

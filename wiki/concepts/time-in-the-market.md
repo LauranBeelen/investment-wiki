@@ -4,7 +4,7 @@ title: Time in the market
 aliases: ["staying invested", "market timing", "missing the best days", "missed best days", "holding period", "investing at all-time highs", "stocks always recover"]
 tags: [behaviour, long-term, market-timing]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Time in the market
@@ -69,6 +69,8 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 - **Averages.** Since 1932 bear markets (falls of more than 20%) have come on average every 4 years and 8 months and lasted about 289 days; bull markets usually last about 965 days ([[tilbury-next-recession|Tilbury 2024]], 01:02). No source or index is named.
 - **Size of falls.** The whole market fell by 50% in the financial crisis and by more than 30% in March 2020 ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01).
 - **Experience.** Tilbury says every market he has invested in "has bounced back" after the dot-com bubble, 2008 and 2020 ([[tilbury-68k-month-stocks|Tilbury 2023]], 12:55).
+
+**Can anything be predicted?** A survey of the research draws a line the creators do not. Over short horizons returns are close to unpredictable. Over several years they are partly predictable from valuation: when prices are high against dividends, later returns have tended to be lower ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 20). That supports the statement that nobody can time the next month, and qualifies the wider one that nothing can be known. The survey gives no rule for acting on it. See [[market-efficiency-and-return-predictability]].
 
 ## Criticisms and limits
 
