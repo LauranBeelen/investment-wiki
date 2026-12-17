@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Check that quotations cited to a page of a captured PDF stand on that page.
+"""Check that quotations cited to a page or a numbered paragraph of a capture stand there.
 
-Usage: python3 tools/check_quotes.py [--root PATH]
+Usage: python3 tools/check_quotes.py [--paras] [--root PATH]
 
 A quotation is text between straight double quotation marks, six characters or
-longer. It is checked when a page locator follows it on the same line:
+longer. It is checked when a page or paragraph locator follows it on the same line:
 
     ... calls it "a negative-sum game" ([[source-slug|Short name]], p. 12)
+    ... holds it "to be the cornerstone" ([[source-slug|Short name]], para. 85)
     | [[source-slug\\|Short name]], pp. 12–14 | ... |        (not checked: the locator comes first)
 
 and, on the source page itself, when the page's own locator follows it:
@@ -14,13 +15,18 @@ and, on the source page itself, when the page's own locator follows it:
     - The fee is "about 1% a year" (p. 12).
 
 The words must be found in the cited pages of the capture, as marked [p. N] by
-tools/pdf_capture.py. A range such as "pp. 12–14" is read as all pages from 12
-to 14. Case, line breaks, hyphens at line ends, ligatures and the shape of
+tools/pdf_capture.py, or in the cited paragraphs, as numbered [N] by
+tools/article_capture.py. A range such as "pp. 12–14" is read as all pages from
+12 to 14. Case, line breaks, hyphens at line ends, ligatures and the shape of
 quotation marks and dashes are ignored. A quotation with an omission, written
 ... or […], is checked part by part.
 
-Only captures with page marks are covered. Transcripts and numbered articles
-are not yet checked by this tool.
+Captures with page marks are always checked. Captures with one run of numbered
+paragraphs are checked only with --paras: that check is new, and its first run
+flagged older quotations that have not yet been gone through one by one (a
+term of art in quotation marks, a figure label, a quotation inside a quotation
+and a real misquotation all look the same to it). Transcripts, and captures
+made of several numbered parts, are not checked by this tool.
 
 Exit status is 1 if a quotation is not found.
 """
@@ -29,8 +35,9 @@ import re
 import sys
 
 NUMBERS = r"((?:\d+(?:\s*[–-]\s*|\s*,\s*(?=\d)|\s+and\s+)?)+)"
-LINKED = re.compile(r"\[\[([a-z0-9-]+)(?:\\?\|[^\]]*)?\]\]\s*,\s*pp?\.\s*" + NUMBERS)
-OWN = re.compile(r"(?<![\w\]])pp?\.\s*" + NUMBERS)
+LINKED = re.compile(r"\[\[([a-z0-9-]+)(?:\\?\|[^\]]*)?\]\]\s*,\s*(pp?|paras?)\.\s*" + NUMBERS)
+OWN = re.compile(r"(?<![\w\]])(pp?|paras?)\.\s*" + NUMBERS)
+PARA_LINE = re.compile(r"(?m)^\[(\d+)\] ")
 ANY_CITE = re.compile(r"\[\[[^\]]+\]\]\s*,[^)|]*")
 QUOTE = re.compile(r'"([^"]{6,})"')
 
@@ -47,15 +54,25 @@ def norm(text: str, join_hyphens: bool) -> str:
     return re.sub(r"\s+", " ", text).strip().lower()
 
 
-def load(root: pathlib.Path) -> dict[str, dict[int, str]]:
-    captures = {}
+def load(root: pathlib.Path) -> tuple[dict[str, dict[int, str]], dict[str, dict[int, str]]]:
+    """Captures by slug: those with page marks, and those with numbered paragraphs."""
+    pages, paras = {}, {}
     for path in (root / "raw").glob("*/*-raw.md"):
         text = path.read_text(encoding="utf-8")
+        slug = path.stem[: -len("-raw")]
         parts = re.split(r"(?m)^\[p\. (\d+)\]$", text)
-        if len(parts) < 3:
+        if len(parts) >= 3:
+            pages[slug] = {int(parts[i]): parts[i + 1] for i in range(1, len(parts) - 1, 2)}
             continue
-        captures[path.stem[: -len("-raw")]] = {int(parts[i]): parts[i + 1] for i in range(1, len(parts) - 1, 2)}
-    return captures
+        # A paragraph runs from its number to the next number: list items and table
+        # rows that belong to it sit on the lines below.
+        cut = PARA_LINE.split(text)
+        numbers = [int(cut[i]) for i in range(1, len(cut) - 1, 2)]
+        # A capture made of several parts numbers its paragraphs afresh in each part,
+        # so a bare number does not say which paragraph is meant. Those are left out.
+        if numbers and len(set(numbers)) == len(numbers):
+            paras[slug] = {int(cut[i]): cut[i + 1] for i in range(1, len(cut) - 1, 2)}
+    return pages, paras
 
 
 def cited_text(pages: dict[int, str], locator: str) -> str | None:
@@ -75,20 +92,23 @@ def main() -> int:
     root = pathlib.Path(__file__).resolve().parent.parent
     if "--root" in args:
         root = pathlib.Path(args[args.index("--root") + 1])
-    captures = load(root)
+    pages, paras = load(root)
+    if "--paras" not in args:
+        paras = {}
     checked = bad = 0
     for path in sorted((root / "wiki").rglob("*.md")):
-        own_slug = path.stem if path.parent.name == "sources" and path.stem in captures else None
+        own_slug = path.stem if path.parent.name == "sources" and (path.stem in pages or path.stem in paras) else None
         for number, line in enumerate(path.read_text(encoding="utf-8").split("\n"), 1):
-            hits = [(m.start(), m.end(), m.group(1), m.group(2)) for m in LINKED.finditer(line)]
+            hits = [(m.start(), m.end(), m.group(1), m.group(2), m.group(3)) for m in LINKED.finditer(line)]
             if own_slug:
                 for m in OWN.finditer(line):
-                    if not any(a <= m.start() < b for a, b, _, _ in hits):
-                        hits.append((m.start(), m.end(), own_slug, m.group(1)))
+                    if not any(a <= m.start() < b for a, b, _, _, _ in hits):
+                        hits.append((m.start(), m.end(), own_slug, m.group(1), m.group(2)))
             hits.sort()
             # Where another source's citation ends, the text before it belongs to that source.
-            stops = sorted([m.end() for m in ANY_CITE.finditer(line)] + [b for _, b, _, _ in hits])
-            for start, end, slug, locator in hits:
+            stops = sorted([m.end() for m in ANY_CITE.finditer(line)] + [b for _, b, _, _, _ in hits])
+            for start, end, slug, kind, locator in hits:
+                captures = paras if kind.startswith("para") else pages
                 if slug not in captures:
                     continue
                 earlier = [s for s in stops if s <= start]
@@ -98,7 +118,7 @@ def main() -> int:
                     continue
                 source = cited_text(captures[slug], locator)
                 if source is None:
-                    print(f"PROBLEM: {path.relative_to(root)}:{number}: [[{slug}]] has no page for {locator.strip()!r}")
+                    print(f"PROBLEM: {path.relative_to(root)}:{number}: [[{slug}]] has no {'paragraph' if kind.startswith('para') else 'page'} for {locator.strip()!r}")
                     bad += 1
                     continue
                 variants = (norm(source, True), norm(source, False))
@@ -108,8 +128,8 @@ def main() -> int:
                     found = any(all(norm(p, j) in v for p in parts) for v in variants for j in (True, False))
                     if not found:
                         bad += 1
-                        print(f"PROBLEM: {path.relative_to(root)}:{number}: not on {locator.strip()} of [[{slug}]]: \"{quote}\"")
-    print(f"{checked} quotations checked against cited pages, {bad} not found")
+                        print(f"PROBLEM: {path.relative_to(root)}:{number}: not in {kind}. {locator.strip()} of [[{slug}]]: \"{quote}\"")
+    print(f"{checked} quotations checked against cited {'pages and paragraphs' if paras else 'pages'}, {bad} not found")
     return 1 if bad else 0
 
 

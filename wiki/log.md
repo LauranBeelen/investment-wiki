@@ -742,3 +742,9 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 
 - The pages the previous entry listed as not done are now updated from the same five sources: [[index-funds]] (the advice of 1993 to the investor who does not understand businesses, with its other half for the one who does), [[stock-return-skew]] (the conflict callout now has its first-hand source, which carries both rules), [[funded-pensions]] (compulsory and automatic saving in the research), [[dollar-cost-averaging]] (buying over time, and the research on committing in advance) and [[long-run-asset-returns]] (two US figures for 1965 to 2011 in the table of other return figures).
 - No new source and no new conflict.
+
+## [2026-12-17] setup | Quotation check can read paragraph-cited sources
+
+- `tools/check_quotes.py --paras` now also checks a quotation against the numbered paragraph it is cited to, for captures made by the article tool. Without the option the tool works as before, on page captures only, and reports 0 not found for 610 quotations.
+- With the option it checks 1,612 quotations and flags 60. None is in the pages of the third research batch. Half concern the court filings in [[ftc-v-warrior-trading-2022]]; the rest are spread over the broker's pages, the Grimes articles, two tax circulars and one background text. They have not been gone through one by one. Some will be the tool misreading a term in quotation marks, a figure label or a quotation inside a quotation, and some may be real misquotations. That is work for the next lint pass, after which the option can become the default.
+
