@@ -683,3 +683,10 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Also updated: [[humphrey-yang]] (two videos read, one queued), [[finance-video-red-flags]] (a misstated sum, and a rule to two decimals from rounded inputs).
 - Gaps recorded: Ben Felix's video on the 5% rule, and sourced figures for the two returns.
 - Overview, index and suggestions updated: 60 sources, 3 videos queued.
+
+## [2026-12-17] setup | PDF capture, page-number check and quotation check
+
+- New tool `tools/pdf_capture.py`: takes a PDF from an address or from disk and writes its text to `raw/<kind>/<slug>-raw.md` (kinds: papers, books, reports, letters, filings), with the address, retrieval date, size, SHA-256 and page count in the header and every page under a line `[p. N]`. N is the page's position in the file. A scanned PDF is refused. The PDF itself stays outside the repository and goes to the Drive folder. Tested on a federal circular already in the wiki: same SHA-256 as recorded at its ingest.
+- `tools/check_locators.py` now also checks cited pages (`p. 12`, `pp. 12–14`) against page-marked captures, and with `--all` the page numbers a source page gives for its own capture.
+- New tool `tools/check_quotes.py`: a quotation followed by a page locator must stand on the cited pages of the capture. It covers page-marked captures only; transcripts and numbered articles are still checked by hand.
+- Built under the owner's direction of 2026-12-17 to build the pipeline for papers and books. The layout table in `CLAUDE.md` does not list these tools or `raw/papers/` yet; adding them is proposed to the owner and left to them.

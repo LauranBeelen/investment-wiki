@@ -13,6 +13,13 @@ A citation of a captured article or filing looks like ([[source-slug|Short name]
 also "paras. 3–5" or "paras. 3 and 7". Each number must be a numbered paragraph
 in raw/articles/<source-slug>-raw.md or raw/filings/<source-slug>-raw.md.
 
+A citation of a captured PDF looks like ([[source-slug|Short name]], p. 12), also
+"pp. 12–14" or "pp. 3 and 7". Each number must be a page marked [p. N] in that
+source's capture, wherever under raw/ it lies; tools/pdf_capture.py writes those
+marks. A capture without page marks is not checked. With --all, the page
+numbers a source page gives for its own capture, such as "(p. 12)", are
+checked as well.
+
 Exit status is 1 if any locator is not found.
 """
 import pathlib
@@ -23,6 +30,9 @@ STAMP = r"\d{1,2}:\d{2}(?::\d{2})?"
 CITE = re.compile(
     r"\[\[([a-z0-9-]+)(?:\\?\|[^\]]*)?\]\]\s*,\s*((?:" + STAMP + r"(?:\s*[–-]\s*|\s*,\s*|\s+and\s+)?)+)"
 )
+NUMBERS = r"((?:\d+(?:\s*[–-]\s*|\s*,\s*(?=\d)|\s+and\s+)?)+)"
+PAGE = re.compile(r"\[\[([a-z0-9-]+)(?:\\?\|[^\]]*)?\]\]\s*,\s*pp?\.\s*" + NUMBERS)
+OWN_PAGE = re.compile(r"(?<![\w\]])pp?\.\s*" + NUMBERS)
 PARA = re.compile(
     r"\[\[([a-z0-9-]+)(?:\\?\|[^\]]*)?\]\]\s*,\s*paras?\.\s*((?:\d+(?:\s*[–-]\s*|\s*,\s*(?=\d)|\s+and\s+)?)+)"
 )
@@ -55,10 +65,37 @@ def main() -> int:
             text = path.read_text(encoding="utf-8")
             paragraphs[path.stem[: -len("-raw")]] = {int(n) for n in re.findall(r"^\[(\d+)\] ", text, re.M)}
 
-    total = bad = ptotal = pbad = 0
+    pages: dict[str, set[int]] = {}
+    for path in (root / "raw").glob("*/*-raw.md"):
+        marks = {int(n) for n in re.findall(r"^\[p\. (\d+)\]$", path.read_text(encoding="utf-8"), re.M)}
+        if marks:
+            pages[path.stem[: -len("-raw")]] = marks
+
+    total = bad = ptotal = pbad = gtotal = gbad = 0
     for path in sorted((root / "wiki").rglob("*.md")):
         if path.parent.name == "sources" and not check_sources:
             continue
+        text = path.read_text(encoding="utf-8")
+        linked = []
+        for m in PAGE.finditer(text):
+            slug = m.group(1)
+            linked.append(m.span())
+            if slug not in pages:
+                continue
+            for number in re.findall(r"\d+", m.group(2)):
+                gtotal += 1
+                if int(number) not in pages[slug]:
+                    gbad += 1
+                    print(f"PROBLEM: {path.relative_to(root)}: [[{slug}]] has no page {number}")
+        if path.parent.name == "sources" and path.stem in pages:
+            for m in OWN_PAGE.finditer(text):
+                if any(a <= m.start() < b for a, b in linked):
+                    continue
+                for number in re.findall(r"\d+", m.group(1)):
+                    gtotal += 1
+                    if int(number) not in pages[path.stem]:
+                        gbad += 1
+                        print(f"PROBLEM: {path.relative_to(root)}: its capture has no page {number}")
         for m in CITE.finditer(path.read_text(encoding="utf-8")):
             slug = m.group(1)
             if slug not in valid:
@@ -79,7 +116,8 @@ def main() -> int:
                     print(f"PROBLEM: {path.relative_to(root)}: [[{slug}]] has no paragraph {number}")
     print(f"{total} cited timestamps checked, {bad} not found")
     print(f"{ptotal} cited paragraphs checked, {pbad} not found")
-    return 1 if bad or pbad else 0
+    print(f"{gtotal} cited pages checked, {gbad} not found")
+    return 1 if bad or pbad or gbad else 0
 
 
 if __name__ == "__main__":
