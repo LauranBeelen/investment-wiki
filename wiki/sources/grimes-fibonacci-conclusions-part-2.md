@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, fibonacci, statistics, behaviour]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Fibonacci Conclusions (2/2)
@@ -37,11 +37,11 @@ He restates the result with its qualifications: in this sample, with this defini
 
 ### What the test does and does not establish
 
-- The conclusion as he words it: "in this sample of market data, using this particular specification for swings, we find no evidence that Fibonacci ratios are significant in the market" (para. 1).
+- The conclusion as he words it: "in this sample of market data, using this particularly specification for swings, we find no evidence that Fibonacci ratios are significant in the market" (para. 1). The slip in "particularly" is his.
 - A test is valid only for its sample. He thinks his sample is representative and allows that he may be wrong (para. 2).
 - He used daily data. He says he repeated much of the work on other time frames and periods with "substantially the same" results, and with other definitions of swings, none of which he presents (para. 2).
 - Any test is a joint test of the market tendency and of the way it was specified (para. 2).
-- "We can never say we have definitive proof or disproof." He still calls the absence of evidence after "a large battery of tests" a "condemnation" (para. 2).
+- In his words "we can never say we have definitive proof or disproof" (para. 2). He still calls the absence of evidence after "a large battery of tests" a "condemnation" (para. 2).
 
 ### Why he thinks the ratios are popular
 

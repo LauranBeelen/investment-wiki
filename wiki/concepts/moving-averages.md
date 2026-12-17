@@ -4,7 +4,7 @@ title: Moving averages
 aliases: ["moving average", "200-day moving average", "50-day moving average", "simple moving average", "SMA", "death cross", "golden cross", "moving average crossover"]
 tags: [trading, technical-analysis, trend-following, backtest]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Moving averages
@@ -35,7 +35,7 @@ All four posts are by Grimes, written in September and October 2014.
 He tests what happens after price closes through an average, buying the first close below it and selling short the first close above, in 600 stocks over ten years and in futures and currencies ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 2–5, 14).
 
 - In stocks there is a small, statistically significant pattern, for the 50-day and the 200-day average alike. He says every period from 10 to 200 looks the same, simple or exponential, without showing those ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11).
-- In futures and currencies there is "no predictable pattern" ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 10).
+- The futures and currency groups "do not show any predictable pattern" ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 10).
 - He then removes the average and fades any close outside the previous day's range. Stocks show the same pattern ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 12–13). The numbers are on [[mean-reversion-trading]].
 - His conclusion: "absolutely no evidence validating moving averages as important levels". What the first test measured was short-term mean reversion in stocks ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 11, 13).
 

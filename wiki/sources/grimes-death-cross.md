@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, moving-averages, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Death cross: omen or not?
@@ -46,7 +46,7 @@ The death cross is the 50-day moving average falling below the 200-day average (
 - He measures the return 5, 20, 60, 125 and 252 trading days after each event. The text says 90 days where the tables say 125 (para. 5, tables).
 - A result must be compared with what the market normally does over the same window, not with zero, because the index's normal return is not zero (para. 6).
 - Looking at several windows avoids the common fault of reporting only the one that looks good (para. 5).
-- He calls the test "not exhaustive" and "good enough for a first look" (para. 5).
+- He says it is "not an exhaustive test" and "good enough for a first look" (para. 5).
 
 ### Results
 

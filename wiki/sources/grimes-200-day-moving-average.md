@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, moving-averages, trend-following, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Does the 200 day moving average "work"?
@@ -65,7 +65,7 @@ S&P 500 cash index against its 200-day simple moving average, 1961 to October 20
 
 ### A common error
 
-- Figures such as "23.5% above the moving average and -19.5% below" come from counting the day of the crossing in the wrong group. That day is nearly always up for "above" and down for "below", which badly skews the result (para. 13).
+- Figures such as "23.5% above the moving average, and -19.5% below" come from counting the day of the crossing in the wrong group. That day is nearly always up for "above" and down for "below", which badly skews the result (para. 13).
 
 ### A published rule, before and after
 

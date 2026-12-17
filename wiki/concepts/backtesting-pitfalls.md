@@ -4,7 +4,7 @@ title: Backtesting pitfalls
 aliases: ["backtest", "backtesting", "overfitting", "curve fitting", "look-ahead bias", "out-of-sample testing", "strategy verification"]
 tags: [systematic, testing, trader]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Backtesting pitfalls
@@ -63,7 +63,7 @@ He shows none of these tests in the interview. See [[technical-analysis]] for th
 
 Grimes's blog posts on moving averages and on Fibonacci ratios show their method as they go. The points below are his, with the place each is made. The tests themselves are on [[moving-averages]] and [[fibonacci-levels]].
 
-- **Compare with the market's normal return, not with zero.** An index that rises 10% in an average year will be "up after the signal" most of the time whatever the signal is ([[grimes-death-cross|Grimes Sep 2014a]], para. 6).
+- **Compare with the market's normal return, not with zero.** An index that rises 10% in an average year will be up after the signal most of the time whatever the signal is ([[grimes-death-cross|Grimes Sep 2014a]], para. 6).
 - **Report several horizons.** Quoting only the window that looks good is a common fault ([[grimes-death-cross|Grimes Sep 2014a]], para. 5).
 - **Report significance.** Without a p-value or a t-value, "up Y% of the time after the event" says little, since market data is mostly noise ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], paras. 10–12).
 - **Distrust small samples.** A one-week effect found in 19 events on one index was absent in 56 events on another ([[grimes-death-cross|Grimes Sep 2014a]], para. 10; [[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3).
