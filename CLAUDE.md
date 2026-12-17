@@ -14,16 +14,19 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 
 | Path | Holds |
 |---|---|
-| `raw/` | Text captures of sources, by kind (`raw/articles/`, `raw/transcripts/`, `raw/filings/`, ...). Never edited after capture. |
+| `raw/` | Text captures of sources, by kind: `raw/articles/`, `raw/transcripts/`, `raw/filings/`, `raw/papers/`, `raw/letters/`, `raw/reports/`, and `raw/books/` once a book is captured. Never edited after capture. |
 | `wiki/index.md` | Catalog of every wiki page, one line each, grouped by type. Read this first when answering a question. |
 | `wiki/log.md` | Append-only timeline of ingests, queries and lint passes. |
 | `wiki/overview.md` | The current big picture across the whole wiki. |
 | `wiki/<type>/` | The pages, one folder per page type (see "Page types"). |
 | `templates/` | Skeleton for each page type. |
 | `tools/wiki_lint.py` | Mechanical health check: `uv run tools/wiki_lint.py`. |
-| `tools/check_locators.py` | Checks that every timestamp or paragraph number cited beside a source link exists in that source's capture: `python3 tools/check_locators.py`. |
+| `tools/check_locators.py` | Checks that every timestamp, paragraph number or page number cited beside a source link exists in that source's capture: `python3 tools/check_locators.py --all`. |
+| `tools/check_quotes.py` | Checks that a quotation cited to a page of a captured PDF stands on that page: `python3 tools/check_quotes.py`. With `--paras` it also checks quotations cited to a numbered paragraph; that mode still has open flags from older pages and is not yet part of the routine checks. |
+| `tools/source_stats.py` | Counts the sources by status, tier and kind, to check the figures in the overview: `python3 tools/source_stats.py`. |
 | `tools/youtube_capture.py` | Captures a YouTube video's captions, chapters and description into `raw/transcripts/`. |
 | `tools/article_capture.py` | Captures a web article's text into `raw/articles/`, with numbered paragraphs for citing. |
+| `tools/pdf_capture.py` | Captures a PDF's text into `raw/<kind>/`, with every page marked `[p. N]` for citing. The PDF itself goes to the Drive folder. |
 | `tools/feeds_into.py` | Rebuilds the "Feeds into" list on every ingested source page from the pages that cite it: `python3 tools/feeds_into.py`. Run it before the checks. |
 | `docs/method/` | Notes on how this knowledge base is built: the LLM wiki pattern, what language models can be trusted with, prompt injection. Reference for whoever maintains the repo. Not part of the wiki: never listed in the index, counted in the overview or cited on a wiki page. |
 
@@ -41,6 +44,8 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 2. **Files uploaded in a session.** Copy an uploaded binary into the Drive folder so the original is kept.
 3. **URLs.** Every route out of the container, the web fetch tool included, is limited to the hosts the cloud environment allows. If a site is blocked, ask the owner to allow its host or to save the page to Drive. Web search still works for finding sources. `python3 tools/article_capture.py URL=slug [URL=slug ...]` writes an article's text to `raw/articles/<slug>-raw.md` and numbers its paragraphs. It does not fetch images, and a site's images often sit on a second host that has to be allowed as well. `python3 tools/article_capture.py --into slug URL [URL ...]` writes several pages of one site to a single capture as numbered parts, for a source that is a set of pages; a URL ending in `#name` takes only the element with that id.
 4. **YouTube.** `uv run tools/youtube_capture.py VIDEO=slug [VIDEO=slug ...]` writes captions with timestamps, chapters and the uploader's description to `raw/transcripts/<slug>-raw.md`. It needs `www.youtube.com` on the allowed hosts. YouTube limits caption requests, so large batches run slowly.
+5. **PDFs.** `python3 tools/pdf_capture.py [--kind papers] SOURCE=slug [SOURCE=slug ...]` takes the address of a PDF or the path of one on disk and writes its text to `raw/<kind>/<slug>-raw.md`, each page under a line that reads `[p. N]`. Kinds: `papers` (default), `books`, `reports`, `letters`, `filings`. The PDF is uploaded to the Drive folder and its file id goes on the source page. Figures are not captured, and a number read from a table is checked against the PDF before it goes on a wiki page.
+6. **Sources Claude finds.** During a research stretch (see "Operations") Claude searches for sources itself. It takes only copies that are lawfully offered: open access, hosted by the author, the publisher or the author's institution, in the public domain, or put in the Drive folder by the owner. It never uses a site that distributes copyrighted works without the rights holders' permission. A book or paper that cannot be had this way is listed as wanted in the Drive folder. A site that refuses a download by script is left alone and its source is listed as wanted as well. A host that is not yet allowed is proposed to the owner, who approves it in the environment's prompt.
 
 Capture rules:
 
@@ -73,11 +78,17 @@ For video and podcast sources:
 - When a seller shows results, record whose they are: the seller's own or the buyers'. A seller's results, even if true, say nothing about what buyers achieve.
 - Record sponsors, affiliate links and the creator's own products as conflicts of interest. See [[finance-video-red-flags]].
 
+How widely a claim is held is recorded apart from the tier:
+
+- When many sources say the same thing, the page says so ("widely held") and names who says it. That is a reason to check the claim first against the strongest source available, and the page then says what that check found.
+- Breadth does not raise a tier. A claim repeated by many tier 4 sources is still unsupported until a stronger source bears it out.
+- Voices that go back to one origin count once, whatever their number: creators who repeat one another, or articles that all report one study.
+
 ## Writing conventions
 
 - **Files:** kebab-case names, unique across the whole vault. Link with `[[file-name]]` or `[[file-name|shown text]]`.
 - **Frontmatter:** every wiki page has `type`, `title`, `created`, `updated`, plus the fields in its template.
-- **Citations:** every claim that is not common knowledge ends with a link to its source page and a locator, e.g. `([[graham-intelligent-investor]], ch. 20)`, `([[some-interview]], 41:10)` or, for a captured article, `([[some-article]], para. 12)`.
+- **Citations:** every claim that is not common knowledge ends with a link to its source page and a locator, e.g. `([[graham-intelligent-investor]], ch. 20)`, `([[some-interview]], 41:10)`, for a captured article `([[some-article]], para. 12)` or, for a captured PDF, `([[some-paper]], p. 12)`, where 12 is the page's `[p. N]` mark in the capture. Words inside quotation marks before a citation are the source's exact words at that place.
 - **Dates on facts:** prices, rates, valuations, fees, holdings and anything else that moves carry an as-of date in the sentence.
 - **Three voices, kept apart:**
   - What sources say: cited.
@@ -116,7 +127,7 @@ One source at a time, with the owner involved. A batch only when the owner asks 
 6. Revise `wiki/overview.md` if the big picture moved.
 7. Add new pages to `wiki/index.md`.
 8. Append to `wiki/log.md`.
-9. Run `uv run tools/wiki_lint.py` and `python3 tools/check_locators.py` and fix what they report.
+9. Run `python3 tools/feeds_into.py`, then `uv run tools/wiki_lint.py`, `python3 tools/check_locators.py --all` and `python3 tools/check_quotes.py`, and fix what they report. If the overview's source counts changed, check them with `python3 tools/source_stats.py`.
 10. Commit as `ingest: <source title>`.
 11. Tell the owner which pages changed and anything that turned out differently from the note.
 
@@ -129,6 +140,17 @@ A source that is known but not yet read gets a source page with `status: queued`
 3. Then do steps 5 to 9 once for the whole batch, so that concept pages compare the sources instead of repeating them.
 4. Commit as `ingest: <batch description>` and report the takeaways, the pages changed and how the sources rate against each other.
 
+**Research stretches.** Only when the owner asks Claude to research on its own, for a stated time or number of sources:
+
+1. Claude finds the sources itself (see "Where sources come from", item 6). It looks first for tier 1 and tier 2 sources on the questions where the wiki rests on weak ones, and for a spread of kinds and of voices.
+2. The sources are captured, read and filed as batches (above), without the note of step 3. Each batch is pushed as soon as it passes the checks, and captures are pushed before they are read, so that nothing collected exists only in the session.
+3. Each batch gets a log entry that names the judgment calls: the tiers given and why, the conflicts marked, and what was left out.
+4. At the end Claude reports what the notes would have said: the takeaways, how the sources rate against each other, conflicts of interest, what contradicts the wiki, the pages changed, and what could not be obtained and is wanted in the Drive folder.
+
+The stretch ends at the time or the count the owner gave, or when the owner says so. Outside a stretch, step 3 applies as written.
+
+These stay with the owner in every case: where price data comes from, anything that costs money, which hosts are allowed, scheduled or recurring work, changes to this file, and everything under "Trader rules".
+
 When the owner points at a whole channel, feed or archive, list what is there, propose a shortlist with reasons and queue it. Once the owner has confirmed or trimmed the list, read the confirmed sources one at a time.
 
 ### Query
@@ -140,7 +162,7 @@ When the owner points at a whole channel, feed or archive, list what is there, p
 
 ### Lint
 
-1. Run `uv run tools/wiki_lint.py`: broken links, orphan pages, pages missing from the index, missing frontmatter. Run `python3 tools/check_locators.py`: cited timestamps and paragraph numbers that are not in the capture.
+1. Run `uv run tools/wiki_lint.py`: broken links, orphan pages, pages missing from the index, missing frontmatter. Run `python3 tools/check_locators.py --all`: cited timestamps, paragraph numbers and page numbers that are not in the capture. Run `python3 tools/check_quotes.py`: quotations that do not stand on the page they are cited to.
 2. Then check by reading: contradictions between pages, dated facts older than a year, claims with no citation, concepts mentioned on several pages that lack their own page, pages that discuss the same thing without linking to each other, claims that rest on tier 4 sources alone, sources still queued, an overview that has fallen behind.
 3. Fix what can be fixed. List what needs a new source and suggest where to look, and suggest questions worth asking next.
 4. Log it and commit as `lint: <date>`.
