@@ -39,7 +39,7 @@ LINKED = re.compile(r"\[\[([a-z0-9-]+)(?:\\?\|[^\]]*)?\]\]\s*,\s*(pp?|paras?)\.\
 OWN = re.compile(r"(?<![\w\]])(pp?|paras?)\.\s*" + NUMBERS)
 PARA_LINE = re.compile(r"(?m)^\[(\d+)\] ")
 ANY_CITE = re.compile(r"\[\[[^\]]+\]\]\s*,[^)|]*")
-QUOTE = re.compile(r'"([^"]{6,})"')
+QUOTE = re.compile(r'"([^"]*)"')
 LINK = re.compile(r"\[([^\]\[]+)\]\((?:https?://|/|#)[^)\s]*\)")
 TIMESTAMP = re.compile(r"\(\d{1,2}:\d{2}(?::\d{2})?[^)]*\)")
 
@@ -124,7 +124,9 @@ def main() -> int:
                     continue
                 earlier = [s for s in stops if s <= start]
                 segment = line[(earlier[-1] if earlier else 0):start]
-                quotes = QUOTE.findall(segment)
+                # Marks are paired in order first and short quotations dropped after, so that
+                # a short one does not leave its closing mark to open the next.
+                quotes = [found for found in QUOTE.findall(segment) if len(found) >= 6]
                 if not quotes:
                     continue
                 source = cited_text(captures[slug], locator)
