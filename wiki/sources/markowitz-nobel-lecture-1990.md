@@ -110,6 +110,6 @@ Most of the lecture asks whether expected return and variance are enough. The st
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]]
+- Concepts: [[asset-allocation]], [[sharpe-ratio]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

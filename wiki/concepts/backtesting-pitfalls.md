@@ -124,6 +124,15 @@ A US regulator's case against a seller of day-trading courses bears on paper tra
 
 This page's reading: the three points agree that a simulated result can show a method failing and cannot show it succeeding with real money. The complaint and the order do not say why the two differ. The seller's book gives his own answers: emotions once the money is real, and, for a backtest, the price paid and orders that do not fill. His video of January 2021 adds a third: the size of the order. That is one seller's account. A broker's own list of how its simulator differs supports the point about size, and is tier 1 for that simulator. The wiki still has no measured source on the gap. See [[paper-trading]].
 
+## Reading a Sharpe ratio from a test
+
+From William Sharpe's article of 1994 on the ratio (tier 2; algebra and illustrative numbers, no data). The ratio itself is on [[sharpe-ratio]].
+
+- **It is a significance test in other units.** The historic ratio times the square root of the number of returns equals the t-statistic of the average differential return ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 19). A high ratio from few returns therefore proves little (this page's reading).
+- **The period changes the figure.** "The Sharpe Ratio is not independent of the time period over which it is measured" ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 20). He advises measuring over short periods such as months and then annualizing ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], paras. 25–26).
+- **History is not a forecast.** Using unadjusted historic ratios as predictions "is subject to serious question" ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 100).
+- **Silent on many tries.** The article says nothing about the best ratio among many strategies tested. A paper on that is listed on [[source-suggestions-2026-12]].
+
 ## Evidence
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).

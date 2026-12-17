@@ -114,6 +114,8 @@ These are not the same question. Alvarez and Herk size individual trades inside 
 
 None is shown. Alvarez reports the direction of his tests and no figures. Herk's limits are suggestions in a tutorial, with no test. Shah's and Buffett's are judgments. Brandt describes his own practice and shows no record. Cameron reports a winning streak and figures read from his own screen. Teo's case for 1% is an invented sequence of ten trades. One measured fact on adding to losers: investors at a discount broker from 1987 to 1993 bought more of shares they held at a loss than of shares they held at a gain, 0.135 against 0.094 of the chances to do so ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 20). The study tests no sizing rule.
 
+One finding from research bears on sizing by how a loss feels. In experiments most people refuse an even bet unless the win is at least twice the loss ([[kahneman-nobel-lecture-2002|Kahneman lecture 2002]], p. 13). Kahneman reports two limits: the pattern does not hold for losses large enough to mean ruin ([[kahneman-nobel-lecture-2002|Kahneman lecture 2002]], p. 14), and people who weigh a bet against their total wealth decide more nearly as if risk did not matter ([[kahneman-nobel-lecture-2002|Kahneman lecture 2002]], p. 16). It is a description of how people choose (tier 2, a prize lecture), and not a test of any sizing rule. See [[investor-behaviour]].
+
 ## Criticisms and limits
 
 - **"90% of the time" is an impression**, not a count, and the interview says nothing about the other 10%.

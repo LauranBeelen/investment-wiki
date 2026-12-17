@@ -43,6 +43,13 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 - The wiki's source page for the letter ([[fink-2026-chairmans-letter|Fink 2026]]) records the conflict as strong. [[blackrock|BlackRock]] earns fees on invested money, and each policy the letter favours would enlarge a market it sells into. The letter was issued as marketing material.
 - See [[capital-market-participation]] and [[time-in-the-market]].
 
+### Layers of helpers, in Buffett's letter for 2005
+
+- Buffett describes the industry as layers that each take a fee from the same business earnings: brokers paid by the trade, then managers who trade through those brokers, then financial planners and consultants who help choose the managers ([[berkshire-letter-2005|Buffett letter 2005]], p. 17), and last the managers of hedge funds and private equity who take a share of the gains as well as a fixed fee ([[berkshire-letter-2005|Buffett letter 2005]], p. 18).
+- On the brokers: "Activity is their friend" ([[berkshire-letter-2005|Buffett letter 2005]], p. 17). On the consultants he asks why a family that can pick neither shares nor managers should expect to pick the right consultant ([[berkshire-letter-2005|Buffett letter 2005]], p. 17).
+- His estimate of the total, about a fifth of what American business earns, is a guess with no source ([[berkshire-letter-2005|Buffett letter 2005]], p. 18). Tier 2 for his reasoning. Berkshire competes with these firms for investors' money and Buffett is known for this view, so it is one side's account.
+- For the arithmetic behind it see [[index-funds]]. For a measured case of who gained from whom, see the Taiwan study on [[investor-behaviour]].
+
 ### Creators: sponsors, affiliate links and their own products
 
 - Mark Tilbury's recommended broker follows his sponsor. It is Trading 212 in 2023, 2025 and March 2026, Public in 2024 and eToro in September 2026 (locators in the table). In March 2026 he says Trading 212 is the broker he uses ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17). Six months later he recommends eToro, the sponsor of that video ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54). See [[mark-tilbury]] and [[trading-212]].

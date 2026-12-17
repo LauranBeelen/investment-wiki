@@ -83,6 +83,6 @@ A deductive argument from definitions. No data, no sample and no period.
 
 ## Feeds into
 
-- Concepts: [[index-funds]], [[market-efficiency-and-return-predictability]]
+- Concepts: [[index-funds]], [[market-efficiency-and-return-predictability]], [[sharpe-ratio]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

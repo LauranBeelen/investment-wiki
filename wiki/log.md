@@ -767,3 +767,15 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 
 - Approved by the owner on 2026-12-17. `CLAUDE.md`, under "Source credibility", now says that a working draft by identifiable academic authors and a prize lecture are tier 2, that the source page says which of the two it is, and that the author's ties go on the source page as conflicts of interest. This is how today's batches were already filed; no page changes.
 
+## [2026-12-17] ingest | Fourth research batch (six sources)
+
+Second research stretch, asked for by the owner on 17 December 2026 for 90 minutes. Filed without the per-source note, under "Research stretches".
+
+- Sources, all tier 2: [[odean-do-investors-trade-too-much-1999]], [[barber-lee-liu-odean-how-much-do-investors-lose-2009]], [[kahneman-nobel-lecture-2002]], [[sharpe-nobel-lecture-1990]], [[sharpe-the-sharpe-ratio-1994]], [[berkshire-letter-2005]]. Five PDFs are in the Drive folder; the Sharpe article was a web page.
+- New page: [[sharpe-ratio]]. Changed: [[investor-behaviour]] (two studies read first-hand, Kahneman on loss aversion), [[day-trading]], [[position-sizing]], [[index-funds]], [[investment-industry-incentives]], [[asset-allocation]] (the pricing model in Sharpe's account), [[market-efficiency-and-return-predictability]], [[backtesting-pitfalls]], [[source-suggestions-2026-12]], [[overview]], [[index]].
+- Judgment calls. Tiers: the two published studies are tier 2 as journal articles; the two prize lectures are tier 2 under the rule for prize lectures, and each page says they are argument and no test; Sharpe's article is tier 2 although the capture does not show peer review; the letter is tier 2 for Buffett's reasoning, and its figure of 20% for costs is recorded as a guess.
+- Independence. Odean's study of 1999 uses the data of his study of 1998, and the households of 2000 are other customers of the same broker: recorded as one broker and not three samples. Kahneman's lecture and the Nobel committee's paper of 2017 go back to the same work and count once on loss aversion.
+- Conflicts. No new callout. The callout on [[investor-behaviour]] (costs or choice of shares) now cites both studies first-hand, and the one on [[asset-allocation]] (Markowitz against Buffett) now says how Sharpe's beta differs from the one Buffett attacks.
+- A correction to a source page: the survey of 2013 gives Odean's result with p-values of about 0.07. In the study itself those numbers are standard errors of estimates marked as significant. The survey's page now says so.
+- Against the wiki's earlier wording: Taiwan's equity funds earned more than their benchmark after expenses in 1995 to 2005, with weak support. It is recorded on [[index-funds]] and [[market-efficiency-and-return-predictability]] beside the US fund studies, as a different market and not as a conflict.
+- Left out: the letter's derivatives and debt passages wait for the fifth batch, which has two more letters on the subject. No page for the capital asset pricing model of its own; it is a section of [[asset-allocation]]. The equations of Sharpe's article are images and were not read.

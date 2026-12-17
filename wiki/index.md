@@ -60,6 +60,12 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[markowitz-nobel-lecture-1990]]: Harry Markowitz's prize lecture on why investors diversify and how far average and variability capture what they want. Theory.
 - [[nobel-1997-derivatives-background]]: The Royal Swedish Academy's background text for the 1997 prize: what options are and what decides their value. Theory and history to 1997.
 - [[nobel-2017-thaler-background]]: The Royal Swedish Academy's background paper for the 2017 prize: a survey of Richard Thaler's work on loss aversion, mental accounting, self-control and pension defaults.
+- [[odean-do-investors-trade-too-much-1999]]: Odean's study of 10,000 accounts at a US discount broker, 1987 to 1993: the shares bought went on to do worse than the shares sold, before costs.
+- [[barber-lee-liu-odean-how-much-do-investors-lose-2009]]: Every trade in Taiwan, 1995 to 1999: individuals as a group lost 3.8 points a year, two thirds of it to commission and tax, and institutions gained.
+- [[kahneman-nobel-lecture-2002]]: Daniel Kahneman's prize lecture: intuition and reasoning, loss aversion and its size, framing, and where the pattern stops.
+- [[sharpe-nobel-lecture-1990]]: William Sharpe's prize lecture: the capital asset pricing model, beta and the market portfolio in his own account. Theory, no evidence.
+- [[sharpe-the-sharpe-ratio-1994]]: Sharpe's article of 1994 on the ratio named after him: definition, what it is for and what it misses. Algebra, no data.
+- [[berkshire-letter-2005]]: Buffett's letter for 2005: the parable of the family and its helpers on what investors pay in costs, and the wind-down of General Re's derivatives.
 
 ### Tier 3
 
@@ -136,6 +142,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 - [[time-in-the-market]]: The claim that staying invested beats timing; "missing the best days"; long flat periods as the counter-evidence.
 - [[market-efficiency-and-return-predictability]]: What research finds about predicting prices: little at short horizons after costs, more at long ones, and the value, size and momentum patterns.
+- [[sharpe-ratio]]: Return above a benchmark against the variability of that difference: definition, how to read a figure, and what the measure misses. One source, no data.
 - [[investor-behaviour]]: Temperament, panic selling, extrapolation, what trading cost households at one broker, the gap between fund and investor returns.
 - [[global-diversification]]: US-only against global funds, country leadership over time, home bias.
 - [[stock-return-skew]]: Few stocks make most of the gain; fallen giants; growing industries that paid investors little.

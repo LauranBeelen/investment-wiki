@@ -33,6 +33,8 @@ The survey sorts the evidence by horizon and by what is being compared.
 
 - Studies of mutual funds since Jensen in 1968 generally find no positive risk-adjusted return after fees. In a study by Fama and French of 2010 the active funds taken together are close to the market portfolio, so that as a group they give their investors less than the market after costs ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 45).
 - This is the empirical counterpart of the argument from arithmetic on [[index-funds]] ([[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]], paras. 4–6).
+- **What risk-adjusted means here.** A return is set against the return the risk taken should have earned. In the capital asset pricing model that risk is beta, how strongly a holding moves with the market, and expected return rises in line with it ([[sharpe-nobel-lecture-1990|Sharpe lecture 1990]], p. 8). Jensen's measure is of this kind and rests on a market index, which the Sharpe ratio does not ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 37). See [[sharpe-ratio]] and [[asset-allocation]].
+- **One market where funds did earn more.** Taiwan's equity mutual funds earned 0.43% a month above a four-factor benchmark from 1995 to 2005, after expenses, with weak statistical support (t = 1.90) ([[barber-lee-liu-odean-how-much-do-investors-lose-2009|Barber et al. 2009]], p. 19). The authors tie it to the losses of individuals, who did nine tenths of the trading there ([[barber-lee-liu-odean-how-much-do-investors-lose-2009|Barber et al. 2009]], pp. 6 and 19).
 
 ### Long horizons
 
