@@ -9,7 +9,7 @@ updated: 2026-12-17
 
 # Market bubbles
 
-A bubble is a stretch in which the price of a market, or of one kind of stock, rises far above what the businesses behind it can earn, because buyers are excited and buy what has already gone up. It ends in a large fall. The sources agree on that outline. They disagree on whether the US market of 2025–2026 is one.
+A bubble is a stretch in which the price of a market, or of one kind of stock, rises far above what the businesses behind it can earn, because buyers are excited and buy what has already gone up. In the practitioners' and creators' accounts it ends in a large fall, and they disagree on whether the US market of 2025–2026 is one. Two academics who shared a prize in 2013 do not accept even the outline: one says a bubble need not burst for good, the other that the word has no content. Their statements are under the heading on the two laureates below.
 
 ## How it works
 
@@ -105,10 +105,24 @@ The comparison is worked through, topic by topic, in [[grantham-versus-wood-on-v
 
 **Why a bubble can last.** A survey of the research gives the academic account. Share prices have varied far more than later dividends can justify, in Shiller's study of the S&P index from 1871 to 1979 ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 18–19). Those who bet against a mispricing lose capital when it widens and can be forced out before it closes, and some ride it: hedge funds held technology shares in the late 1990s ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 34–37). The other reading of high prices, which the survey keeps open, is that investors at times accept lower returns ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 31). See [[market-efficiency-and-return-predictability]].
 
+### What the two laureates say
+
+Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree about bubbles. Both statements are from their prize lectures of December 2013. Each lecture is its author's account of his own side (tier 2).
+
+- **Shiller's definition.** A bubble is "A situation in which news of price increases spurs investor enthusiasm which spreads by psychological contagion from person to person" ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 2), drawing in more and more investors in spite of their doubts about what the investment is worth ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], pp. 2–3). He adds: "Bubbles are not, in my mind, about craziness of investors" ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 3).
+- **A bubble need not burst for good.** The booms that ended in 1929, 2000 and 2007 were each followed by new rises, and he says a sudden burst that cannot be undone is not part of what the word means ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 3).
+- **His evidence.** For 1871 to 2013 he sets the level of the US share index after inflation against the value of the dividends that were later paid, discounted at a constant 7.6% a year ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 10). The dividend value is close to a smooth trend, and the market "oscillates a great deal around it" ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 11). In a study he cites of US returns after the Second World War, surprises in returns varied two or three times as much as surprises in later dividend growth ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 15).
+- **Fama's reply.** He says "the available research provides no reliable evidence that stock market price declines are ever predictable", so that confident statements about bubbles are "based on beliefs, not reliable evidence" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 11). He reads the large falls of the US market as prices responding to recessions, and concludes that the word bubble, "at least as commonly used, has no content" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 12).
+- **His check of one warning.** The US index with dividends stood at 1518 on 3 December 1996, the date he gives for Shiller's warning that prices were too high. At its low on 11 March 2003 it stood at 1739, about 15% higher ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 13).
+- **Where they meet.** Shiller accepts that returns over short periods are close to unpredictable and calls the efficient-markets model "a useful approximation of reality for individual firms" ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 20). Fama accepts that returns are partly predictable over several years, reads that as pay for risk that changes with the economy, and concedes: "No available empirical evidence resolves this issue in a way that convinces both sides" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 10).
+
+> [!warning] Conflict
+> Shiller says the market as a whole moves far more than later dividends justify, and calls it a bubble when enthusiasm for rising prices spreads from person to person ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], pp. 2 and 11). Fama says nobody has shown that falls can be predicted and that the word has no content ([[fama-nobel-lecture-2013|Fama lecture 2013]], pp. 11–12). Neither is the stronger source. Both are tier 2, each is one side's own account, and the committee honoured both in the same year. What the two share is that neither offers a way to tell when a fall will come. The practitioners on this page who name a level or a date for one go beyond what either laureate supports (this page's reading).
+
 ## Criticisms and limits
 
 - Grantham's episodes are all bubbles that burst. Markets that stayed expensive for a long time are not discussed.
-- No source names a data series for any figure on this page.
+- No practitioner or creator names a data series for any figure on this page. The two lectures name theirs, and both series are American.
 - The creators' signs are impressions described after the event. Agreement among the creator videos is not corroboration, because they repeat the same story of 2000 and 2008.
 - Everything here concerns the US market, with Japan as the one foreign case. No source says what a US bubble means for an investor in Switzerland or for a portfolio held in Swiss francs.
 
@@ -129,6 +143,7 @@ Resting on [[buffett-lecture-investor-center|Buffett lecture]], [[doac-grantham-
 - The sources agree more on the mechanism (extrapolation, excitement, credit) than on how to measure it. Every measure offered comes without a definition.
 - "AI will matter" and "AI stocks are overpriced" can both be true. Grantham holds both views, and Buffett's history of cars and airlines is the precedent. Wood's case needs two things: that the technology delivers, and that today's price leaves room for a gain. Her interview argues only the first.
 - A high valuation says little about when. Grantham's own record, Buffett's remark and Yang's 2012 example all point the same way.
+- Among the academics the dispute is over whether prices are wrong, not over timing. Neither Shiller nor Fama claims that the date of a fall can be forecast.
 
 ## Gaps
 
@@ -136,6 +151,7 @@ Resting on [[buffett-lecture-investor-center|Buffett lecture]], [[doac-grantham-
 - The full Grantham episode, to see what the clip cut.
 - What happened to Wood's dated forecasts.
 - Cases of expensive markets that did not crash.
+- A source for the cyclically adjusted price-earnings ratio. Shiller's prize lecture does not mention it.
 - A source on bubbles outside the US and Japan, and on the Swiss market.
 
 ## Related

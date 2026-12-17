@@ -63,6 +63,17 @@ Every point in this section is from the lecture, with its timestamp.
 - He publishes his principles in Berkshire's annual report so that shareholders, whom he calls partners, know how he thinks before they come in ([[buffett-lecture-investor-center|Buffett lecture]], 30:19, 32:26).
 - A marriage lasts when both sides have low expectations, and he wants shareholders "on the low side on expectations coming in" ([[buffett-lecture-investor-center|Buffett lecture]], 32:57, 33:27).
 
+### In writing: the owner's manual
+
+A booklet Buffett issued to Berkshire's shareholders in June 1996 to explain the company's "broad economic principles of operation", read in an updated version that the company publishes without a date ([[berkshire-owners-manual|Berkshire owner's manual]], p. 1). It is probably the section the lecture points to. It describes how he runs one company; it is not a method for picking shares.
+
+- **Value is cash, discounted.** Intrinsic value "is the discounted value of the cash that can be taken out of a business during its remaining life", and it is an estimate that moves with interest rates and forecasts ([[berkshire-owners-manual|Berkshire owner's manual]], p. 5). See [[intrinsic-value]].
+- **Book value is a rough gauge of change, not of level.** As a level, "book value is meaningless as an indicator of intrinsic value" ([[berkshire-owners-manual|Berkshire owner's manual]], p. 5).
+- **Little debt.** "We use debt sparingly", at the cost of passing up some opportunities ([[berkshire-owners-manual|Berkshire owner's manual]], p. 2). See [[leverage]].
+- **Keeping earnings has to pay.** His test of 1983 was at least a dollar of market value for each dollar kept. He later withdrew that wording, saying it had been failed in 1971 to 1975, and replaced it with two questions about book value against the S&P 500 and the share price against book value ([[berkshire-owners-manual|Berkshire owner's manual]], p. 3).
+- **Businesses are kept.** Good businesses that Berkshire controls are not sold whatever the price offered; the rule does not cover the shares it holds in other companies ([[berkshire-owners-manual|Berkshire owner's manual]], pp. 3–4).
+- **Lower returns ahead, in his words.** "We are certain that the rate of per-share progress will diminish in the future", because the capital is so much larger ([[berkshire-owners-manual|Berkshire owner's manual]], p. 1).
+
 ### In writing: two purchases, from the letter for 2013
 
 Buffett's letter to Berkshire's shareholders for 2013, dated February 2014, sets out the same method on paper ([[berkshire-letter-2013|Buffett letter 2013]]):
@@ -134,7 +145,7 @@ This reading rests on the Buffett lecture, compared with Fin Tek 2025, Tilbury S
 
 ## Gaps
 
-- The rest of Berkshire's shareholder letters and its annual reports, including the "economic principles" he points to (30:19) and the report with the Aesop passage (20:53). The letters for 2013, 2016 and 2017 are read.
+- The rest of Berkshire's shareholder letters and its annual reports, including the report with the Aesop passage (20:53). The letters for 2013, 2016 and 2017 and the owner's manual are read. The manual is probably the "economic principles" he points to (30:19); the version read is later than the lecture.
 - Benjamin Graham's own writing, for the cheap-stock method Buffett says he started with.
 - Returns: Berkshire's audited accounts, and the studies of value strategies themselves. A beginner trading course asserts that stocks with a low price-to-book ratio are "proven" to outperform the market and names no study ([[rayner-stock-trading-course|Teo course 2019]], 39:12). A survey of the research supports the direction, names the studies, gives no size and does not call it proven ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 40–42). The studies are not read.
 - An official recording or transcript of this talk, to fix its date and the garbled figures.

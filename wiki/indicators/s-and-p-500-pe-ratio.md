@@ -9,7 +9,7 @@ frequency:
 tracked: false
 tags: [valuation, us-equities]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # S&P 500 price-to-earnings ratio
@@ -70,7 +70,7 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 
 - A named, defined series with its history: which earnings, which index, how often published.
 - Maggiulli's article and its data, read directly.
-- A study of how well the starting ratio has predicted returns over 5, 10 and 20 years.
+- A study of how well the starting ratio has predicted returns over 5, 10 and 20 years. Shiller's prize lecture, read on 17 December 2026, does not mention any price-earnings ratio; the cyclically adjusted ratio needs another source.
 - Readings for markets outside the US.
 
 ## Related

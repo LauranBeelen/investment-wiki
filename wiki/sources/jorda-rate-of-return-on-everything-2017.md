@@ -274,6 +274,6 @@ Real returns in % a year, arithmetic means. Shares start in 1872 and housing in 
 
 ## Feeds into
 
-- Concepts: [[bonds]], [[global-diversification]], [[housing-as-an-investment]], [[long-run-asset-returns]]
+- Concepts: [[bonds]], [[compounding]], [[global-diversification]], [[housing-as-an-investment]], [[long-run-asset-returns]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

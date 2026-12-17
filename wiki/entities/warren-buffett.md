@@ -14,7 +14,7 @@ updated: 2026-12-17
 
 ## What it is
 
-An investor and the head of [[berkshire-hathaway|Berkshire Hathaway]]. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only source in the wiki in which he speaks at length. Everything else here is other people quoting him, clipping him or writing in his name. The wiki holds none of his own writing yet.
+An investor and the head of [[berkshire-hathaway|Berkshire Hathaway]]. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: three letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
 
 ## Key facts
 
@@ -78,7 +78,7 @@ These remarks are about US corporate tax, not personal tax.
 
 ### In his shareholder letters
 
-Three of Berkshire's yearly letters are read, for 2013, 2016 and 2017 (tier 2). They are his own writing, dated, and published by the company.
+Three of Berkshire's yearly letters are read, for 2013, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
 
 - **On index funds.** For the investor who is not a professional he recommends a low-cost S&P 500 index fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
 - **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
@@ -86,6 +86,8 @@ Three of Berkshire's yearly letters are read, for 2013, 2016 and 2017 (tier 2). 
 - **On borrowing.** Berkshire's own shares have fallen by 37% to 59% four times, which he calls his strongest argument against owning shares with borrowed money ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). See [[leverage]].
 - **On shares against bonds.** Over long horizons he holds that US shares bought at a sensible price are less risky than bonds ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). See [[bonds]].
 - **On his own method.** Two purchases outside the stock market, a farm and a share of a retail property, told as worked examples of buying on expected income ([[berkshire-letter-2013|Buffett letter 2013]], pp. 16–17). See [[value-investing]].
+- **On value.** Intrinsic value "is the discounted value of the cash that can be taken out of a business during its remaining life" ([[berkshire-owners-manual|Berkshire owner's manual]], p. 5). See [[intrinsic-value]].
+- **On his own stake.** He has more than 98% of his net worth in Berkshire shares, as of the undated update of the manual ([[berkshire-owners-manual|Berkshire owner's manual]], p. 1).
 - **Berkshire's record as he reports it** is on [[berkshire-hathaway]].
 
 Each letter also promotes Berkshire, whose shares he owns. On index funds he argues against his own trade, which is this page's reading of why those passages carry weight.

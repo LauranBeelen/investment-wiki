@@ -223,7 +223,7 @@ From the UK company's page of other fees, as captured on 9 December 2026. Added 
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[etfs-for-european-investors]], [[investment-industry-incentives]], [[leverage]], [[llm-trading-agents]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[swiss-securities-transfer-duty]], [[withholding-tax]]
+- Concepts: [[backtesting-pitfalls]], [[day-trading]], [[etfs-for-european-investors]], [[investment-industry-incentives]], [[leverage]], [[llm-trading-agents]], [[options]], [[order-book]], [[order-types]], [[paper-trading]], [[position-sizing]], [[swiss-securities-transfer-duty]], [[withholding-tax]]
 - Entities: [[interactive-brokers]]
 - Strategies: [[low-float-momentum-pullback]], [[trend-pullback-with-candle-trigger]]
 - Analyses: [[source-suggestions-2026-12]]

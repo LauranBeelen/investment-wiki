@@ -114,7 +114,7 @@ One more rule applies whoever places the trades. It makes no difference whether 
 
 ## Feeds into
 
-- Concepts: [[day-trading]], [[etfs-for-european-investors]], [[leverage]], [[llm-trading-agents]], [[professional-securities-trading-switzerland]], [[systematic-investing]], [[tax-advantaged-accounts]]
+- Concepts: [[day-trading]], [[etfs-for-european-investors]], [[leverage]], [[llm-trading-agents]], [[options]], [[professional-securities-trading-switzerland]], [[systematic-investing]], [[tax-advantaged-accounts]]
 - Entities: [[interactive-brokers]]
 - Strategies: [[low-float-momentum-pullback]], [[monthly-index-fund-investing]], [[pullback-to-broken-swing-level]], [[trend-pullback-with-candle-trigger]]
 - Analyses: [[source-suggestions-2026-12]]

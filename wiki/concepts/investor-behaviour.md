@@ -71,6 +71,18 @@ Three limits. It is one broker in one country in a market that rose about 18% a 
 
 **Day traders who lose go on trading.** On the Taiwan Stock Exchange from 1992 to 2006, traders with 50 or more days of day trading and a losing record traded again within twelve months 95.3% of the time, against 96.4% of those with a winning record, and traders with a losing record did 72% of all day-trading volume ([[barber-lee-liu-odean-day-traders-learn|Barber et al. learning 2017]], pp. 4 and 17). The authors offer overconfidence as the reason and do not test it. One course seller presents the same persistence as a virtue: successful traders "refuse to give up" ([[cameron-biggest-red-day|Cameron Jan 2021]], 09:07). See [[day-trading]].
 
+### Selling winners and keeping losers
+
+One study measures what investors do with shares that are up and shares that are down ([[odean-reluctant-to-realize-losses-1998|Odean 1998]]). The data are 10,000 accounts drawn at random at one nationwide discount broker, with all their trades from January 1987 to December 1993 ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 6). The paper does not name the broker's country; the taxes, account types and exchanges it describes are American.
+
+- **The measure.** On each day an account sold something, the gains it took are set against all the gains it could have taken, and the same for losses ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], pp. 7–8).
+- **The result.** Over the year investors took 14.8% of the gains open to them and 9.8% of the losses ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 9). A share that was up was more than 50% more likely to be sold than one that was down ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 12).
+- **December is the exception.** In that month 12.8% of losses and 10.8% of gains were taken, which the author reads as selling for US tax reasons ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 9).
+- **What happened next.** The winners sold went on to beat the market by 2.35% over the following 252 trading days, and the losers kept trailed it by 1.06%, a gap of 3.41 points ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 18).
+- **Explanations tested.** Rebalancing does not explain it: the pattern holds when only sales of a whole position are counted ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 16). Nor does avoiding the cost of trading low-priced shares: investors also bought more of the shares they held at a loss than of those held at a gain ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 20). The paper cannot tell reluctance to take a loss from a mistaken belief that the losers will come back ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 21).
+
+Limits. One broker, 1987 to 1993. Accounts that closed are missing, and taxed and tax-sheltered accounts cannot be told apart ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 6). It tests no rule for selling, so it does not show that a stop-loss or any other rule would have done better. The December pattern follows US tax law of the time. For Swiss direct federal tax, gains on private assets are tax-free, so that motive does not carry over as it stands (this page's reading; see [[professional-securities-trading-switzerland]]).
+
 ### Panic selling, as each creator describes it
 
 All tier 4. Several of these videos follow the same outline, so their agreement is not corroboration.
@@ -116,7 +128,7 @@ This page's reading: the book of 2024 describes these patterns as errors to be t
 
 ### The overclaims
 
-- "You haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). Tilbury says the same and then, in the next sentence, that some stocks never recover ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28). The statement treats a fall in market value as no loss. It holds only if the price comes back.
+- "You haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). Tilbury says the same and then, in the next sentence, that some stocks never recover ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28). The statement treats a fall in market value as no loss. It holds only if the price comes back. At one US broker from 1987 to 1993 the losing shares that investors kept went on to trail the winning shares they sold ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 18).
 - "Over time, you're going to learn that the stock market always wins" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 15:00).
 
 > [!warning] Conflict
@@ -128,7 +140,7 @@ This page's reading: the book of 2024 describes these patterns as errors to be t
 
 - **Hindsight.** Every price history offered against selling (SPY from 2007, Tesla, the Lynch stock) was chosen after it recovered.
 - **Who gains.** "Stay invested" is also what asset managers, brokers and course sellers earn from. Larry Fink concedes that his belief in long-term investing "is obviously shaped by my job" ([[fink-2026-chairmans-letter|Fink 2026]], p. 2).
-- **Country.** The price histories are American. Nothing here depends on account or tax rules.
+- **Country.** The price histories and both household studies are American. The December pattern in the study of selling comes from US tax rules; nothing else here depends on account or tax rules.
 
 ## In practice
 
@@ -148,6 +160,7 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 |---|---|
 | Share prices can go nowhere for decades while the economy grows | Dated index levels from Buffett. Specific and checkable, but from memory, price only and not yet checked against data |
 | Households that trade more keep less | One study of 66,465 US households at one broker, 1991 to 1996 (tier 2). Before costs heavy and light traders earned the same; costs made the difference. One country, one period, tax not counted |
+| Investors sell winners sooner than losers | One study of 10,000 accounts at one discount broker, 1987 to 1993 (tier 2). The winners sold then beat the losers kept by 3.4 points over a year. No selling rule is tested |
 | Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
 | Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
 | Missing the best days costs most of the return | The one statistic here with a footnoted source and period ([[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1). It is one-sided and comes from an asset manager. See [[time-in-the-market]] |

@@ -93,4 +93,5 @@ He takes long-run returns from a named yearbook, lowers the figure for shares to
 
 - Concepts: [[housing-as-an-investment]], [[long-run-asset-returns]]
 - Entities: [[humphrey-yang]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

@@ -48,6 +48,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[berkshire-letter-2013]]: Buffett's letter for 2013: two purchases as worked examples, and his advice to buy a low-cost S&P 500 index fund.
 - [[berkshire-letter-2016]]: Buffett's letter for 2016: the ten-year bet of an index fund against five funds-of-funds after nine years, and what the fees took.
 - [[berkshire-letter-2017]]: Buffett's letter for 2017: the bet's final result, shares against bonds over long horizons, and four falls in Berkshire's own shares.
+- [[berkshire-owners-manual]]: Buffett's booklet for Berkshire's shareholders, first issued in 1996 and read in a later undated version: how he defines intrinsic value and how he runs the company.
+- [[barber-odean-behavior-of-individual-investors]]: Barber and Odean's survey of the research on private investors, 2013: performance, selling winners and keeping losers, overconfidence, attention, too few holdings. US, Taiwan, Finland and others.
+- [[odean-reluctant-to-realize-losses-1998]]: Odean's study of 10,000 accounts at a discount broker, 1987 to 1993: investors sold winners sooner than losers, and the winners went on to do better.
+- [[fama-nobel-lecture-2013]]: Eugene Fama's prize lecture: market efficiency in his own account, no reliable way to predict falls, and what he concedes on momentum and value.
+- [[shiller-nobel-lecture-2013]]: Robert Shiller's prize lecture: prices that swing more than dividends justify, his definition of a bubble, and US home prices.
+- [[markowitz-nobel-lecture-1990]]: Harry Markowitz's prize lecture on why investors diversify and how far average and variability capture what they want. Theory.
+- [[nobel-1997-derivatives-background]]: The Royal Swedish Academy's background text for the 1997 prize: what options are and what decides their value. Theory and history to 1997.
 
 ### Tier 3
 
@@ -138,6 +145,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 - [[intrinsic-value]]: Value as discounted future cash; Buffett's three questions; Grantham's objection.
 - [[margin-of-safety]]: Known to the wiki only second-hand. A gap to fill from Graham.
 - [[leverage]]: Borrowing to invest, margin calls, and one broker's statement that it sells without one.
+- [[options]]: What an option is and what decides its value, from one source of 1997. Nothing yet on outcomes or costs.
 
 ### Trading
 

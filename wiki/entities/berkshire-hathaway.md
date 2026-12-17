@@ -14,7 +14,7 @@ updated: 2026-12-17
 
 ## What it is
 
-The company [[warren-buffett|Warren Buffett]] runs. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. Every fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
+The company [[warren-buffett|Warren Buffett]] runs. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. It holds three of his letters to shareholders and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
 
 ## Key facts
 
@@ -51,9 +51,9 @@ How he says it is run:
 - It uses low-income housing tax credits, a small part of its value, and will not reincorporate in Bermuda ([[buffett-lecture-investor-center|Buffett lecture]], 35:03, 36:08).
 - It stays out of internet and technology companies ([[buffett-lecture-investor-center|Buffett lecture]], 15:40). This had changed by 2024: see below.
 
-### From the shareholder letters
+### From the shareholder letters and the owner's manual
 
-Figures Buffett reports in the letters for 2013 and 2017 (tier 2; the company reporting on itself).
+Figures Buffett reports in the letters for 2013 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
 
 | Claim | As of | Source |
 |---|---|---|
@@ -61,6 +61,10 @@ Figures Buffett reports in the letters for 2013 and 2017 (tier 2; the company re
 | Over the same years, 1965 to 2013, the S&P 500 with dividends included returned 9.8% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1 |
 | The share price fell 59.1% from March 1973 to January 1975, 37.1% in October 1987, 48.9% from June 1998 to March 2000 and 50.7% from September 2008 to March 2009 | Letter dated February 2018 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 9 |
 | The stake of his ten-year bet was moved from Treasury bonds into 11,200 Berkshire B shares in 2012 | 2012 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 12 |
+| Book value per share was $19.46 in 1964, when the company was an unprofitable textile business | 1964 | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 5 |
+| About 377,000 employees, 26 of them at headquarters | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 5 |
+| Deferred taxes and insurance float, money held that belongs to others, come to about $170 billion and do the work that borrowing does elsewhere | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 3 |
+| Two classes of share, A and B; the B shares were first sold in 1996 | 1996 | [[berkshire-owners-manual\|Berkshire owner's manual]], pp. 1 and 3 |
 
 The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year for the share, in the next table, is a different measure and still has no source. Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
 
@@ -106,7 +110,7 @@ Berkshire's annual report, a tier 1 source, would settle all of these. Nothing b
 - Book value today and the price-to-book ratio. Book value per share at the end of 2013 is in the table above.
 - Tickers and share classes. No ingested source gives them.
 - Who runs the company now.
-- The "economic principles" section Buffett refers to.
+- The date of the owner's manual as read, and the annual report it is printed in. The manual itself, probably the "economic principles" section Buffett refers to, is read.
 
 ## Related
 

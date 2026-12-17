@@ -4,7 +4,7 @@ title: Order types
 aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
 tags: [orders, brokers, execution]
 created: 2026-12-07
-updated: 2026-12-11
+updated: 2026-12-17
 ---
 
 # Order types
@@ -122,6 +122,8 @@ This page's reading. The broker's definitions agree with the day trader's accoun
 ## Evidence
 
 There is none beyond demonstration and definition. Four videos show orders being placed in a retail app, and they are listed under "In practice". One broker's own definitions are in the section above. No source measures what an order type costs or saves, and no source cites a study or an exchange's rules.
+
+One study bears on why stops are used at all: left to themselves, investors at a discount broker from 1987 to 1993 sold shares that were up far more readily than shares that were down ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], pp. 9 and 12). It tests no stop order and no selling rule. See [[investor-behaviour]].
 
 ## Criticisms and limits
 

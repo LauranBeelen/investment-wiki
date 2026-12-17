@@ -50,16 +50,31 @@ The survey sorts the evidence by horizon and by what is being compared.
 
 All rows: [[nobel-2013-understanding-asset-prices|Nobel committee 2013]]. The survey gives no size for any of the three premia.
 
-- **Risk or mispricing.** The value premium is read by Fama and French (1995) as pay for the risk of distress, and by Lakonishok, Shleifer and Vishny (1994) as mispricing. The committee's own summary is that the higher returns "come with higher risk" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 42, 44).
+- **Risk or mispricing.** The value premium is read by Fama and French (1995) as pay for the risk of distress, and by Lakonishok, Shleifer and Vishny (1994) as mispricing. The committee's own summary is that the higher returns "come with higher risk" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 42, 44). Fama himself is less sure in his lecture; see the next section but one.
 
 ### Why mispricing can last
 
 - Those who trade against a mispricing lose capital when it widens, and may be forced out before it closes. Some ride it instead: hedge funds held technology shares in the late 1990s ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 34–37).
 - Shares added to an index rise on inclusion, a study of 1986 by Shleifer found, which bears on what index buying does to prices ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 36).
 
+### Two of the laureates in their own words
+
+The prize lectures of Fama and Shiller, read after the survey. Each is one side's account, and neither gives sizes for the patterns.
+
+- **Fama's definition.** The question is "whether asset prices reflect all available information" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 1).
+- **Why the question cannot be settled by one test.** Any test needs a model of what returns ought to be. When a test fails, "we don't know whether the problem is an inefficient market or a bad model of market equilibrium" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 2).
+- **On the patterns across shares.** The size and value patterns were found in US data after 1962 and then, he says, in data back to 1927 and in other countries, with similar results; he gives no figures ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 17). The survey's remark that the size premium has largely disappeared is not taken up in the lecture. Asked whether the value premium is pay for risk or a mistake by investors, he answers "We don't know" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 19). His three-factor model does not explain momentum, "which in my view is the biggest challenge to market efficiency" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 18).
+- **On long horizons.** The dividend yield explains more of returns over four years than over a month, but the errors of the forecast grow as well, so he does not count long-horizon returns as more predictable in the sense that matters to an investor ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 9).
+- **Shiller's view.** He rejects the simplest model, in which "there is never a good time or bad time to enter the market" ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 5), and calls market efficiency "a half-truth" ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 34). He agrees that short-run returns are hard to predict and argues that this cannot tell an efficient market from one moved by fads ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], pp. 6–7).
+- **The split he draws.** For single companies the model is "a useful approximation of reality for individual firms"; it is for the market as a whole that he finds prices moving too much ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 20).
+- **On funds, the two agree.** Fama calls active management "a bad deal for investors" ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 18). Shiller lists "The dominance of mutual funds that charge fees but consistently underperform the market" among the facts to be explained ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], p. 24). See [[index-funds]].
+
+Their dispute over bubbles is set out, with a conflict note, on [[market-bubbles]].
+
 ## Criticisms and limits
 
 - **One survey, second-hand.** None of the papers it names has been read. It was written to explain a prize, and it reports almost no magnitudes: no size for the value, size or momentum premium, for the shortfall of funds or for costs.
+- **Two lectures by interested parties.** Each laureate argues his own side. Fama states that he is a consultant to, a board member of and a shareholder in a fund company ([[fama-nobel-lecture-2013|Fama lecture 2013]], p. 20). Shiller co-founded firms that built products on his house price indices ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], pp. 21, 23 and 33).
 - **Mostly the United States, to 2013.** It says the value pattern was also found outside the United States and in earlier US data ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 41, 51). Nothing concerns Switzerland, and tax is not discussed.
 - **A pattern in past averages is not a strategy.** The survey does not say what the patterns earned after costs, how long they failed for, or what happened after they were published. See [[strategy-decay]] and [[backtesting-pitfalls]].
 - **It tests no chart tool.** Moving averages, chart patterns and candle shapes are not in it. See [[technical-analysis]].

@@ -4,7 +4,7 @@ title: Asset allocation
 aliases: ["stock/bond mix", "three-fund portfolio", "target-date funds", "core and satellite", "rebalancing", "portfolio allocation"]
 tags: [allocation, bonds, cash, gold, rebalancing]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Asset allocation
@@ -12,6 +12,20 @@ updated: 2026-12-07
 Asset allocation is the split of a portfolio between kinds of asset (shares, bonds, cash, and smaller holdings such as gold) together with the rule for changing that split as the investor ages or as the date the money is needed comes closer. The sources that give percentages are all tier 4 creator videos. The one tier 3 voice, Jeremy Grantham, argues from valuation instead of age and reaches a different answer for 2026.
 
 ## How it works
+
+### Why spread at all: the founding argument
+
+The sources below give mixes. The reasoning for holding a mix at all comes from Harry Markowitz, here in his own account of it. It is theory, with no return data and no recommended mix ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]]; tier 2).
+
+- An investor who looked only at expected return would put everything into the one security with the highest. Spreading is "a common and reasonable investment practice" ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], pp. 1–2), so a rule built on expected return alone "must be rejected as descriptive of actual or rational investment behavior" ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 2).
+- Investors care about risk as well as return, and both "should be measured for the portfolio as a whole" ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 2). His measure of risk is how widely the portfolio's return varies.
+- The risk of a portfolio depends on how its holdings move together and not only on how much each moves alone, because its variance has a term for every pair of holdings ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 2; the plain wording is the source page's reading of one sentence).
+- For each level of risk there is a highest expected return that can be reached. Those portfolios form what is "now known as the efficient frontier", and the investor's task is to pick a point on it ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 2).
+- The inputs are estimates and beliefs: "none of us know probability distributions of security returns" ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 2).
+- He presents the method as an approximation. In a study he co-wrote, choosing by average and variability came very close to the exact answer for 149 mutual funds over 1958 to 1967, and less close for single shares held for a year ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], pp. 4–5).
+- A measure that counts only shortfalls "seems more plausible than variance as a measure of risk, since it is concerned only with adverse deviations", but "to date no one has determined" whether it does better ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 8).
+
+How the returns on shares, housing and bonds have in fact moved together is on [[long-run-asset-returns]].
 
 ### Stock and bond mix by age and by time horizon
 
@@ -113,6 +127,7 @@ Two logics are in play. The creator videos set the mix by age and by when the mo
 
 - [[index-funds]]: the building blocks, with the funds each source names.
 - [[bonds]]: how the bond part works.
+- [[long-run-asset-returns]]: what each kind of asset returned and how the returns moved together.
 - [[global-diversification]]: the split between US and other shares.
 - [[financial-order-of-operations]] and [[inflation-and-cash]]: the emergency fund and the cost of holding cash.
 - [[housing-as-an-investment]]: property and REITs as part of a portfolio.

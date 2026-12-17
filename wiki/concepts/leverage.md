@@ -80,7 +80,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 - Evidence on the outcomes of investors who borrow to invest.
 - The planned broker's margin requirements by product. Its practice on forced sales, its loan rates and its summary of the US day-trading rules are read; see [[interactive-brokers]].
 - How borrowing against securities or property works for a Swiss resident: the terms, and the tax beyond direct federal tax. The federal rules on deducting debt interest, today and as published for 2029, are under "Criticisms and limits"; how the 2029 wording will be applied is open.
-- Leverage through options and other derivatives, which are in the wiki's scope and which no source yet explains.
+- Leverage through options and other derivatives. What an option is and what decides its value is now on [[options]]. The one source read presents options as a way to pass risk on and says nothing about using them to magnify it.
 
 ## Related
 
