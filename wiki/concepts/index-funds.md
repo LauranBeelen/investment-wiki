@@ -120,7 +120,7 @@ What a check against the strongest sources found:
 - The fund studies are in the wiki only at second hand, through the Nobel committee's paper, Fama's lecture and the survey. None has been read here. The study by Fama and French of 2010 is the one to get.
 - One measured case, Buffett's ten-year bet, and one measured group, the households at a US broker.
 - The same voices disagree at the edges: on institutions with their own staff (the conflict above), and on whether prices are right, which Marks, Lo and Thaler doubt while giving the same advice.
-- Every source here is American. None tests the advice for a Swiss resident, for whom the fund's country, withholding tax and the securities transfer duty change the costs; see [[withholding-tax]] and [[swiss-securities-transfer-duty]].
+- Every source above tier 4 in this list is American. None tests the advice for a Swiss resident, for whom the fund's country, withholding tax and the securities transfer duty change the costs; see [[withholding-tax]] and [[swiss-securities-transfer-duty]].
 
 ### The opposing claim
 
