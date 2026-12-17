@@ -48,6 +48,10 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[berkshire-letter-2013]]: Buffett's letter for 2013: two purchases as worked examples, and his advice to buy a low-cost S&P 500 index fund.
 - [[berkshire-letter-2016]]: Buffett's letter for 2016: the ten-year bet of an index fund against five funds-of-funds after nine years, and what the fees took.
 - [[berkshire-letter-2017]]: Buffett's letter for 2017: the bet's final result, shares against bonds over long horizons, and four falls in Berkshire's own shares.
+- [[berkshire-letter-1987]]: Buffett's letter for 1987: Graham's Mr. Market in his retelling, and judging a share by the business and not by its quoted price.
+- [[berkshire-letter-1992]]: Buffett's letter for 1992: how he chooses shares, value against growth, and the margin of safety in his own words.
+- [[berkshire-letter-1993]]: Buffett's letter for 1993: risk as he defines it against beta, concentration against diversification, and who should diversify widely.
+- [[berkshire-letter-2011]]: Buffett's letter for 2011: bonds and cash against inflation and tax, gold, and productive assets.
 - [[berkshire-owners-manual]]: Buffett's booklet for Berkshire's shareholders, first issued in 1996 and read in a later undated version: how he defines intrinsic value and how he runs the company.
 - [[barber-odean-behavior-of-individual-investors]]: Barber and Odean's survey of the research on private investors, 2013: performance, selling winners and keeping losers, overconfidence, attention, too few holdings. US, Taiwan, Finland and others.
 - [[odean-reluctant-to-realize-losses-1998]]: Odean's study of 10,000 accounts at a discount broker, 1987 to 1993: investors sold winners sooner than losers, and the winners went on to do better.
@@ -55,6 +59,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[shiller-nobel-lecture-2013]]: Robert Shiller's prize lecture: prices that swing more than dividends justify, his definition of a bubble, and US home prices.
 - [[markowitz-nobel-lecture-1990]]: Harry Markowitz's prize lecture on why investors diversify and how far average and variability capture what they want. Theory.
 - [[nobel-1997-derivatives-background]]: The Royal Swedish Academy's background text for the 1997 prize: what options are and what decides their value. Theory and history to 1997.
+- [[nobel-2017-thaler-background]]: The Royal Swedish Academy's background paper for the 2017 prize: a survey of Richard Thaler's work on loss aversion, mental accounting, self-control and pension defaults.
 
 ### Tier 3
 
