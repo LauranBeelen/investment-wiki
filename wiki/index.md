@@ -224,7 +224,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 ### People
 
-- [[warren-buffett]]: What he says in the lecture and in three shareholder letters, and how other videos use his name.
+- [[warren-buffett]]: What he says in the lecture and in twelve shareholder letters, and how other videos use his name.
 - [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.

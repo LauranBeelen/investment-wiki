@@ -36,7 +36,7 @@ A second stretch that evening added first-hand reading of the studies behind the
 
 **Diversification and concentration.** How much of the S&P 500 sits in a few companies, the case for global funds, and the claim that a small number of stocks produce most of the market's gain. See [[s-and-p-500]], [[s-and-p-500-top-10-weight]], [[global-diversification]] and [[stock-return-skew]].
 
-**Value investing.** Buffett's method in his own words, from a lecture and three shareholder letters: value a business by the cash it will pay, stay inside what you understand, make few decisions. In the letters he also tells investors who are not professionals to buy a low-cost index fund. See [[value-investing]], [[intrinsic-value]], [[margin-of-safety]], [[leverage]], [[warren-buffett]] and [[berkshire-hathaway]]. Which "Buffett" videos are really him is settled in [[buffett-videos-compared]].
+**Value investing.** Buffett's method in his own words, from a lecture and twelve shareholder letters (1987 to 2017): value a business by the cash it will pay, stay inside what you understand, make few decisions. In the letters he also tells investors who are not professionals to buy a low-cost index fund. See [[value-investing]], [[intrinsic-value]], [[margin-of-safety]], [[leverage]], [[warren-buffett]] and [[berkshire-hathaway]]. Which "Buffett" videos are really him is settled in [[buffett-videos-compared]].
 
 **Valuation and bubbles.** Past bubbles as the sources recount them, the valuation measures they quote, and the 2025 to 2026 argument over AI stocks. See [[market-bubbles]], [[s-and-p-500-pe-ratio]], [[buffett-indicator]], [[ai-infrastructure-buildout]], [[disruptive-innovation-investing]], [[jeremy-grantham]], [[cathie-wood]] and [[ark-invest]].
 

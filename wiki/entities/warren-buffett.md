@@ -111,7 +111,7 @@ None of the following is a statement by Buffett about the present. The compariso
 
 ## Gaps
 
-- The rest of his shareholder letters and Berkshire's annual reports, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19). Eleven letters are read; they are listed above.
+- The rest of his shareholder letters and Berkshire's annual reports, which he names in the lecture as where his thinking is written down ([[buffett-lecture-investor-center|Buffett lecture]], 20:53, 30:19). Twelve letters are read; they are listed above.
 - The 1979 Forbes article.
 - A primary source for what he has said about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes. His words on index funds are now read in the letters.
 - The date and place of the lecture.
