@@ -4,7 +4,7 @@ title: Compounding
 aliases: ["compound interest", "compound growth", "compound returns", "eighth wonder of the world"]
 tags: [compounding, return-assumptions, beginner-investing, long-term]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Compounding
@@ -47,7 +47,7 @@ Historical figures, as opposed to hypothetical ones, are few. Fink gives $1,000 
 
 ### The return assumption
 
-Every illustration depends on its rate, and every creator quotes the rate without a source.
+Every illustration depends on its rate, and every creator quotes the rate without a source. A measured record is on [[long-run-asset-returns]]: across 16 countries from 1870 to 2015 shares returned 6.89% a year after inflation as a simple average and 4.64% as a compound rate, and 10.81% a year before inflation ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 15 and 26). The creators' 8% to 10% is close to the figure before inflation; what a sum grows to in today's money follows the compound rate after inflation, which is less than half of it (this page's reading).
 
 - 8 to 10% a year for the stock market or the S&P 500 ([[tilbury-68k-month-stocks|Tilbury 2023]], 01:32, 10:50; [[doac-nischa-shah-interview|Shah interview 2025]], 28:15; [[yang-investing-2026-beginners-guide|Yang 2025]], 01:34, "over the past 80 years or so").
 - About 10% ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 03:37; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 02:02; [[nischa-changing-how-i-invest|Shah Jun 2026]], 00:00; [[hormozi-4-paths-to-wealth|Hormozi 2026]], 18:10).

@@ -105,7 +105,7 @@ Added on 2026-12-17, after the owner asked for research across credible sources 
 | Bessembinder, "Do Stocks Outperform Treasury Bills?", Journal of Financial Economics, 2018 | The journal is behind a paywall; his school has a summary page | Not read | [[stock-return-skew]] |
 | McLean and Pontiff, "Does Academic Research Destroy Stock Return Predictability?", Journal of Finance, 2016 | Drafts on university seminar pages; no copy from the authors' own pages found | Not read | [[strategy-decay]] |
 | Fama and French, "The Cross-Section of Expected Stock Returns", Journal of Finance, 1992 | No copy from the authors or the publisher found outside the paywall | Not read; its result is summarized in the Nobel committee's survey | [[value-investing]] |
-| Ben Felix, video on the 5% rule for renting against buying | YouTube, reachable | Not captured | [[housing-as-an-investment]] |
+| [[felix-renting-vs-buying-5-percent-rule]] | YouTube | Read, tier 4 | [[housing-as-an-investment]] |
 | Robert Shiller's Yale course "Financial Markets", recorded lectures | YouTube, reachable | Not captured | Most concept pages; a university course by a recognized academic |
 
 Three things this wave showed about the pipeline:

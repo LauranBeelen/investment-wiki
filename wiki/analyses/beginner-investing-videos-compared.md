@@ -4,7 +4,7 @@ title: Beginner investing videos compared
 question: "Five 'how I would start investing' videos by four creators were ingested together. Where do they agree, where do they differ, and how much does their agreement count for?"
 tags: [beginners, index-funds, creators, comparison]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 ---
 
 # Beginner investing videos compared
@@ -17,7 +17,7 @@ Tom Crosshill, Nischa Shah (two videos), Humphrey Yang and Steve of Call to Leap
 
 They agree on the core: hold a low-cost index fund instead of picking stocks, invest regularly, and do not sell in a fall. They differ on which index, on how much cash and debt repayment comes first, on whether any individual stocks belong, and on everything that depends on country.
 
-Their agreement is weak evidence. All five are tier 4, each sells or links something, each quotes a long-run return of 7 to 12% without a source, and they are visibly built from the same template. The advice may be sound, but these videos do not establish it. Only Crosshill addresses a European investor, and he gives Switzerland one sentence.
+Their agreement is weak evidence. All five are tier 4, each sells or links something, each quotes a long-run return of 7 to 12% without a source, and they are visibly built from the same template. The advice may be sound, but these videos do not establish it. Since 17 December 2026 the wiki holds tier 2 sources that support the direction of the index-fund advice and none of the videos' figures; see [[index-funds]] and [[long-run-asset-returns]]. Only Crosshill addresses a European investor, and he gives Switzerland one sentence.
 
 ## Reasoning and evidence
 
@@ -73,7 +73,7 @@ Other differences:
 
 ## Gaps
 
-- Primary evidence for the shared claims: index-versus-active results (the SPIVA and Morningstar reports themselves), long-run return data with its basis stated, and the research on how few stocks drive market returns.
+- Primary evidence for the shared claims. Read on 17 December 2026: the arithmetic and two studies on index funds against active management ([[index-funds]]), and long-run return data with its basis stated ([[long-run-asset-returns]]). Still unread: the SPIVA and Morningstar reports themselves, and the research on how few stocks drive market returns.
 - The original of the one argument that is sourced: Maggiulli's work on investing at all-time highs and on valuation and later returns.
 - The Swiss case throughout. See [[source-suggestions-2026-12]].
 

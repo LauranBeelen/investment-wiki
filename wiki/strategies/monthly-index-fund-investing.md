@@ -8,7 +8,7 @@ instruments: [etfs]
 horizon: decades
 tags: [passive, index-funds, dollar-cost-averaging, beginner-investing]
 created: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 # Monthly index fund investing
@@ -21,7 +21,7 @@ The rule set that the beginner videos in the wiki share: once debts and an emerg
 
 Why it should work, as the sources argue it:
 
-- **The market as a whole has risen over long periods.** The creators quote 7 to 12% a year without a source. See [[compounding]].
+- **The market as a whole has risen over long periods.** The creators quote 7 to 12% a year without a source. See [[compounding]], and [[long-run-asset-returns]] for a measured record of 16 countries from 1870 to 2015.
 - **Picking fails more often than it succeeds.** Most individual shares do badly and a few produce most of the gains, so holding all of them at low cost beats most attempts to choose ([[crosshill-investing-2026-europe|Crosshill 2025]], 08:44–13:30). See [[index-funds]] and [[stock-return-skew]].
 - **Timing fails too.** Staying invested "has mattered far more than getting the timing right" ([[fink-2026-chairmans-letter|Fink 2026]], p. 1). See [[time-in-the-market]].
 - **Automation takes the investor out of the way.** "The biggest risk in investing isn't actually the market, it's your own behavior" ([[nischa-what-id-buy-2026|Shah Jul 2026]], 09:46). See [[investor-behaviour]].
@@ -51,7 +51,7 @@ What is missing before the status could move to `specified`: a single index or f
 
 As the sources give it. None of it is a test of this rule set.
 
-- **Long-run return claims** of 7 to 12% a year, unsourced in every creator video. The one sourced figure is 9% a year for the S&P 500 from 1999 to the end of 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16). See [[compounding]] and [[s-and-p-500]].
+- **Long-run return claims** of 7 to 12% a year, unsourced in every creator video. The one sourced figure is 9% a year for the S&P 500 from 1999 to the end of 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16). See [[compounding]] and [[s-and-p-500]]. One working paper's figures for 16 countries, after inflation, are on [[long-run-asset-returns]].
 - **Twenty-year holding claims:** nobody has lost money holding the S&P 500 for 20 years ([[tilbury-68k-month-stocks|Tilbury 2023]], 09:46); no negative real 20-year return for US shares with dividends ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50, quoting Nick Maggiulli). US only, and no data is shown.
 - **Missing the best days.** Over two decades to the end of 2025, missing the ten best days left less than half the gain ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1). Creators repeat versions of it ([[tilbury-next-recession|Tilbury 2024]], 10:53–11:26; [[yang-investing-2026-beginners-guide|Yang 2025]], 11:17; [[call-to-leap-starting-from-zero|Call to Leap 2025]], 15:31). The statistic is one-sided. See [[time-in-the-market]].
 - **Active against passive.** Over 20 years, US large-cap index funds beat 90% of managed funds, attributed to Morningstar's Active/Passive Barometer ([[crosshill-investing-2026-europe|Crosshill 2025]], 13:30). Detail is on [[index-funds]].

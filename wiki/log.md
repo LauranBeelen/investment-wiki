@@ -703,3 +703,10 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Not obtained: three sites refused the download (the American Mathematical Society's Notices, the US Securities and Exchange Commission and UBS) and were left alone; one firm's paper links returned abstracts only. The sources wanted from them are listed on [[source-suggestions-2026-12]] for the Drive folder. No book was taken from a site that shares books without the rights holders' permission.
 - Not created: entity pages for the academics and for Ben Felix. Their names appear on the source pages only.
 - Overview and index updated: 70 sources, tier 2 from 1 to 10, 3 videos still queued.
+
+## [2026-12-17] setup | Source count tool, and links from older pages to the long-run returns page
+
+- New tool `tools/source_stats.py`: counts the source pages by status, tier and kind from their frontmatter, and names any PDF capture whose source page has no Drive id. It changes nothing. Run against the overview after the first research batch it gives the same figures: 70 ingested, 3 queued; tier 1: 22, tier 2: 10, tier 3: 12, tier 4: 26.
+- [[compounding]], [[monthly-index-fund-investing]] and [[beginner-investing-videos-compared]] said that every long-run return figure in the wiki lacked a source. Each now points to [[long-run-asset-returns]] and, for the index-fund claim, to [[index-funds]].
+- [[source-suggestions-2026-12]]: the row for Ben Felix's video corrected to read as filed.
+- As with the tools added earlier today, the layout table in `CLAUDE.md` does not list this tool; that is left to the owner.
