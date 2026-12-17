@@ -51,6 +51,13 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 - **Fund boards.** In the letter for 2002 he writes of mutual fund directors' two main jobs, choosing the manager and bargaining over the fee: "their record has been absolutely pathetic" ([[berkshire-letter-2002|Buffett letter 2002]], p. 16). In the same letter, traders in derivatives are paid on profits that a model reports ([[berkshire-letter-2002|Buffett letter 2002]], p. 12).
 - For the arithmetic behind it see [[index-funds]]. For a measured case of who gained from whom, see the Taiwan study on [[investor-behaviour]].
 
+### Who owns the fund company: Bogle
+
+- John Bogle, who founded Vanguard: "this industry is run for the managers". The people who put up the capital for a management company are the ones it serves, and they sell out to financial conglomerates ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 13:35). Of his own company he says it puts the investor first ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 02:06).
+- On advisers and brokers who trade for a client: "activity is essentially the curse of Wall Street" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 28:48–29:21). This matches Buffett's "Activity is their friend" above.
+- He puts his company's costs at about twelve basis points a year against about a hundred and twelve for the average fund ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 05:46). Spoken in 2016 with no source named, and the captions garble the first figure.
+- Tier 3. He is the founder praising the structure he built, and the interviewer leads a company that sells share-picking newsletters (unsourced; not in the capture).
+
 ### Fees that buyers do not see: a study of US funds
 
 - From 1993 to 1999 US equity funds that charged more for marketing and distribution drew more new money, while funds with higher other expenses drew less ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 15). The authors conclude that the money follows advertising and selling effort ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 5).

@@ -815,3 +815,15 @@ Second research stretch, continued. Filed without the per-source note, under "Re
 - New conflicts. On [[intrinsic-value]]: Buffett stays away from what he cannot estimate, Damodaran says to estimate anyway; Buffett's source rated stronger for practice, and neither shows results. On [[funded-pensions]]: Modigliani's denial that savers are short-sighted against the later research surveyed by the Nobel committee; the later research rated stronger.
 - Not obtained: Robert Merton's prize lecture (a scan), and two recordings with no captions to download (John Bogle at MIT, Cliff Asness at the Hoover Institution). Listed on [[source-suggestions-2026-12]].
 - Left out: Marks on yield-chasing private investors and his firm's stated returns, which the reader could not reconcile; Modigliani's macroeconomics.
+
+## [2026-12-17] ingest | Eighth research batch (three sources)
+
+Second research stretch, continued. Filed without the per-source note, under "Research stretches".
+
+- Sources: [[barber-odean-online-investors-2002]] (tier 2), [[google-talk-andrew-lo-adaptive-markets]] and [[motley-fool-bogle-index-funds-interview]] (tier 3). One PDF is in the Drive folder.
+- Changed: [[investor-behaviour]] (the online-trading study, two bullets from Lo), [[order-types]] (a measured spread), [[day-trading]], [[market-efficiency-and-return-predictability]] (Lo's position), [[time-in-the-market]], [[volatility]], [[asset-allocation]] (Bogle on risk and on bonds by age), [[investment-industry-incentives]] (who owns the fund company), [[index-funds]] (Bogle; a new section on how widely the advice is held and what the check found), [[source-suggestions-2026-12]], [[overview]], [[index]].
+- Judgment calls. The online-trading study is tier 2 as a journal article, and is recorded as part of the sample of Barber and Odean 2000 and not as an independent one. Its table lost its decimal points in the capture, so only figures stated in the paper's prose are used. Lo is tier 3: an academic in an unreviewed talk that promotes his book, with no test. Bogle is tier 3: a long interview with an identifiable professional, the founder of Vanguard, with every figure spoken and unsourced; automatic captions.
+- Widely held. On [[index-funds]] the advice is recorded as widely held, with the voices named by kind, creators counted once, and the result of the check: the arithmetic holds, the fund studies are still second-hand, and no source tests it for a Swiss resident.
+- No new conflict. Lo's call for changing policies is recorded as a dissent without data on [[time-in-the-market]].
+- Not obtained: an interview with Edward Thorp (no captions to download). Wanted: Fama and French 2010.
+- Left out: Lo's retold studies and evolutionary examples; Bogle's remarks on Social Security sums, a balanced fund's bond share and a rival's fees, which the captions garble.

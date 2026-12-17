@@ -97,6 +97,17 @@ A filmed conversation published by their business school's magazine (tier 3: spo
 - **A stake.** Thaler: "we're both affiliated with Asset Management firms and both of our firms invest at least partially in small value stocks" ([[booth-review-fama-thaler-are-markets-efficient|Fama and Thaler 2016]], 27:10).
 - Their exchange on bubbles is on [[market-bubbles]], and what both advise on funds is on [[index-funds]].
 
+### A third position: Lo's adaptive markets
+
+Andrew Lo, a finance academic, in a talk at Google on his book of 2017 (tier 3: unreviewed, for a general audience, with no test and no return data, and it promotes the book).
+
+- **The same definition.** Efficiency is the notion that "financial market prices fully reflect all available information" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 03:12), which is Fama's wording above.
+- **Both schools at once.** His hypothesis is meant to reconcile them: "markets are not either efficient or inefficient they adapt to changing market conditions" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 16:20).
+- **Incomplete, not wrong.** "it takes a theory to beat a theory" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 49:07). In his account the efficient-markets view is not wrong but incomplete, and the behavioural findings are not yet a theory that could replace it.
+- **What he draws from it.** A fixed mix such as 60% shares and 40% bonds, held for the long run, makes sense in a stable environment. In an unstable one "these dynamic policies are going to have to replace the static investment policies" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 05:18). He names no rule and shows no result. See [[time-in-the-market]].
+- **For those without the time** he says an index fund "is the right answer" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 57:31).
+- The talk gives no way to tell which state a market is in, and no evidence that anyone has earned more by acting on the idea.
+
 ## Criticisms and limits
 
 - **One survey, second-hand.** None of the papers it names has been read. It was written to explain a prize, and it reports almost no magnitudes: no size for the value, size or momentum premium, for the shortfall of funds or for costs.

@@ -76,6 +76,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[yale-swensen-guest-lecture-2011]]: David Swensen's guest lecture at Yale, 2011: asset allocation as the main source of return, why timing and selection lose, and index funds for individuals. Tier 2 for his own account.
 - [[frbsf-lansing-stock-market-valuation-2017]]: An economic letter of the Federal Reserve Bank of San Francisco, 2017: the cyclically adjusted price-earnings ratio defined, its level in 2017, and how much of it the economy explains.
 - [[modigliani-nobel-lecture-1985]]: Franco Modigliani's prize lecture: the life-cycle account of saving, what the old do with their wealth, bequests and state pensions. Argument and review.
+- [[barber-odean-online-investors-2002]]: Barber and Odean on 1,607 households at a US broker before and after they began trading by computer: more trading, worse results. Part of the sample of their study of 2000.
 
 ### Tier 3
 
@@ -95,6 +96,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[booth-review-fama-thaler-are-markets-efficient]]: Eugene Fama and Richard Thaler in a filmed conversation, 2016: where they agree (funds do not beat the market) and where they do not (bubbles, why cheap shares return more).
 - [[google-talk-damodaran-valuation-four-lessons]]: Aswath Damodaran's talk on valuation: four questions behind any value, pricing against valuing, and two worked outlines.
 - [[google-talk-howard-marks-most-important-thing]]: Howard Marks's talk on his book: risk as the spread of outcomes, why forecasts and being different are not enough, and index funds for the amateur.
+- [[google-talk-andrew-lo-adaptive-markets]]: Andrew Lo's talk on his adaptive markets hypothesis: markets as neither efficient nor inefficient, and what he draws from it. No test.
+- [[motley-fool-bogle-index-funds-interview]]: John Bogle interviewed in 2016: the arithmetic of costs, index funds against exchange-traded funds, his rule of thumb for bonds, and who fund companies are run for.
 
 ### Tier 4
 

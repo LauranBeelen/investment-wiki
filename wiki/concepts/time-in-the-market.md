@@ -77,6 +77,8 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 - The only source above tier 4 that argues for the claim is an asset manager, which gains when investors stay invested. The creator videos repeat one another and count as one voice.
 - The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns (unsourced). The letter does not address this. Neither do the three creator versions.
 - The figures are for an index. They leave out costs and taxes, and the letter's own footnote notes that nobody can invest directly in an index ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1).
+- **A dissent on fixed policies.** Andrew Lo holds that buying and holding a fixed mix suits stable times only, and that in unstable ones "these dynamic policies are going to have to replace the static investment policies" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 05:18). He gives no data and no rule in the talk. Tier 3.
+- **A supporter with a stake.** John Bogle: "the best way to win is to own everything and hang on to it" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 42:16). He founded the company whose index funds are held that way. Tier 3, no figures with a named source.
 
 > [!warning] Conflict
 > "The stock market always wins" and "nobody has lost money over 20 years" against the record that two better sources describe.

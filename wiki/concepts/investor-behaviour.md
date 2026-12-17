@@ -41,6 +41,8 @@ How private investors have in fact behaved is measured under Evidence below.
 - The creator videos describe the buying side under other names: following trends ([[nischa-what-id-buy-2026|Shah Jul 2026]], 11:19, 11:50), "FOMO buying at the top" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28, 1:11:59) and chasing "whatever stocks are hot" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 02:05). Past winners that later fell are on [[stock-return-skew]].
 - Tilbury counts newcomers taking up investing as a sign of a peak, because inexperienced investors panic sell at the first sign of trouble ([[tilbury-next-recession|Tilbury 2024]], 06:13). Fin Tek's host reads a rise in short-term retail trading in October 2025 the same way ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
 
+- **Smooth returns attract.** Andrew Lo shows audiences the returns of four unnamed assets for 1990 to 2008 and asks which they would hold. The favourite, he says, is the one that was a feeder fund of Bernard Madoff's fraud, and nobody in the recorded audience picks the line that was the S&P 500 ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 18:59–20:31). A demonstration retold in a talk and not a study. Tier 3.
+
 ### Career risk and momentum
 
 Jeremy Grantham extends the argument to professionals. "The stock market hinges on career risk": a manager is not fired for doing badly in a bear market, when "everyone freezes", and is fired "instantly" for lagging in a bull market ([[doac-grantham-bubble-warning|Grantham 2026]], 16:03, 18:06). His own firm warned in 1998–99, was two and a quarter years early and lost half its book of business ([[doac-grantham-bubble-warning|Grantham 2026]], 15:33). People who manage money therefore have a reason to stay with the crowd, and a rising price draws in more buyers, which he calls momentum ([[doac-grantham-bubble-warning|Grantham 2026]], 19:09). He cites Keynes for the view that the market is "a behavioral jungle" ([[doac-grantham-bubble-warning|Grantham 2026]], 18:39). The clip is an edited excerpt, and he is a manager known for bubble warnings. The incentives are covered on [[investment-industry-incentives]].
@@ -86,6 +88,17 @@ The wiki's first measured figures on this page, from a study of 66,465 household
 Three limits. It is one broker in one country in a market that rose about 18% a year, so the heavy traders trailed and still gained. Commissions were those of the early 1990s. Tax is not counted. The study says nothing on selling in a panic.
 
 **Day traders who lose go on trading.** On the Taiwan Stock Exchange from 1992 to 2006, traders with 50 or more days of day trading and a losing record traded again within twelve months 95.3% of the time, against 96.4% of those with a winning record, and traders with a losing record did 72% of all day-trading volume ([[barber-lee-liu-odean-day-traders-learn|Barber et al. learning 2017]], pp. 4 and 17). The authors offer overconfidence as the reason and do not test it. One course seller presents the same persistence as a virtue: successful traders "refuse to give up" ([[cameron-biggest-red-day|Cameron Jan 2021]], 09:07). See [[day-trading]].
+
+### The same broker's households, before and after they traded by computer
+
+A later study by the same two authors (tier 2, published in a journal in 2002).
+
+- **The sample.** 1,607 households that moved from placing trades by telephone to placing them by computer, found among the 78,000 households of the study above ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 8). The authors say the earlier study used "the same dataset from which the sample analyzed here is drawn" ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 5). It is a closer look at part of one sample and not a second one.
+- **Before the move.** They beat the market by 35 basis points a month before costs, 4.2% a year, and by 20 basis points after costs, which the paper calls not statistically significant ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 18).
+- **After the move.** After costs they trailed the market by 29 basis points a month, 3.5% a year, with a p-value of 0.13. Against the portfolios they held at the start of each year, their trading cost them 3.6% a year, and households of similar size that stayed on the telephone 1.4%; both figures and the gap between them are significant at the 1% level ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 23).
+- **More trading.** Their turnover rose from 73.7% to 95.5% a year. Afterwards the households that stayed on the telephone turned over 48.2% ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 21).
+- **Cause not shown.** These households might have traded more in any case, and the authors write that they are "unable to dismiss this possibility" ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 21). That good returns made them overconfident is the authors' argument; confidence itself is not measured.
+- **Limits.** One US discount broker from 1991 to 1996, in a rising market, only households that kept shares for all six years, and trading by personal computer as it was then. The gaps against the market are not statistically significant in either period; the loss from trading against their own portfolios is.
 
 ### Selling winners and keeping losers
 
@@ -224,6 +237,7 @@ What the sources say an investor can do about it. None of it is tested in the wi
 - "Close your eyes." Cathie Wood's advice is to average into one of her funds and then "close your eyes", because it is a long-term investment. She adds "no promises", and the host says a viewer can lose everything ([[doac-cathie-wood-interview|Wood 2025]], 1:04:08, 1:06:13). The advice concerns a concentrated fund that she sells, which is not the broad index fund the beginner videos have in mind. See [[disruptive-innovation-investing]].
 - "The biggest risk in investing isn't actually the market, it's your own behavior" ([[nischa-what-id-buy-2026|Shah Jul 2026]], 09:46). She gives no support, and the sentence introduces a list of mistakes that ends in a pitch for her workshop (13:24).
 - Make few decisions. Buffett's 20-punch card is aimed at the urge to dabble in bull markets ([[buffett-lecture-investor-center|Buffett lecture]], 28:45). See [[value-investing]].
+- Know beforehand what loss can be borne. Andrew Lo asks what an investor does whose portfolio could lose "20 or 30 percent over the course of a" week ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 56:28). John Bogle makes the same point about a fall of half in an account held all in shares ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 22:29). Both tier 3.
 
 ## Synthesis
 

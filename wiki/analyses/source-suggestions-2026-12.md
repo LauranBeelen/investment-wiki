@@ -117,6 +117,10 @@ Added on 2026-12-17, after the owner asked for research across credible sources 
 | [[frbsf-lansing-stock-market-valuation-2017]] | The Federal Reserve Bank of San Francisco's own site | Read in the seventh batch, tier 2 | [[s-and-p-500-pe-ratio]], [[market-bubbles]] |
 | [[modigliani-nobel-lecture-1985]] | The Nobel Prize's own site | Read in the seventh batch, tier 2 | [[funded-pensions]] |
 | [[google-talk-damodaran-valuation-four-lessons]], [[google-talk-howard-marks-most-important-thing]] | YouTube, the series' own channel | Read in the seventh batch, tier 3 | [[intrinsic-value]], [[margin-of-safety]], [[market-efficiency-and-return-predictability]], [[asset-allocation]] |
+| [[barber-odean-online-investors-2002]] | The author's page at his university | Read in the eighth batch, tier 2 | [[investor-behaviour]] |
+| [[google-talk-andrew-lo-adaptive-markets]], [[motley-fool-bogle-index-funds-interview]] | YouTube | Read in the eighth batch, tier 3 | [[market-efficiency-and-return-predictability]], [[index-funds]], [[investment-industry-incentives]] |
+| Edward Thorp interviewed by Tim Ferriss | YouTube | Not read: no captions could be downloaded | [[position-sizing]] |
+| Fama and French, "Luck versus Skill in the Cross-Section of Mutual Fund Returns", 2010 | Not found on an allowed host | Wanted in the Drive folder: the fund study behind the advice on [[index-funds]] | [[index-funds]] |
 | Robert Merton, prize lecture of 1997 | The Nobel Prize's own site | Not read: the file is a scan with no text | [[options]] |
 | John Bogle in the series "In Pursuit of the Perfect Portfolio" of MIT's Laboratory for Financial Engineering; Cliff Asness on factor investing at the Hoover Institution | YouTube | Not read: no captions could be downloaded | [[index-funds]], [[systematic-investing]] |
 | Campbell and Shiller, "Valuation Ratios and the Long-Run Stock Market Outlook", 1998 | Not looked for yet | Not read; the Federal Reserve letter reports its finding in one sentence | [[s-and-p-500-pe-ratio]] |

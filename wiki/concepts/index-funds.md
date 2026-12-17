@@ -21,6 +21,8 @@ An index fund is a fund that buys every company on a published list (an index) i
 
 > [!warning] Conflict
 > Crosshill dates the first index fund to Jack Bogle in 1976. A survey by the committee for the economics prize says the first index fund was started by Wells Fargo in 1971 and that Vanguard's first index fund for retail investors came in 1975 ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 45). The survey is the stronger source, tier 2 against tier 4. The two may be counting different things, a fund for institutions and a fund open to the public (this page's reading). Neither source says so.
+>
+> Bogle's own account fits both dates: he speaks of the fund he started in 1975 and of its underwriting in 1976 ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 14:38). Tier 3, automatic captions.
 
 - An ETF is an index fund that can be bought on a stock exchange like a share, and it is the form of index fund on offer in most of Europe ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:04). See [[etfs-for-european-investors]].
 - Tilbury calls an ETF "basically the same thing" as an index fund: it trades whenever the market is open, has no large minimum and can be bought in fractions ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 20:42). Yang treats the two words as near-equivalents ([[yang-investing-2026-beginners-guide|Yang 2025]], 07:40). In 2023 Tilbury said the only real difference is that an ETF trades through the day; the captions of that passage contradict themselves on fractional shares ([[tilbury-68k-month-stocks|Tilbury 2023]], 11:21–11:52).
@@ -86,6 +88,7 @@ Barber, Odean and Zheng studied US equity mutual funds from 1970 to 1999 and the
 - **Morningstar.** According to Morningstar's Active/Passive Barometer, over the past 20 years in the US market, among funds investing in large-cap stocks, index funds did better than 90% of professionally managed funds ([[crosshill-investing-2026-europe|Crosshill 2025]], 13:30). Said in October 2025; the edition of the report is not given. This is the only figure on this page attributed to a named publication, and the wiki has not ingested the report.
 - **The "2% shortfall".** "The average actively managed fund returned 2% less per year than the market in general" ([[tilbury-68k-month-stocks|Tilbury 2023]], 09:46). No source and no period; said in July 2023.
 - **Bogle.** Over the decades after 1976 his fund got better results than "the vast majority" of the competitors who mocked it ([[crosshill-investing-2026-europe|Crosshill 2025]], 12:58). No figures.
+- **Bogle himself.** In an interview of 2016 he gives the same arithmetic as Sharpe and Buffett: investors together earn what companies earn, and the question is how much goes to the financial system ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 01:34–02:06). His worked figure: a dollar grows to about $30 at 7% and to about $10 at 5% once 2% a year is paid in costs ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 06:48). He states no period; fifty years fits (this page's arithmetic). He prefers the traditional index fund to the exchange-traded one but calls it the "same product more or less the same price and if you hang on to it doesn't matter what you do" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 18:16). Tier 3, and he founded Vanguard.
 - Tilbury says a three-fund index portfolio "beats most professionals over the long term" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 22:45, 25:55). No evidence is given.
 - Crosshill says a local bank asked to invest a customer's money will usually charge a big fee and choose the wrong stocks ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:24). An assertion.
 - Why professional managers might lag is a separate question. See [[investment-industry-incentives]] and, for the gap between what a fund earns and what its holders earn, [[investor-behaviour]].
@@ -95,6 +98,23 @@ Barber, Odean and Zheng studied US equity mutual funds from 1970 to 1999 and the
 
 > [!warning] Conflict
 > Buffett's advice in the letter for 2016 is for large and small investors alike (above). Swensen advises index funds for individuals and for institutions without the staff, and active management for the few that have it. His summary is "in the middle you lose"; Yale pays no tax and has about 20 investment professionals ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 55:10–58:20). His evidence is Yale's own record: 8.9% a year over ten years and 13.1% over twenty to 30 June 2010, against about 4.0% and 8.8% for the average endowment, by his figures ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 50:31–51:37). Both are tier 2 for the speaker's own words. Buffett's side has a documented test, the ten-year bet. Swensen's has one institution's record as told by its manager, with no document. For a private investor the two agree. On large institutions the wiki holds no study, and neither is rated stronger.
+
+### How widely the advice is held
+
+That most private investors are best served by low-cost index funds is widely held among the sources in this wiki. Those who say it, by kind of voice:
+
+- **Researchers:** Sharpe by arithmetic, Fama, Thaler, and Barber and Odean's survey (all above), and Andrew Lo, for whom an index fund "is the right answer" for those without the time ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 57:31). Shiller, who disputes efficiency, grants the fact about fund results (above).
+- **Investors with a record:** Buffett in four letters and Swensen (above). Howard Marks: "index investing is a fine thing for the average amateur investor" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 51:17). Marks's firm sells active management, so he says it against his own trade (this page's reading).
+- **The founder of the first index fund for the public,** John Bogle (above), who has the opposite stake.
+- **The beginner videos,** which follow one script and count as one voice.
+
+What a check against the strongest sources found:
+
+- Sharpe's arithmetic is logic and holds: the average actively managed dollar trails after costs. It does not say that every index fund is cheap or well built, or that no manager wins.
+- The fund studies are in the wiki only at second hand, through the Nobel committee's paper, Fama's lecture and the survey. None has been read here. The study by Fama and French of 2010 is the one to get.
+- One measured case, Buffett's ten-year bet, and one measured group, the households at a US broker.
+- The same voices disagree at the edges: on institutions with their own staff (the conflict above), and on whether prices are right, which Marks, Lo and Thaler doubt while giving the same advice.
+- Every source here is American. None tests the advice for a Swiss resident, for whom the fund's country, withholding tax and the securities transfer duty change the costs; see [[withholding-tax]] and [[swiss-securities-transfer-duty]].
 
 ### The opposing claim
 

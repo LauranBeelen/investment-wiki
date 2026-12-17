@@ -100,6 +100,6 @@ This is a talk and not a study. He argues from books he names (Taleb, Galbraith,
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[investor-behaviour]], [[market-bubbles]], [[market-efficiency-and-return-predictability]]
+- Concepts: [[asset-allocation]], [[index-funds]], [[investor-behaviour]], [[market-bubbles]], [[market-efficiency-and-return-predictability]], [[volatility]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.
