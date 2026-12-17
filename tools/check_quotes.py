@@ -40,6 +40,8 @@ OWN = re.compile(r"(?<![\w\]])(pp?|paras?)\.\s*" + NUMBERS)
 PARA_LINE = re.compile(r"(?m)^\[(\d+)\] ")
 ANY_CITE = re.compile(r"\[\[[^\]]+\]\]\s*,[^)|]*")
 QUOTE = re.compile(r'"([^"]{6,})"')
+LINK = re.compile(r"\[([^\]\[]+)\]\((?:https?://|/|#)[^)\s]*\)")
+TIMESTAMP = re.compile(r"\(\d{1,2}:\d{2}(?::\d{2})?[^)]*\)")
 
 
 def norm(text: str, join_hyphens: bool) -> str:
@@ -75,7 +77,9 @@ def load(root: pathlib.Path) -> tuple[dict[str, dict[int, str]], dict[str, dict[
         if numbers and len(set(numbers)) == len(numbers):
             # A block quotation inside a paragraph is wrapped over several lines, each
             # starting with a quotation mark of its own. The marks are not part of the text.
-            paras[slug] = {int(cut[i]): re.sub(r"(?m)^>[ \t]?", "", cut[i + 1]) for i in range(1, len(cut) - 1, 2)}
+            # A link is kept in the capture as [words](address). Only the words are text.
+            paras[slug] = {int(cut[i]): LINK.sub(r"\1", re.sub(r"(?m)^>[ \t]?", "", cut[i + 1]))
+                           for i in range(1, len(cut) - 1, 2)}
     return pages, paras
 
 
@@ -110,7 +114,10 @@ def main() -> int:
                         hits.append((m.start(), m.end(), own_slug, m.group(1), m.group(2)))
             hits.sort()
             # Where another source's citation ends, the text before it belongs to that source.
-            stops = sorted([m.end() for m in ANY_CITE.finditer(line)] + [b for _, b, _, _, _ in hits])
+            # A bare timestamp in brackets is a citation of the page's own transcript:
+            # the words before it belong to the transcript and not to the next source.
+            stops = sorted([m.end() for m in ANY_CITE.finditer(line)] + [m.end() for m in TIMESTAMP.finditer(line)]
+                           + [b for _, b, _, _, _ in hits])
             for start, end, slug, kind, locator in hits:
                 captures = paras if kind.startswith("para") else pages
                 if slug not in captures:
