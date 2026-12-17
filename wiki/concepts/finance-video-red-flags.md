@@ -114,6 +114,8 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - Other people's gains with nobody named: traders "who were smart" made tens or hundreds of thousands of dollars on two shares that multiplied in days ([[cameron-level-2-market-data|Cameron Dec 2016]], 36:00–36:31). Nothing is said of those who bought late.
 - A recap of a $65,000 loss that states far larger gains beside it: over $5 million for 2020, $650,000 for one month, $120,000 in one trade, and "a lot of people would love to make $200,000 in one day" ([[cameron-biggest-red-day|Cameron Jan 2021]], 10:10, 06:31, 46:37, 59:30). He says this "isn't bragging" but perspective ([[cameron-biggest-red-day|Cameron Jan 2021]], 06:31).
 
+- **Three regulator cases, one pattern.** Beside the case against Warrior Trading, the same agency's releases on two other sellers describe earnings advertised by sellers who kept no record of what customers earned: "OTA does not track the trading results of its customers" ([[ftc-online-trading-academy-2020|FTC on Online Trading Academy]], para. 13), and Raging Bull "did not track its customers' trading results" ([[ftc-raging-bull-2022|FTC on Raging Bull]], para. 15). The second release also quotes customer testimonials of gains made within minutes, which the complaint called not typical ([[ftc-raging-bull-2022|FTC on Raging Bull]], paras. 14–15). Allegations in agreed cases, never tried. See [[day-trading]].
+
 ### A disclaimer that works as part of the pitch
 
 From the regulator's complaint against Warrior Trading, and so allegation, unless marked. See [[ross-cameron]].

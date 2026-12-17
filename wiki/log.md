@@ -849,3 +849,13 @@ End of the second research stretch.
 - [[overview]]: a paragraph on options, volatility and leverage under what the wiki holds, and seven entries under where the sources disagree, for the conflicts recorded during the stretch.
 - Judgment calls. No strategy page was made: the talk does not state the ranking rule of his book, so nothing could be specified. His figures are recorded as a seller's results. His account is set beside Alvarez's on [[strategy-decay]] as a difference of subject and not marked as a conflict.
 - Left out: his remarks on the level of the S&P 500 by his own measure, and the details of his long-short funds.
+
+## [2026-12-17] ingest | Eleventh research batch (two sources)
+
+Last batch of the second research stretch.
+
+- Sources: [[ftc-online-trading-academy-2020]] and [[ftc-raging-bull-2022]], each a set of three press releases of the US Federal Trade Commission, captured from its own site.
+- Changed: [[day-trading]] (two more cases by the same regulator), [[investment-industry-incentives]], [[finance-video-red-flags]], [[source-suggestions-2026-12]], [[overview]], [[index]].
+- Judgment calls. Tier 1 as the agency's own statements of what it alleged, what the orders require and what was paid, with the limits written on each page: a release is a summary and not the complaint or the order, the allegations were not tried, and the agency is a party. The three cases are recorded as one agency's choice of sellers and not as evidence of how common the pattern is.
+- Left out: the staff names, the agency's remarks on its own powers, and the temporary orders, which were not captured.
+- Not read: the complaints and orders that the releases link to.
