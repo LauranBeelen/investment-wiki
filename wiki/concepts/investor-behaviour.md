@@ -76,6 +76,8 @@ Jeremy Grantham extends the argument to professionals. "The stock market hinges 
 
 - A second named study, also second-hand. Malkiel cites the firm DALBAR: from 1988 to 2007 the market returned 11.6% a year and "the average investor got only 4½%" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 08:53–09:29). He notes that the period ends at a market top. The study has not been read here, and how it computes the investor's return is not explained in the talk. Tier 3.
 
+- A third, with the study unnamed. Joel Greenblatt: the best US mutual fund of 2000 to 2010 was up 18% a year, and its average investor, weighted by when the money was in the fund, "managed to lose 11% a year" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 18:23–18:54). He names neither the fund nor the study. Tier 3.
+
 ### What trading cost households at one broker
 
 The wiki's first measured figures on this page, from a study of 66,465 households with accounts at one large US discount broker, February 1991 to January 1997 ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]]):

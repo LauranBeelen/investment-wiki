@@ -839,3 +839,13 @@ Second research stretch, last batch. Filed without the per-source note, under "R
 - Corrections to earlier statements. [[time-in-the-market]] no longer says that only an asset manager argues the claim above tier 4, and its unsourced remark on the worst days now has a source. [[global-diversification]] no longer says that no source uses the term home bias.
 - Not obtained: an interview with Edward Thorp (no captions). Wanted: Siegel's article on the valuation ratio, Campbell and Shiller 1998, Fama and French 2010.
 - Left out: Malkiel's recommendations of particular China funds, Faber's remarks on dividends and on the largest company, Siegel's forecasts for 2023, and Munger's essay on what he calls the Berkshire system.
+
+## [2026-12-17] ingest | Tenth research batch (one source), and the overview
+
+End of the second research stretch.
+
+- Source: [[google-talk-greenblatt-little-book]] (tier 3: a professional investor in an unreviewed talk, who sells funds built on the method and wrote the books; every figure is his spoken summary of his own tests).
+- Changed: [[strategy-decay]] (a view that a known method lasts because its bad years are hard to bear), [[systematic-investing]], [[index-funds]], [[investor-behaviour]], [[margin-of-safety]], [[asset-allocation]], [[source-suggestions-2026-12]], [[index]].
+- [[overview]]: a paragraph on options, volatility and leverage under what the wiki holds, and seven entries under where the sources disagree, for the conflicts recorded during the stretch.
+- Judgment calls. No strategy page was made: the talk does not state the ranking rule of his book, so nothing could be specified. His figures are recorded as a seller's results. His account is set beside Alvarez's on [[strategy-decay]] as a difference of subject and not marked as a conflict.
+- Left out: his remarks on the level of the S&P 500 by his own measure, and the details of his long-short funds.

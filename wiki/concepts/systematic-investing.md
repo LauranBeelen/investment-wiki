@@ -49,6 +49,13 @@ See [[discretionary-trading]], where the disagreement with Alvarez is marked.
 - **Who is speaking.** His firm managed about $430 million in July 2014 ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 05:15), and he says all his own money is in its funds ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 48:50). The tests are his own, shown on slides that are not in the capture, with no costs, taxes or data sources stated. Tier 3, and a seller's results.
 - A claim that a trend rule lowers losses without adding return is the opposite of what most sellers of such rules promise (this page's reading). Grimes's tables on [[moving-averages]] are the wiki's only published test of a rule of this kind.
 
+### A value manager's ranking, without the ranking: Greenblatt
+
+- **What he says he tested.** His firm valued the 2,000 largest US companies each day from 1992 to 2012 and ranked them by their discount to its estimate of value. The cheapest hundredth returned 38% on average over the following year, and the return fell step by step as the price rose ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 08:58–10:01). The chart is not in the capture, and no costs or taxes are stated.
+- **The one rule he states.** Customers of an earlier service of his had to choose at least 20 shares from a ranked list of 30 or 50 and update every quarter ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 22:01). Over two years, which he does not date, those who chose for themselves gained 59%, the accounts that bought the list automatically 84%, and the S&P 500 62% ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 22:33–23:05). His reading is that the customers' own choices cost them more than the whole advantage of the list.
+- **The ranking is not given.** Asked for an open version of his measures, he answers "I think I'm a nice guy but not that nice" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 54:16).
+- Tier 3 and a seller's own results: his firm sells funds that hold the cheap shares and sell the dear ones short. Nothing here can be reproduced.
+
 ## Criticisms and limits
 
 - **Both sources sell what they describe.** BlackRock gives money raised and no performance. Alvarez sells signals, gives a few figures from memory, and withholds every rule.

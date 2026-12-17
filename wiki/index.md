@@ -103,6 +103,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[wharton-siegel-stocks-for-the-long-run-interview]]: Jeremy Siegel interviewed on the new edition of his book: the long-run real return on shares, bonds as a hedge, and his criticism of the cyclically adjusted price-earnings ratio.
 - [[google-talk-mauboussin-success-equation]]: Michael Mauboussin's talk on skill and luck: a test for skill, the paradox of skill among fund managers, and judging process over outcome.
 - [[google-talk-meb-faber-global-asset-allocation]]: Mebane Faber's talk, 2014: the cyclically adjusted price-earnings ratio by country, bubbles, home bias and a trend rule. A fund seller's own tests, figures spoken.
+- [[google-talk-greenblatt-little-book]]: Joel Greenblatt's talk, 2017: why a value method can stay public and keep working, what his customers' own choices cost them, and his firm's tests. The ranking rule itself is not stated.
 
 ### Tier 4
 

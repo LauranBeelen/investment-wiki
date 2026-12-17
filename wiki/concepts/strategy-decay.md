@@ -4,7 +4,7 @@ title: Strategy decay
 aliases: ["edge erosion", "strategy death", "when a strategy stops working", "broken strategy", "capacity"]
 tags: [systematic, trading, risk]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 # Strategy decay
@@ -24,6 +24,15 @@ The page rests mainly on one source, an interview with Cesar Alvarez, with one w
 - **Other causes.** One of his strategies ended when the Federal Reserve stopped publishing the data it used ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:21:18–1:21:49).
 
 He expects every strategy he trades to die, "whether it's tomorrow, a year from now, or 5 years from now", and so never stops researching new ones ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:54:19).
+
+### An edge that lasts because it hurts: Greenblatt
+
+Joel Greenblatt, a value fund manager (tier 3: he sells funds built on the method he defends, and the talk shows no record).
+
+- **Why it is not traded away.** If his method worked every month and every year, "everyone would do it it would stop working". It does not work every year, and in his account that is why it survives ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 11:07).
+- **The cost of waiting.** A bargain that pays at some point in the next two or three years comes with the chance that "you could lose 20% of your money while you're waiting" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 13:42). Those who must show results sooner will not hold it.
+- **Where he would not know.** Of momentum he says that after two or three bad years he could not tell a rule that is out of favour from one of which the truth is "it's a crowded trade it's degraded" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 12:08). That is the doubt of the next section.
+- **Set beside Alvarez.** Alvarez expects a published trading rule to lose its edge within months, and also says that discomfort protects an edge. Greenblatt's claim is the second of these applied to valuation over years. Neither shows a measurement (this page's reading).
 
 ## Telling that a strategy is broken
 
