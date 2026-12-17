@@ -4,7 +4,7 @@ title: Systematic investing
 aliases: ["quantitative investing", "quant investing", "systematic strategies", "systematic trading", "rule-based trading"]
 tags: [systematic, approach]
 created: 2026-12-07
-updated: 2026-12-09
+updated: 2026-12-17
 ---
 
 # Systematic investing
@@ -41,6 +41,13 @@ A discretionary trader's view of the same ground. Adam Grimes trades by judgment
 - In late 2023 he planned to move toward systematic trading himself, for reasons of time, not of results ([[rayner-adam-grimes-interview|Grimes 2023]], 37:06, 42:52–43:54).
 
 See [[discretionary-trading]], where the disagreement with Alvarez is marked.
+
+### A fund manager's two rules: Faber
+
+- **Value by country.** Each year buy the quarter of countries with the lowest cyclically adjusted price-earnings ratio ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 26:09); see [[s-and-p-500-pe-ratio]].
+- **Trend.** Buy what is above its long-term trend and sell what is below. His summary: "Historically, that doesn't add to returns. But it vastly reduces the drawdown and volatility." ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 57:44). He names no length of average in the talk.
+- **Who is speaking.** His firm managed about $430 million in July 2014 ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 05:15), and he says all his own money is in its funds ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 48:50). The tests are his own, shown on slides that are not in the capture, with no costs, taxes or data sources stated. Tier 3, and a seller's results.
+- A claim that a trend rule lowers losses without adding return is the opposite of what most sellers of such rules promise (this page's reading). Grimes's tables on [[moving-averages]] are the wiki's only published test of a rule of this kind.
 
 ## Criticisms and limits
 

@@ -74,6 +74,8 @@ Jeremy Grantham extends the argument to professionals. "The stock market hinges 
 - The interview's host offers two anecdotes of his own. He sold his first investment after three or four months at a small loss and it then rose for years. His best investment was one whose password he lost. He adds that he had needed the money the first time, having no emergency fund ([[doac-nischa-shah-interview|Shah interview 2025]], 52:30–53:33).
 - The "missed best days" statistic is used by four sources to make the same point. It is one-sided and is covered on [[time-in-the-market]].
 
+- A second named study, also second-hand. Malkiel cites the firm DALBAR: from 1988 to 2007 the market returned 11.6% a year and "the average investor got only 4½%" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 08:53–09:29). He notes that the period ends at a market top. The study has not been read here, and how it computes the investor's return is not explained in the talk. Tier 3.
+
 ### What trading cost households at one broker
 
 The wiki's first measured figures on this page, from a study of 66,465 households with accounts at one large US discount broker, February 1991 to January 1997 ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]]):

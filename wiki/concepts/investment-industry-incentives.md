@@ -49,6 +49,7 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 - On the brokers: "Activity is their friend" ([[berkshire-letter-2005|Buffett letter 2005]], p. 17). On the consultants he asks why a family that can pick neither shares nor managers should expect to pick the right consultant ([[berkshire-letter-2005|Buffett letter 2005]], p. 17).
 - His estimate of the total, about a fifth of what American business earns, is a guess with no source ([[berkshire-letter-2005|Buffett letter 2005]], p. 18). Tier 2 for his reasoning. Berkshire competes with these firms for investors' money and Buffett is known for this view, so it is one side's account.
 - **Fund boards.** In the letter for 2002 he writes of mutual fund directors' two main jobs, choosing the manager and bargaining over the fee: "their record has been absolutely pathetic" ([[berkshire-letter-2002|Buffett letter 2002]], p. 16). In the same letter, traders in derivatives are paid on profits that a model reports ([[berkshire-letter-2002|Buffett letter 2002]], p. 12).
+- **Advisers,** in the letter for 2014: "Most advisors, however, are far better at generating high fees than they are at generating high returns." ([[berkshire-letter-2014|Buffett letter 2014]], p. 18). A few managers are very good, he grants, but in the short run luck and skill are hard to tell apart.
 - For the arithmetic behind it see [[index-funds]]. For a measured case of who gained from whom, see the Taiwan study on [[investor-behaviour]].
 
 ### Who owns the fund company: Bogle

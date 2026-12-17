@@ -133,6 +133,16 @@ From William Sharpe's article of 1994 on the ratio (tier 2; algebra and illustra
 - **History is not a forecast.** Using unadjusted historic ratios as predictions "is subject to serious question" ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 100).
 - **Silent on many tries.** The article says nothing about the best ratio among many strategies tested. A paper on that is listed on [[source-suggestions-2026-12]].
 
+## Judging a record where luck is large
+
+Michael Mauboussin, an investment strategist, in a talk on his book about skill and luck (tier 3; the examples are mostly from sport and business, and the slides are not in the capture).
+
+- **A test for whether skill is involved at all.** "ask if you can lose on purpose" ([[google-talk-mauboussin-success-equation|Mauboussin Google talk]], 04:45). Where one can, there is skill; where one cannot, as in a lottery, there is none.
+- **Where investing sits.** "I would put investing way over on the luck side" ([[google-talk-mauboussin-success-equation|Mauboussin Google talk]], 48:01). He adds that this is not for want of skill among professionals; see [[index-funds]].
+- **What that does to a record.** "where you lie on the luck/skill continuum defines the rate of reversion to the mean" ([[google-talk-mauboussin-success-equation|Mauboussin Google talk]], 07:20). The more luck, the faster an unusual result falls back.
+- **What to judge instead.** "as you have more luck, you need to focus more on process" ([[google-talk-mauboussin-success-equation|Mauboussin Google talk]], 43:17). Howard Marks says the same of single decisions ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 10:41).
+- For a trading rule this means that a short run of gains, in a test or in a paper account, says little about the rule (this page's reading). The talk gives no number for how long a record must be.
+
 ## Evidence
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).

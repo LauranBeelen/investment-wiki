@@ -53,12 +53,15 @@ How he says it is run:
 
 ### From the shareholder letters and the owner's manual
 
-Figures Buffett reports in the letters for 1992, 1996, 2002, 2005, 2008, 2011, 2013 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
+Figures Buffett reports in the letters for 1992, 1996, 2002, 2005, 2008, 2011, 2013, 2014 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
 
 | Claim | As of | Source |
 |---|---|---|
 | Book value per share grew from $19 to $134,973 in the 49 years since present management took over, 19.7% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 2 |
 | Over the same years, 1965 to 2013, the S&P 500 with dividends included returned 9.8% a year compounded | End of 2013 | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1 |
+| From 1965 to 2014 book value per share grew 19.4% a year compounded and the share price 21.6%, against 9.9% for the S&P 500 with dividends included. Berkshire's figures are after tax and the index's before | End of 2014 | [[berkshire-letter-2014\|Buffett letter 2014]], p. 1 |
+| Berkshire always holds at least $20 billion in US Treasury bills | Letter dated February 2015 | [[berkshire-letter-2014\|Buffett letter 2014]], p. 34 |
+| Buffett expects that future gains "will not come close to those achieved in the past 50 years" | Letter dated February 2015 | [[berkshire-letter-2014\|Buffett letter 2014]], p. 35 |
 | The share price fell 59.1% from March 1973 to January 1975, 37.1% in October 1987, 48.9% from June 1998 to March 2000 and 50.7% from September 2008 to March 2009 | Letter dated February 2018 | [[berkshire-letter-2017\|Buffett letter 2017]], p. 9 |
 | Book value per share grew from $19 to $19,011 over 32 years, 23.8% a year compounded | Letter dated February 1997 | [[berkshire-letter-1996\|Buffett letter 1996]], para. 4 |
 | In 2002 book value per share rose 10.0% while the S&P 500 with dividends lost 22.1% | Letter dated February 2003 | [[berkshire-letter-2002\|Buffett letter 2002]], p. 1 |

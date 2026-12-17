@@ -78,11 +78,12 @@ These remarks are about US corporate tax, not personal tax.
 
 ### In his shareholder letters
 
-Eleven of Berkshire's yearly letters are read, for 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
+Twelve of Berkshire's yearly letters are read, for 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2014, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
 
 - **On index funds.** For the investor who is not a professional he recommends a low-cost S&P 500 index fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
 - **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
 - **On exceptions.** He says he has identified early "only ten or so professionals" whom he expected to beat the S&P over long stretches, and that "the great majority of managers who attempt to over-perform will fail" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23).
+- **On his first mistake and on what is ahead.** Of his refusal in 1964 to sell his Berkshire shares back to the company over an eighth of a point: "That was a monumentally stupid decision." ([[berkshire-letter-2014|Buffett letter 2014]], p. 23). And of Berkshire's future gains, that they "will not come close to those achieved in the past 50 years" ([[berkshire-letter-2014|Buffett letter 2014]], p. 35).
 - **On borrowing.** Berkshire's own shares have fallen by 37% to 59% four times, which he calls his strongest argument against owning shares with borrowed money ([[berkshire-letter-2017|Buffett letter 2017]], p. 9). See [[leverage]].
 - **On shares against bonds.** Over long horizons he holds that US shares bought at a sensible price are less risky than bonds ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). See [[bonds]].
 - **On his own method.** Two purchases outside the stock market, a farm and a share of a retail property, told as worked examples of buying on expected income ([[berkshire-letter-2013|Buffett letter 2013]], pp. 16–17). See [[value-investing]].

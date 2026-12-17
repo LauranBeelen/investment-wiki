@@ -119,6 +119,9 @@ Added on 2026-12-17, after the owner asked for research across credible sources 
 | [[google-talk-damodaran-valuation-four-lessons]], [[google-talk-howard-marks-most-important-thing]] | YouTube, the series' own channel | Read in the seventh batch, tier 3 | [[intrinsic-value]], [[margin-of-safety]], [[market-efficiency-and-return-predictability]], [[asset-allocation]] |
 | [[barber-odean-online-investors-2002]] | The author's page at his university | Read in the eighth batch, tier 2 | [[investor-behaviour]] |
 | [[google-talk-andrew-lo-adaptive-markets]], [[motley-fool-bogle-index-funds-interview]] | YouTube | Read in the eighth batch, tier 3 | [[market-efficiency-and-return-predictability]], [[index-funds]], [[investment-industry-incentives]] |
+| [[berkshire-letter-2014]] | Berkshire Hathaway's own site | Read in the ninth batch, tier 2 | [[time-in-the-market]], [[asset-allocation]], [[leverage]] |
+| [[google-talk-malkiel-random-walk]], [[wharton-siegel-stocks-for-the-long-run-interview]], [[google-talk-mauboussin-success-equation]], [[google-talk-meb-faber-global-asset-allocation]] | YouTube | Read in the ninth batch, tier 3 | [[index-funds]], [[s-and-p-500-pe-ratio]], [[backtesting-pitfalls]], [[systematic-investing]], [[global-diversification]] |
+| Jeremy Siegel, "The Shiller CAPE Ratio: A New Look", Financial Analysts Journal, 2016 | Not looked for yet | Not read; he names it in the interview as his case against the ratio | [[s-and-p-500-pe-ratio]] |
 | Edward Thorp interviewed by Tim Ferriss | YouTube | Not read: no captions could be downloaded | [[position-sizing]] |
 | Fama and French, "Luck versus Skill in the Cross-Section of Mutual Fund Returns", 2010 | Not found on an allowed host | Wanted in the Drive folder: the fund study behind the advice on [[index-funds]] | [[index-funds]] |
 | Robert Merton, prize lecture of 1997 | The Nobel Prize's own site | Not read: the file is a scan with no text | [[options]] |

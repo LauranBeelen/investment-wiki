@@ -47,6 +47,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[jorda-rate-of-return-on-everything-2017]]: Working paper with yearly returns on shares, housing, bonds and bills for 16 countries, 1870 to 2015, Switzerland included.
 - [[nobel-2013-understanding-asset-prices]]: The Nobel committee's survey of the research on whether asset prices can be predicted, written for the 2013 prize to Fama, Hansen and Shiller.
 - [[berkshire-letter-2013]]: Buffett's letter for 2013: two purchases as worked examples, and his advice to buy a low-cost S&P 500 index fund.
+- [[berkshire-letter-2014]]: Buffett's letter for 2014, the fiftieth year: shares against Treasuries over fifty years, volatility is not risk, borrowing, forecasters and fees, and his and Munger's essays on Berkshire's past and future.
 - [[berkshire-letter-2016]]: Buffett's letter for 2016: the ten-year bet of an index fund against five funds-of-funds after nine years, and what the fees took.
 - [[berkshire-letter-2017]]: Buffett's letter for 2017: the bet's final result, shares against bonds over long horizons, and four falls in Berkshire's own shares.
 - [[berkshire-letter-1987]]: Buffett's letter for 1987: Graham's Mr. Market in his retelling, and judging a share by the business and not by its quoted price.
@@ -98,6 +99,10 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[google-talk-howard-marks-most-important-thing]]: Howard Marks's talk on his book: risk as the spread of outcomes, why forecasts and being different are not enough, and index funds for the amateur.
 - [[google-talk-andrew-lo-adaptive-markets]]: Andrew Lo's talk on his adaptive markets hypothesis: markets as neither efficient nor inefficient, and what he draws from it. No test.
 - [[motley-fool-bogle-index-funds-interview]]: John Bogle interviewed in 2016: the arithmetic of costs, index funds against exchange-traded funds, his rule of thumb for bonds, and who fund companies are run for.
+- [[google-talk-malkiel-random-walk]]: Burton Malkiel's talk on his book, 2010: index funds against active funds, what he concedes on bubbles, and his advice on spreading, rebalancing and costs.
+- [[wharton-siegel-stocks-for-the-long-run-interview]]: Jeremy Siegel interviewed on the new edition of his book: the long-run real return on shares, bonds as a hedge, and his criticism of the cyclically adjusted price-earnings ratio.
+- [[google-talk-mauboussin-success-equation]]: Michael Mauboussin's talk on skill and luck: a test for skill, the paradox of skill among fund managers, and judging process over outcome.
+- [[google-talk-meb-faber-global-asset-allocation]]: Mebane Faber's talk, 2014: the cyclically adjusted price-earnings ratio by country, bubbles, home bias and a trend rule. A fund seller's own tests, figures spoken.
 
 ### Tier 4
 

@@ -31,7 +31,7 @@ How to buy without choosing the moment is on [[dollar-cost-averaging]]. Why peop
 
 ### Missing the best days, by source
 
-All four versions are for the S&P 500 or "the stock market" in the US.
+All five versions are for the S&P 500 or "the stock market" in the US.
 
 | Source | Period | Staying invested | Missing the best days | Origin given |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@ All four versions are for the S&P 500 or "the stock market" in the US.
 | [[tilbury-next-recession\|Tilbury 2024]], 10:53–11:26 | 1 January 1980 to 31 December 2022 | $10,000 grew to $1,082,009 | 5 best days: $671,051. 50 best days: $76,104 | "A study by Fidelity", no title |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 11:17 | "The past 30 years", said in November 2025 | Not given | 10 best days: gains cut by 54%. 20 days: 73%. 30 days: 83% | A chart; source not read out |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 15:31–16:03 | Not given | $100,000 grows to "over $200,000" | 10 best days: "around $144,000", returns "cut by over half" | "Studies have shown" |
+| [[google-talk-malkiel-random-walk\|Malkiel Google talk]], 06:10–06:42 | 1994 to 2008 | 7% a year | 10 best days: "practically nothing". 30 best days: a negative return | None given |
 
 The figures differ because the periods differ. They agree in direction. Call to Leap's numbers fit "cut by over half" only if "returns" means the gain and not the final sum (the wiki's arithmetic).
 
@@ -72,10 +73,23 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 
 **Can anything be predicted?** A survey of the research draws a line the creators do not. Over short horizons returns are close to unpredictable. Over several years they are partly predictable from valuation: when prices are high against dividends, later returns have tended to be lower ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 20). That supports the statement that nobody can time the next month, and qualifies the wider one that nothing can be known. The survey gives no rule for acting on it. See [[market-efficiency-and-return-predictability]].
 
+### The long run in writing: Buffett's letter for 2014
+
+- From 1964 to 2014 the S&P 500 rose from 84 to 2,059, and over the same years the dollar lost 87% of its purchasing power ([[berkshire-letter-2014|Buffett letter 2014]], p. 17). His conclusion: "it has been far safer to invest in a diversified collection of American businesses than to invest in securities – Treasuries, for example – whose values have been tied to American currency" ([[berkshire-letter-2014|Buffett letter 2014]], p. 17).
+- For whom: investors with "a multi-decade horizon, quotational declines are unimportant" ([[berkshire-letter-2014|Buffett letter 2014]], p. 17). Anyone with "meaningful near-term needs for funds should keep appropriate sums in Treasuries or insured bank deposits" ([[berkshire-letter-2014|Buffett letter 2014]], p. 17).
+- On timing: "Market forecasters will fill your ear but will never fill your wallet." ([[berkshire-letter-2014|Buffett letter 2014]], p. 18). He advises buying Berkshire's own shares only to hold for at least five years ([[berkshire-letter-2014|Buffett letter 2014]], p. 33).
+- Tier 2 for his reasoning. He gives no return on Treasuries to set beside the index, the country is the United States, and the fifty years he chooses include 1964 to 1981, when share prices went nowhere, which the letter does not mention (this page's reading; see [[investor-behaviour]]).
+
+### A long-run figure: Siegel
+
+- Jeremy Siegel, on the new edition of his book: the return on shares after inflation from 1802 to the end of 1992 "it was 6.7 percent real", and updated to June 2022 "it's 6.7 real exactly the same" ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 00:35). He calls the figure durable and shares "volatile in the short run" ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 01:06).
+- Tier 3: an academic on his own school's channel, promoting his book, in automatic captions that carry no speaker labels. He does not name the country in the interview; the book is about the United States (unsourced). No table is shown, and he gives no holding-period figure, so the twenty-year claims above gain nothing from him.
+- The wiki's tier 2 figure for comparison is on [[housing-as-an-investment]], from a study of sixteen countries.
+
 ## Criticisms and limits
 
-- The only source above tier 4 that argues for the claim is an asset manager, which gains when investors stay invested. The creator videos repeat one another and count as one voice.
-- The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns (unsourced). The letter does not address this. Neither do the three creator versions.
+- Until 17 December 2026 the only source above tier 4 that argued for the claim was an asset manager, which gains when investors stay invested. Buffett's letter for 2014 now argues it in writing (tier 2, above), from a company that holds shares. Bogle and Siegel argue it too, each with a stake. The creator videos repeat one another and count as one voice.
+- The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns. One source concedes it. Burton Malkiel, who shows the best-days figure himself, answers a listener who objects: "It's also true that your return wouldn't have been nearly as bad if you had missed the 10 worst days." ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 48:42). His reply is that nobody can do either. Fink's letter does not address the point, and neither do the three creator versions.
 - The figures are for an index. They leave out costs and taxes, and the letter's own footnote notes that nobody can invest directly in an index ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1).
 - **A dissent on fixed policies.** Andrew Lo holds that buying and holding a fixed mix suits stable times only, and that in unstable ones "these dynamic policies are going to have to replace the static investment policies" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 05:18). He gives no data and no rule in the talk. Tier 3.
 - **A supporter with a stake.** John Bogle: "the best way to win is to own everything and hang on to it" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 42:16). He founded the company whose index funds are held that way. Tier 3, no figures with a named source.

@@ -136,6 +136,7 @@ Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree a
 
 - Howard Marks: "overpriced is not the same as going down tomorrow" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 16:27). His example of paying too much for good companies is the favourite growth shares of 1968 to 1973, bought at 80 and 90 times earnings ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 32:50–33:20). The figures are from memory. Tier 3; his firm sells active management.
 - Aswath Damodaran separates pricing from valuing and says that the belief that price returns to value is "almost an article of faith" ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 56:41). Tier 3. See [[intrinsic-value]].
+- Mebane Faber gives a marker: markets are "really expensive-- over 45", the cyclically adjusted price-earnings ratio at the peak in the United States. He says China and India stood above 40 in 2006 and 2007 ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 28:11). Against those who hold that bubbles cannot be identified: "They do exist." ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 14:39). With the United States at about 26 in July 2014 he said "The US is not in a bubble. It's nowhere close." ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 32:16). Tier 3; he sells funds built on the measure. See [[s-and-p-500-pe-ratio]].
 
 ## Criticisms and limits
 
