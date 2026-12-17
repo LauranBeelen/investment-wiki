@@ -123,6 +123,6 @@ The committee marks what is not settled: the winners-and-losers result may be pa
 
 ## Feeds into
 
-- Concepts: [[investor-behaviour]], [[market-efficiency-and-return-predictability]], [[tax-advantaged-accounts]]
+- Concepts: [[dollar-cost-averaging]], [[funded-pensions]], [[investor-behaviour]], [[market-efficiency-and-return-predictability]], [[tax-advantaged-accounts]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

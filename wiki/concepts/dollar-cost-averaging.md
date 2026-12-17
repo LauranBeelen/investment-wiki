@@ -4,7 +4,7 @@ title: Dollar cost averaging
 aliases: ["DCA", "regular investing", "averaging in", "lump sum investing", "recurring investment", "just keep buying"]
 tags: [dollar-cost-averaging, regular-investing, lump-sum, behaviour]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Dollar cost averaging
@@ -33,6 +33,8 @@ The sources use the term for two different situations:
 - **A substitute for a mortgage.** A renter who invests the saving every month creates "my own forced mechanism of saving" ([[doac-nischa-shah-interview|Shah interview 2025]], 40:42). See [[housing-as-an-investment]].
 - **Emotion.** A script attributed to Buffett (unverified) says adding $100 to $200 a month "removes emotion from the equation" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 22:27). It is not Buffett's statement.
 - Fink writes that families who invested "broadly and consistently" through crises saw their wealth grow with their economies ([[fink-2026-chairmans-letter|Fink 2026]], p. 2). This is an assertion from the head of an asset manager, with no data.
+
+**Two tier 2 sources on the habit.** Buffett's letter for 1993 tells the investor who does not understand businesses to hold many shares and to "space out his purchases" ([[berkshire-letter-1993|Buffett letter 1993]], para. 102). He gives no reason, and no comparison with investing a sum at once. The research on saving gives a reason for fixing the habit in advance: people plan to save later and do not when the time comes, and schemes that commit them ahead of time have raised saving ([[nobel-2017-thaler-background|Nobel committee 2017]], pp. 13 and 17). Neither source compares a lump sum with averaging.
 
 ### Buying in a drawdown
 

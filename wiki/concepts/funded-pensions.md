@@ -4,7 +4,7 @@ title: Pay-as-you-go and funded pensions
 aliases: ["funded pensions", "pay-as-you-go", "PAYG", "pension reform"]
 tags: [retirement, policy, capital-flows]
 created: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 # Pay-as-you-go and funded pensions
@@ -31,6 +31,15 @@ Funded systems create large pools of long-term money that is invested in public 
 - The Netherlands, Denmark and Sweden have funded systems with substantial assets invested in public and private markets ([[fink-2026-chairmans-letter|Fink 2026]], p. 11).
 - Ireland launched a national auto-enrollment retirement savings system in 2026 ([[fink-2026-chairmans-letter|Fink 2026]], p. 11, fn 36).
 - Mario Draghi and others argue that Europe needs deeper and more integrated capital markets. Fink sees pension reform in large economies such as Germany as a way to build them ([[fink-2026-chairmans-letter|Fink 2026]], p. 11, fn 38).
+
+## What research says about compulsory and automatic saving
+
+From the Nobel committee's survey of Richard Thaler's work ([[nobel-2017-thaler-background|Nobel committee 2017]]; tier 2, a survey that reports other studies' results).
+
+- A model of a far-sighted planner and a short-sighted doer inside each person predicts that a mandatory pension plan raises total saving, and a study of 2014 supports the prediction ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 15).
+- In Denmark, automatic-enrolment plans "neither crowd-out other savings nor increase debt" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
+- Sweden's Premium Pension system lets people choose funds for part of their public pension. A study of 2004 uses it to show that the way the choice is set up shapes the outcome; the paper gives no figures ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
+- The paper says nothing about Switzerland. How defaults work in workplace plans is on [[tax-advantaged-accounts]].
 
 ## Switzerland
 

@@ -105,7 +105,7 @@ The part the wiki needs most is the section headed "The Basic Choices for Invest
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[bonds]], [[inflation-and-cash]], [[investor-behaviour]]
+- Concepts: [[asset-allocation]], [[bonds]], [[inflation-and-cash]], [[investor-behaviour]], [[long-run-asset-returns]]
 - Entities: [[berkshire-hathaway]], [[warren-buffett]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

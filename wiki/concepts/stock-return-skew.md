@@ -98,6 +98,7 @@ What the sources conclude from the same observation:
 
 > [!warning] Conflict
 > The creators and Buffett start from the same fact, that most entrants fail and the winner cannot be named in advance, and reach different rules. The creators say buy everything. Buffett, speaking of his own practice, says buy only what you can foresee and leave the rest alone. Buffett is the stronger source (tier 2, his own words) but his talk is two decades old and addressed to business students; he does not discuss index funds in it. Crosshill and Call to Leap say Buffett recommends index funds for most people ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:56; [[call-to-leap-starting-from-zero|Call to Leap 2025]], 03:07), which would reconcile the two, but the wiki holds no first-hand source for that statement.
+> Added 17 December 2026: the wiki now holds that first-hand source, and it carries both rules. In his letter for 1993 the investor who does not understand businesses should own many shares, bought over time, for example through an index fund ([[berkshire-letter-1993|Buffett letter 1993]], para. 102), and the investor who can judge them should hold five to ten ([[berkshire-letter-1993|Buffett letter 1993]], para. 103). On that reading the two rules are for different investors and do not conflict. The letter leaves it to readers to say which kind they are. How private investors who pick shares have done is on [[investor-behaviour]].
 
 ## Synthesis
 

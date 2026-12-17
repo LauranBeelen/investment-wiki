@@ -737,3 +737,8 @@ Schema (`CLAUDE.md`), page templates, index, overview and the lint tool. No sour
 - Not a conflict, in the wiki's reading: his sentence that a low price-to-book ratio does not settle value, against the research finding that such shares earned more on average. One is about a single purchase, the other about a group.
 - Judgment calls: as with the first two batches, no note was sent to the owner before filing, under the owner's direction of 2026-12-17; the rules file is unchanged. The letters are tier 2 as letters from an investor with a long audited record, each reporting on his own company. Not done in this batch: [[funded-pensions]], [[dollar-cost-averaging]], [[index-funds]], [[stock-return-skew]] and [[long-run-asset-returns]], for which the readers reported relevant passages (the Danish and Swedish pension findings, the research on commitment, the index-fund advice of 1993 with its condition, and the US figures for 1965 to 2011).
 - The wiki now rests on 82 sources, 22 of them tier 2.
+
+## [2026-12-17] ingest | Third research batch, follow-up on five more pages
+
+- The pages the previous entry listed as not done are now updated from the same five sources: [[index-funds]] (the advice of 1993 to the investor who does not understand businesses, with its other half for the one who does), [[stock-return-skew]] (the conflict callout now has its first-hand source, which carries both rules), [[funded-pensions]] (compulsory and automatic saving in the research), [[dollar-cost-averaging]] (buying over time, and the research on committing in advance) and [[long-run-asset-returns]] (two US figures for 1965 to 2011 in the table of other return figures).
+- No new source and no new conflict.

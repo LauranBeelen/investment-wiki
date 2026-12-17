@@ -108,7 +108,7 @@ A letter: argument, examples and one worked illustration, with no sample and no 
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[investor-behaviour]], [[value-investing]]
+- Concepts: [[asset-allocation]], [[dollar-cost-averaging]], [[index-funds]], [[investor-behaviour]], [[stock-return-skew]], [[value-investing]]
 - Entities: [[warren-buffett]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

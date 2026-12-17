@@ -104,6 +104,8 @@ The return on everything a country owns, weighted by how much of each asset it h
 |---|---|---|
 | 9.8% a year, S&P 500 with dividends, 1965 to 2013 | US shares, before inflation, compound | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1. Tier 2, a table in a company's letter |
 | 8.5% a year, an S&P 500 index fund, 2008 to 2017 | One fund over ten years, before inflation, after its costs | [[berkshire-letter-2017\|Buffett letter 2017]], p. 11. Tier 2, reported by a party to a bet |
+| 5.7% a year, rolling US Treasury bills, 1965 to 2011 | Before inflation and tax. By his arithmetic nothing was left after 4.3 points of inflation and 1.4 of tax at a 25% rate | [[berkshire-letter-2011\|Buffett letter 2011]], p. 17. Tier 2, figures given with no named source |
+| 9.2% a year, the S&P 500 with dividends, 1965 to 2011 | Before inflation and costs | [[berkshire-letter-2011\|Buffett letter 2011]], p. 1. Tier 2 |
 | 5.2% a year for shares and 1.3% for real estate, worldwide, 1900 to 2017, after inflation | As a creator reports a bank's yearbook | [[felix-renting-vs-buying-5-percent-rule\|Felix 2019]], 03:39. Tier 4 report of an unread source |
 | 7.19% a year, S&P 500, after inflation, "over the past 30 years" | US shares | [[yang-renting-vs-buying\|Yang May 2023]], 03:38–04:09. Tier 4, no source named |
 | 8% or 10% a year in compounding examples | Assumptions | Creators, tier 4; the table is on [[compounding]] |
