@@ -57,6 +57,13 @@ All rows: [[nobel-2013-understanding-asset-prices|Nobel committee 2013]]. The su
 - Those who trade against a mispricing lose capital when it widens, and may be forced out before it closes. Some ride it instead: hedge funds held technology shares in the late 1990s ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 34–37).
 - Shares added to an index rise on inclusion, a study of 1986 by Shleifer found, which bears on what index buying does to prices ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 36).
 
+### Behavioural findings, and one investor's reply
+
+- **Losers then winners.** Shares that had recently fallen went on to outperform shares that had recently risen, in studies of 1985 and 1987 by De Bondt and Thaler. Later work confirms the pattern, but "their interpretation has been disputed" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 25): higher risk would explain it too. The paper gives no sample, period or size.
+- **Prices that arbitrage did not correct.** Shares of closed-end funds typically trade at a value different from the assets they hold. And in six cases studied, a parent company was worth unambiguously less than its stake in a subsidiary it had partly listed, which the authors put down to the difficulty of selling the subsidiary's shares short ([[nobel-2017-thaler-background|Nobel committee 2017]], pp. 25–26). The reading of the fund discounts as investor mood has been answered with a model of rational investors ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 26).
+- **The committee's own verdict** on what explains return premia: "there is no general consensus among financial economists" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 25).
+- **An investor's reply.** Buffett dismisses the apparatus. Talk of efficient markets, dynamic hedging and betas has value "to the purveyor of investment advice" ([[berkshire-letter-1987|Buffett letter 1987]], para. 91), and success comes from business judgement and from standing apart from the market's emotions ([[berkshire-letter-1987|Buffett letter 1987]], para. 92). This is assertion backed by his own record, not a test. The measured record of professional managers as a group is above.
+
 ### Two of the laureates in their own words
 
 The prize lectures of Fama and Shiller, read after the survey. Each is one side's account, and neither gives sizes for the patterns.

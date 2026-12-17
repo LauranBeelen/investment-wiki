@@ -4,7 +4,7 @@ title: Inflation and cash
 aliases: ["inflation", "cash", "savings account yields", "high-yield savings account", "cash is trash", "cash is king"]
 tags: [inflation, cash, savings, emergency-fund]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-17
 ---
 
 # Inflation and cash
@@ -50,6 +50,18 @@ No source gives a Swiss inflation figure, and none cites a statistical agency or
 | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 02:02 | A high-yield savings account, in an illustration | "Around, let's say, 3%" | September 2026 |
 
 These are advertised or remembered rates from sponsored videos, in pounds and dollars. Trading 212 sponsors the video whose description ranks its Cash ISA first. No source quotes a rate for Swiss francs. Bond yields quoted by the sources are on [[bonds]].
+
+### What inflation and tax left of the interest: US Treasury bills, 1965 to 2011
+
+From Buffett's letter for 2011 ([[berkshire-letter-2011|Buffett letter 2011]]; tier 2). The figures are his, for the United States, given with no named price index.
+
+- In his words "the dollar has fallen a staggering 86% in value since 1965" ([[berkshire-letter-2011|Buffett letter 2011]], p. 16). An institution that pays no tax would have needed 4.3% interest a year over the period only to keep its buying power ([[berkshire-letter-2011|Buffett letter 2011]], p. 16).
+- Rolling US Treasury bills returned 5.7% a year over the 47 years. At an income tax rate of 25%, which is his assumption, tax took 1.4 points and inflation the other 4.3, which left no real income ([[berkshire-letter-2011|Buffett letter 2011]], p. 17).
+- He defines the risk of an investment as the probability that it loses purchasing power over the time it is held, and concludes that "a non-fluctuating asset can be laden with risk" ([[berkshire-letter-2011|Buffett letter 2011]], p. 16).
+- He still holds cash. Berkshire keeps mainly US Treasury bills, "the only investment that can be counted on for liquidity under the most chaotic of economic conditions" ([[berkshire-letter-2011|Buffett letter 2011]], p. 17).
+- An 86% fall over 47 years is 4.3% a year, and 25% of 5.7 is 1.4 (this page's arithmetic). The figures agree with one another.
+
+This is the first source in the wiki that puts a measured period behind the creators' point that cash loses to inflation. It is American and ends in 2011. For what bills returned after inflation in 16 countries, see [[long-run-asset-returns]].
 
 ## Criticisms and limits
 

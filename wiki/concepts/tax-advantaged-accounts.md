@@ -4,7 +4,7 @@ title: Tax-advantaged accounts
 aliases: ["tax-sheltered accounts", "tax wrappers", "ISA", "Roth IRA", "401(k)", "TFSA", "NISA", "retirement accounts"]
 tags: [accounts, tax, retirement, country-specific, switzerland]
 created: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-17
 ---
 
 # Tax-advantaged accounts
@@ -53,6 +53,17 @@ Tax outside the accounts, as one creator states it in September 2026: in the US,
 - Peter Thiel "reportedly" grew a Roth IRA to about $5 billion by holding early-stage shares in it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:19–08:50; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 16:03). No source is named, and it is an extreme case.
 - Shah says about 75% of people in the UK do not invest through a stocks and shares ISA. No source is named ([[doac-nischa-shah-interview|Shah interview 2025]], 26:11, 48:25, 52:00).
 - Fink credits the higher NISA limits with drawing new investors into Japanese shares ([[fink-2026-chairmans-letter|Fink 2026]], p. 10). The letter shows that the two happened together, not that one caused the other. See [[capital-market-participation]].
+
+### How much the default decides (United States, United Kingdom, Denmark)
+
+From the Nobel committee's survey of Richard Thaler's work ([[nobel-2017-thaler-background|Nobel committee 2017]]; tier 2, a survey that reports other studies' results).
+
+- **Automatic enrolment.** In one US 401(k) plan, enrolling workers by default raised participation "from 49% to 86%" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17). The firm and the dates are not given. A US law of 2006, the Pension Protection Act, encouraged plans to enrol automatically ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17), so the statement elsewhere on this page that a US worker must ask to be enrolled does not hold for every plan.
+- **The menu.** Savers tend to split contributions equally across the funds offered, so a menu with more bond funds leads to more in bonds ([[nobel-2017-thaler-background|Nobel committee 2017]], pp. 16–17).
+- **Save More Tomorrow.** The employee commits in advance to raise the saving rate at each pay rise, up to a maximum, and can leave at any time ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17). About 4.1 million people in the United States were in a plan with automatic increases by 2011 ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
+- **United Kingdom.** A national plan with automatic enrolment has had an opt-out rate of about 12%; no date is given ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
+- **Denmark.** Automatic-enrolment plans "neither crowd-out other savings nor increase debt" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
+- **Switzerland.** The paper says nothing about it.
 
 ## Criticisms and limits
 

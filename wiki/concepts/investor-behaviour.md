@@ -20,6 +20,19 @@ Investor behaviour is what investors do with their holdings: when they buy, when
 - In an undated clip he says "If you're emotional about investments, you're not going to do well" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00).
 - A script attributed to Buffett (unverified) repeats that temperament matters more than IQ ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 26:40). It is not his statement and adds no evidence.
 
+### Mr. Market
+
+Buffett's written account of how to treat prices, from his letters (tier 2; an investor's reasoning, not a measurement).
+
+- **The image, which he credits to Graham.** Think of the day's quotations as coming from a partner in a private business, Mr. Market, who "appears daily and names a price at which he will either buy your interest or sell you his" ([[berkshire-letter-1987|Buffett letter 1987]], para. 87). His mood swings between euphoria and gloom while the business stays the same ([[berkshire-letter-1987|Buffett letter 1987]], para. 88), and he does not mind being ignored ([[berkshire-letter-1987|Buffett letter 1987]], para. 89).
+- **The rule.** "Mr. Market is there to serve you, not to guide you. It is his pocketbook, not his wisdom, that you will find useful." ([[berkshire-letter-1987|Buffett letter 1987]], para. 90).
+- **The condition.** In his words "if you aren't certain that you understand and can value your business far better than Mr. Market, you don't belong in the game" ([[berkshire-letter-1987|Buffett letter 1987]], para. 90).
+- **What success takes.** Not formulas or price signals but "coupling good business judgment with an ability to insulate his thoughts and behavior from the super-contagious emotions that swirl about the marketplace" ([[berkshire-letter-1987|Buffett letter 1987]], para. 92).
+- **The scorecard.** He judges his shares by what the businesses earn and not by their quotations, and quotes Graham: "In the short run, the market is a voting machine but in the long run it is a weighing machine." ([[berkshire-letter-1987|Buffett letter 1987]], para. 93).
+- **Falling prices.** An investor is hurt by swings in price only if he is "forced, by either financial or psychological pressures, to sell at untoward times" ([[berkshire-letter-1987|Buffett letter 1987]], para. 123). In the letter for 1993: "the true investor welcomes volatility" ([[berkshire-letter-1993|Buffett letter 1993]], para. 87). And in February 2012, to anyone who will be a net buyer of shares in the years ahead: "You benefit when stocks swoon." ([[berkshire-letter-2011|Buffett letter 2011]], p. 6).
+
+How private investors have in fact behaved is measured under Evidence below.
+
 ### Looking in the rear-view mirror
 
 - Buffett's explanation for long flat and long rising markets: investors look "in the rearview mirror". After good years they expect more, the neighbour who made money draws them in, some borrow, and they "push and push" on prices. After years without gains they call stocks "a lousy place to be" and do not care what the underlying businesses are doing ([[buffett-lecture-investor-center|Buffett lecture]], 48:11, 48:42). See [[leverage]] and [[market-bubbles]].
@@ -95,6 +108,18 @@ The same two authors reviewed the research on private investors in a handbook ch
 
 > [!warning] Conflict
 > The household study above found that heavy and light traders earned the same before costs, so that costs and not the choice of shares made the difference ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], pp. 21–22). The survey reports other samples, in the United States and in Taiwan, in which the shares individuals chose lost before costs as well ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], pp. 8–9), and it calls costs one component of the shortfall ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 15). The statements are about different samples and both stand. For the general claim the survey is the stronger source, because it draws on several studies and countries: costs explain part of what private investors lose, and in some samples their choices explain part too.
+
+### What the committee's survey of Thaler's work adds
+
+The Nobel committee's background paper of 2017 surveys Richard Thaler's research ([[nobel-2017-thaler-background|Nobel committee 2017]]; tier 2, a literature survey with no data of its own). Three of its 24 pages of text concern financial markets.
+
+- **Loss aversion.** People judge outcomes as gains and losses against a reference point and are more sensitive to losses ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 6).
+- **Owning raises the price asked.** In experiments with real stakes the median selling price of mugs and pens was "about twice as high as the median buying price" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 8). At a sports-card market, professional dealers did not show the effect and other visitors did ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 8).
+- **Selling winners and keeping losers** is explained by mental accounting: a purchase opens an account with the purchase price as its reference point, and closing it at a loss is painful. The paper names Odean's study as the confirmation ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 11). See the section on selling winners above.
+- **After a win and after a loss.** People take more risk with money they have just won, and more after a loss when a bet could bring them back to even. Both were confirmed at high stakes in data from a television game show ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 12). This is the research counterpart to the section on chasing a loss within a day, below.
+- **The taxi drivers.** The study of New York taxi drivers who drove less on busy days, as if they had a daily income target, is by Camerer and others, 1997. It was challenged with other data and later found support again ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 12).
+- **Judging results too often.** Shares have returned more than bonds by a margin that standard models find too large. One explanation is that loss-averse investors who judge their results over about a year demand that much ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 25). The paper gives no figure for the margin, and says the idea "has received some support from subsequent lab experiments" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 25).
+- **Not settled.** On what explains return premia, "there is no general consensus among financial economists" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 25).
 
 ### Panic selling, as each creator describes it
 

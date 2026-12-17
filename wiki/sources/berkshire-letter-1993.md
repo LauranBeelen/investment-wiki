@@ -19,7 +19,7 @@ updated: 2026-12-17
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 1993
 
-The chairman's letter to the shareholders of Berkshire Hathaway for 1993, signed by Warren E. Buffett as Chairman of the Board and dated March 1, 1994 (para. 153). It is the web page Berkshire publishes at the address above, headed *Chairman's Letter - 1993*: about 11,000 words in 153 numbered paragraphs, with no version label. It points to pages of the printed annual report that are not part of it (paras. 26 and 33). The title above is this wiki's description. Text captured on 2026-12-17 in [[berkshire-letter-1993-raw]].
+The chairman's letter to the shareholders of Berkshire Hathaway for 1993, signed by Warren E. Buffett as Chairman of the Board and dated March 1, 1994 (para. 153). It is the web page Berkshire publishes at the address above, headed *Chairman's Letter - 1993*: about 11,000 words in 153 numbered paragraphs, with no version label. It points to pages of the printed annual report that are not part of it (paras. 26 and 33). Text captured on 2026-12-17 in [[berkshire-letter-1993-raw]].
 
 **Tier 2 because:** it is a shareholder letter by an investor with a long record, published by his company, and is used here for his own words and reasoning. It is not audited and tests none of what it says about risk.
 
@@ -29,7 +29,7 @@ The chairman's letter to the shareholders of Berkshire Hathaway for 1993, signed
 
 ## Summary
 
-Berkshire's book value per share rose 14.3% in 1993 and Buffett puts the growth of intrinsic value at about the same, while the share price rose 39%. He reports the purchase of Dexter Shoe for shares, the earnings of the businesses, and a list of large shareholdings that hardly changed. He defends not changing it: a piece of an outstanding business should be held as its sole owner would hold it, and tax falls only when a gain is realized.
+Berkshire's book value per share rose 14.3% in 1993 and Buffett puts the growth of intrinsic value at about the same, while the share price rose 39%. He reports the purchase of Dexter Shoe for shares and a list of large shareholdings that hardly changed. He defends not changing it, partly on tax grounds.
 
 The part the wiki needs most is on risk (paras. 83–103). He defines risk as the possibility of loss, rejects the academic measure built on a share's past volatility against the market (beta), and lists five things that he says do bear on risk. Holding a few businesses one understands may lower risk, he argues. Wide diversification is for bets that are each risky and for the investor who does not understand businesses, who should buy an index fund at intervals.
 
@@ -47,7 +47,7 @@ The part the wiki needs most is on risk (paras. 83–103). He defines risk as th
 | Net earnings after tax, all sources | 688 | 407 |
 | Look-through earnings, his own measure | 856 | 604 |
 
-Rows one and three are in para. 42. Row two is read from the loose text of the table in para. 30, whose operating figure agrees with para. 42.
+Rows one and three are in para. 42. Row two is read from the loose text of the table in para. 30.
 
 - Nine shareholdings were worth over $250 million each at 31 December 1993. The largest was 93.4 million Coca-Cola shares, cost $1,024 million, market value $4,168 million (paras. 76–77; table read from loose text).
 
@@ -55,7 +55,7 @@ Rows one and three are in para. 42. Row two is read from the loose text of the t
 
 - Price and intrinsic value "arrive at about the same destination" over time, but in the short run "often diverge in a major way" (para. 10). From 1991 to 1993 Coca-Cola and Gillette raised operating earnings per share by 38% and 37%, and their share prices rose 11% and 6% (para. 11).
 - Coca-Cola went public in 1919 at $40 a share and fell by more than half, to $19.50, by the end of 1920. That one share, with dividends reinvested, was worth more than $2.1 million at the end of 1993 (para. 12).
-- By the end of 1938 the $40 had become $3,277, and Fortune wrote that year that investors kept deciding they were "looking too late" (paras. 80–81). A fresh $40 invested then grew to $25,000 by the end of 1993 (para. 81).
+- By the end of 1938 the $40 had become $3,277. A fresh $40 invested then grew to $25,000 by the end of 1993 (para. 81).
 
 ### Holding, trading and markets
 
@@ -63,6 +63,7 @@ Rows one and three are in para. 42. Row two is read from the loose text of the t
 - An investor "should ordinarily hold a small piece of an outstanding business with the same tenacity that an owner would exhibit if he owned all of that business" (para. 79).
 - Few decisions: "it's just too hard to make hundreds of smart decisions", and they now "settle for one good idea a year" (para. 83).
 - After buying a share, "we would not be disturbed if markets closed for a year or two" (para. 88).
+- He did sell in 1993: a third of the Capital Cities/ABC shares bought in 1986 at $172.50 went late in the year at $630, for a profit of $297 million after 35% capital gains tax (para. 44).
 - On markets he says only that they are difficult now and will "change in unexpected ways and at unexpected times", and that he will not buy something marginal because cash is on hand (para. 38). The letter makes no market forecast (this page's reading).
 
 ### Taxes as a reason to hold
@@ -80,7 +81,6 @@ Rows one and three are in para. 42. Row two is read from the loose text of the t
 - Coca-Cola sells about 44% of the world's soft drinks and Gillette has more than 60% of the blade market by value (para. 96). Their brands and distribution make "a protective moat around their economic castles" (para. 97). Their betas are like those of ordinary companies, so "equating beta with investment risk also makes no sense" (para. 98).
 - The real risk, in his terms, is whether what an investor receives after tax over the holding period returns at least the purchasing power he began with plus a modest rate of interest (para. 89).
 - Five factors bear on it (paras. 90–94): how surely the long-term economics of the business can be judged; how surely management can be judged, both in running the business and in using its cash; how surely management will pass the rewards to shareholders and not to itself; the purchase price; and the taxation and inflation to come.
-- These cannot be drawn from a database, but investors can see such risks "in an inexact but useful way" (para. 95).
 
 ### Concentration, and when to diversify
 
@@ -96,7 +96,6 @@ Rows one and three are in para. 42. Row two is read from the loose text of the t
 A letter: argument, examples and one worked illustration, with no sample and no test.
 
 - Berkshire's figures are the company's own. The audited statements are not in the capture (para. 28).
-- The Coca-Cola history counts dividends as reinvested and mentions no tax or cost (paras. 12 and 81).
 - On beta he names no author and no study and gives no beta for any share (paras. 85–98).
 
 ## Limits
@@ -105,8 +104,11 @@ A letter: argument, examples and one worked illustration, with no sample and no 
 - **His target is beta.** He does not mention the variance of a whole portfolio or how holdings move together (this page's reading).
 - **Hindsight.** The examples are Berkshire's winners. He says "every investor will make mistakes" (para. 99) and counts none, and he offers no way to tell in advance which kind of investor one is (this page's reading).
 - **United States, early 1994.** The holdings and the 35% corporate tax are of that place and time. Nothing bears on Switzerland.
-- **Capture.** Tables come out as loose text; figures taken from them are marked above. Where the page broke a line after a hyphen the capture keeps a space.
+- **Capture.** Tables come out as loose text; figures taken from them are marked above.
 
 ## Feeds into
 
+- Concepts: [[asset-allocation]], [[investor-behaviour]], [[value-investing]]
+- Entities: [[warren-buffett]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

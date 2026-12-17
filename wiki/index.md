@@ -148,7 +148,7 @@ Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
 
 - [[value-investing]]: Buffett's method in his own words: a business not a ticker, circle of competence, quality at a fair price, few decisions.
 - [[intrinsic-value]]: Value as discounted future cash; Buffett's three questions; Grantham's objection.
-- [[margin-of-safety]]: Known to the wiki only second-hand. A gap to fill from Graham.
+- [[margin-of-safety]]: A buffer between value and price. Stated in Buffett's letter for 1992 and credited there to Graham, whose own text is still unread. No source gives its size.
 - [[leverage]]: Borrowing to invest, margin calls, and one broker's statement that it sells without one.
 - [[options]]: What an option is and what decides its value, from one source of 1997. Nothing yet on outcomes or costs.
 

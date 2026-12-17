@@ -53,7 +53,7 @@ How he says it is run:
 
 ### From the shareholder letters and the owner's manual
 
-Figures Buffett reports in the letters for 2013 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
+Figures Buffett reports in the letters for 1992, 2011, 2013 and 2017 and in the owner's manual (tier 2; the company reporting on itself). The version of the manual that was read carries no date; the latest year it names is 2016.
 
 | Claim | As of | Source |
 |---|---|---|
@@ -65,6 +65,9 @@ Figures Buffett reports in the letters for 2013 and 2017 and in the owner's manu
 | About 377,000 employees, 26 of them at headquarters | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 5 |
 | Deferred taxes and insurance float, money held that belongs to others, come to about $170 billion and do the work that borrowing does elsewhere | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 3 |
 | Two classes of share, A and B; the B shares were first sold in 1996 | 1996 | [[berkshire-owners-manual\|Berkshire owner's manual]], pp. 1 and 3 |
+| Book value per share rose 20.3% in 1992, and 23.6% a year compounded over 28 years | End of 1992 | [[berkshire-letter-1992\|Buffett letter 1992]], para. 3 |
+| Book value per share rose 4.6% in 2011; from 1965 to 2011 it rose 19.8% a year, against 9.2% for the S&P 500 with dividends | End of 2011 | [[berkshire-letter-2011\|Buffett letter 2011]], p. 1 |
+| A working level of $20 billion of cash equivalents, with $10 billion as the absolute minimum | February 2012 | [[berkshire-letter-2011\|Buffett letter 2011]], p. 17 |
 
 The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year for the share, in the next table, is a different measure and still has no source. Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
 

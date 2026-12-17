@@ -53,6 +53,9 @@ Every point in this section is from the lecture, with its timestamp.
 
 ### When he sells and when he does not
 
+> [!warning] Conflict
+> In the lecture he says he does not sell a stock because its price looks too high ([[buffett-lecture-investor-center|Buffett lecture]], 31:23). In the letter for 1987 he writes that when the market judges a business to be worth more than the facts indicate, "we will sell our holdings" ([[berkshire-letter-1987|Buffett letter 1987]], para. 94), and excepts three holdings he would keep even if far overpriced ([[berkshire-letter-1987|Buffett letter 1987]], para. 96). The letter is the stronger source for his policy at its date, early 1988: it is his own signed text, and the lecture is an edited recording from more than a decade later. The two may describe a change over time. No source read says so.
+
 - Starting out, he had more ideas than money: about $10,000, and he "never like[d] to borrow". So he sold whatever he liked least to buy something more compelling ([[buffett-lecture-investor-center|Buffett lecture]], 29:48). See [[leverage]].
 - By the time of the talk Berkshire had "more money than ideas" and generated at least $5 billion of cash a year ([[buffett-lecture-investor-center|Buffett lecture]], 30:19, 31:55).
 - Wholly owned businesses are not for sale whatever is offered, even three times their worth. He says he "may be wrong" in this and that it is how he wants to live ([[buffett-lecture-investor-center|Buffett lecture]], 30:51, 31:23).
@@ -87,6 +90,22 @@ Buffett's letter to Berkshire's shareholders for 2013, dated February 2014, sets
 - **Where he learned it.** From Graham's book The Intelligent Investor, chiefly its chapters 8 and 20 ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). The book is not in the wiki.
 
 Both purchases are successes he chose to tell, and in both he had a partner or a relative who ran the asset.
+
+### In writing: value against growth, from the letter for 1992
+
+The letter for 1992 sets out how he chooses shares ([[berkshire-letter-1992|Buffett letter 1992]]; tier 2). It is reasoning, with no worked valuation and no test against an index.
+
+- **Value and growth are not opposites.** In his words "the two approaches are joined at the hip: Growth is always a component in the calculation of value" ([[berkshire-letter-1992|Buffett letter 1992]], para. 76). Growth can add to value or take from it.
+- **The label.** He calls the term value investing redundant, since all investing is a search for value that at least justifies the price. Paying more than the calculated value in the hope of selling soon for more "should be labeled speculation" ([[berkshire-letter-1992|Buffett letter 1992]], para. 77).
+- **Ratios do not settle it.** A low price against book value or earnings, or a high dividend yield, is "far from determinative" as to whether the buyer gets value ([[berkshire-letter-1992|Buffett letter 1992]], para. 78).
+- **When growth helps.** Only when "each dollar used to finance the growth creates over a dollar of long-term market value" ([[berkshire-letter-1992|Buffett letter 1992]], para. 80).
+- **The yardstick** is discounted cash, which he takes from John Burr Williams ([[berkshire-letter-1992|Buffett letter 1992]], para. 81). See [[intrinsic-value]].
+- **Shares or bonds.** The investment that the calculation shows to be cheapest is the one to buy, whether or not the business grows. "When bonds are calculated to be the more attractive investment, they should be bought." ([[berkshire-letter-1992|Buffett letter 1992]], para. 82).
+- **Two safeguards** against a wrong estimate: keeping to businesses he believes he understands ([[berkshire-letter-1992|Buffett letter 1992]], para. 84), and a margin of safety in the price ([[berkshire-letter-1992|Buffett letter 1992]], para. 85). See [[margin-of-safety]].
+- **Mr. Market.** The letter for 1987 retells Graham's image of the market as a moody partner whose prices are there to be used and not followed ([[berkshire-letter-1987|Buffett letter 1987]], paras. 87–90). See [[investor-behaviour]].
+- **Concentration.** The letter for 1993 argues for holding a few businesses the investor understands, and tells the investor who does not understand businesses to buy an index fund at intervals ([[berkshire-letter-1993|Buffett letter 1993]], paras. 84 and 102). See [[asset-allocation]].
+
+**Against the research on cheap shares.** Studies find that shares with a low price-to-book ratio have had higher average returns as a group ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 40–41). Buffett's sentence is about a single purchase: the ratio does not show whether that share is worth its price. In this page's reading the two do not conflict. One is an average over many shares, the other a judgement on one.
 
 ## Evidence
 

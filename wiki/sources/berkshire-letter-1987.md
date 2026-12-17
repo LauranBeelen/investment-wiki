@@ -110,4 +110,7 @@ A shareholder letter: argument, the author's account of his own decisions, and c
 
 ## Feeds into
 
+- Concepts: [[bonds]], [[investor-behaviour]], [[margin-of-safety]], [[market-efficiency-and-return-predictability]], [[value-investing]]
+- Entities: [[warren-buffett]]
+- Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

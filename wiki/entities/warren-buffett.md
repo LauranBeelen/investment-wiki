@@ -78,7 +78,7 @@ These remarks are about US corporate tax, not personal tax.
 
 ### In his shareholder letters
 
-Three of Berkshire's yearly letters are read, for 2013, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
+Seven of Berkshire's yearly letters are read, for 1987, 1992, 1993, 2011, 2013, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
 
 - **On index funds.** For the investor who is not a professional he recommends a low-cost S&P 500 index fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
 - **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
@@ -88,6 +88,10 @@ Three of Berkshire's yearly letters are read, for 2013, 2016 and 2017, and the o
 - **On his own method.** Two purchases outside the stock market, a farm and a share of a retail property, told as worked examples of buying on expected income ([[berkshire-letter-2013|Buffett letter 2013]], pp. 16–17). See [[value-investing]].
 - **On value.** Intrinsic value "is the discounted value of the cash that can be taken out of a business during its remaining life" ([[berkshire-owners-manual|Berkshire owner's manual]], p. 5). See [[intrinsic-value]].
 - **On his own stake.** He has more than 98% of his net worth in Berkshire shares, as of the undated update of the manual ([[berkshire-owners-manual|Berkshire owner's manual]], p. 1).
+- **On the margin of safety.** He insists on one in the purchase price and credits the principle to Ben Graham ([[berkshire-letter-1992|Buffett letter 1992]], para. 85). See [[margin-of-safety]].
+- **On Mr. Market.** Graham's image of the market as a moody partner: "Mr. Market is there to serve you, not to guide you." ([[berkshire-letter-1987|Buffett letter 1987]], para. 90). See [[investor-behaviour]].
+- **On risk and diversification.** Risk is "the possibility of loss or injury" and not volatility; he concentrates, and tells investors who do not understand businesses to hold many shares through an index fund ([[berkshire-letter-1993|Buffett letter 1993]], paras. 84 and 102). See [[asset-allocation]].
+- **On bonds, cash and gold.** In February 2012 he calls currency-based investments "among the most dangerous of assets" ([[berkshire-letter-2011|Buffett letter 2011]], p. 16) and prefers productive assets to gold ([[berkshire-letter-2011|Buffett letter 2011]], p. 18). See [[inflation-and-cash]] and [[bonds]].
 - **Berkshire's record as he reports it** is on [[berkshire-hathaway]].
 
 Each letter also promotes Berkshire, whose shares he owns. On index funds he argues against his own trade, which is this page's reading of why those passages carry weight.
