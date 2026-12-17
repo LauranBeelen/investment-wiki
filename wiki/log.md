@@ -859,3 +859,12 @@ Last batch of the second research stretch.
 - Judgment calls. Tier 1 as the agency's own statements of what it alleged, what the orders require and what was paid, with the limits written on each page: a release is a summary and not the complaint or the order, the allegations were not tried, and the agency is a party. The three cases are recorded as one agency's choice of sellers and not as evidence of how common the pattern is.
 - Left out: the staff names, the agency's remarks on its own powers, and the temporary orders, which were not captured.
 - Not read: the complaints and orders that the releases link to.
+
+## [2026-12-17] setup | Close of the session: working files saved, open items
+
+- **Saved in the repo.** The one-off scripts behind the captures and the page updates of 7 to 17 December are now in `tools/working/2026-12/`, with a note on what they are. The brief given to reader agents is in `docs/method/reader-brief.md`. Until now both existed only in the container's temporary folder. Neither is listed in `CLAUDE.md` yet; listing them is the owner's decision.
+- **Checked.** Every capture under `raw/` has a source page. The Drive folder holds the 30 PDFs uploaded on 17 December, one for each id recorded that day. Lint, locators and quotations pass.
+- **Open for the next lint pass.** The 15 quotations that `check_quotes.py --paras` cannot find, all on pages older than 17 December (the Grimes, Interactive Brokers, Cameron, circular no. 12 and no. 36 and FTC v. Warrior Trading pages).
+- **Open with the owner.** Whether to allow the host `manifest.googlevideo.com`, without which three recordings have no captions (Thorp, Bogle at MIT, Asness). Which Irish fund's annual report to read. The canton, if cantonal tax is to be covered.
+- **Next sources in view.** The Swiss ordinance on pillar 3a (BVV 3) from Fedlex; the option contract terms and margin rules of the planned broker; the wanted list on [[source-suggestions-2026-12]]. Three videos stay queued.
+
