@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [broker, fees, market-data, orders, paper-trading, api, switzerland]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Interactive Brokers website: pages on accounts, fees, market data, orders, routing, paper trading and the API (December 2026)
@@ -83,7 +83,7 @@ Stated "as of the end of Q3 2026" on a page written to reassure customers (para.
 
 ### Stock commissions
 
-Two plans. "Fixed" is described as "All-inclusive pricing that includes all exchange, clearing and regulatory fees" (para. 438). "Tiered" has lower rates that fall with volume, plus "Direct pass-through of exchange, regulatory, and clearing fees" (para. 448).
+Two plans. "Fixed" is described as "All-inclusive pricing that includes all exchange, clearing and regulatory fees" (para. 438). "Tiered" has lower rates that fall with volume, plus "Direct pass-through of exchange, regulatory, and clearing fees" (paras. 447–448).
 
 | Market | Tiered, lowest volume band | Fixed, routed by the broker | Fixed, routed by the customer | Locator |
 |---|---|---|---|---|

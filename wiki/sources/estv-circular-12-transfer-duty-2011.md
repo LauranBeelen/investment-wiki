@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [switzerland, tax, stamp-duty, etf, options, brokers, official]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Swiss Federal Tax Administration, circular no. 12: the securities transfer duty (2011)
@@ -25,7 +25,8 @@ The source is in German. Quotations give the German words, followed by an Englis
 
 ## The documents
 
-- Kreisschreiben Nr. 12, "Umsatzabgabe" (in English: transfer duty), dated Bern, 10 March 2011. Thirty-four pages, document number 1-012-S-2011-d, in the series on stamp duties. It replaces the edition of 20 December 2005 and took effect on publication (para. 1).
+- Kreisschreiben Nr. 12, "Umsatzabgabe" (in English: transfer duty), dated Bern, 10 March 2011. Thirty-four pages, document number 1-012-S-2011-d, in the series on stamp duties.
+- It replaces the edition of 20 December 2005 and took effect on publication (para. 1).
 - A one-page schema, "Umsatzabgabe (UA) bei derivativen Finanzinstrumenten im Sekundärmarkt" (in English: transfer duty on derivative financial instruments in the secondary market), which the administration's list says completes the circular.
 - Both PDFs are in the Drive folder. The text is in [[estv-circular-12-transfer-duty-2011-raw]]. Paragraph numbers 1 to 117 are the circular's own marginal numbers; a paragraph without a number belongs to the number above it. Numbers 118 to 121 were added at capture for the schema's four footnotes.
 - What this edition changed: it follows the Collective Investment Schemes Act in force from 1 January 2007, a change to the stamp duty law for foreign members of a Swiss exchange ("Remote members") from 1 July 2010, and a change to the ordinance for balances within a group from 1 August 2010 (para. 2).

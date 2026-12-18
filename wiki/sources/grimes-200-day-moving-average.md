@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, moving-averages, trend-following, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Does the 200 day moving average "work"?
@@ -71,7 +71,7 @@ S&P 500 cash index against its 200-day simple moving average, 1961 to October 20
 
 - He replicated a test from Brock, Lakonishok and LeBaron's paper on technical trading signals, which he calls a landmark: price crossing a 50-period simple moving average, on the Dow (para. 15).
 - From 1920 to 1986, roughly the paper's period, the rule's daily equity curve rises steadily to about $750,000, with $100,000 put on each signal (figure after para. 15).
-- From 1987 to 2010 the same rule swings between about -$25,000 and +$40,000 and ends near where it began. He labels this "quasi out of sample" (figure after para. 16).
+- From 1987 to 2010 the same rule swings between about -$25,000 and +$40,000 and ends near where it began. The figure's caption calls the stretch quasi out of sample; the caption is part of the image and not of the text capture, and was read from the image on 18 December 2026 (figure after para. 16).
 - The rule had worked through the Depression and the Second World War. He says the contrast "warns us not to put too much attention (if any) on moving average crosses" (paras. 16–17).
 - The material comes from an unpublished part of his book with about 30 pages on moving averages (para. 15).
 
@@ -82,7 +82,7 @@ S&P 500 cash index against its 200-day simple moving average, 1961 to October 20
 
 ## Limits
 
-- **"Not significant" is not "no effect".** The table shows 11.0% against 2.1%. A p-value of 0.39 says the data cannot rule out chance; it does not show the difference is zero. He half-concedes this (para. 14).
+- **Not significant is not the same as no effect.** The table shows 11.0% against 2.1%. A p-value of 0.39 says the data cannot rule out chance; it does not show the difference is zero. He half-concedes this (para. 14).
 - **Volatility is ignored.** The standard deviation is 12.3% above the average and 22.2% below. Someone who uses the average to avoid turbulent periods, not to predict returns, is making a claim this post does not test.
 - **The fading is asserted.** No table for the last one or two decades.
 - **No rule is tested on the 200-day.** The table sorts days; it does not simulate holding above and stepping aside below, with costs and the return on cash.

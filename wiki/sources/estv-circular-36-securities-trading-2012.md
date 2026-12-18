@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [switzerland, tax, capital-gains, day-trading, leverage, options, official]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Swiss Federal Tax Administration, circular no. 36: when private securities trading counts as a business (2012)
@@ -50,7 +50,7 @@ For direct federal tax, a capital gain on private assets is tax-free and a capit
 - **Income.** Under Art. 16 para. 1 DBG all recurring and one-off income is taxable, and an exemption needs an express provision. Art. 16 para. 3 is one: "Kapitalgewinne aus der Veräusserung von Privatvermögen steuerfrei sind" (in English: capital gains from the sale of private assets are tax-free) (para. 3).
 - **Business assets.** Under Art. 18 DBG all income from self-employment is taxable, and that includes all capital gains from the sale, realisation or book revaluation of business assets (para. 4).
 - **No rule in the statute.** Parliament tried in 1998 to write professional securities trading into the law. The attempt failed "auf Grund der Komplexität dieser Materie" (in English: because of the complexity of the matter), and the law was left to practice and case law (para. 5).
-- **What Parliament wanted, as the circular reads the debates.** The practice "nicht ausgedehnt werden darf" (in English: must not be widened). "Eine \"dynamische\" private Vermögensverwaltung soll nach wie vor möglich sein" (in English: a "dynamic" private management of assets is to remain possible). "Als stärkstes Indiz des gewerbsmässigen Wertschriftenhandels gilt der Einsatz fremder Mittel" (in English: the use of borrowed money counts as the strongest sign of professional securities trading) (para. 6).
+- **What Parliament wanted, as the circular reads the debates.** The practice "nicht ausgedehnt werden darf" (in English: must not be widened). "Eine 'dynamische' private Vermögensverwaltung soll nach wie vor möglich sein" (in English: a 'dynamic' private management of assets is to remain possible; the inner quotation marks are the circular's own). "Als stärkstes Indiz des gewerbsmässigen Wertschriftenhandels gilt der Einsatz fremder Mittel" (in English: the use of borrowed money counts as the strongest sign of professional securities trading) (para. 6).
 - **The statements behind that reading** are quoted in the footnotes. A Federal Councillor in the Council of States in March 1999: the cases are rare and will stay rare, which is also in the treasury's interest, since on professional taxation it "auch Verluste zum Abzug zulassen muss" (in English: must also allow losses as a deduction) (para. 51). The same speaker: no capital gains tax for ordinary investors and savers, even when they manage a good portfolio by the most modern methods; that would be "eine Kapitalgewinnsteuer durch die Hintertüre" (in English: a capital gains tax through the back door) (para. 52). A member of the Council of States: in securities, business activity can as a rule be recognised "bereits wegen der Beanspruchung von Fremdmitteln" (in English: from the use of borrowed money alone) (para. 53).
 
 ### What it covers

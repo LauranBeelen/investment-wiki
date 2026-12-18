@@ -4,7 +4,7 @@ title: Position sizing
 aliases: ["equal weighting", "position limits", "Kelly formula", "risk parity", "bet size"]
 tags: [trading, systematic, risk, trader]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Position sizing
@@ -137,7 +137,7 @@ One finding from research bears on sizing by how a loss feels. In experiments mo
 
 Cameron's account shows what a daily loss limit looks like in one trader's use: a fixed amount per day, a stop once half of the day's profit has been given back, and smaller size until the day is ahead ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 39:44, 41:18–41:51, 37:41). His book adds that his broker holds a maximum position size and a maximum daily loss on the account as a safety net, set with some room above his own limits ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:01:07–3:01:40). His reason is the one behind this project's rule that limits sit in code: "the judgment is in creating those rules" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:59:36). His own tighter limits rest on discipline, and he says that discipline is what fails when he is behind ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:03). A video of January 2021 shows the broker-held limit failing as well. It covered one account, and he says that in 2020 he moved to his other account after reaching it ([[cameron-biggest-red-day|Cameron Jan 2021]], 49:43–50:15). The share limit he set himself was one he could override ([[cameron-biggest-red-day|Cameron Jan 2021]], 50:46–51:17). Those two gaps are what the added sentence in `CLAUDE.md` closes.
 
-The planned broker's pages show checks on single orders and no daily limit. Its "precautionary settings" cap the size and the value of one order in the desktop program, and an order over the cap needs a confirmation: "you can override the default size limit by clicking Yes in the warning box" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 105 and 108–109). A setting lets orders sent by program skip the check ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 284). In the 56 pages of its website and support material read, nothing is a daily loss limit, or a limit across accounts, held by the broker. It does close positions by its own rule: on margin it "will usually liquidate positions in your account immediately" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 88). See [[interactive-brokers]].
+The planned broker's pages show checks on single orders and no daily limit. Its "precautionary settings" cap the size and the value of one order in the desktop program, and an order over the cap needs a confirmation: "you can override the default size limit by clicking Yes in the warning box" ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 104–105 and 108–109). A setting lets orders sent by program skip the check ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], para. 284). In the 56 pages of its website and support material read, nothing is a daily loss limit, or a limit across accounts, held by the broker. It does close positions by its own rule: on margin it "will usually liquidate positions in your account immediately" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 88). See [[interactive-brokers]].
 
 ## Gaps
 

@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [broker, trader, fees, switzerland]
 created: 2026-12-07
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Interactive Brokers
@@ -133,7 +133,7 @@ This page's reading of the firm's statements against the trader rules in `CLAUDE
 
 - **Paper by default fits the broker's own defaults.** Orders by program are blocked until a setting is changed, and paper and live use different ports or usernames. Code can be written to refuse the live ones.
 - **A paper record has known blind spots.** See [[paper-trading]].
-- **Limits still have to sit in code.** The broker's "precautionary settings" are warnings on a single order that can be confirmed past, and orders sent by program can be set to skip them ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 105, 109 and 284). Nothing in the 56 pages read is a daily loss limit, or a limit across accounts, held by the broker.
+- **Limits still have to sit in code.** The broker's "precautionary settings" are warnings on a single order that can be confirmed past, and orders sent by program can be set to skip them ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 104–105, 109 and 284). Nothing in the 56 pages read is a daily loss limit, or a limit across accounts, held by the broker.
 - **The broker can close positions by itself.** On margin it sells without a call and without notice. A program that assumes it alone changes the positions would be wrong on a margin account.
 - **A stop is not a guaranteed exit.** It becomes a market order, and it may be held on the broker's books until triggered. A stop the broker holds does not trigger outside regular hours in US shares by default, and it is delayed during the nightly reset.
 - **Sending orders to a chosen venue costs more by program** than letting the broker route them.

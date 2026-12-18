@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-09
 tags: [transcript, day-trading, order-book, creator, courses, trading]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # How to use Level 2 market data for Day Trading
@@ -155,7 +155,7 @@ None beyond demonstration. The recordings show his screen while he narrates, and
 - **Chosen winners.** Five trades, all profitable. In one he mentions that his second account was down $1,000 at that moment (34:26).
 - **Garbled figures.** A best day of over $110,000 cannot sit beside a best month of $34,000 and a year of about $210,000. The likeliest reading is a best day of $10,000 (this page's reading). The small account is captioned as both "$11,000" and "$1,000"; a gain of $765 fits $1,000.
 - **The simulator claim was later barred.** The agreed order of 2022 bars the company from claiming that simulator practice gives a customer enough experience to be consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A). This video is from before the order.
-- **"Actually look at their trades."** The regulator later used the company's simulator records, which showed 74% of accounts losing from November 2020 to March 2021 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82). The description's statement that the company does not track customers' results refers to their brokerage accounts.
+- **What the company could see of its students' trades.** In the simulator he can "actually look at their trades" (51:30). The regulator later used the company's simulator records, which showed 74% of accounts losing from November 2020 to March 2021 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 82). The description's statement that the company does not track customers' results refers to their brokerage accounts.
 - **His first years, told differently.** Here he lost over $30,000 in his first 18 months. His book of 2024 says he made about $30,000 in his first year and lost it in the second ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 29:30–31:33). See [[ross-cameron]].
 - **His screen moved.** The float limit here is 100 million shares, ideally under 10 million. The book says 50 million, preferably under 20 million ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:19:16).
 - **Costs.** Route fees are mentioned and never given in money. The price of the data, the platform and commissions is not mentioned.

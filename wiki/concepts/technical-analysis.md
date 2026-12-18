@@ -4,7 +4,7 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Technical analysis
@@ -69,7 +69,7 @@ Adam Grimes trades from charts by judgment and teaches it. He says he tested sev
 
 His standard is that a level "can't be both really important and invisible" in the data: if it matters, a test should show unusual activity around it ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02). He shows none of the tests in the interview and says nearly all of them are published on his blog ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of his posts have been read and do show tables: four on moving averages, gathered on [[moving-averages]], and two on Fibonacci ratios, on [[fibonacci-levels]].
 
-The same posts test the two crossover signals the financial media quote most, the "death cross" and the "golden cross". Over 56 events of each on the Dow since 1925 he finds no effect ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3). A one-week fall after the death cross in the Russell 2000 rests on 19 events and did not repeat ([[grimes-death-cross|Grimes Sep 2014a]], para. 10). He adds that tests of chart patterns rarely report statistical significance at all ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 10).
+The same posts test the two crossover signals the financial media quote most, the death cross and the golden cross (the terms are on [[moving-averages]]). Over 56 events of each on the Dow since 1925 he finds no effect ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3). A one-week fall after the death cross in the Russell 2000 rests on 19 events and did not repeat ([[grimes-death-cross|Grimes Sep 2014a]], para. 10). He adds that tests of chart patterns rarely report statistical significance at all ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 10).
 
 The patterns he does trade are on [[price-action-patterns]]. He says they cannot be written as exact rules.
 

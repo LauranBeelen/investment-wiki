@@ -4,7 +4,7 @@ title: Moving averages
 aliases: ["moving average", "200-day moving average", "50-day moving average", "simple moving average", "SMA", "death cross", "golden cross", "moving average crossover"]
 tags: [trading, technical-analysis, trend-following, backtest]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Moving averages
@@ -18,7 +18,7 @@ Those posts are the first sources in the wiki that show result tables for any tr
 | Use | Who | What is claimed |
 |---|---|---|
 | A level where price turns | Creator videos; see [[technical-analysis]] | Price tends to stop or bounce at the average |
-| A crossover signal | Financial media, as quoted by Grimes | The 50-day average falling below the 200-day, a "death cross", warns of a bear market; the reverse, a "golden cross", is the buy signal ([[grimes-death-cross\|Grimes Sep 2014a]], paras. 3–4) |
+| A crossover signal | Financial media, as quoted by Grimes | The 50-day average falling below the 200-day, a "death cross", is said to signal that a bear market may be coming; the reverse crossing is the "golden cross" ([[grimes-death-cross\|Grimes Sep 2014a]], paras. 1, 3–4 and 11). Grimes quotes no media claim for the golden cross |
 | An entry condition for a stock | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 1:00:33–1:01:37 | Trend following buys a stock that is above its average. See [[trend-following-and-breakouts]] |
 | A switch for the whole market | [[rayner-cesar-alvarez-interview\|Alvarez 2024]], 49:41, 1:25:55, 1:56:23 | A 200-day rule on an index fund as a filter, a benchmark and a fallback |
 | The centre of a channel | [[rayner-adam-grimes-interview\|Grimes 2023]], 1:25:29 | Grimes gauges momentum by whether price reaches the outer band of a Keltner channel drawn around an average |

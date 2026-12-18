@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-08
 tags: [filing, regulator, day-trading, courses, earnings-claims, united-states]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # FTC v. Warrior Trading, Inc.: complaint and stipulated order (2022)
@@ -117,7 +117,8 @@ The FTC sued Warrior Trading, Inc., Warrior Operating Inc. and Ross Cameron on 1
 ### What the agency's announcements add
 
 - The Commission approved the order by 4 votes to 0, and thanked the Securities and Exchange Commission's economists for their "analysis of the relevant trading data" (press release of 19 April 2022).
-- The announcements use stronger words than the complaint: "the Warrior Trading day trading investment scheme", "bogus money-making claims", and losses "on top of the thousands they paid", where the complaint says "the hundreds they pay" (press release of 19 April 2022; para. 2).
+- The announcements use stronger words than the complaint: "the Warrior Trading day trading investment scheme", "bogus money-making claims", and losses "on top of the thousands they paid" (press release of 19 April 2022).
+- For the last of these the complaint has "the hundreds they pay" (para. 2).
 
 ## Evidence and method
 
