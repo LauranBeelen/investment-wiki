@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, mutual-funds, fund-costs, expense-ratio, sales-loads, marketing, fund-flows, attention, behaviour, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Out of Sight, Out of Mind: The Effects of Expenses on Mutual Fund Flows
@@ -214,8 +214,7 @@ Mean characteristics of the funds bought in 19,056 first purchases and 188,506 l
 - **Broker data.** For each fund and month, the households' purchases less their sales, divided by the fund's total assets. Here the amount and timing of each flow are known. A fund counts as NTF if more than 90% of its trades were made without a commission (p. 17). The account data are described more fully in an earlier paper by two of the authors (p. 16).
 - **Main tables.** Funds sorted by expenses and by load (p. 8); flows on fees, 1970 to 1999 (p. 12); flows with marketing fees split out, 1993 to 1999 (p. 15); flows at the broker (p. 18); first and later purchases (p. 19); changes in expense ratios (p. 21); funds bought and sold within three weeks (p. 22). Two charts show loads and expense ratios from 1962 to 1999 (p. 2).
 
-## Limits
-
+## Limits and open questions
 - **United States only, and ending in 1999.** Every fund is a diversified US equity mutual fund, and the households are customers of one US discount broker from 1991 to 1996. Front-end loads, 12B-1 fees, fund supermarkets with NTF status, and the 401k and Keogh accounts the paper mentions are American (pp. 13 and 16). Nothing bears on Switzerland.
 - **Dated.** The fee levels are those of 1962 to 1999, with one fund's fee from 2002 (p. 9). The paper does not mention exchange-traded funds, and an index fund appears only as an example (pp. 3 and 9).
 - **Associations, not experiments.** The regressions relate a fund's fees to its later flows with controls. The authors themselves leave open which way the link between low expenses and size runs (p. 9).

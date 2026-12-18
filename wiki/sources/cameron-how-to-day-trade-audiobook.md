@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-08
 tags: [transcript, book, day-trading, creator, courses, incentives, position-sizing, trading]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # How to Day Trade: The Plain Truth by Ross Cameron (Full Audiobook)
@@ -185,8 +185,7 @@ He words them as what he did or should have done, "because I don't know your sit
 - **The pattern day trader rule.** He calls it a "designation from the Securities and Exchange Commission" for four or more day trades in five business days in a margin account, lifted above $25,000 (28:28–28:59). The regulator's complaint calls it FINRA's rule ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 22), and is the stronger source.
 - **Brokers and costs.** He names no broker he recommends and points to the company's "stock broker guide" (1:51:56–1:52:28). The chapter on equipment prices nothing a reader must buy.
 
-## Limits
-
+## Limits and open questions
 - **Machine captions.** Figures are sometimes garbled: "a,000" for 1,000 (1:23:56, 3:55:05), "950" for $9.50 (3:19:50), "1157" for $11.57 (2:12:13), spreads of "10 to 15%" where cents are almost certainly meant (2:16:58). The figures for his results are clean.
 - **No record and no sourced number.** His results are asserted and called audited. The screen rests on a spreadsheet nobody sees. Every general figure is unsourced.
 - **Only the seller's results.** See the line on whose results, above.

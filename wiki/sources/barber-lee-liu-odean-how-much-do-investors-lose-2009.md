@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, individual-investors, institutional-investors, taiwan, trading-costs, transaction-costs, transaction-tax, market-timing, turnover, overconfidence, behaviour, trading]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Just How Much Do Individual Investors Lose by Trading?
@@ -209,8 +209,7 @@ Mean daily profit in NT$ million, with t-statistics in brackets, 1995 to 1999, r
 - **Market timing.** The daily net buying or selling of each group is treated as a position in the market portfolio against the risk-free asset, and its gain is compared with what a fixed mix of the two would have earned over the five years (p. 17).
 - **The household data.** Asset holdings of all households with income, collected by Taiwan's Ministry of Finance, for 1997 to 2002 (pp. 6–7).
 
-## Limits
-
+## Limits and open questions
 - **One market, five years.** Taiwan, 1995 to 1999. The authors do not list this as a limit; the only other market for which they give a loss is the United States, from other studies (p. 22). What sets this market apart, in the paper's own description: individuals did about 90% of the trading (p. 6), turnover was almost 300% a year (p. 5), every sale was taxed at 0.3% (p. 4), only limit orders were accepted (p. 4), gambling was illegal (p. 20) and households held almost no mutual funds (p. 6). The authors say high turnover rates, "though unusual, are not unique to Taiwan" (p. 5).
 - **Two-thirds of the loss depends on Taiwan's costs.** Commissions are 32% and the tax 34% of the total (p. 3). The paper does not estimate the loss under other commissions or without the tax (this page's reading). The trading loss of 27% is measured before costs.
 - **Commissions are charged at the cap.** The commission figure is the value of trade times 0.1425% (p. 18), although some brokers charged less and "we are unable to document the prevalence of these price concessions" (p. 4). The authors' later draft reports an estimate by brokerage and exchange officials of about 10 basis points paid on average ([[barber-lee-liu-odean-day-trading-skill|Barber et al. skill 2011]], p. 9). At that rate the commission part would be about NT$213 billion in place of 302 (this page's arithmetic); the draft does not say which years the estimate covers.

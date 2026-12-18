@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, talk, lo, adaptive-markets, market-efficiency, behavioural-finance, investor-behaviour, risk, volatility, index-funds, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Adaptive Markets: Financial Evolution at the Speed of Thought
@@ -79,8 +79,7 @@ A book talk and not a study. He retells three studies by other people without fi
 - **Captions.** Automatic and unlabelled. The answers are taken as Lo's because they speak of the hypothesis in the first person (this page's reading). The questioners are not identified.
 - **Names as the captions give them.** Robert Jensen (11:36), Sam peltzman (21:04), Sobel and Nesbitt (26:20) and "Fairfield century" for the Madoff feeder fund (20:31). None was checked against a publication.
 
-## Limits
-
+## Limits and open questions
 - **No test of the hypothesis.** It is stated and illustrated, and no prediction is derived that would tell it apart from the two views (this page's reading).
 - **Nothing on strategies.** The talk does not say that a strategy stops working as others adopt it. It has no quantitative strategy, no hedge fund other than the Madoff feeder, and no word on August 2007. It names no period in which buying and holding failed and does not tell the listener to stay invested. The book, which may cover these, is not in the wiki.
 - **The volatility warning is a forecast** made in August 2017 with no data. What followed is not in the source.

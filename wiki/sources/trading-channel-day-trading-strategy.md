@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-08
 tags: [transcript, tutorial, day-trading, technical-analysis, trend, pullback, trading]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # The Only Day Trading Strategy You Will Ever Need (Full Tutorial: Beginner To Advanced)
@@ -110,8 +110,7 @@ The setup then has three steps: the trend on the next time frame up, the last ma
 - The paid programme teaches the basics of the currency market, one strategy with a checklist, risk management, backtesting and a trading plan. It includes a weekly video of his "best setups", three to five trade alerts a week and email answers from him (43:12–44:14).
 - It comes with a 60-day money-back guarantee, which he calls "kind of a no risk offer" (44:14).
 
-## Limits
-
+## Limits and open questions
 - **No evidence.** Three charts chosen by the author, all winners, and one trade shown after an edit. No record, sample, period or account is given for the win rate.
 - **Hindsight.** Every trend is drawn on a finished chart. His tool for stepping through a chart bar by bar fails twice (09:54, 20:53).
 - **Not a rule set.** By his own account the trend step is not objective, and the zone is drawn by eye.

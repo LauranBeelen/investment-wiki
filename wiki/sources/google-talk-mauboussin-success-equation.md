@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, talk, mauboussin, luck-and-skill, paradox-of-skill, reversion-to-the-mean, process-and-outcome, active-management, market-efficiency, investor-behaviour, hindsight-bias, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Success Equation: Untangling Skill and Luck
@@ -79,8 +79,7 @@ He then argues that outcomes which depend on what others did before cannot be pr
 
 A talk and not a study. He reports other people's work from memory: Gould, the Music Lab experiment of Duncan Watts and colleagues, Groysberg, and two studies he leaves unnamed. The method of the study of company books is given in one sentence: 50 years of data, a transition matrix for return on capital and thousands of simulations (40:08). His own measurement of manager dispersion is described and not shown (49:03).
 
-## Limits
-
+## Limits and open questions
 - **No figures on funds.** No count of managers who beat an index, no fees, nothing on when investors buy and sell. The words *sample*, *index*, *passive* and *forecast* do not occur in the capture.
 - **Spoken numbers.** The 12% is followed by "The other 80%" (40:42), which does not add up to 100 (this page's arithmetic). The charts he points to are unseen (11:29, 14:05).
 - **Captions.** Manual, with seven marks for inaudible words, two of them in the passage on crowds (53:44, 54:15).

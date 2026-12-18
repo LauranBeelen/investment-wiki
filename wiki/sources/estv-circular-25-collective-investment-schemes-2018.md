@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, funds, etf, dividends, income-tax, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Swiss Federal Tax Administration, circular no. 25: taxation of collective investment schemes and their investors (2018)
@@ -140,8 +140,7 @@ This section is this page's reading.
 
 No conflict. Until this circular was read, the point on accumulating funds stood in the wiki as a reading of the act. As the owner agreed, it is now recorded as the administration's stated position.
 
-## Limits
-
+## Limits and open questions
 - **Guidance, not law.** The circular states the administration's practice. No court decision was read.
 - **Direct federal tax only.** Cantonal and communal taxes and the tax on wealth are outside it.
 - **Dated February 2018.** It was on the list of circulars on 10 December 2026, which shows it has not been withdrawn. The act has been amended since; the provisions it cites read the same in the act's version of 2 September 2026 as far as [[swiss-direct-federal-tax-act-2026]] records them.

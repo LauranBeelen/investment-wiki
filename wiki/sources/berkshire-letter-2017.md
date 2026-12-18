@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, berkshire-hathaway, index-funds, hedge-funds, fees, bonds, leverage, risk, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: letter to the shareholders for 2017
@@ -177,8 +177,7 @@ Berkshire's own shares "have suffered four truly major dips" in 53 years (p. 9).
 - The S&P 500 column is negative in 11 of the 53 years. The worst is 2008, at 37.0%. From 2000 to 2012 the column compounds to about 24%, or about 1.7% a year (this page's arithmetic from p. 1).
 - The index fund in the bet table is within 0.1 percentage point of the S&P 500 in the first-page table in every year from 2008 to 2017 (this page's reading of pp. 1 and 11).
 
-## Limits
-
+## Limits and open questions
 - **One bet.** One ten-year period, 2008 to 2017; one index, the S&P 500; five funds-of-funds chosen by the other side. It shows how those five did after two layers of fees. It does not measure active managers in general, ordinary mutual funds, another period or another market (this page's reading).
 - **The sample.** He says 200-plus hedge funds make it no small sample (p. 10). What was compared is the average of five funds-of-funds picked by one firm, and their own fees are part of the result (this page's reading).
 - **Not checkable.** The funds are unnamed and their audits are not public (p. 11). The result is reported by the winner.

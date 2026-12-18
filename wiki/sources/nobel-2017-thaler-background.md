@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, survey, behavioural-finance, loss-aversion, mental-accounting, self-control, pension-saving, defaults, limits-to-arbitrage, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Richard H. Thaler: Integrating Economics with Psychology
@@ -111,8 +111,7 @@ The committee marks what is not settled: the winners-and-losers result may be pa
 - The findings rest on hypothetical surveys (p. 6), experiments with real stakes (p. 8), field data (pp. 11–12), trials in companies (p. 17) and market prices (pp. 25–26).
 - Financial markets take three of 24 pages of text (pp. 24–26).
 
-## Limits
-
+## Limits and open questions
 - **Second-hand.** None of the papers it names has been read.
 - **Few magnitudes.** None for the winners-and-losers reversal, the equity premium, closed-end fund discounts, the carve-outs or Save More Tomorrow.
 - **Country.** The pension rules and figures are those of US 401(k) plans. The market behind the share-price studies is not stated.

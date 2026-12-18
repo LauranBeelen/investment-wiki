@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, germany, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Bundesrepublik Deutschland: effects of the tax agreement with Germany, sheet of 1 December 2023 with the leaflet on relief from German tax, February 2024
@@ -188,8 +188,7 @@ Nothing in the source contradicts the wiki's other sources. The comparison is th
 | Time limit for the Swiss credit | Not given; the leaflet points to leaflet DA-M (para. 65) | Three years after the end of the tax period in which the income fell due ([[estv-leaflet-da-m-foreign-tax-credit-2020\|ESTV leaflet DA-M]], para. 41) |
 | The paper for a reclaim | The German custodian's or paying agent's tax certificate (para. 62) | The broker lists a voucher for German shares at EUR 30 per line and does not say what it contains ([[interactive-brokers-website-2026-12\|IBKR website 2026]], para. 1524) |
 
-## Limits
-
+## Limits and open questions
 - **Two dates, and neither recent.** The sheet states the position on 1 December 2023 and the leaflet is of February 2024. The leaflet announces a change for 1 January 2025 that no later source confirms (para. 62).
 - **Summaries, one with a disclaimer.** The sheet disclaims any guarantee and sends the reader to the partner state's authorities for that state's law (para. 11). The leaflet is four pages of guidance.
 - **Swiss statements about German law.** The 26.375 percent, the forms, the portal, the four years and the papers are German rules reported by a Swiss office. No German source was read, and the web addresses in the leaflet were not opened.

@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, prize-lecture, psychology, behavioural-finance, prospect-theory, loss-aversion, framing, heuristics, judgment]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice
@@ -177,8 +177,7 @@ What the lecture says about the subjects and the stakes of the experiments it de
 - **His view of method.** Intuitive judgment is best studied by giving each person one version. Designs in which one person sees every version "are liable to induce the effect that they are intended to test" (p. 26). It follows that the effects he reports are largest when a person meets a problem once and alone (this page's reading).
 - **Critics.** He names Gigerenzer's argument that the illusions can be made to disappear, and answers that his account says when they will (p. 25). He also names other readings of single findings and rejects them as too narrow (p. 32). The critics' cases are not set out.
 
-## Limits
-
+## Limits and open questions
 - **A review, not a test.** Nothing new is measured, and results are mostly given in words: *a substantial majority*, *a large majority*. The lecture gives no percentage for the Asian disease problem or for any of the gambles.
 - **Stakes.** No choice between gambles in the lecture is described as played for real money. The lecture does not discuss whether incentives remove the errors, and the word *incentive* does not occur in it.
 - **No markets.** There is no data on investors, share prices or trading. Finance appears twice, as illustration: advisers who put outcomes to clients in terms of assets, and two readers of a broker's report (p. 16).

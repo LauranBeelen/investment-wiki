@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-17
 tags: [transcript, housing, rent-vs-buy, mortgage, united-states, personal-finance]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Renting vs. Buying a Home: The 8.71% Rule
@@ -108,8 +108,7 @@ None beyond arithmetic on figures he states.
 - The method is another creator's. Felix's video was read on 2026-12-17 and is on [[felix-renting-vs-buying-5-percent-rule]]. Yang keeps its three parts and its 20% down payment, raises the mortgage rate from about 3% to 7%, replaces Felix's worldwide returns from a named yearbook with American figures that have no source, and leaves out Felix's adjustment for tax on the investor's returns.
 - The one example of appreciation is a single house he chose.
 
-## Limits
-
+## Limits and open questions
 - **The rule credits the rise in the home's value only against the down payment.** The loan-financed part of the house rises as well, and the rule leaves that out while counting all the interest. He names the asset and the effect of inflation among the flaws and the benefits and does not put them into the sum (09:53–10:24, 11:56). What the sum becomes with them in it is worked out on [[housing-as-an-investment]].
 - **Costs left out.** Insurance for the owner, and the costs of buying and selling. He mentions a renter's insurance in passing (13:59).
 - **False precision.** 8.71% is a sum of inputs rounded by eye: 5 points from 5.22, 1% from a range of 1% to 2%, and a 7% rate from a range of 6.5% to 7.5%.

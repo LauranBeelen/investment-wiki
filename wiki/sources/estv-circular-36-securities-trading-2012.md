@@ -101,8 +101,7 @@ One more rule applies whoever places the trades. It makes no difference whether 
 - **Debt interest.** Private debt interest is deductible only up to gross investment income plus 50,000 francs. Business debt interest is deductible without limit. When the assessing authority adds interest back, the securities financed with debt are implicitly treated as private for that period, and that can change when the facts change (para. 45). Private and business interest are split by the proven use of the borrowed money or, failing proof, in proportion to the assets (para. 46).
 - **Inherited securities** keep the classification they had with the deceased (para. 47).
 
-## Limits
-
+## Limits and open questions
 - **Guidance, not law.** The circular states the administration's practice and its reading of the case law. The statute was read afterwards in its version of 2 September 2026, and a comparison is on [[swiss-direct-federal-tax-act-2026]]: the circular gives the act's rules correctly on every point checked. The court decisions it cites were not read.
 - **Direct federal tax only.** Every provision it cites is from the DBG. Cantonal and communal taxes are not mentioned.
 - **Dated.** July 2012, on case law up to the end of 2011 (para. 1). It was on the list of circulars in force on 9 December 2026. Decisions since 2011 are not in it. The cap on private debt interest in para. 45 follows the act's wording of today; a version of the act published for 1 January 2029, not in force on 9 December 2026, replaces that wording ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989).

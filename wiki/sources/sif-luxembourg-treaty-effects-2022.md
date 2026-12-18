@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, luxembourg, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Luxemburg: effects of the tax agreement with Luxembourg, status 1 January 2022
@@ -141,8 +141,7 @@ No statement of the sheet contradicts another source in the wiki. The comparison
 | The Swiss credit | A pointer to the leaflet (para. 25) | Credit for the tax levied in the source state ([[sif-treaty-limits-foreign-taxes-2026\|SIF treaty limits 2026]], para. 107) |
 | The disclaimer | Without any guarantee; check the partner state's law with its authorities (para. 26) | The same words in the other sheets of the series, for instance those on Ireland and the Netherlands ([[sif-ireland-treaty-effects-2022\|SIF Ireland sheet 2022]], para. 21; [[sif-netherlands-treaty-effects-2022\|SIF Netherlands sheet 2022]], para. 29) |
 
-## Limits
-
+## Limits and open questions
 - **An old date.** The position on 1 January 2022 (para. 3). Nothing in the wiki says whether Luxembourg law has changed since.
 - **A summary with a disclaimer.** Two pages, with a footnote that disclaims any guarantee and sends the reader to the Luxembourg authorities for Luxembourg law (para. 26).
 - **Swiss statements about Luxembourg law.** The 15 percent, the form and the time limits are Luxembourg rules reported by a Swiss office. No Luxembourg source was read, and the web addresses in the sheet were not opened.

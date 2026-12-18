@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [article, options, derivatives, option-pricing, black-scholes, volatility, hedging, risk-management, history]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Additional background material on the Bank of Sweden Prize in Economic Sciences in Memory of Alfred Nobel 1997
@@ -97,8 +97,7 @@ For a call, as the text describes it in words (para. 18):
 - 14 references dated 1969 to 1989 (paras. 38–51). None has been read for this wiki.
 - The formula stood in two images that were not captured. This page relies on the description in words (para. 18).
 
-## Limits
-
+## Limits and open questions
 - **Theory and history only.** Nothing on what buyers or sellers of options earned, on option prices, on trading costs or on how a private investor buys an option.
 - **Dated October 1997.** It cannot know how the markets, the method or its users fared afterwards. Its two decades of growth are roughly 1977 to 1997 (this page's reading of para. 8).
 - **Written to honour the work.** It does not ask how well the formula fits market prices, and it describes no case in which the method failed or derivatives caused losses.

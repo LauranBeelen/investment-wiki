@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-08
 tags: [transcript, day-trading, creator, courses, incentives, position-sizing, trading]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # If I'm REALLY a Profitable Day Trader...Why do I Make YouTube Videos?
@@ -111,8 +111,7 @@ All figures are his, from captions. He says three times that his results are not
 - A second anecdote, about an inheritance lost on one large company's shares, leads to: "we cannot think that we're going to do as well or better than Warren Buffett" in such shares, and the edge is in his own corner of the market (58:07–58:37).
 - The trial gives two weeks of his broadcast, software and seven chapters of the course (59:07).
 
-## Limits
-
+## Limits and open questions
 - **No record in the captions.** Statements and metrics are shown on screen and read aloud. Nothing here can be checked from the capture. The audit is asserted.
 - **His dates disagree.** He says the first million came in 2019 and took "a little over 3 years" from January 2017 (25:03–25:33). In a webinar of December 2020 quoted by the regulator he said "almost two years" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 58). See [[ross-cameron]].
 - **"Less than 45 days."** The three monthly figures he gives reach $100,000 only in March 2017. They fit the claim only if he means trading days.

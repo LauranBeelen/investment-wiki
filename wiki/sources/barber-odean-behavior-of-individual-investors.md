@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, survey, individual-investors, behaviour, disposition-effect, overconfidence, attention, diversification, home-bias, trading-costs, united-states, taiwan, finland]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Behavior of Individual Investors
@@ -123,8 +123,7 @@ The 2000 study is on [[barber-odean-trading-is-hazardous-2000]].
 - **How performance is measured.** Portfolios that copy what a group buys and sells, returns over the market, and alphas from a three-factor model (pp. 8–9).
 - **The authors' own analysis.** A hazard model of the chance that a share is sold on a given day, by 4-point bands of return since purchase: one model for the US broker for 1991 to 1996, and yearly Finnish models for 1995 to 2008, supplied by Noah Stoffman (pp. 19–21). A second figure tracks returns over the two years before purchases and sales (pp. 32–33).
 
-## Limits
-
+## Limits and open questions
 - **Second-hand, with slips.** Figures are the survey's summaries of other papers. The text gives 1987 to 1993 for Odean (1999) and Table 1 gives 1987 to 1992 (pp. 6, 8). The text dates the Feng and Seasholes (2005) data to 2000 and Table 2 to 2005–2006 (pp. 20, 24). The text cites Odean (1998) for the disposition study (p. 23), but the only Odean (1998) in the reference list is a paper on traders who think themselves above average (p. 37).
 - **Dated.** Most of the broker data are from the 1990s (pp. 4–6). No sample the survey dates runs past 2009 (p. 5).
 - **Individual shares only.** The authors limit the chapter to investments in and trading of individual stocks (p. 2). It does not measure how fund investors time their purchases and sales.

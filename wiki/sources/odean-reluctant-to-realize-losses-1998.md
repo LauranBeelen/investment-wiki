@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, individual-investors, behaviour, disposition-effect, loss-aversion, tax-loss-selling, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Are Investors Reluctant to Realize Their Losses?
@@ -113,8 +113,7 @@ Average return in excess of the CRSP value-weighted index after the sale date, 1
 - **Later returns.** Buy-and-hold returns in excess of the index, each sale weighted equally. The p-values come from 1,000 bootstrap draws of replacement shares of the same size decile and book-to-market quintile (pp. 17–18). Two-year returns are not calculated for sales in 1993 (p. 16).
 - **Price and return partitions.** Table VII splits shares at $10 and $25 and by size of gain or loss. In its twelve cells PGR exceeds PLR in eleven (p. 19; this page's reading).
 
-## Limits
-
+## Limits and open questions
 - **One broker, one country, one period.** Customers of a US discount broker, 1987 to 1993. Odean says it would be illuminating to repeat the study with institutional and retail-broker data (p. 22).
 - **Survivorship.** Closed accounts are not replaced, so the data may have "some survivorship bias in favor of more successful investors" (p. 6).
 - **Taxable and tax-exempt accounts cannot be told apart.** About 20% of the broker's accounts were IRA or Keogh accounts (p. 6).

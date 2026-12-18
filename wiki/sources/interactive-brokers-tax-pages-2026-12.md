@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [broker, tax, withholding-tax, dividends, united-states]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Interactive Brokers pages on tax for non-US persons: the W-8BEN, US tax withheld on dividends, tax forms and reports (December 2026)
@@ -143,8 +143,7 @@ Nothing here contradicts the wiki's other sources. The comparison is this page's
 
 On interest the two do not contradict each other. The federal sheet gives the rate of American law and the relief by the agreement; the broker says what it withholds and gives no reason.
 
-## Limits
-
+## Limits and open questions
 - **No dates.** The pages are reference pages that change without notice. Their examples are from 2018, the rate for partnerships is dated 2018 and the table of rates is headed 2012.
 - **A broker's summary of American law.** The 30 percent, the validity of the form and the forms themselves are American rules as the broker reports them. No American source was read.
 - **Not tax advice, and not the contract.** The pages say the first themselves. The customer agreement was not captured.

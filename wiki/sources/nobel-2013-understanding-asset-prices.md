@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, survey, asset-pricing, market-efficiency, return-predictability, value-premium, momentum, behavioural-finance, index-funds, housing, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Understanding Asset Prices: Scientific Background on the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2013
@@ -210,8 +210,7 @@ The CAPM says a stock's expected return depends only on its beta, its co-movemen
 - **Robustness.** The survey reports challenges that were published: the stationarity critique of Shiller's test (p. 18), small-sample bias in predictive regressions (p. 20), Roll's critique that the true market portfolio cannot be observed (p. 40), and estimation error in betas (p. 39). It does not discuss data mining across the many anomalies, survivorship in samples of funds, or whether results held up after publication (this page's reading).
 - **Reference list.** About 220 entries dated 1894 to 2013 (pp. 48–58) (this page's count). Some are not cited in the text, among them Fama (1998), *Market efficiency, long-term returns, and behavioral finance* (p. 52), and Cowles (1933), *Can stock market forecasters forecast?* (p. 51).
 
-## Limits
-
+## Limits and open questions
 - **Second-hand, and without sizes.** Every finding is the committee's one-line account of someone else's paper. There is no figure for the value, size or momentum premium, for how far funds lag, or for trading costs.
 - **No test of chart methods.** The words technical analysis and chart do not occur. What the survey holds on trading from past prices is the early serial-correlation, runs and filter tests and the momentum result at 3 to 12 months (pp. 12–13, 43). It says nothing on moving averages, chart patterns or trading within the day (this page's reading).
 - **Costs are named and never measured.** Trading costs carry the conclusion on short-term predictability (pp. 13, 16, 44). The paper does not say whether the value and momentum results survive costs. Taxes are not mentioned.

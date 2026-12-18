@@ -80,8 +80,7 @@ S&P 500 cash index against its 200-day simple moving average, 1961 to October 20
 - "I never look at or pay any attention to the 50, 100, or 200 period moving averages", and he stops reading when someone discusses a touch, crossing or slope of one (para. 19).
 - He says the post examined only two averages on two indexes, and that "the results are not crystal clear" (para. 18).
 
-## Limits
-
+## Limits and open questions
 - **Not significant is not the same as no effect.** The table shows 11.0% against 2.1%. A p-value of 0.39 says the data cannot rule out chance; it does not show the difference is zero. He half-concedes this (para. 14).
 - **Volatility is ignored.** The standard deviation is 12.3% above the average and 22.2% below. Someone who uses the average to avoid turbulent periods, not to predict returns, is making a claim this post does not test.
 - **The fading is asserted.** No table for the last one or two decades.

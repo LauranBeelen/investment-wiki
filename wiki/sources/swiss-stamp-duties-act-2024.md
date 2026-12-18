@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [switzerland, tax, stamp-duty, brokers, options, official]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Swiss Federal Act on Stamp Duties (StG, SR 641.10), version of 1 January 2024
@@ -169,8 +169,7 @@ Nothing in the act contradicts the circular. The comparison is this page's.
 | Options | Not named, neither as taxable nor as excepted (paras. 103 and 126) | Names trading in options among the exceptions ([[estv-circular-12-transfer-duty-2011\|ESTV circular 12]], para. 25) |
 | Foreign broker as counterparty | "ausländischer Börsenagent", without a definition (para. 165) | Defines a recognised foreign broker ([[estv-circular-12-transfer-duty-2011\|ESTV circular 12]], para. 21) |
 
-## Limits
-
+## Limits and open questions
 - **One version.** The text is as of 1 January 2024. Fedlex listed no newer consolidated version on 9 December 2026. A change passed since and not yet in force is not in it.
 - **The statute alone.** The ordinance on stamp duties, which a footnote names (para. 180), was not read. Neither were the Banking Act, the Collective Investment Schemes Act and the Financial Market Infrastructure Act, whose terms the act borrows.
 - **Rules, not practice.** How the administration applies the act is in its circulars. No court decision was read.

@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, derivatives, options, black-scholes, financial-crisis, housing, mortgages, bonds, cash, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 2008
@@ -139,8 +139,7 @@ The longest passage is on derivatives (pp. 15–20). He calls them dangerous, be
 - The 100-year put is a thought experiment. The volatility, interest rate and dividend yield behind the $2.5 million are not stated, and the 1% and the 50% are his assumptions (p. 19). His arithmetic holds: $2.5 million at 0.7% for 100 years is $5.0 million, and $2.5 million growing to $1 billion is 6.2% a year (this page's arithmetic).
 - The tables on pp. 1 and 14, and the fractions, were read from the PDF.
 
-## Limits
-
+## Limits and open questions
 - **American, in US dollars.** Swiss Re appears only as a holding: 3.2% of the company, cost $773 million, worth $530 million at the end of 2008 (p. 14). Nothing else bears on Switzerland.
 - **Dated February 2009.** The letter cannot say how the puts or the credit contracts ended.
 - **The seller's own case.** He argues that his own liability is overstated and offers no other formula (p. 20). That each contract was mispriced is his judgement, without figures (p. 17).

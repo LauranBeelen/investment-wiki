@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, working-paper, day-trading, taiwan, transaction-costs, performance-persistence, individual-investors, trading]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Cross-Section of Speculator Skill: Evidence from Day Trading
@@ -162,8 +162,7 @@ Its own data are Taiwanese only. It reports other studies without re-analysing t
 - **Robustness the authors report.** Other commission rates (p. 12). The Sharpe ratio in place of the profit dummy as the thing predicted, and cut-offs other than NT$600,000 (p. 21). No figures are shown for any of these.
 - **Figures.** Monthly day trading and other trading in NT$ (p. 36), a diagram of which part of a trade counts as intraday (p. 37) and order aggressiveness by profit group (p. 38).
 
-## Limits
-
+## Limits and open questions
 - **Taiwan, 1992 to 2006.** The paper makes no claim about any other market. The exchange took limit orders only, matched them in batches once or twice every 90 seconds, and capped daily price moves at 7% until 2002 (p. 9). Dealers were not active providers of liquidity (p. 11). Individuals and corporations could sell short; dealers, mutual funds and foreign investors could not (pp. 10–11). There was Saturday trading for most of the period (p. 9).
 - **The costs are Taiwan's.** A 0.3% tax on every sale is three-quarters of the 40 basis points deducted for a round trip (p. 29, this page's arithmetic). The paper does not estimate how the shares of winners and losers would change under other costs (this page's reading).
 - **Nothing bears on Switzerland.** The United States appears only in the studies it cites and in two remarks that compare market rules (pp. 11 and 24).

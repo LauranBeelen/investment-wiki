@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [transcript, interview, technical-analysis, chart-patterns, futures, discretionary, trade-management, position-sizing, trading]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # Trading For A Living (With Peter Brandt)
@@ -156,8 +156,7 @@ Crypto is outside the wiki's scope, so these claims stay on this page.
 
 - Train for something that earns a living, stay out of debt apart from a house or a car, carry no balance on a credit card and know where the money goes. "Work to live don't live to work" (2:10:35–2:14:18).
 
-## Limits
-
+## Limits and open questions
 - **Nothing is shown.** No statement, record or chart appears. His good years, his share of losing trades and the 10% to 15% of trades that carry the result are his own figures.
 - **Unverified record.** Figures for his long-term return are published elsewhere; see [[source-suggestions-2026-12]]. None comes from this source.
 - **Rules withheld.** The grid for his entry distance and the moving-average exit are not given, and finding the pattern is his judgment. The method cannot be tested from this source.

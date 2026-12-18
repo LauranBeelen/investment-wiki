@@ -45,7 +45,7 @@ Body, in this order:
 - `## Summary` — two or three paragraphs in your own words.
 - `## Key claims` — grouped under `###` subheadings. Each bullet is one claim and ends with its locator in parentheses, bare, e.g. `(p. 12)` or `(pp. 12–14)` (en dash). N is the number in the capture's `[p. N]` line, NOT the number printed on the page. Give the sample, country and period inside the claim when it is a number ("US households at one discount broker, 1991 to 1996"). Use small tables where the source has key figures.
 - `## Evidence and method` — data, sample size, period, country, how returns or effects are measured, what the main tables show, robustness checks, each with locators.
-- `## Limits` — what the source does not show; country and period; whether it assumes the United States; what is dated; survivorship or selection issues the authors name; anything the text extraction garbled. If nothing bears on Switzerland, say so in one line; if something does (Swiss data, Swiss figures), record it precisely with locators in Key claims.
+- `## Limits and open questions` (the template's heading; the brief of 17 December said `## Limits`, and the pages were renamed on 18 December) — what the source does not show; country and period; whether it assumes the United States; what is dated; survivorship or selection issues the authors name; anything the text extraction garbled. If nothing bears on Switzerland, say so in one line; if something does (Swiss data, Swiss figures), record it precisely with locators in Key claims.
 - `## Feeds into` followed by a blank line and the single line `- Not yet on any page: filed in the batch of 2026-12-17.`
 
 ## Rules that matter

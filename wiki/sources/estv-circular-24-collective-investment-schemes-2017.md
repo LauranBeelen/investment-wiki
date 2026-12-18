@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, funds, etf, withholding-tax, stamp-duty, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Swiss Federal Tax Administration, circular no. 24: collective investment schemes under the withholding tax and the stamp duties (2017)
@@ -138,8 +138,7 @@ This section is this page's reading.
 
 No conflict with any source in the wiki.
 
-## Limits
-
+## Limits and open questions
 - **Guidance, not law.** The circular states the administration's practice. No court decision was read. The Withholding Tax Act was read afterwards, in part, and nothing in the parts read contradicts the circular; the comparison is on [[swiss-withholding-tax-act-2025]].
 - **Dated November 2017.** It was on the list of circulars on 10 December 2026, which shows it has not been withdrawn. The treaty tables are as at 1 January 2017 and the list of countries is the one printed in 2017. The file the list page offers separately as annex V is the same list in French, created in November 2017; no later list was found.
 - **Written for fund managers.** Most of it tells those who run a fund how to book, declare and report. What an investor has to do is mostly outside it.

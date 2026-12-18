@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, talk, faber, cambria, cape, valuation, bubbles, country-selection, home-bias, trend-following, market-cap-weighting, dividends, hedge-fund-filings, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # How to Spot Bubbles, Avoid Market Crashes & Earn Big Returns
@@ -89,8 +89,7 @@ A talk and not a study. He names Shiller for the US series, his book *Global Val
 
 Slips: out-performance where the context is the opposite (40:04). The 4% and 5% forecasts are not reconciled. The captions hold six marks for inaudible words.
 
-## Limits
-
+## Limits and open questions
 - **A seller's own tests.** These are rules run on past data, not results of his funds or of their buyers. No fund return and no fee is stated.
 - **Short and overlapping samples.** The country series is about 30 years long, so ten-year periods overlap heavily (this page's reading).
 - **From memory.** Many figures carry *I think* or *maybe*.

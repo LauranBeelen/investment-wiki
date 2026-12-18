@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, fibonacci, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # Testing Fibonaccis (1/2)
@@ -91,8 +91,7 @@ Across about 83,000 pullbacks that stayed within the move before them, the avera
 - The histograms for this subset look like the earlier ones (charts after paras. 15 and 16).
 - He closes by calling this "an objective view of what retracement ratios really look like in the market" (para. 18).
 
-## Limits
-
+## Limits and open questions
 - **No statistical test.** The argument is that the tables and histograms show nothing. Nothing measures whether any bump is larger than chance would give.
 - **Small groups are lumpy.** With 858 currency swings and 1,215 random ones, the histograms have bumps, the random one included. A reader could point to a bump near a favoured ratio; the post does not address this.
 - **Dominated by stocks.** 94% of the swings are stocks.

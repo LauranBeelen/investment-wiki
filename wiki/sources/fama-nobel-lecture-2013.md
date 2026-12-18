@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, lecture, asset-pricing, market-efficiency, joint-hypothesis, return-predictability, bubbles, three-factor-model, value-premium, momentum, active-management, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Two Pillars of Asset Pricing
@@ -113,8 +113,7 @@ His two checks of well-known warnings, in his figures (p. 13):
 - **Inflation and interest rates.** US Treasury bill rates of one, three and six months moved about one for one with later inflation in 1953 to 1971 (p. 6). Forward interest rates and forward exchange rates say more about risk premiums than about future rates (p. 8).
 - **Figures checked.** The numbers on pp. 4 and 10–13 were read on the PDF pages and match the capture. The lecture has no tables.
 
-## Limits
-
+## Limits and open questions
 - **His own account of a debate in which he is one side.** The behavioural view appears only as he describes it.
 - **No magnitudes.** Nothing on the size of the size, value or momentum premium, on costs, or on what any pattern earned after it was published.
 - **Nothing measured on mutual funds.** The one sentence on active management cites studies and reports none of their results.

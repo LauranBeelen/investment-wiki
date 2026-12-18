@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [article, active-management, index-funds, costs, performance-measurement]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Arithmetic of Active Management
@@ -72,8 +72,7 @@ A deductive argument from definitions. No data, no sample and no period.
 - The opening quotations are examples of what the article argues against. Two are from Forbes of 3 September 1990 (para. 24).
 - Two simplifications are stated in footnotes. Mergers, new listings and reinvested dividends are ignored, and Sharpe says they do not change the principle (para. 26). Passive managers are assumed to buy before the period and hold until after it: "When passive managers do buy or sell, they may have to trade with active managers" who provide liquidity "(at a price)" (para. 27).
 
-## Limits
-
+## Limits and open questions
 - **The size of the gap is not given.** The article says active costs more and gives no number for costs or for the shortfall.
 - **It is about the average dollar.** It says nothing on whether skill exists, how many managers win or whether winners can be picked in advance.
 - **The second footnote is the open door.** The proof assumes passive investors do not trade during the period. Where they must trade, because indexes change and shares are issued or bought back, the equality before costs need not hold exactly. The article notes the assumption and goes no further. A published reply that argues from this point is listed on [[source-suggestions-2026-12]] and has not been read.

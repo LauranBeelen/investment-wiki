@@ -211,8 +211,7 @@ From the UK company's page of other fees, as captured on 9 December 2026. Added 
 - **The dollar rate.** 3.38% in the text and 3.390% in the table (paras. 2489 and 2522).
 - **Order types the simulator lacks.** The support answer and the glossary give different lists (paras. 3206 and 3272).
 
-## Limits
-
+## Limits and open questions
 - **Web pages, not contracts.** The customer agreements and the full fee disclosures were not captured.
 - **One day.** Everything is as of 9 December 2026. Rates, prices and policies change.
 - **Thirty pages of a very large site.** Commissions for options, futures, bonds and mutual funds were not captured. Of the order type catalogue, nine sections were.

@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, moving-averages, mean-reversion, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # Death and golden crosses: a deeper look
@@ -72,8 +72,7 @@ Average return of the Dow after the number of trading days shown, 8 July 1925 to
 - Market data is noisy. The question for any result is how sure one can be that it is not luck (para. 11).
 - A p-value is the probability of seeing a result at least as extreme by chance alone. Without one, "X was up Y% of the time after the event" means little (para. 12).
 
-## Limits
-
+## Limits and open questions
 - **No significance figures for the Dow.** The reader is told the differences are not significant.
 - **The stock sample is undescribed.** Which 100 stocks, how they were chosen and whether companies that later failed are included is not stated.
 - **The table's labels are ambiguous.** "Buy" and "sell" are not tied to the two crosses in the table itself.

@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, lecture, options, derivatives, put-call-parity, black-scholes, implied-volatility, vix, volatility, behavioural-finance, housing, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 17. Options Markets
@@ -225,8 +225,7 @@ Where the figures come from:
 | First oil crisis, 1974 | memory or the chart's labels | 1:06:44 |
 | Home price options launched in 2006 | memory, of his own project | 1:09:55 |
 
-## Limits
-
+## Limits and open questions
 - **Spoken, with slips.** Some are corrected by the captioner in brackets: put said for call (30:55, 34:35–35:08) and option price said for share price (37:16). Others stand:
   - The Black-Scholes formula is dated to the late or the early 1970s and called a response to the founding of the CBOE (51:20, 58:00). The [[options]] page holds a written source that gives a different sequence: trading on the exchange began one month before the formula was published.
   - The mathematics is first called the calculus of variations and then stochastic calculus (52:32–53:04).

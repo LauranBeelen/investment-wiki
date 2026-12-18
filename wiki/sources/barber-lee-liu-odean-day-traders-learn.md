@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, working-paper, day-trading, taiwan, transaction-costs, behaviour, overconfidence, individual-investors, trading]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Do Day Traders Rationally Learn About Their Ability?
@@ -178,8 +178,7 @@ Its own data are Taiwanese only. It reports other studies without re-analysing t
 - **Trend in day trading.** A chart of the number of individual day traders and of day trading as a share of volume, as 12-month moving averages (p. 30).
 - **No robustness section.** The draft reports no alternative cost assumptions or definitions (this page's reading).
 
-## Limits
-
+## Limits and open questions
 - **Taiwan, 1992 to 2006.** The paper makes no claim about any other market. The exchange took limit orders only and matched them in batches once or twice every 90 seconds (p. 8). Dealers were not active providers of liquidity, and individuals could sell short where dealers, mutual funds and foreign investors could not (p. 10).
 - **The costs are Taiwan's.** The after-cost loss of 23.9 basis points a day sits 16.9 below the before-cost loss of 7.0 (p. 27, this page's arithmetic). Most of the deduction is the 0.3% tax on sales (p. 26). The paper does not estimate what the after-cost figures would be under other costs; the before-cost loss of 7.0 does not depend on them (p. 27, this page's reading).
 - **Nothing bears on Switzerland.** The United States appears only in the studies it cites.

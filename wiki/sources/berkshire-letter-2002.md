@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, derivatives, counterparty-risk, leverage, market-bubbles, junk-bonds, mutual-funds, fees, corporate-governance, accounting, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 2002
@@ -107,8 +107,7 @@ General Re Securities is a dealer that came with the purchase of General Re. Ber
 - The fund section reasons from how boards are chosen and paid (pp. 16–17). It shows no fees and no returns. The view on share prices names no valuation measure.
 - The tables on pp. 1 and 6 were read from the PDF.
 
-## Limits
-
+## Limits and open questions
 - **American, in US dollars, and dated February 2003.** Laws, regulators, funds, prices and interest rates are of that place and date. Nothing bears on Switzerland.
 - **One side of the derivatives question.** The benefits get a few sentences and no figures (p. 13). His dangers concern long contracts without collateral between dealers and companies. He does not discuss listed options or a private investor's use of them (this page's reading).
 - **His own trades are not described** (p. 13). No issuers, yields or results are given for the junk bonds, and Berkshire's cash total is not in the letter.

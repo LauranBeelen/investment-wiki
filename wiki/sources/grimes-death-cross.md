@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, moving-averages, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Death cross: omen or not?
@@ -73,8 +73,7 @@ Average return of the Russell 2000 after the number of trading days shown (table
 - A few hand-picked charts can "show" that the crosses work. Traditional technical analysis is visual, not quantitative, which makes it prone to this (para. 16).
 - Conclusion: "there does not appear to be any reason to focus on this event", and it has "no long-term significance" (para. 16).
 
-## Limits
-
+## Limits and open questions
 - **Nineteen events.** One large fall, such as 2008, can move a 19-event average. He does not show the events.
 - **"Significant" is asserted.** No test statistic is given for the one positive finding.
 - **Small inconsistencies.** 6,613 days in the text against 6,552 in the tables, and 90 days against 125.

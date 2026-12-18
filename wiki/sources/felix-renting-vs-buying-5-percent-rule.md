@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-17
 tags: [transcript, housing, rent-vs-buy, mortgage, canada, personal-finance]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Renting vs. Buying a Home: The 5% Rule
@@ -80,8 +80,7 @@ He takes long-run returns from a named yearbook, lowers the figure for shares to
 - Property tax and maintenance are round figures with no source. He says so for maintenance (02:06).
 - The description lists three articles by his firm on the same subject. They are not captured.
 
-## Limits
-
+## Limits and open questions
 - **The rise in value of the borrowed part is left out.** The rule sets the home's expected rise, 3% a year, against the owner's own money only. On the borrowed 80% it counts the interest, also 3%, and no rise in value, although the owner keeps the whole home's gain. With that gain counted, his own inputs give a cost of debt of nothing and a total near 2.7% of the home's value, not 5%: 1% tax, 1% maintenance, and 3.57% on the fifth that is the owner's money (this page's arithmetic). The same step is in Yang's version and is worked through on [[housing-as-an-investment]]. Felix does not discuss it.
 - **Costs left out.** Insurance, and the costs of buying and selling. Both would raise the owner's side.
 - **Rent is treated as it stands today.** Rising rents are not discussed.

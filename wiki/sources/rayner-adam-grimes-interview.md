@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [transcript, interview, technical-analysis, discretionary, day-trading, trade-management, trading]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # The Art And Science Of Technical Analysis (With Adam Grimes)
@@ -144,8 +144,7 @@ Recorded because it is the conflict of interest. The description is his own.
 - He received death threats after correctly calling, by his account, the top of the gold market (2:00:57).
 - A failure test at an all-time high in the US stock indexes is, in his view, at least a signal to take profits on long positions held for a while (49:38–50:09).
 
-## Limits
-
+## Limits and open questions
 - **Nothing is shown.** The tests he cites are described in a sentence or two each, with no sample, period, market or method. The trade sort has a rough count and no result figures.
 - **Unverified record.** His win rate, his institutional work, the hedge fund clients and the gold call are his own statements. He says his trades are recorded publicly (1:35:20); this source does not show them.
 - **No rules.** By his own account the patterns and the trailing stop cannot be reduced to rules, so nothing here can become a strategy page with a test.

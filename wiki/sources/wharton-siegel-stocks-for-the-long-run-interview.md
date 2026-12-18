@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, interview, siegel, stocks-for-the-long-run, long-run-returns, real-interest-rates, bonds, tips, cape, valuation, value-premium, factor-investing, asset-allocation, inflation, federal-reserve, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Wharton Professor Jeremy Siegel on "Stocks for the Long Run" Book, Plus Current Market Conditions
@@ -78,8 +78,7 @@ He calls the CAPE ratio too bearish and puts the fair price-earnings ratio at 20
 
 An interview and not a study. Siegel speaks from memory about a book the wiki does not hold, and the capture has no table or chart. The interviewer calls the other man Professor (00:04). A passage is given to Siegel where the speaker refers to his own book, article or data. The audience's questions are mostly missing.
 
-## Limits
-
+## Limits and open questions
 - **An author on his own thesis.** Nobody argues the other side, and nothing is tested.
 - **Figures through automatic captions.** Every number above is as the captions give it, and none was checked against the book. The most doubtful: 6.7% beside 6.5%, 150 years beside 200, the money supply figure, which has no unit, and the 120 years for South Africa.
 - **Dated.** Views of September 2022, uploaded five months later under a title that says current.

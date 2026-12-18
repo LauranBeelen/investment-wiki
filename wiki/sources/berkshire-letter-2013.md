@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, index-funds, value-investing, intrinsic-value, insurance-float, costs, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 2013
@@ -274,8 +274,7 @@ This is a letter, not a study. It reports a company's figures and then argues fr
 - **The cost argument.** It is made by analogy with farmland and carries no data (p. 19).
 - **Active managers.** That most of them failed to beat the S&P 500 in 2013 is stated without a source, and the results of Berkshire's own two managers are given without figures (p. 4).
 
-## Limits
-
+## Limits and open questions
 - **It shows what he thinks, not that it works.** Nothing in the letter measures what the non-professional's course has returned, after costs or otherwise (p. 19).
 - **Two stories, chosen afterwards.** Both properties were bought from public agencies selling the assets of failed lenders after a crash, and both worked. He gives no private purchase that failed (this page's reading) (pp. 16–17).
 - **Borrowed expertise.** The lesson that no expertise is needed sits beside a son who farms and a partner who manages property for a living (this page's reading) (pp. 16–17).

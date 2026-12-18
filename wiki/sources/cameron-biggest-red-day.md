@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-09
 tags: [transcript, day-trading, creator, courses, position-sizing, behaviour, trading]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Biggest Red Day of My Career (to date) -$65k | Ross's Trade Recap
@@ -144,8 +144,7 @@ None beyond his own account. The profit figures and the chart are on a screen th
 
 The video is still useful as a record of a kind the wiki otherwise lacks: a seller of trading courses describing, on the day, how his own rules failed. That is testimony about one day, from the person with the most reason to explain it kindly.
 
-## Limits
-
+## Limits and open questions
 - **Unverified, and from memory.** See above.
 - **One day.** It shows that his limits failed on this day and, by his own statement, on days in 2020. It does not show how often.
 - **The diagnosis protects the method.** The loss is put down to emotion and a cold market, and the strategy is declared sound. No evidence is offered for that split, and "hot" and "cold" are named after the fact.

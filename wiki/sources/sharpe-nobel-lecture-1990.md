@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, prize-lecture, capm, beta, risk, market-portfolio, diversification, short-selling, index-futures, portfolio-theory]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Capital Asset Prices with and without Negative Holdings
@@ -160,8 +160,7 @@ The left column is on p. 11 and the right on p. 18.
 - The view that the departures may be small rests on reasoning about how risk tolerance is spread among wealthy investors (p. 16). No calculation or example is given.
 - The only market figure is the futures margin of 10% to 20% (p. 19).
 
-## Limits
-
+## Limits and open questions
 - **Theory, by its author.** Nothing is measured. No return, no beta and no country's market appears.
 - **The evidence is left out.** The lecture says the model has been tested and does not say what the tests found (p. 2). What the wiki holds on that is on [[nobel-2013-understanding-asset-prices]] and [[fama-nobel-lecture-2013]].
 - **Beta here is a belief about the future.** The lecture does not say how to estimate it, or how well a beta taken from past prices stands in for it (this page's reading of p. 8).

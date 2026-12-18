@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, withholding-tax, tax-treaties, foreign-tax-credit, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # DA-M: leaflet of the Swiss Federal Tax Administration on the credit for foreign taxes at source, version of October 2020
@@ -187,8 +187,7 @@ This section is this page's reading and not a statement in the source.
 - **The timetable.** Application to the canton of residence, at the earliest after the tax period, within three years: the same as in the ordinance and as for the refund of the Swiss withholding tax ([[swiss-foreign-tax-credit-ordinance-2024|Foreign Tax Credit Ordinance 2024]], paras. 72 and 78–79; [[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], paras. 178 and 191).
 - **The wiki's earlier reading.** Before this leaflet was read, the wiki recorded as its own reading of the ordinance that the credit falls short where debt interest is set against the income. The example shows that from the administration's own figures.
 
-## Limits
-
+## Limits and open questions
 - **Guidance, not law.** The leaflet is the administration's summary of the ordinance. Where the two differ, the ordinance governs.
 - **October 2020.** It was written before the ordinance's amendment in force since 1 January 2024. The tax administration still listed it on 10 December 2026, with a date in October 2023.
 - **An invented example.** K's figures are chosen for the illustration, and the rates of 5, 5 and 8 percent are given and not derived. The example shows the method and not a typical result.

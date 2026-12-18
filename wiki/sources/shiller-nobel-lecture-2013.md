@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, prize-lecture, market-efficiency, excess-volatility, bubbles, behavioural-finance, housing, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Speculative Asset Prices
@@ -110,8 +110,7 @@ Homes are his second case. With Karl Case he built a repeat-sales index because 
 - **Figure 4** (p. 22), read in the PDF. Two US home price indices after inflation, 1987 = 100. The repeat-sales index dips into the low 90s in the mid-1990s, peaks near 170 around 2006 and is back near 100 where the line ends. The Census index of new homes stays between roughly 85 and 115. These are read off the chart and approximate. On this chart the repeat-sales index ends about where it began in 1987 (this page's reading).
 - **Critics he names.** Marsh and Merton and Kleidon on the volatility tests, and the objection that the dividend trend was not known in advance (pp. 9, 12). He writes: "I must leave it to a broader professional consensus what is the outcome of this debate." (p. 9) A footnote records that the Campbell and Ammer results have been criticised and defended (p. 15).
 
-## Limits
-
+## Limits and open questions
 - **No valuation ratio.** The cyclically adjusted price-earnings ratio does not appear, nor any price-earnings ratio, nor any table of what valuation predicted over which horizon. The only trace is a paper of 1988 with Campbell on prices and earnings in the reference list (p. 36).
 - **Nothing on timing.** He rejects the idea that there is never a better or worse time to buy, and offers no rule and no forecast.
 - **No long-run home price series.** Figure 4 covers 1987 to 2013. The claim about the last century is one sentence with a reference to his own book.

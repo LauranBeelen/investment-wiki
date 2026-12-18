@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, interview, bogle, vanguard, index-funds, costs, etf, asset-allocation, fund-industry, investor-behaviour, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Jack Bogle on Index Funds, Vanguard, and Investing Advice
@@ -79,8 +79,7 @@ His advice: buy a broad or a balanced index fund, keep adding, never trade and d
 
 An interview and not a study, with no document or data shown. Bogle argues from compound interest and his own career. The interviewer supplies Vanguard's $3.5 trillion under management and 16,000 employees (39:07–39:38).
 
-## Limits
-
+## Limits and open questions
 - **An advocate,** questioned by an admirer. No figure is sourced or tested. The lawyer's $900,000 is one anecdote in dollars before inflation (this page's reading). The captions give "30 trillion dollars" of shares changing hands with no clear period (29:53).
 - **Not said.** Nothing on shares outside the United States: companies "around the world" appear only in a question (12:32), and his own terms are "corporate America" (12:01) and the S&P 500 or total stock market (21:59). Nothing on rebalancing, or on what could go wrong if index funds grew very large. The risks he names are to society: division, war and disease (24:06–24:40).
 - **United States, 2016.** Social Security, the 401(k) and the IRA are American. Nothing bears on Switzerland.

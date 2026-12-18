@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [article, valuation, cape, price-earnings-ratio, return-predictability, bubbles, interest-rates, inflation, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Stock Market Valuation and the Macroeconomy
@@ -75,8 +75,7 @@ Lansing fits the ratio to four macroeconomic series, which account for 70% of it
 - **Regression.** One paragraph (para. 20). No coefficients, standard errors or start date, and no out-of-sample test.
 - **Figures.** Opened on 2026-12-17 from the addresses in the capture; readings are approximate (this page's reading). In Figure 4 the fitted line starts about 1966 and misses widely before 1990: near zero around 1981, when the ratio was near 8, and above 20 in the mid-1980s, when it was between 10 and 15 (at para. 22).
 
-## Limits
-
+## Limits and open questions
 - **The return prediction is second-hand:** two sentences, no figures (para. 6).
 - **A fit, not a test.** The model explains the ratio after the fact. Its inputs are estimates, and a two-sided estimate draws on data from after each date (unsourced). The text does not discuss the misses its chart shows.
 - **Claims that rest on charts:** the five run-ups (para. 8), the trends in r-star and potential growth (para. 14), the link between five-year changes, given without a coefficient (para. 16), and the quality of the fit (para. 21). The average of 16.8 is in the chart alone (at para. 9); every other figure here is in the text.

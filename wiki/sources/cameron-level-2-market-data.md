@@ -147,8 +147,7 @@ The recordings are his own, taken "at some point over the last few months" (28:0
 
 None beyond demonstration. The recordings show his screen while he narrates, and the captions carry only the narration. The five trades were chosen by him and all end in profit. No count of trades, no losing example and no test of any signal is given. The statement about what "statistically" follows a large sell order has no numbers behind it. The description of market structure cites no rule, exchange document or study.
 
-## Limits
-
+## Limits and open questions
 - **One seller, ten years ago.** The video is from December 2016. Fees, routes, halt rules and broker practice may all have changed, and no source in the wiki says how. Nothing here describes the owner's broker or any European exchange.
 - **Loose terms.** He uses "market maker", "ECN" and "route" for the same column of the display, and calls ARCA, NASDAQ and "Edge" his "top three market makers" (18:45). Exchanges, trading networks and market-making firms are different things (unsourced), so his description cannot be taken as a map of how the market is organised.
 - **A displayed order is not a trade.** His signals are large orders that have not yet traded. In his own recording the large buy order moves from price to price (34:26–34:57). He does not raise the possibility that such an order is withdrawn before it trades, or placed in order to be seen.

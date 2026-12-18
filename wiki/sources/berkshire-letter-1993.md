@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, risk, diversification, beta, index-funds, value-investing, taxes, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 1993
@@ -98,8 +98,7 @@ A letter: argument, examples and one worked illustration, with no sample and no 
 - Berkshire's figures are the company's own. The audited statements are not in the capture (para. 28).
 - On beta he names no author and no study and gives no beta for any share (paras. 85–98).
 
-## Limits
-
+## Limits and open questions
 - **Nothing is measured.** That concentration lowers risk and that an index fund beats most professionals are stated, not shown.
 - **His target is beta.** He does not mention the variance of a whole portfolio or how holdings move together (this page's reading).
 - **Hindsight.** The examples are Berkshire's winners. He says "every investor will make mistakes" (para. 99) and counts none, and he offers no way to tell in advance which kind of investor one is (this page's reading).

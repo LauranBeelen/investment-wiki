@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, lecture, damodaran, valuation, discounted-cash-flow, intrinsic-value, pricing, growth-companies, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Valuation in Four Lessons | Aswath Damodaran | Talks at Google
@@ -100,8 +100,7 @@ Figures are as he speaks them. Many were on slides the capture does not hold.
 - **Captions.** His name is misspelt Domodaran, and questioners are labelled AUDIENCE only. Slips include "existing essence" for existing assets (18:08) and "175 billion users", put right in speech to 1.75 billion (48:48–49:19).
 - **Slides.** He points at them: "look at the correlation" (48:18). The Apple distribution, the per-user figures and every number for 3M, his example of a mature company (27:29), stood there. The correlations come with no sample, date or coefficient.
 
-## Limits
-
+## Limits and open questions
 - **Dated and unsourced.** Prices and company figures are those of early 2015 or before.
 - **His own examples.** The one outcome he reports is Apple, a success.
 - **A framework and not a procedure.** He gives no formula and no method for choosing the discount rate or the value at the end. Margin of safety is not discussed.

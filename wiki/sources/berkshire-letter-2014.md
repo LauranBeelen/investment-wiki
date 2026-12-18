@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, munger, berkshire-hathaway, risk, volatility, bonds, cash, leverage, fees, market-timing, index-funds, conglomerate, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 2014
@@ -92,8 +92,7 @@ In two anniversary essays Buffett calls his purchase of Berkshire a mistake, def
 - The case for shares rests on one country and one 50-year period. He gives the dollar's loss of purchasing power and no return for Treasury bills or bonds, so the interest they paid is left out (p. 17; this page's reading).
 - The 11,196%, at 13 cents kept per dollar, is about 14.7 times in purchasing power, or 5.5% a year before tax and costs (this page's arithmetic).
 
-## Limits
-
+## Limits and open questions
 - **American, in US dollars.** He puts his American birth down to "dumb luck" (p. 5) and calls a bet on US prosperity "very close to a sure thing" (p. 6). Nothing bears on Switzerland.
 - **Dated February 2015.** What happened afterwards is not in it.
 - **One man on his own company,** with his partner. He chooses which mistakes to tell, and no outside view appears.

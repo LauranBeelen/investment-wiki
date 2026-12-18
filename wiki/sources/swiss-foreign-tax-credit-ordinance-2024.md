@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Swiss ordinance on crediting foreign taxes at source (SR 672.201), version of 1 January 2024
@@ -166,8 +166,7 @@ The ordinance borrows its procedure from the Withholding Tax Act: the duty to in
 
 On the deduction, the ordinance and the Federal Act on Direct Federal Tax use different words. The act's deduction is for tax that can be neither reclaimed nor credited. The ordinance gives a deduction to a person who does not apply for the credit as well. Whether a private investor can choose the deduction although a credit would be available is a question between the two texts that neither answers in so many words.
 
-## Limits
-
+## Limits and open questions
 - **One version.** The text is as of 1 January 2024. Fedlex listed no newer consolidated version on 10 December 2026. A change passed since and not yet in force is not in it.
 - **The Federal Council's ordinance alone.** The Federal Department of Finance's own ordinance on the same subject, which Fedlex lists as SR 672.201.1 and to which Art. 24 points for the procedure, was not read. Neither was the federal act on which the ordinance rests.
 - **Federal rules.** The canton's form, its tariff if it has one, and how its office handles an application are not in the ordinance.

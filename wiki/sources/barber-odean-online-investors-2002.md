@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, individual-investors, behaviour, overconfidence, online-trading, turnover, trading-costs, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Online Investors: Do the Slow Die First?
@@ -89,8 +89,7 @@ Mean annual turnover, same households, 1991 to 1996 (p. 21):
 - **Benchmarks.** The market index, the household's own start-of-year portfolio, and CAPM and Fama-French intercepts (pp. 13–14). The second is the authors' "primary measure" of what trading cost (p. 14).
 - **Left out of the main results.** Exact trade dates and trades opened and closed within a month. Counting them would add about 10 basis points a year before the switch and take off 25 after (p. 12). Net of costs and against the market, those round trips earned 1.8% each before the switch and 1.2% after, and made up 0.3% and 1.1% of holdings a month (p. 30). The authors say this need not show skill (p. 31).
 
-## Limits
-
+## Limits and open questions
 - **Cause not shown.** Switchers might have traded more anyway; the authors are "unable to dismiss this possibility", and cite a study in which retirement-account turnover rose 50% where web access was added (p. 21).
 - **Fun.** "We cannot rule out" rational investors who trade for entertainment (p. 26).
 - **Selection.** Early adopters were probably more overconfident than other investors (p. 8). Accounts that did not hold stocks for all 72 months are absent (p. 9).

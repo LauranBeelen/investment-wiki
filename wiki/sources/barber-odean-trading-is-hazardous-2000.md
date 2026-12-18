@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, individual-investors, trading-costs, turnover, overconfidence, behaviour, index-funds, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors
@@ -194,8 +194,7 @@ The paper uses four measures (pp. 11–12):
 - **Main tables.** Trades and costs (p. 7); the full sample (p. 15); groups by portfolio size (p. 16); the distribution across households (p. 19); groups by turnover (p. 21); taxable against tax-deferred accounts (p. 25). A bar chart shows returns and turnover by group (p. 3).
 - **Checks.** Falling against rising months (p. 17). Five groups by portfolio size (pp. 17–18). Taxable against retirement accounts (pp. 24–26). A momentum factor (pp. 22–23). Households with at least half their net worth at the broker (p. 27). The exact timing of trades (pp. 29–30). Trades within a month (pp. 31–32).
 
-## Limits
-
+## Limits and open questions
 - **One broker, one country, six years.** All households are customers of one unnamed US discount broker, and the returns cover February 1991 to January 1997. The market returned about 18% a year over that period (p. 17). The paper assumes the United States throughout: US shares, US retirement accounts and US tax rules. Nothing bears on Switzerland.
 - **Underperformance, not losses.** The average household of every size group and every turnover group had a positive return after costs from February 1991 to January 1997 (pp. 16 and 21). The group that traded most earned 11.4% a year after costs (p. 22). The finding is that it fell short of the market and of its own untouched portfolio (this page's reading).
 - **Costs are those of 1991 to 1996.** Commissions near 1.5% a trade are that broker's prices at that time (p. 7). The paper cannot say what the same trading would cost at other prices.

@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-17
 tags: [switzerland, tax, bonds, options, derivatives, structured-products, capital-gains, withholding-tax, stamp-duty, official]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Swiss Federal Tax Administration, circular no. 15: bonds and derivative financial instruments under direct federal tax, withholding tax and stamp duties (2017)
@@ -260,8 +260,7 @@ The circular holds no data. It is a statement of practice, and what stands behin
 - **The opinion's own reservations.** The swap rate already contains some credit spread, and relying on the five-year rate is "ein relativ grobes Mittel" (in English: a relatively rough tool). It still concludes that the formulas are fit to determine the taxable income in a way that satisfies the law (p. 35). The theoretically correct approach would be more exact and could not be carried out for the work it would take (p. 36).
 - **Why the opinion exists.** The Zurich court upheld the method in principle in 2005 but left open whether the calculations are fit in every case, and said that the assessing authority has to substantiate them, for instance by an expert opinion (p. 32). The administration then asked the Bankers Association for its view (p. 33). The opinion says that its remarks refer "ausschliesslich auf die Besteuerung von in der Schweiz ansässigen natürlichen Personen, welche das kombinierte Produkt im Privatvermögen halten" (in English: only to the taxation of natural persons resident in Switzerland who hold the combined product as private assets) (p. 33).
 
-## Limits
-
+## Limits and open questions
 - **Guidance, not law.** The circular states the administration's practice. The statutes and decisions it cites were not read for this page.
 - **Private assets only.** Nothing on business assets, and nothing on when a person's dealing in options or futures makes them self-employed. It neither cites nor contradicts circular no. 36.
 - **One income tax.** For income it cites only the Federal Act on Direct Federal Tax. Cantonal and communal income taxes and the wealth tax are not mentioned.

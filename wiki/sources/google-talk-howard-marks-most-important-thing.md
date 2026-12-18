@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, talk, marks, oaktree, risk, luck-and-skill, forecasting, market-efficiency, second-level-thinking, investor-behaviour, index-funds, high-yield-bonds, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Most Important Thing - Origins and Inspirations
@@ -91,8 +91,7 @@ This is a talk and not a study. He argues from books he names (Taleb, Galbraith,
 - **Slides.** He says he prepared slides (08:02) and points at them (13:20). He announces six tenets of Oaktree's philosophy, and the captions hold four (38:33–42:17).
 - **Slips.** "interesting value" for intrinsic value (54:55), and bonds where the context is shares (32:50).
 
-## Limits
-
+## Limits and open questions
 - **An advocate.** His firm sells what the argument favours. The 23% is his own figure, before fees and undocumented. The 28 years do not fit a first fund he dates to 1988 (58:03) and a talk of 2015 (this page's arithmetic), so the number may be garbled or loose.
 - **Figures and quotations from memory.** None has a source: the 90% loss and the multiples, a post-war average of 16 times earnings (33:20), the 90% of institutions (56:27), 6½% on Treasuries before the crisis (1:04:41–1:05:14), and the words of Galbraith and Buffett.
 - **Not said.** No number that measures risk, no allocation, no named fund, nothing on tax. Cycles are not a topic: the word occurs twice, in a passage the host reads out and in a question (01:36, 51:50).

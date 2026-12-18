@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, netherlands, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Niederlande: effects of the tax agreement with the Netherlands, status 1 January 2022
@@ -142,8 +142,7 @@ No statement of the sheet contradicts another source in the wiki. The comparison
 | The Swiss credit | A pointer to the leaflet (para. 28) | Credit for the tax levied in the source state ([[sif-treaty-limits-foreign-taxes-2026\|SIF treaty limits 2026]], para. 107) |
 | The disclaimer | Without any guarantee; check the partner state's law with its authorities (para. 29) | The same words in the sheets on the United States, Germany, the United Kingdom and France ([[sif-usa-treaty-effects-2020\|SIF USA overview 2020]], para. 16; [[sif-germany-treaty-effects-2023\|Germany sheet and leaflet]], para. 11; [[sif-uk-treaty-effects-2025\|SIF UK sheet 2025]], para. 47; [[sif-france-treaty-effects-2022\|SIF France sheet 2022]], para. 65) |
 
-## Limits
-
+## Limits and open questions
 - **An old date.** The position on 1 January 2022 (para. 3). Nothing in the wiki says whether Dutch law has changed since.
 - **A summary with a disclaimer.** Two pages, with a footnote that disclaims any guarantee and sends the reader to the Dutch authorities for Dutch law (para. 29).
 - **Swiss statements about Dutch law.** The 15 percent, the form and the five years are Dutch rules reported by a Swiss office. No Dutch source was read, and the web addresses in the sheet were not opened.

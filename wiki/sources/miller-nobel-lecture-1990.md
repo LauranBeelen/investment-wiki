@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, lecture, leverage, corporate-debt, capital-structure, modigliani-miller, junk-bonds, bankruptcy, leveraged-buyouts, deposit-insurance, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Leverage
@@ -171,8 +171,7 @@ The grouping into four conditions is this page's reading. He names the tax point
 - **His own description of the field's method.** Finance has stressed positive over normative economics, "striving for solid empirical research built on foundations of simple, but powerful organizing theories" (p. 10). This lecture is a turn to public policy, and he asks his colleagues to make the same turn (p. 10).
 - **Robustness checks.** None, as there is no test.
 
-## Limits
-
+## Limits and open questions
 - **A lecture, not a test.** Nothing in it is measured. Where he says costs are small or effects second-order, that is his judgement (pp. 5, 6 and 7).
 - **The debt of companies, not of investors.** A person's own borrowing appears once, as the reason the proposition holds (p. 1). The lecture does not discuss the terms on which a person can borrow, margin calls or forced sales, and it says nothing for or against borrowing to invest (this page's reading).
 - **The view of society, not of the holder.** His measure is the cost to the economy. By his own account a default costs the shareholders their whole stake (p. 6), and the costs of distress are private costs (p. 2). An investor who holds the shares or the junior bonds of a highly leveraged firm stands on the private side of that line (this page's reading).

@@ -7,13 +7,14 @@ authors: ["US Federal Trade Commission"]
 publisher: "US Federal Trade Commission"
 published: "2020-02"
 url: https://www.ftc.gov/news-events/news/press-releases/2020/02/ftc-sues-online-trading-academy-running-investment-training-scheme
+drive_id:
 raw: raw/articles/ftc-online-trading-academy-2020-raw.md
 status: ingested
 tier: 1
 ingested: 2026-12-17
 tags: [article, regulator, official, courses, earnings-claims, trading, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # FTC press releases on Online Trading Academy (2020–2021)
@@ -44,8 +45,7 @@ The settlement carries a $362 million judgment, partly suspended, payments by th
 - **Order, money.** Judgment of $362 million, "partially suspended due to the defendants' inability to pay"; Shachar pays $8.3 million and surrenders vehicles, Kimoto $736,300, Seiden $158,000 (para. 45). Shachar's sum falls by 70 cents per dollar of debt forgiveness accepted, up to $4 million (para. 47): together "between $5 and $9.1 million" (para. 38).
 - **Paid out.** "checks totaling more than $5.4 million to 31,144 consumers" (para. 61), "averaging $175 each" (para. 64); OTA "forgave over $13.3 million in debt" (para. 63). By this page's arithmetic the refunds are about 1.5% of the $370 million collected (paras. 11, 61).
 
-## Limits
-
+## Limits and open questions
 - **Not the documents.** Neither complaint nor order was read; both are linked (paras. 11, 38).
 - **Never decided.** The first release says "The case will be decided by the court" (para. 18); it was settled instead. The releases do not say whether the defendants admitted or denied anything. The third still writes "allegedly" (para. 61).
 - **Proposed order.** The second release says the FTC "filed the proposed order" (para. 48) and reports no judge's signature; the third treats the order as in force (para. 63).

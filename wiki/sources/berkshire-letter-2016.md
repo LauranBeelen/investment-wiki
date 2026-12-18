@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, berkshire-hathaway, index-funds, hedge-funds, fees, active-management, buybacks, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: letter to the shareholders for 2016
@@ -191,8 +191,7 @@ From the table on the first page (p. 1), read in the PDF. The periods are the ta
 - Compounding the yearly figures in that table for 2008 to 2016, the nine years of the bet so far, gives about 72% for Berkshire's share price and about 86% for the S&P 500 with dividends (this page's arithmetic from p. 1). By its share price Berkshire also trailed the index over those years.
 - The index fund in the bet table is within 0.1 percentage point of the S&P 500 in the first-page table in every year from 2008 to 2016 (this page's reading of pp. 1 and 21).
 
-## Limits
-
+## Limits and open questions
 - **One bet.** One period, of which this letter reports nine years; one index, the S&P 500; five funds-of-funds chosen by the other side. It shows how those five did after two layers of fees. It does not measure active managers in general, ordinary mutual funds, another period or another market (this page's reading).
 - **Funds of hedge funds are a special case.** They pay fees twice, which he says accentuates the cost problem (p. 22). Many hedge funds also hold short positions, as he notes (p. 21). So the bet sets partly hedged portfolios against a fund that holds only shares, over years in which shares returned 7.1% a year (this page's reading).
 - **He set the terms.** He proposed the length and named the index fund; the other side chose the five funds (p. 21).

@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, individual-investors, behaviour, overconfidence, trading-costs, turnover, disposition-effect, momentum, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Do Investors Trade Too Much?
@@ -170,8 +170,7 @@ Bought minus sold, in points, 1987 to 1993 (p. 6):
 - **Appendix.** The Monte Carlo test of whether investors differ in their taste for winners and losers (pp. 18–19).
 - **How a later survey reports this paper.** The authors' survey gives its result as 23 basis points a month over twelve months "with p-values of approximately 0.07" ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 8). The 12-month row of Table 2 here is −0.225 raw and −0.234 after market risk, with standard errors of 0.071 and 0.073, and both are marked significant at the 1% level (p. 8). The survey's 0.07 matches these standard errors and not a p-value (this page's reading).
 
-## Limits
-
+## Limits and open questions
 - **One broker, one country, one period.** Customers of a discount broker, in the United States by the exchanges traded, 1987 to 1993. Odean writes: "It would be instructive to repeat this study for other groups of traders." (p. 18).
 - **Shares bought against shares sold, not account returns.** The paper does not compute the return of any account and gives no figure for how much trading lowered an investor's return per year (this page's reading). The 5.9% is the cost of one sale and purchase (p. 4).
 - **They still made money.** "This does not mean these investors lose money." The years 1987 to 1993 were good ones to be in shares (p. 17).

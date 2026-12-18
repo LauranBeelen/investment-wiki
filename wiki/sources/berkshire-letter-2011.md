@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, inflation, cash, bonds, gold, risk, buybacks, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 2011
@@ -94,8 +94,7 @@ The part the wiki needs most is the section headed "The Basic Choices for Invest
 - The gold comparison is a thought experiment about the coming century. It gives no past return on gold, cropland or Exxon, and no price for the cropland or for Exxon (p. 18).
 - The table on p. 1 was read from the PDF.
 
-## Limits
-
+## Limits and open questions
 - **American, and in US dollars.** Every currency figure is for the dollar, and the tax rate is a US individual's. Nothing bears on Switzerland; Swiss Re appears only as an issuer that redeemed a security Berkshire held (p. 4).
 - **Dated February 2012.** The gold price, Exxon's earnings and interest rates are of that date.
 - **Not a record of gold against inflation.** He concedes that gold's buyers were right over the decade to 2012 and forecasts that they will lose over a century (pp. 17–18). The $200 billion for cropland is output, not profit (p. 18).

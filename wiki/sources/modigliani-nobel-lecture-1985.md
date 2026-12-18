@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, lecture, life-cycle-hypothesis, saving, retirement, decumulation, bequests, annuities, social-security, pensions, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Life Cycle, Individual Thrift and the Wealth of Nations
@@ -99,8 +99,7 @@ In the evidence he reports, the hump is found, but the retired run their wealth 
 - **No new data, tables or robustness checks.** A review of household surveys, one panel, probate records and national accounts, cited by author and year, mostly without sample sizes (pp. 9–18).
 - **Countries.** The United States throughout, the United Kingdom for one figure (p. 15), OECD countries in Figure 2 (p. 6).
 
-## Limits
-
+## Limits and open questions
 - **A lecture, not a test,** by the theory's author. The rival view, that households are too short-sighted to save enough, gets one paragraph (p. 12).
 - **Description of American averages to 1985, not advice.** It does not say how much anyone should save (this page's reading). Nothing bears on Switzerland.
 - **Figures that do not agree.** The inherited share is around 20% (p. 13), below 1/4 (p. 15) and below 1/5 (p. 18).

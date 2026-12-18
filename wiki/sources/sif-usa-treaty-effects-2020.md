@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, united-states, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Vereinigte Staaten von Amerika: effects of the tax agreement with the United States, status 1 January 2020
@@ -143,8 +143,7 @@ Nothing in the sheet contradicts the wiki's other sources. The comparison is thi
 | Social security pensions | Counted at two thirds of the net amount (para. 35) | A deduction of one third of the net amount ([[sif-treaty-limits-foreign-taxes-2026\|SIF treaty limits 2026]], para. 139) |
 | Swiss funds | Nothing | Swiss contractual funds and SICAVs are not entitled under the agreement ([[estv-circular-24-collective-investment-schemes-2017\|ESTV circular 24]], para. 239) |
 
-## Limits
-
+## Limits and open questions
 - **One date, and not a recent one.** The position on 1 January 2020. Nothing in the wiki says whether the rates of American law or the procedure have changed since.
 - **A summary with a disclaimer.** Three pages, with a footnote that disclaims any guarantee and sends the reader to the American authorities for American law (para. 16).
 - **Swiss statements about American law.** The 30 percent, the forms and the three-year limit are American rules reported by a Swiss office. No American source was read.

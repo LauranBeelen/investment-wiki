@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, conversation, market-efficiency, bubbles, behavioural-finance, value-premium, momentum, closed-end-funds, active-management, housing, asset-pricing, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Are markets efficient?
@@ -263,8 +263,7 @@ The figures spoken, each from memory:
   - *Thaler, on rational models and theory.* The speaker cites "my managerial decision-making class" (34:29) and ends by naming "Gan" (36:31).
 - **Quotations.** The quotation tool does not cover transcripts. Every quotation on this page was compared with the caption block it is cited to. Quotations keep the captions' spelling and their lack of punctuation.
 
-## Limits
-
+## Limits and open questions
 - **No speaker labels.** Lines marked *(reply)* are assigned on the logic of a two-sided exchange and not on a spoken name. Lines marked *one of the two says* could not be assigned at all: the remark about recession talk in 1987, the racetrack exchange, part of the answer on small firms, the lines on policy makers, and the answer that no asset pricing model exists. The same holds for words given to *a second voice*, as in the exchange on internet stocks.
 - **Captions with errors.** The header calls them manual, but the text has no punctuation and garbles names and numbers the way machine captions do (this page's reading). Names: "Eugene farmer" (00:00), "Richard theor" (00:30), "Bob Schiller" (06:42), "palman 3om" (15:08), "kman" (36:31), "Fuller and Taylor" (38:36). Numbers and words: "177%" (18:15), "420s" for four twenties (26:04), "2020 hindsight" (06:11, 16:10), "closed and mutual fund" (11:56), "markeet efficiency" where the sense requires inefficiency (20:53).
 - **Spoken from memory.** No figure has a source, and most have no date. The 1987 figure is the moderator's reading of a book the wiki does not hold.

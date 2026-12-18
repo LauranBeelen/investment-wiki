@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [report, buffett, berkshire-hathaway, intrinsic-value, book-value, retained-earnings, leverage, insurance-float, value-investing, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # An Owner's Manual
@@ -115,8 +115,7 @@ The first 13 are those he says he set down in 1983 at the Blue Chip merger (p. 1
 - Claims about results come without numbers: that turnover in the shares is a fraction of that at other large American companies (p. 1), that most businesses beat expectations (p. 2), that the retention test "has been met" (p. 3).
 - One admission runs against his interest: the first retention test was failed in 1971-75 (p. 3).
 
-## Limits
-
+## Limits and open questions
 - **Self-description.** These are policies as their author states them. Nothing here shows they were kept.
 - **Undated update.** The text mixes principles of 1983, a booklet of 1996 and later commentary, with no date for the last revision. The latest years named are 2009 and 2016 (pp. 3 and 4). The PDF's file properties give a creation date of 2018-02-23, which comes from the file and not from the text (this page's reading).
 - **Test changed after the fact.** The restated retention test can be passed over five years of falling prices in which the original wording fails (this page's reading) (p. 3).

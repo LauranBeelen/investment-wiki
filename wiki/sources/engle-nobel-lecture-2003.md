@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, lecture, volatility, risk, arch-garch, value-at-risk, options, implied-volatility, volatility-skew, correlation, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Risk and Volatility: Econometric Models and Financial Practice
@@ -215,8 +215,7 @@ Two uses follow. The first is value at risk, the loss that should be exceeded on
 - **This page's check of his arithmetic.** With a standard deviation of .0076, the multiples 2.33, 2.65, 7.36 and 8.52 give 1.77%, 2.0%, 5.6% and 6.5%, as he reports. The yearly volatilities of 15% and 17% are consistent with .0094 and .0104 times the square root of 252 or of 260 trading days. He does not show the conversion.
 - **Robustness.** None beyond the comparison of normal and drawn shocks. No margin of error is given for any VaR or put price.
 
-## Limits
-
+## Limits and open questions
 - **An illustration, not a test.** One index, one country and one fitted model. The lecture does not score the model's forecasts against later returns, against historical volatility or against the VIX. It cites a paper by Andersen and Bollerslev on measuring the performance of daily volatility models, whose title says that standard models forecast accurately, and gives none of its results (pp. 21, 23).
 - **It forecasts the size of moves, not their direction.** Unpredictable returns are one of its starting facts (p. 5). Nothing in it is a way to forecast prices (this page's reading).
 - **Dated.** December 2003, on data to 21 November 2003. Volatility was low then by his own account (p. 17). Every VaR and put price is for that day's level and would differ on another day.

@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, withholding-tax, dividends, funds, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Swiss Federal Act on Withholding Tax (VStG, SR 642.21), version of 1 January 2025
@@ -172,8 +172,7 @@ Nothing in the act contradicts the two circulars on funds. The comparison is thi
 
 The Federal Act on Direct Federal Tax meets this act at one point. It lets a private investor deduct foreign tax at source that can be neither reclaimed nor credited ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 191). The Withholding Tax Act is about the Swiss tax only and has nothing on that.
 
-## Limits
-
+## Limits and open questions
 - **One version.** The text is as of 1 January 2025. Fedlex listed no newer consolidated version on 10 December 2026. A change passed since and not yet in force is not in it.
 - **Read in part.** The articles on what is taxed, the rates and the refund were read in full; the rest was skimmed. A point in the skimmed parts may have been missed.
 - **The statute alone.** The ordinance, to which the act leaves at least five points, was not read. Neither were the cantons' rules on carrying the act out.

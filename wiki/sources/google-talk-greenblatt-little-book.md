@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, talk, greenblatt, gotham, value-investing, magic-formula, systematic-investing, long-short, short-selling, concentration, investor-behaviour, index-funds, strategy-decay, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Little Book that Beats the Market
@@ -88,8 +88,7 @@ He describes three ways he has invested: a few large positions in obscure situat
 
 A talk, not a study. The chart of 1992 to 2012 was shown on screen and is not captured. The fund and manager figures come from his book of 2011, with no study named (17:52–18:23). His valuation method is private: "I think I'm a nice guy but not that nice" (54:16).
 
-## Limits
-
+## Limits and open questions
 - **Does anything beat the market?** The talk offers one in-house chart, two undated years of client accounts and an assertion about the book. None states costs or taxes.
 - **A seller's results.** The 84% is the firm's automatic accounts. The clients who chose trailed the index.
 - **Garbled captions.** The short-run fit of the chart (10:32) and the size of the endowments he names (47:32) cannot be read.

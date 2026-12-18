@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, mr-market, value-investing, investor-behaviour, portfolio-insurance, arbitrage, bonds, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 1987
@@ -100,8 +100,7 @@ A shareholder letter: argument, the author's account of his own decisions, and c
 - The seven units' figures are at historical cost and come from a page of the annual report that is not in the capture (para. 8).
 - The Fortune study and the Brady Report are cited at second hand and have not been read (paras. 10, 24 and 120).
 
-## Limits
-
+## Limits and open questions
 - **Chosen after the fact.** The 25 Fortune companies were picked on ten years of results, and their beating the index is measured over the same ten years (this page's reading).
 - **Mr. Market comes with a condition.** The letter names no work of Graham's, and does not say how an investor would know that he values a business better than the market does.
 - **Terms it does not use.** Margin of safety, program trading and index fund do not appear. The crash is discussed only through portfolio insurance.

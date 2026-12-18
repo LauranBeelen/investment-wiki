@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, moving-averages, mean-reversion, backtest, statistics]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 ---
 
 # Moving averages: digging deeper
@@ -95,8 +95,7 @@ Excess return in basis points (table 16.17, after para. 12):
 - Asset classes do not all trade alike, which undercuts the claim that any chart tool works on any market (paras. 10, 22).
 - Whether price had moved a certain distance from the average does matter, he says in passing, without showing it (para. 16).
 
-## Limits
-
+## Limits and open questions
 - **Survivorship.** No failed companies in the sample, by his own statement. Buying falling stocks looks safer in such a sample than it was.
 - **No costs.** The largest figure in the mean reversion table is about a fifth of one percent over five days, before commissions and the gap between buying and selling prices.
 - **Period not dated.** "The past 10 years" at the time of writing the book, which places it roughly in the 2000s. The exact years are not given.

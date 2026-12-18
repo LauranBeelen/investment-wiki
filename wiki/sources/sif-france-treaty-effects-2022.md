@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, france, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Frankreich: effects of the tax agreement with France, status 1 January 2022
@@ -184,8 +184,7 @@ The rest of the comparison, which is this page's:
 | The Swiss credit | A pointer to the leaflet (para. 64) | Credit for the tax levied in the source state ([[sif-treaty-limits-foreign-taxes-2026\|SIF treaty limits 2026]], para. 107) |
 | The disclaimer | Without any guarantee; check the partner state's law with its authorities (para. 65) | The same words in the sheets on the United States, Germany and the United Kingdom ([[sif-usa-treaty-effects-2020\|SIF USA overview 2020]], para. 16; [[sif-germany-treaty-effects-2023\|Germany sheet and leaflet]], para. 11; [[sif-uk-treaty-effects-2025\|SIF UK sheet 2025]], para. 47) |
 
-## Limits
-
+## Limits and open questions
 - **An old date.** The position on 1 January 2022 (para. 3). Nothing in the wiki says whether French law has changed since, and the additional agreement in force since 24 July 2025 was not read (paras. 71–72).
 - **A summary with a disclaimer.** Five pages, with a footnote that disclaims any guarantee and sends the reader to the French authorities for French law (para. 65).
 - **Swiss statements about French law.** The 12.8 percent, the rates for legal persons, the two procedures, the forms, the time limit and the addresses are French rules reported by a Swiss office. No French source was read, and the web addresses in the sheet were not opened. The postal addresses are as printed and should be checked with a French source before they are used.

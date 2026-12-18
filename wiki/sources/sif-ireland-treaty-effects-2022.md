@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, ireland, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Irland: effects of the tax agreement with Ireland, status 1 January 2022
@@ -147,8 +147,7 @@ Apart from the callout above, no statement of the sheet contradicts another sour
 | The Swiss credit | No claim where no Irish tax is levied (para. 14); a pointer to the leaflet (para. 20) | Credit for the tax levied in the source state ([[sif-treaty-limits-foreign-taxes-2026\|SIF treaty limits 2026]], para. 107) |
 | The disclaimer | Without any guarantee; check the partner state's law with its authorities (para. 21) | The same words in the sheets on the United States, Germany, the United Kingdom, France, the Netherlands and Japan ([[sif-usa-treaty-effects-2020\|SIF USA overview 2020]], para. 16; [[sif-germany-treaty-effects-2023\|Germany sheet and leaflet]], para. 11; [[sif-uk-treaty-effects-2025\|SIF UK sheet 2025]], para. 47; [[sif-france-treaty-effects-2022\|SIF France sheet 2022]], para. 65; [[sif-netherlands-treaty-effects-2022\|SIF Netherlands sheet 2022]], para. 29; [[sif-japan-treaty-effects-2023\|SIF Japan sheet 2023]], para. 41) |
 
-## Limits
-
+## Limits and open questions
 - **An old date.** The position on 1 January 2022 (para. 3). Nothing in the wiki says whether Irish law has changed since.
 - **A summary with a disclaimer.** Two pages, with a footnote that disclaims any guarantee and sends the reader to the Irish authorities for Irish law (para. 21).
 - **Swiss statements about Irish law.** The 25 percent, the exemption for residents of treaty states and the forms are Irish rules reported by a Swiss office. No Irish source was read, and the web addresses in the sheet were not opened.

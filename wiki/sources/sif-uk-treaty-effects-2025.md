@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, united-kingdom, tax, withholding-tax, tax-treaties, dividends, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Vereinigtes Königreich: effects of the tax agreement with the United Kingdom, status 1 January 2025
@@ -158,8 +158,7 @@ The rest of the comparison, which is this page's:
 | The Swiss credit | A pointer to the leaflet (para. 46) | Credit for the tax levied in the source state ([[sif-treaty-limits-foreign-taxes-2026\|SIF treaty limits 2026]], para. 107) |
 | The disclaimer | Without any guarantee; check the partner state's law with its authorities (para. 47) | The same words in the sheets on the United States and Germany ([[sif-usa-treaty-effects-2020\|SIF USA overview 2020]], para. 16; [[sif-germany-treaty-effects-2023\|Germany sheet and leaflet]], para. 11) |
 
-## Limits
-
+## Limits and open questions
 - **One date.** The position on 1 January 2025. Nothing in the wiki says whether British law has changed since.
 - **A summary with a disclaimer.** Four pages, with a footnote that disclaims any guarantee and sends the reader to the British authorities for British law (para. 47).
 - **Swiss statements about British law.** That nothing is deducted from ordinary dividends, the 20 percent on property companies and on interest, the exceptions and the forms are British rules reported by a Swiss office. No British source was read, and the web addresses in the sheet were not opened.

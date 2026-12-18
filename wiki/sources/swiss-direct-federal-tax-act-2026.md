@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, income-tax, dividends, funds, pensions, leverage, official]
 created: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Swiss Federal Act on Direct Federal Tax (DBG, SR 642.11), version of 2 September 2026
@@ -188,8 +188,7 @@ This section is this page's reading of the text. As the owner agreed, it gives n
 
 No conflict. The circular quotes the act correctly on every point checked, and the act dates one of them.
 
-## Limits
-
+## Limits and open questions
 - **Read in part.** The articles on individuals' income tax were read in full. Of the 240 articles, those on companies, on tax withheld at source, and most of procedure and penalties were read only where they touch securities. A provision in those parts that bears on an investor may have been missed.
 - **One version, and three more in view.** The text is as of 2 September 2026. The versions for 2028 and 2029 are cited only for the eight captured articles. A published version can still be changed before its date.
 - **The statute alone.** No ordinance was read, so nothing here says what the Federal Council has set for tied self-provision or for flat-rate deductions. The Collective Investment Schemes Act, to which the act refers, was not read. The Withholding Tax Act was read afterwards, in part: [[swiss-withholding-tax-act-2025]].

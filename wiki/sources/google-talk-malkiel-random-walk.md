@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-17
 tags: [transcript, talk, malkiel, index-funds, active-management, market-efficiency, market-timing, dollar-cost-averaging, rebalancing, diversification, home-bias, china, emerging-markets, costs, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # A Random Walk Down Wall Street | Burton Malkiel | Talks at Google
@@ -101,8 +101,7 @@ A talk and not a study: he reads results from slides and shows no test.
 - **Survivorship.** His chart of 1970 plots only survivors, and the 239 funds that vanished "had much worse records" (28:57).
 - **Captions.** Manual, with speaker labels. Vanguard's name is garbled (01:05), "now once" stands for not once (06:10), and two fractions are lost (26:46, 31:45).
 
-## Limits
-
+## Limits and open questions
 - **An advocate.** Indexing suits Vanguard, and adding China suits AlphaShares (this page's reading).
 - **Figures without documents.** None can be checked here. The combined slide compares unequal sums paid in, and the best-days figure shows one side, as he grants. No test of efficiency is shown or cited.
 - **A doubtful figure.** He gives the United States 40% of world GDP (1:02:39, 1:03:48). That is nearer its share of world stock market value than of output in 2010 (unsourced).

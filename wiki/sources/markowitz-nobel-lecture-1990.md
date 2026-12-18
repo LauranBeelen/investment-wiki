@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, portfolio-theory, diversification, risk, mean-variance, expected-utility]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Foundations of Portfolio Theory
@@ -99,8 +99,7 @@ Most of the lecture asks whether expected return and variance are enough. The st
 - Table 2 compares two utility functions with their quadratic approximations for returns from −30% to +60%. The gap never exceeds .024 for the logarithmic function and reaches .695 for the extreme exponential. The 64 funds with mean returns of 8% to 12% all had annual returns inside that range (p. 6).
 - Simaan and Ederington are cited as unpublished, without figures (p. 7).
 
-## Limits
-
+## Limits and open questions
 - **Theory only.** No returns, asset classes or countries, and no portfolio is proposed. The only data are American. Nothing bears on Switzerland in particular.
 - **The core idea is stated, not shown.** Covariance gets one sentence (p. 2). Correlation between securities, a risk-free asset, costs and taxes are not discussed (this page's reading).
 - **Errors in the inputs.** The frontier is built from estimates (p. 2). The lecture does not say what happens when they are wrong (this page's reading).

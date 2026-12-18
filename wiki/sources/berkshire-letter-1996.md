@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, index-funds, value-investing, circle-of-competence, intrinsic-value, insurance-float, costs, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 1996
@@ -108,8 +108,7 @@ A letter: argument, the company's own figures and examples. No study, no sample.
 - The float table runs from 1967 to 1996 and sets the cost of float beside the year-end yield on long-term government bonds (paras. 43–44). In its loose text 16 of the 30 years show an underwriting profit (this page's count), which fits "more years than not" (para. 45).
 - He says his earnings table agrees in total with the audited statements, which are not in the capture (para. 79).
 
-## Limits
-
+## Limits and open questions
 - **Reasoning, not proof.** Nothing shows that an index fund beats most professionals or that his criteria beat an index. He offers no way to tell an Inevitable from an Impostor in advance (this page's reading).
 - **Tables left out.** Tables come out as loose text. Earnings by source, look-through earnings, the shareholdings and the yearly float amounts are not repeated in the prose and are not used here (paras. 44, 80, 92, 96). The earnings table has a line for sales of securities that the prose does not explain (para. 80).
 - **Not on the captured page:** the Owner's Manual and the other pages of the printed report he cites (paras. 10, 86).

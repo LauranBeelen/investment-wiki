@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, costs, fees, active-management, hedge-funds, derivatives, debt, executive-pay, currencies, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 2005
@@ -111,8 +111,7 @@ Other passages cover the $404 million lost so far in closing General Re's deriva
 - The figures check: 65.73 to 11,497.12 over 100 years is 5.3% a year, and a gain of $158 a share on 1% of 100 million shares is $158 million (this page's arithmetic).
 - The tables on pp. 1 and 10 and the range on p. 14 were read from the PDF.
 
-## Limits
-
+## Limits and open questions
 - **No index funds.** The letter names no fund and no product. Its only alternative to the Helpers is to sit still (p. 18).
 - **No fee rates.** No fee is given as a percentage, only in the words quoted in the table above (p. 18).
 - **An estimate about a group.** The 20% has no working (p. 18). The argument allows one investor to gain at another's expense (p. 17) and does not say how many do, or whether any Helper earns his fee.

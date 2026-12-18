@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-09
 tags: [broker, orders, stops, day-trading, margin, api, credentials]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-18
 ---
 
 # Interactive Brokers support pages: stop triggers, order precautions, the day-trading rule, sign-in and maintenance (December 2026)
@@ -143,8 +143,7 @@ The pages give no date for the change and none for the end of the transition.
 - **Regular hours.** The guide gives them as "usually between 9:20 am - 4:00 pm Eastern Time" (para. 177). It does not explain the 9:20.
 - **Is the $25,000 rule in force?** Four answers state it in the present tense (paras. 307, 312, 329 and 360). Six say it has been removed and is being phased out (paras. 369–414). The broker joins the two with a note that accounts not yet migrated remain under the old rule (para. 309).
 
-## Limits
-
+## Limits and open questions
 - **Support pages, not contracts or rules.** The customer agreements and FINRA's own rule text were not read.
 - **Undated.** Only the two guide pages carry a date of last update. The rule change has no date in these pages.
 - **One day.** Reset times, defaults and the 0.5% margin can change.

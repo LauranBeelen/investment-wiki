@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-10
 tags: [switzerland, tax, withholding-tax, dividends, tax-treaties, official]
 created: 2026-12-10
-updated: 2026-12-10
+updated: 2026-12-18
 ---
 
 # Vertragliche Begrenzungen der ausländischen Steuern: treaty limits on foreign taxes, status 1 January 2026
@@ -144,8 +144,7 @@ Nothing here contradicts the wiki's other sources. The comparison is this page's
 - **The Federal Act on Direct Federal Tax** lets a private investor deduct foreign tax at source that can be neither reclaimed nor credited ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 191). The overview and the reclaim page name the two things that come first, the reclaim in the source state and the credit in Switzerland (paras. 192 and 107).
 - **The Withholding Tax Act** has no rule on agreements beyond one mention ([[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], para. 116). The overview says the agreed limits apply as a rule to the Swiss tax as well (para. 104).
 
-## Limits
-
+## Limits and open questions
 - **Ceilings only.** Rates an agreement permits, and not what is deducted or what a Swiss resident ends up paying.
 - **A summary.** No agreement was read. Where a note is short, the condition behind it is in the agreement.
 - **One date.** The position on 1 January 2026. The table marks nothing as not yet in force; the note that exists for that is not used in it (para. 105).

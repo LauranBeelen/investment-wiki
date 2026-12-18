@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [transcript, lecture, swensen, yale, endowment, asset-allocation, diversification, market-timing, active-management, index-funds, fees, hedge-funds, private-equity, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 6. Guest Speaker David Swensen
@@ -263,8 +263,7 @@ How the text came about:
 - **Date.** The description gives spring 2011. The text fits: he mentions "icy sidewalks" (16:45), puts the endowment at $17 or $18 billion (16:45), and speaks of the flotation of LinkedIn, Facebook and Groupon as still to come (1:02:14, 1:02:44).
 - **Chapters.** The uploader's chapter names divide the lecture at 15:49 (asset allocation), 30:38 (market timing), 37:16 (security selection), 46:02 (the Barron's criticism again) and 52:57 (questions).
 
-## Limits
-
+## Limits and open questions
 - **An advocate for his own record.** He chooses the periods and the comparisons. The 10 years to June 2010 begin in mid-2000, close to the peak of the bubble he describes at 35:03, which lowers the figure for domestic equities that the alternatives are set against (this page's reading).
 - **The asset class returns are ambiguous.** He does not say whether they are Yale's results or market returns (48:56). The returns on illiquid assets rest on appraisals, which he himself says carry a stability bias (1:10:16).
 - **Unanswered parts of the criticism.** Liquidity is not addressed, and the fall in the endowment during the crisis is not stated.

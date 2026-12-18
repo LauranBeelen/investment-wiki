@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [letter, buffett, berkshire-hathaway, value-investing, intrinsic-value, margin-of-safety, return-on-capital, accounting, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Berkshire Hathaway Inc.: Chairman's Letter to Shareholders for 1992
@@ -101,8 +101,7 @@ A letter: argument, the company's own figures and anecdotes. No study, no sample
 - The forecast of lower market returns rests on one argument, that share prices had outrun the businesses beneath them (para. 13).
 - Figures on Berkshire come from the letter's own tables (paras. 31, 40, 61). He calls the look-through figures "necessarily very rough" (para. 39). He says the total in para. 31 equals the audited figure; the audited statements are not in the capture (para. 30).
 
-## Limits
-
+## Limits and open questions
 - **Reasoning, not proof.** Nothing here shows that the criteria beat an index. The record offered is book value per share, the company's own yardstick. The yearly table against the S&P 500 that the letter refers to is not on the captured page (para. 9).
 - **United States, early 1993.** Tax rates, accounting rules and the passage on gift tax are American and of their time (paras. 137–141). Nothing in the letter bears on Switzerland.
 - **Capture.** Tables come out as running text. The figures used here were read from that text; operating earnings in para. 31 match para. 40.

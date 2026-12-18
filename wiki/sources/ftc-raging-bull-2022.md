@@ -7,13 +7,14 @@ authors: ["US Federal Trade Commission"]
 publisher: "US Federal Trade Commission, press releases on www.ftc.gov"
 published: "2022-03"
 url: https://www.ftc.gov/news-events/news/press-releases/2022/03/online-investment-site-pay-more-24-million-bogus-stock-earnings-claims-hard-cancel-subscription
+drive_id:
 raw: raw/articles/ftc-raging-bull-2022-raw.md
 status: ingested
 tier: 1
 ingested: 2026-12-17
 tags: [article, press-release, regulator, trading-services, options, subscriptions, earnings-claims, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # FTC press releases on RagingBull.com (2022–2023)
@@ -43,8 +44,7 @@ The case against Dennis went on (para. 20) and also ended in a settlement: a pro
 - **Dennis's share.** He "pocketed more than $13.6 million personally", the complaint charged. After "the Supreme Court's ruling in AMG Capital Management v. FTC", none of it "could be sought by the FTC to provide refunds" (para. 58).
 - **Orders.** No earnings claims "without having written evidence that those claims are typical for consumers" (paras. 18 and 60). For the company also "express, informed consent" before a recurring plan, an easy way to cancel and at most 10 minutes on hold (para. 19). For Dennis also no "false or misleading marketing claims in general" (para. 60).
 
-## Limits
-
+## Limits and open questions
 - **Summaries.** The complaint and both orders are linked (paras. 11, 56 and 57) but were not captured or read.
 - **Allegations, not findings.** Every defendant's case ended in a stipulated order (paras. 21 and 62); no trial or court finding is reported. The agency still says in its own voice that the site "used bogus earnings claims to trick consumers" (para. 11).
 - **Admission or denial: not stated.** The words admit and deny do not occur in the capture. It says only that the company and its owners "agreed to settle the FTC's charges against them" (para. 61).

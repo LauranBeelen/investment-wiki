@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, sharpe-ratio, performance-measurement, risk, mean-variance, benchmarks, information-ratio]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Sharpe Ratio
@@ -135,8 +135,7 @@ An analytical article. It derives its results by algebra from a model of the inv
 - **Numbers.** Every figure is an illustration; see the table under Key claims.
 - **Sources.** Fifteen references, among them his papers of 1966, 1975 and 1992 (paras. 124–126) and Treynor and Black's of 1973 (para. 128). He notes that choosing the highest ratio beside a riskless asset is the counterpart of Tobin's separation theorem of 1958 (para. 107).
 
-## Limits
-
+## Limits and open questions
 - **No test.** The article does not show that funds with high past ratios go on to have high ratios, or that choosing by the ratio has paid. It leaves that question out in so many words (para. 6).
 - **Equations and exhibit missing from the capture.** All 36 numbered equations and the one exhibit are images. What this page says about the definitions comes from the running text. Three things could not be read and are not reconstructed here: how the ratio for one period relates to the ratio for several (paras. 21–23), how total risk depends on the risk position and the correlation (paras. 52–57), and the formula for the best risk position in each uncorrelated strategy (para. 96). The capture gives the address of each image.
 - **Other marks of the capture.** Symbols with bars and subscripts are flattened into plain text. A link in para. 85 is broken and leaves stray markup around the mark for endnote 10. The copyright sign in para. 1 is unreadable. The capture's header finds no author and no date in the page data; both come from the page's own headings, which the capture does not number.

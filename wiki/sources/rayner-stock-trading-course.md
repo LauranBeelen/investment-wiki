@@ -14,7 +14,7 @@ tier: 4
 ingested: 2026-12-11
 tags: [transcript, course, trading, technical-analysis, moving-averages, candlesticks, position-sizing, order-types]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-18
 ---
 
 # The Ultimate Stock Trading Course (for Beginners)
@@ -205,8 +205,7 @@ None.
 - The risk argument is an invented sequence of ten outcomes (1:12:51–1:13:54). It illustrates that a large enough stake can end an account; it proves nothing about 1%.
 - The claim about cheap stocks is said to be proven, and no study is named (39:12).
 
-## Limits
-
+## Limits and open questions
 - **No evidence** that the framework makes money, from him or from anyone who bought his courses.
 - **Not a full rule set.** There is no exit. The area of value is drawn by eye and is "always an area" (1:09:15). The trigger is partly judgment (1:08:44). The stop is "a distance below" the low, and the distance is not given (1:01:53).
 - **Hindsight.** Support levels and trend lines are drawn on finished charts.

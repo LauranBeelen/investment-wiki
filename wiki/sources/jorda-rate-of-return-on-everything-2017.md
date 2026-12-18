@@ -14,7 +14,7 @@ tier: 2
 ingested: 2026-12-17
 tags: [paper, housing, equities, bonds, long-run-returns, diversification, switzerland, united-states]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # The Rate of Return on Everything, 1870–2015
@@ -256,8 +256,7 @@ Real returns in % a year, arithmetic means. Shares start in 1872 and housing in 
 - **Robustness.** Weighting by GDP (p. 56), the same countries from fixed start years (p. 57), the longest sample for each asset (p. 58), with and without wars (pp. 59–64), equal weights (p. 67), US dollars (pp. 68–69), ending in 2007 (pp. 71–72), other rental yield benchmarks (p. 35), city against country (pp. 36–37), listed property funds (pp. 38–39).
 - **Main tables.** Pooled returns (p. 15), bonds and bills by country (p. 19), shares and housing by country (p. 24), price gain against income (pp. 26–27), risky and safe returns (p. 45), return on wealth and growth (p. 49).
 
-## Limits
-
+## Limits and open questions
 - **Not the published version.** This is the working paper. The journal version may differ in figures and wording (unsourced that one exists; see the opening paragraph).
 - **Not an owner's return.** The figures are before tax, before the costs of buying and selling, without a mortgage, and for the national housing stock (pp. 8, 40, 42). The authors' adjustments for these are rough sums, several of them from US data alone: volatility by ZIP code, share turnover in New York, REIT borrowing (pp. 38, 40, 41).
 - **Arithmetic means by country.** Compound returns are given only for the pooled sample, where they are 2.25 points below the arithmetic mean for shares and 0.44 points below for housing (this page's arithmetic from p. 15). The Swiss and US figures above are therefore higher than compound rates would be, and by more for shares than for housing.

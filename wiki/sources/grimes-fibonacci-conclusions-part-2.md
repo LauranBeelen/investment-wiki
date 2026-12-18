@@ -14,7 +14,7 @@ tier: 3
 ingested: 2026-12-08
 tags: [article, technical-analysis, fibonacci, statistics, behaviour]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # Fibonacci Conclusions (2/2)
@@ -65,8 +65,7 @@ He introduces this with "Here, I'm speculating" (para. 3).
 - He uses no retracement or extension ratios. He once did, and kept spreadsheets for them, before he learned to apply statistics (para. 7).
 - He allows that he may have missed something, and puts the burden of proof on those who offer complex methods: "Where's the proof?" (para. 7).
 
-## Limits
-
+## Limits and open questions
 - **No data.** Everything rests on part 1.
 - **Stronger than the evidence.** Part 1 has no statistical test and calls its own comparison with random data not a valid quantitative test. "A large battery of tests" refers to work that is not shown.
 - **The psychology is speculation**, as he says.
