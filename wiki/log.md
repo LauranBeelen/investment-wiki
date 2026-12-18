@@ -868,3 +868,8 @@ Last batch of the second research stretch.
 - **Open with the owner.** Whether to allow the host `manifest.googlevideo.com`, without which three recordings have no captions (Thorp, Bogle at MIT, Asness). Which Irish fund's annual report to read. The canton, if cantonal tax is to be covered.
 - **Next sources in view.** The Swiss ordinance on pillar 3a (BVV 3) from Fedlex; the option contract terms and margin rules of the planned broker; the wanted list on [[source-suggestions-2026-12]]. Three videos stay queued.
 
+## [2026-12-18] schema | Working scripts folder and reader brief listed in CLAUDE.md
+
+- The layout table in `CLAUDE.md` now has a row for `tools/working/` and one for `docs/method/reader-brief.md`. The owner asked for both on 18 December, in answer to the question left open in the entry above.
+- No rule changed. The scripts stay a record and are not maintained; where the brief and `CLAUDE.md` differ, `CLAUDE.md` holds.
+

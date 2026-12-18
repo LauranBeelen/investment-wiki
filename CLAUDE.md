@@ -28,7 +28,9 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 | `tools/article_capture.py` | Captures a web article's text into `raw/articles/`, with numbered paragraphs for citing. |
 | `tools/pdf_capture.py` | Captures a PDF's text into `raw/<kind>/`, with every page marked `[p. N]` for citing. The PDF itself goes to the Drive folder. |
 | `tools/feeds_into.py` | Rebuilds the "Feeds into" list on every ingested source page from the pages that cite it: `python3 tools/feeds_into.py`. Run it before the checks. |
+| `tools/working/` | One-off scripts kept as a record of how captures and page updates were made, one folder per month (`tools/working/2026-12/`), each with a note on what is in it. Not maintained: the paths inside point at a temporary folder and need changing before a script runs again. |
 | `docs/method/` | Notes on how this knowledge base is built: the LLM wiki pattern, what language models can be trusted with, prompt injection. Reference for whoever maintains the repo. Not part of the wiki: never listed in the index, counted in the overview or cited on a wiki page. |
+| `docs/method/reader-brief.md` | The brief given to each reader in a research stretch: what a source page must contain and what the reader reports back. Where it differs from this file, this file holds. |
 
 ## Scope
 
