@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [person, creator, trading-educator, interviews]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-19
 ---
 
 # Rayner Teo
@@ -60,3 +60,4 @@ As a teacher, in his beginner course of 2019:
 - [[finance-video-red-flags]]
 - [[adam-grimes]]
 - [[peter-brandt]]
+- [[day-trading]], [[order-types]], [[short-selling]], [[risk-reward-ratio]], [[paper-trading]]: pages that use his beginner course.

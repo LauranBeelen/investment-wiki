@@ -4,7 +4,7 @@ title: Reward-to-risk ratio
 aliases: ["risk-reward ratio", "profit to loss ratio", "profit loss ratio", "break-even win rate", "R multiple"]
 tags: [trading, risk, systematic, trader]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-19
 ---
 
 # Reward-to-risk ratio
@@ -44,7 +44,7 @@ Ross Cameron, a day trader who sells courses, sets it out in his book with one s
 
 Adam Grimes measures every trade in "R", the amount first risked, and states stops and targets as multiples of it ([[rayner-adam-grimes-interview|Grimes 2023]], 1:32:14–1:32:44). See [[position-sizing]] for how the unit is sized.
 
-Rayner Teo's beginner course calls the same unit the R multiple and prefers it to dollars and percent, because those do "not take into consideration your risk per trade" ([[rayner-stock-trading-course|Teo course 2019]], 13:59). His example sets a trade with no stop, $100 at risk for a gain of $50, against one with a $5 stop and a gain of $10, and calls the second the better trade ([[rayner-stock-trading-course|Teo course 2019]], 14:31–17:05). The comparison holds per unit of risk. It does not say which trade was more likely to work (this page's reading).
+[[rayner-teo|Rayner Teo]]'s beginner course calls the same unit the R multiple and prefers it to dollars and percent, because those do "not take into consideration your risk per trade" ([[rayner-stock-trading-course|Teo course 2019]], 13:59). His example sets a trade with no stop, $100 at risk for a gain of $50, against one with a $5 stop and a gain of $10, and calls the second the better trade ([[rayner-stock-trading-course|Teo course 2019]], 14:31–17:05). The comparison holds per unit of risk. It does not say which trade was more likely to work (this page's reading).
 
 ### What each source reports
 
@@ -83,7 +83,7 @@ A strategy page in this wiki states an entry, a stop and a target, so its planne
 
 - A source that measures win rates and ratios for a defined method, after costs.
 - The mathematics that joins this page to [[position-sizing]]: how the chance of losing an account depends on the share of winners, the ratio and the size of each bet.
-- The studies of retail day traders listed in [[source-suggestions-2026-12]], which would show what ratios and win rates real accounts reach.
+- A study that reports win rates and ratios per trade for real accounts. The two Taiwan drafts on [[day-trading]] give the share of day traders who profit after costs and their returns per day, and no win rate or ratio per trade. The two US studies named in [[source-suggestions-2026-12]], Garvey and Murphy (2005) and Jordan and Diltz (2003), are not read.
 
 ## Related
 

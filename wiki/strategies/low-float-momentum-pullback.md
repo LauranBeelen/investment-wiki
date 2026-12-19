@@ -8,7 +8,7 @@ instruments: [stocks]
 horizon: intraday, minutes
 tags: [trading, day-trading, momentum, pullback, small-caps, order-book]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-19
 ---
 
 # Momentum pullback in low-float news stocks
@@ -133,7 +133,7 @@ Before a test, the open points under "Rules" have to be settled, and a choice ma
 - [[order-book]]: the display the signals come from.
 - [[day-trading]]: the screen, and the odds.
 - [[professional-securities-trading-switzerland]]: how Swiss federal tax looks at frequent trading.
-- [[pullback-to-broken-swing-level]]: the other pullback setup with a page.
+- [[pullback-to-broken-swing-level]] and [[trend-pullback-with-candle-trigger]]: the other two pullback setups with a page.
 - [[price-action-patterns]]: pullbacks as a discretionary trader describes them.
 - [[risk-reward-ratio]], [[position-sizing]], [[order-types]], [[short-selling]]
 - [[backtesting-pitfalls]]

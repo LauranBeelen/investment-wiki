@@ -129,5 +129,5 @@ Average return in excess of the CRSP value-weighted index after the sale date, 1
 ## Feeds into
 
 - Concepts: [[investor-behaviour]], [[order-types]], [[position-sizing]]
-- Analyses: [[source-suggestions-2026-12]]
+- Analyses: [[cameron-rules-against-practice]], [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

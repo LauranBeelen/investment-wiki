@@ -4,7 +4,7 @@ title: Ross Cameron's rules set beside one day of his trading
 question: "How do the rules Ross Cameron states in his book and videos compare with what he says he did on his largest losing day, 12 January 2021?"
 tags: [day-trading, position-sizing, behaviour, credibility, comparison, trader-rules]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-19
 ---
 
 # Ross Cameron's rules set beside one day of his trading
@@ -53,7 +53,7 @@ See [[investor-behaviour]].
 
 **What he concludes, and what that protects.** He puts the loss down to his emotions and to a "cold market", and says "my strategy is sound" ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22, 48:40). This page's reading: on that account no day's result can count against the strategy. A loss in a cold market is the market's fault, a loss in a hot one is his execution, and what makes a market hot or cold is not defined in advance. The same structure appears in what he tells students about their own losses. See [[finance-video-red-flags]].
 
-**What it says about a simulator.** His advice to prospects in 2020 was to trade in a simulator before using real money ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60), and his book makes simulated weeks the gate to real money ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:22:03–4:22:34). Explaining this loss, he says that in a simulator he "could just hit the bid" and that with real money and large positions he could not ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01). See [[backtesting-pitfalls]].
+**What it says about a simulator.** His advice to prospects in 2020 was to trade in a simulator before using real money ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60), and his book makes simulated weeks the gate to real money ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:22:03–4:22:34). Explaining this loss, he says that in a simulator he "could just hit the bid" and that with real money and large positions he could not ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01). See [[paper-trading]] and [[backtesting-pitfalls]]. The halts are on [[order-types]] and the large sell orders on [[order-book]].
 
 **What it means for this project.** The first three points are the wiki's readings. The fourth records a decision by the owner.
 
@@ -68,5 +68,5 @@ See [[investor-behaviour]].
 
 - His broker statements for the day and the month, which would confirm the figures.
 - How often his limits were passed. He mentions days in 2020 and gives no count.
-- Research on what traders do after a loss, and on whether limits set in advance are kept. Titles are suggested in [[source-suggestions-2026-12]].
-- What limits Interactive Brokers can hold on an account, whether across several accounts, and who can lift them. Thirty pages of its website, read on 9 December 2026, show none. See [[interactive-brokers]].
+- Research on whether limits set in advance are kept, and on professional traders after a losing morning. Titles are suggested in [[source-suggestions-2026-12]]. Two studies now in the wiki bear on trading after a loss. Investors at a US discount broker added to positions held at a loss more often than to positions held at a gain; the paper's proportions are 0.135 and 0.094 ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], p. 20). Taiwan day traders with a losing record and 50 or more days of day trading traded again within twelve months 95.3% of the time, against 96.4% with a winning record ([[barber-lee-liu-odean-day-traders-learn|Barber et al. learning 2017]], pp. 4 and 17). Neither is about loss limits. See [[investor-behaviour]].
+- What limits Interactive Brokers can hold on an account, whether across several accounts, and who can lift them. The 56 pages of its website and support material read in December 2026 show none, only warnings on single orders that can be confirmed past ([[interactive-brokers-support-pages-2026-12|IBKR support 2026]], paras. 104–105 and 108–109). See [[position-sizing]] and [[interactive-brokers]].

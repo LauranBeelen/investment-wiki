@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [person, company, day-trading, creator, courses, regulator]
 created: 2026-12-08
-updated: 2026-12-09
+updated: 2026-12-19
 ---
 
 # Ross Cameron
@@ -35,8 +35,8 @@ The US Federal Trade Commission (FTC) sued both companies and Cameron on 19 Apri
 - **The allegation.** The advertising led buyers to expect substantial and steady profit from his strategies, from as little as $500 and an hour or two a day, and these claims were "false, misleading, or are unsubstantiated" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 14 and 31).
 - **Customers' results, as alleged.** The company did not track them. In its own simulator, 74% of accounts lost money between November 2020 and March 2021. In broker records for May 2018 to May 2021, "the vast majority of customers made no money or lost money" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 78, 82 and 85).
 - **No admission.** The defendants "neither admit nor deny" the allegations ([[ftc-v-warrior-trading-2022|FTC order 2022]], order finding 3).
-- **What they accepted.** A judgment of $3,000,000. No earnings claims without written substantiation that a buyer can ask to see. No claims that a customer can succeed whatever their background, through the simulator, without significant capital or without significant time. Every advertisement kept for ten years ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. I, II.A, IV.A and VIII).
-- **Refunds.** About $2.9 million to 20,402 people in January 2023, and a second round of over $410,000 in November 2024 ([[ftc-v-warrior-trading-2022|FTC release 2023]], press release of 10 January 2023 and refund page).
+- **What they accepted.** A judgment of $3,000,000. No earnings claims without written substantiation that a buyer can ask to see. No claims that a customer can succeed whatever their background, through the simulator, without significant capital or without significant time. A copy of every advertisement to be made for ten years after the order, and each kept for five ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. I, II.A, IV.A and VIII).
+- **Refunds.** In January 2023 the FTC sent more than $2.9 million to 20,402 people, which by its later account "resulted in more than $2.4 million in refunds", and in November 2024 a second round of 17,121 payments totalling over $410,000 ([[ftc-v-warrior-trading-2022|FTC release 2023]], press release of 10 January 2023 and refund page).
 
 > [!warning] Conflict
 > The company told its customers that the settlement "is regarding consumer disclaimers" and that it had agreed to "the expansion of our disclaimers" ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], paras. 3 and 5). The order has no section on disclaimers. Its terms are a bar on unsubstantiated earnings claims, a bar on four named claims and a payment of $3,000,000 ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. I, II.A and IV.A).
@@ -47,18 +47,18 @@ The US Federal Trade Commission (FTC) sued both companies and Cameron on 19 Apri
 
 ## What sources say
 
-His own statements reach the wiki in two ways: as the regulator quotes them, from before the order, and in two recordings of 2024, after it. They are a video of September, [[cameron-why-i-make-youtube-videos]], and his book read aloud in April, [[cameron-how-to-day-trade-audiobook]]. Both are tier 4, and every result in them is his own.
+His own statements reach the wiki in two ways: as the regulator quotes them, from before the order, and in four recordings of his own, two made before the order (December 2016 and January 2021) and two after it, in 2024. The two of 2024 are a video of September, [[cameron-why-i-make-youtube-videos]], and his book read aloud in April, [[cameron-how-to-day-trade-audiobook]]. All four are tier 4, and every result in them is his own.
 
 ### Before the order, as the regulator quotes him
 
 - **Why traders lose.** Most day traders lose money "not because trading is hard" but "because they don't have a proven strategy to trade", and a viewer is "one strategy away from living the life of your dreams" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54). This is the diagnosis that [[day-trading]] sets against Adam Grimes's.
 - **His own results.** Advertising cited $583 grown to over $1,000,000 in about two years, over $100,000 in 45 days, and over $300,000 in four days of April 2021 ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32, 37 and 58). The company says his broker statements are published and audited each year, and names no auditor ([[warrior-trading-ftc-settlement-statement|Warrior Trading 2022]], para. 3). Nothing about his results has been verified here.
 - **His students' results.** In his words, "we don't know what the typical result is for our students because we don't have access to their brokerage accounts" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60).
-- **Risk.** In a webinar of December 2020 he says day trading is risky, most people lose money, and nobody should trade real money before making money in a simulator ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60). The order later barred the claim that simulator practice is enough to become consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
+- **Risk.** In a webinar of December 2020 he says day trading is hard and risky, most people lose money, and nobody should trade real money before making money in a simulator ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 60). The order later barred the claim that simulator practice is enough to become consistently profitable ([[ftc-v-warrior-trading-2022|FTC order 2022]], order sec. II.A).
 
 ### A video of 2016, before the case
 
-"How to use Level 2 market data for Day Trading", uploaded on 14 December 2016. It is the earliest of his recordings in the wiki, and the only one read so far that was made before the order of 2022.
+"How to use Level 2 market data for Day Trading", uploaded on 14 December 2016. It is the earliest of his recordings in the wiki, and one of two made before the order of 2022; the other is the video of January 2021 below.
 
 - **What it is.** An explanation of the order-book display, order routing, dark pools and trading halts, followed by recordings of five of his own trades. The mechanics are on [[order-book]].
 - **Held back, by his own account.** He calls it the "cliffnotes version", says the depth is kept for paying students, and does not expect a viewer to trade profitably from it ([[cameron-level-2-market-data|Cameron Dec 2016]], 02:36–03:07).
@@ -72,9 +72,9 @@ His own statements reach the wiki in two ways: as the regulator quotes them, fro
 
 "Biggest Red Day of My Career (to date) -$65k", uploaded on 13 January 2021. He talks through the day with a member of his chat room. How the day compares with the rules he teaches is on [[cameron-rules-against-practice]].
 
-- **The loss.** About $65,000 across two accounts, against a daily goal of $10,000, with the month already about $100,000 down ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50, 52:50, 06:31–07:02).
+- **The loss.** About $65,000 across two accounts, against a daily goal of $10,000, which left the month about $100,000 down ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50, 52:50, 06:31–07:02).
 - **How, on his account.** He chased, bought before his entry signal, and raised his size as the loss grew: "every trade basically taking with big size cuz I'm trying to recover" ([[cameron-biggest-red-day|Cameron Jan 2021]], 12:14, 17:58, 22:40–23:10). See [[investor-behaviour]].
-- **A limit he had gone round.** In 2020, when he reached the maximum loss in his retirement account, he carried on in his main account ([[cameron-biggest-red-day|Cameron Jan 2021]], 49:43–50:15). After this loss he had his broker set a new limit. See [[position-sizing]].
+- **A limit he had gone round.** In 2020, when he reached the maximum loss in his retirement account, he carried on in his main account ([[cameron-biggest-red-day|Cameron Jan 2021]], 49:43–50:15). After this loss he had his broker set a maximum loss of $10,000 on the account ([[cameron-biggest-red-day|Cameron Jan 2021]], 49:43). See [[position-sizing]].
 - **Too large to leave.** He could not sell 30,000 to 50,000 shares at once without moving the price, and says a simulator would have let him ([[cameron-biggest-red-day|Cameron Jan 2021]], 45:01–45:33). See [[order-types]] and [[backtesting-pitfalls]].
 - **His diagnosis.** His emotions and a "cold market". "My strategy is sound" ([[cameron-biggest-red-day|Cameron Jan 2021]], 28:22, 48:40).
 - **"Trading is not easy."** "Trading even for someone who's been doing it for a long time can be very difficult" ([[cameron-biggest-red-day|Cameron Jan 2021]], 01:47). Four months earlier, in a welcome video for people who had signed up for his free webinar, he said most day traders lose "not because trading is hard" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], para. 54). See [[day-trading]].
@@ -98,8 +98,8 @@ His own statements reach the wiki in two ways: as the regulator quotes them, fro
 - **What it withholds.** No entry, stop or target. Indicators are "beyond the scope of this book" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07), and his trading plan goes to "members at Warrior Trading" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 4:19:26). On the book alone there was no strategy page for that reason, as the owner chose. The video of 2016, read afterwards, supplies an entry and a stop, and the two are combined on [[low-float-momentum-pullback]].
 - **Pitch.** Chapter 1 says the book "is not a thinly disguised sales pitch" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:04). The recording opens with an offer of bonus downloads and closes by asking the listener to join his community and to leave contact details on the company's site ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 00:00, 4:29:50–4:30:52).
 - **His first years.** He received $100,000 from his father's estate in 2009 ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 22:47). He made about $30,000 in his first year of trading, lost it in the second, and in the third was behind, with nearly $30,000 of credit card debt and $25,000 left in the account ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 29:30–31:33).
-- **A failed automation.** A coded version of his rules made $20,000 in a 30-day backtest and failed with real orders. See [[backtesting-pitfalls]].
-- **Hard, now.** The book promises to describe "how very hard it is to become a good day trader" and says a reader's chances are "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). In 2020 he said traders lose "not because trading is hard". See [[day-trading]].
+- **A failed automation.** A coded version of his rules made $20,000 in a 30-day backtest and failed with real orders ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:04:19–1:07:23). See [[backtesting-pitfalls]].
+- **Hard, now.** The book promises to describe "how very hard it is to become a good day trader" and says a reader's chances are "severely stacked against you" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 01:36, 2:26:50). In September 2020 he said traders lose "not because trading is hard"; the spoken disclaimer of his webinar that December said "Day trading is hard" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 54 and 60). See [[day-trading]].
 - **Advice against his own challenge.** In hindsight he would not trade on borrowed money before 6 to 12 months of consistent profit in cash ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:22:11–2:22:42). His small-account challenge began with six times leverage ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 19:48). See [[leverage]].
 - **Limits held by his broker.** He has his broker set a maximum position size and a maximum daily loss on his account ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:01:07–3:01:40). See [[position-sizing]].
 

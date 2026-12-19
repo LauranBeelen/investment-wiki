@@ -4,7 +4,7 @@ title: Order book
 aliases: ["level 2", "level two", "market depth", "bid and ask", "bid-ask spread", "time and sales", "tape reading", "order routing", "dark pool", "market maker"]
 tags: [trading, market-structure, orders, day-trading, costs]
 created: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-19
 ---
 
 # Order book
@@ -41,7 +41,7 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 
 - Market makers post both a bid and an ask and profit "by selling shares back and forth across the spread" ([[cameron-level-2-market-data|Cameron Dec 2016]], 08:51, 14:06). The book calls them middlemen in "a business of arbitrage" who "have an incentive to keep the spreads larger", held in check by competition among them ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:14:51–2:15:23).
 - They carry the risk that news moves the price while they hold shares ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:15:23).
-- US shares were quoted in fractions until 2001, when an eighth was 12.5 cents. He says thinly traded shares have had wider spreads since the change to cents, because market makers have less reason to quote them ([[cameron-level-2-market-data|Cameron Dec 2016]], 08:20–09:23).
+- By his account US shares were quoted in fractions until 2001, when an eighth was 12.5 cents. He says thinly traded shares have had wider spreads since the change to cents, because market makers have less reason to quote them ([[cameron-level-2-market-data|Cameron Dec 2016]], 08:20–09:23).
 - When a share turns volatile, he says, market-making algorithms "turn off" and spreads widen ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:15:55–2:16:58). He gives no evidence. See [[day-trading]].
 
 ### Routes and fees
@@ -55,7 +55,7 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 
 ### Hidden orders: dark pools
 
-- A dark pool is a venue whose orders are not displayed. Most routes do not check them, so a buyer may pay more than a hidden seller would have taken. He calls that a disadvantage for retail traders ([[cameron-level-2-market-data|Cameron Dec 2016]], 20:21–20:51).
+- A dark pool, as he describes it, is a venue whose orders are not displayed. He says most routes do not check them, so a buyer may pay more than a hidden seller would have taken. He calls that a disadvantage for retail traders ([[cameron-level-2-market-data|Cameron Dec 2016]], 20:21–20:51).
 - One broker says its own routing does check them: it "includes eight dark pools in its SmartRouting logic" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2758). That is a firm's statement about itself, ten years after his.
 - Institutions and large brokers sometimes trade among themselves, which keeps those orders out of the open market ([[cameron-level-2-market-data|Cameron Dec 2016]], 20:51–21:22).
 - An order priced between the bid and the ask can find a hidden order, and then it fills. He calls this pinging the pool ([[cameron-level-2-market-data|Cameron Dec 2016]], 21:22–21:52).
@@ -107,7 +107,9 @@ Data:
 
 ## Evidence
 
-None that is independent. The mechanics are one seller's description from memory, and the reading of large orders is shown on five trades he chose, all profitable. The claim that a price "statistically" jumps once a large sell order is used up comes with no count. No source in the wiki measures a spread, a routing outcome or the predictive value of anything in the order book. One broker publishes a figure for its own execution cost, by its own method. It is recorded above as a claim.
+None that is independent. The mechanics are one seller's description from memory, and the reading of large orders is shown on five trades he chose, all profitable. The claim that a price "statistically" jumps once a large sell order is used up comes with no count. No source in the wiki measures a routing outcome or the predictive value of anything in the order book. One broker publishes a figure for its own execution cost, by its own method. It is recorded above as a claim.
+
+The spread is measured for one group and period: households at a US discount broker from 1991 to 1996 paid about 1% for the spread on a round trip ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 8; [[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 11). Nothing measures it for later years or for the thinly traded shares this page describes.
 
 ## Criticisms and limits
 
@@ -130,7 +132,7 @@ None that is independent. The mechanics are one seller's description from memory
 - **The owner's broker.** Its website pages on data, routing and fees are read. Not read: its contract, the routing reports it files with regulators, and its user guide. Nothing independent measures its execution.
 - **The rules behind the claims.** The US rules on best prices across venues, on quoting steps, on trading halts and on what a broker must disclose about routing. He cites none.
 - **Europe and Switzerland.** How orders in shares and funds listed on European exchanges are quoted and routed, and what a Swiss resident's broker does with them. No source covers it.
-- **Measurement.** Research on what spreads cost investors, and on whether anything in the order book predicts the next move. A textbook on market structure is suggested in [[source-suggestions-2026-12]].
+- **Measurement.** Research on what spreads cost investors since 1996 and in thinly traded shares, and on whether anything in the order book predicts the next move. A textbook on market structure is suggested in [[source-suggestions-2026-12]].
 - **Payment for routing.** How a broker that charges no commission is paid. See [[investment-industry-incentives]].
 
 ## Related

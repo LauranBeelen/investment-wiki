@@ -4,7 +4,7 @@ title: Order types
 aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
 tags: [orders, brokers, execution]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Order types
@@ -16,8 +16,8 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 ### Market order
 
 - Buys now, at the latest available price ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:15). Tilbury compares it to a supermarket: "pay whatever price is on the tag right now" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 39:47).
-- If the market is closed, the order goes through when it opens. US-listed stocks trade 9:30 a.m. to 4:00 p.m. Eastern time, UK-listed stocks 8:00 a.m. to 4:30 p.m. UK time ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:50).
-- A creator's beginner course on trading sets four orders side by side, each with a use and a drawback: the market order, the limit order, the buy stop and the stop loss ([[rayner-stock-trading-course|Teo course 2019]], 25:51–32:32). Of the market order it says "you know for sure that you'll be in the trade okay guaranteed", at the cost of a worse price when the share moves fast ([[rayner-stock-trading-course|Teo course 2019]], 26:22). See the conflict under "When a stop or an order does not hold".
+- If the market is closed, the order goes through when it opens. Tilbury gives the hours as 9:30 a.m. to 4:00 p.m. Eastern time for US-listed stocks and 8:00 a.m. to 4:30 p.m. UK time for UK-listed ones ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:50).
+- [[rayner-teo|Rayner Teo]]'s beginner course on trading sets four orders side by side, each with a use and a drawback: the market order, the limit order, the buy stop and the stop loss ([[rayner-stock-trading-course|Teo course 2019]], 25:51–32:32). Of the market order it says "you know for sure that you'll be in the trade okay guaranteed", at the cost of a worse price when the share moves fast ([[rayner-stock-trading-course|Teo course 2019]], 26:22). See the conflict under "When a stop or an order does not hold".
 
 ### Limit order
 
@@ -152,7 +152,7 @@ Crosshill's fill is captioned as "0.0476012 shares at 589.90 per share". Those f
 
 What the sources do not cover:
 
-- **Costs.** No commission in money terms. The only statements are the sponsored brokers' "no commissions" and "0% commission on stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54).
+- **Costs in the demonstrations.** None of the app videos gives a commission in money terms. Their only statements are the sponsored brokers' "no commissions" and "0% commission on stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54).
 - **Costs at the planned broker.** Its published commissions and currency charges are on [[interactive-brokers]]. No source compares brokers' costs.
 - **Spreads.** One day trader describes the difference between buying and selling prices; see [[order-book]]. One study measures it for one group: for households at a US discount broker, on trades of more than $1,000 between 1991 and 1996, the spread cost of buying and selling again fell from 1.1% to 0.9% and commissions from 3.3% to 2.5% ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 11). No source measures it for the years since. One broker states its charge for converting currency; see [[interactive-brokers]].
 - **Order routing.** One day trader's account of where an order is sent is on [[order-book]]. What the planned broker says about its own routing is there too. How a fractional share is held is not covered.
@@ -175,3 +175,4 @@ What the sources do not cover:
 - [[risk-reward-ratio]]: the stop and the target taken together.
 - [[backtesting-pitfalls]]: slippage and unfilled orders in a test.
 - [[paper-trading]]: how one broker's simulator treats stops and fills.
+- [[cameron-rules-against-practice]]: one day trader's halt and stops on his worst day, set beside his rules.

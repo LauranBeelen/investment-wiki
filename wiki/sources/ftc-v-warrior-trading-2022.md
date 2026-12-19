@@ -14,7 +14,7 @@ tier: 1
 ingested: 2026-12-08
 tags: [filing, regulator, day-trading, courses, earnings-claims, united-states]
 created: 2026-12-08
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # FTC v. Warrior Trading, Inc.: complaint and stipulated order (2022)
@@ -106,7 +106,7 @@ The FTC sued Warrior Trading, Inc., Warrior Operating Inc. and Ross Cameron on 1
 - **Telemarketing.** No misrepresenting of risk, earnings potential or profitability by telephone (order sec. III).
 - **Money.** Judgment of $3,000,000 against Cameron and both companies, jointly and severally, payable within 30 days of entry (order sec. IV.A–B). The money may be used for refunds (order sec. IV.G).
 - **The complaint's facts "taken as true"**, but only in later civil litigation by the FTC itself, such as collecting the judgment or a bankruptcy case (order sec. IV.D–E).
-- **Supervision.** A sworn compliance report after one year and notices of changes for ten years (order sec. VII). Records kept for ten years, including revenue, complaints and refund requests, and "a copy of each unique advertisement or other marketing material" (order sec. VIII). The FTC may pose as a customer to check compliance (order sec. IX.C).
+- **Supervision.** A sworn compliance report after one year and notices of changes for ten years (order sec. VII). Records to be made for ten years and each kept for five, including revenue, complaints and refund requests, and "a copy of each unique advertisement or other marketing material" (order sec. VIII). The FTC may pose as a customer to check compliance (order sec. IX.C).
 - **What it does not contain.** No section of the order requires a disclaimer. It defines a "clear and conspicuous" disclosure as one that is "difficult to miss" and, online, "unavoidable" (order definition C), and no numbered section then uses the term. The order does not stop the defendants selling courses, and it records no finding by the court about anyone's results.
 
 ### Money returned (of record)

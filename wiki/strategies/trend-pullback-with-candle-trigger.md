@@ -8,7 +8,7 @@ instruments: [stocks]
 horizon: days to weeks
 tags: [trading, technical-analysis, trend, pullback, moving-averages, candlesticks]
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-19
 ---
 
 # Pullback in an uptrend with a candle trigger
@@ -124,3 +124,4 @@ Before a test, the open points under "Rules" have to be settled, the exit above 
 - [[position-sizing]], [[risk-reward-ratio]], [[order-types]]
 - [[backtesting-pitfalls]]
 - [[finance-video-red-flags]]: how the source is sold.
+- [[low-float-momentum-pullback]]: a day trader's pullback entry in small news stocks.

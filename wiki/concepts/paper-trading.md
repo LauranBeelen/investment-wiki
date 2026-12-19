@@ -4,7 +4,7 @@ title: Paper trading
 aliases: ["paper account", "paper trading account", "trading simulator", "simulated trading", "demo account", "paper track record"]
 tags: [trader, testing, simulators, brokers, day-trading]
 created: 2026-12-09
-updated: 2026-12-11
+updated: 2026-12-19
 ---
 
 # Paper trading
@@ -108,3 +108,5 @@ This page's reading, resting on the broker's list and on Cameron's remark of 202
 - [[day-trading]]: the regulator's figure in context.
 - [[ross-cameron]]: the seller of the other simulator.
 - [[position-sizing]]: order size, where a simulator misleads most.
+- [[rayner-teo]]: the beginner course that says to trade on paper first.
+- [[cameron-rules-against-practice]]: what the same seller says a simulator hid from him.

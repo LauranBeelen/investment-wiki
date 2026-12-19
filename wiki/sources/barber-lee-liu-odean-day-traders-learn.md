@@ -200,5 +200,5 @@ Its own data are Taiwanese only. It reports other studies without re-analysing t
 ## Feeds into
 
 - Concepts: [[day-trading]], [[investor-behaviour]]
-- Analyses: [[source-suggestions-2026-12]]
+- Analyses: [[cameron-rules-against-practice]], [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.
