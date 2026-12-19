@@ -230,6 +230,6 @@ Two uses follow. The first is value at risk, the loss that should be exceeded on
 
 ## Feeds into
 
-- Concepts: [[market-efficiency-and-return-predictability]], [[options]], [[volatility]], [[volatility-funds]]
+- Concepts: [[market-efficiency-and-return-predictability]], [[options]], [[time-in-the-market]], [[volatility]], [[volatility-funds]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

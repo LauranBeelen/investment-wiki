@@ -8,14 +8,14 @@ instruments: [etfs]
 horizon: decades
 tags: [passive, index-funds, dollar-cost-averaging, beginner-investing]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Monthly index fund investing
 
 The rule set that the beginner videos in the wiki share: once debts and an emergency fund are dealt with, put a fixed part of each month's income into one or a few broad, low-cost index funds, automatically, and do not sell when prices fall. This page writes those rules down and records where the sources differ.
 
-**Status: idea.** No source specifies the rules tightly enough to test. None fixes the index, the amount, the rebalancing rule and the exit together, and several change their own answers between videos. The strategy has no test record. Every source for it is tier 4 except Fink's letter (tier 3, from an asset manager that sells index funds).
+**Status: idea.** No source specifies the rules tightly enough to test. None fixes the index, the amount, the rebalancing rule and the exit together, and several change their own answers between videos. The strategy has no test record. The creator sources are tier 4. Above them, Buffett's letters (tier 2) advise an index fund and, in the letter for 1993, spacing out purchases, and show no test. Fink's letter, Bogle and Malkiel (tier 3) each speak from a firm that sells index funds. See [[index-funds]] and [[dollar-cost-averaging]].
 
 ## Thesis
 
@@ -51,7 +51,7 @@ What is missing before the status could move to `specified`: a single index or f
 
 As the sources give it. None of it is a test of this rule set.
 
-- **Long-run return claims** of 7 to 12% a year, unsourced in every creator video. The one sourced figure is 9% a year for the S&P 500 from 1999 to the end of 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16). See [[compounding]] and [[s-and-p-500]]. One working paper's figures for 16 countries, after inflation, are on [[long-run-asset-returns]].
+- **Long-run return claims** of 7 to 12% a year, unsourced in every creator video. Sourced figures for the S&P 500, both before inflation: 9% a year from 1999 to the end of 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16) and 9.8% a year with dividends from 1965 to 2013 ([[berkshire-letter-2013|Buffett letter 2013]], p. 1). See [[compounding]] and [[s-and-p-500]]. One working paper's figures for 16 countries, after inflation, are on [[long-run-asset-returns]].
 - **Twenty-year holding claims:** nobody has lost money holding the S&P 500 for 20 years ([[tilbury-68k-month-stocks|Tilbury 2023]], 09:46); no negative real 20-year return for US shares with dividends ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50, quoting Nick Maggiulli). US only, and no data is shown.
 - **Missing the best days.** Over two decades to the end of 2025, missing the ten best days left less than half the gain ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1). Creators repeat versions of it ([[tilbury-next-recession|Tilbury 2024]], 10:53–11:26; [[yang-investing-2026-beginners-guide|Yang 2025]], 11:17; [[call-to-leap-starting-from-zero|Call to Leap 2025]], 15:31). The statistic is one-sided. See [[time-in-the-market]].
 - **Active against passive.** Over 20 years, US large-cap index funds beat 90% of managed funds, attributed to Morningstar's Active/Passive Barometer ([[crosshill-investing-2026-europe|Crosshill 2025]], 13:30). Detail is on [[index-funds]].

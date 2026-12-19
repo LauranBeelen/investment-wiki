@@ -4,7 +4,7 @@ title: Inflation and cash
 aliases: ["inflation", "cash", "savings account yields", "high-yield savings account", "cash is trash", "cash is king"]
 tags: [inflation, cash, savings, emergency-fund]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Inflation and cash
@@ -98,7 +98,7 @@ Where the sources say to hold cash, and how much:
 
 ## Switzerland
 
-No source gives Swiss inflation, a Swiss franc savings rate or the Swiss deposit protection scheme. The only mention of the franc is Wealth Rebuilds calling it a "safe haven" for savers who hold dollars ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 03:37–05:12). For someone who earns and spends francs that passage describes the home currency, as the source page notes.
+No source gives Swiss inflation, a Swiss franc savings rate or the Swiss deposit protection scheme. The only mention of the franc is Wealth Rebuilds calling it a "safe haven" for savers who hold dollars ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 03:37–05:12). For someone who earns and spends francs that passage describes the home currency, as the source page notes. One figure has arrived since: Swiss bills returned 0.89% a year after inflation from 1900 to 2015 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 19); see [[long-run-asset-returns]].
 
 ## Synthesis
 
@@ -108,7 +108,7 @@ On the creators' own numbers the claim "cash in the bank loses to inflation" dep
 
 - Official inflation series and the central banks' stated targets, including the Swiss ones.
 - Swiss franc cash rates with dates, and how Swiss deposits are protected.
-- What cash has earned after inflation over long periods. No source gives it.
+- What cash has earned after inflation since 2015, and year by year in francs. Period averages for bills to 2015, Swiss ones among them, are on [[long-run-asset-returns]].
 - Whether the assets sold as inflation protection have in fact kept pace with inflation. Wealth Rebuilds asserts it and shows nothing.
 
 ## Related

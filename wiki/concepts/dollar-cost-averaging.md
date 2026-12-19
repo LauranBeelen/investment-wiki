@@ -4,12 +4,12 @@ title: Dollar cost averaging
 aliases: ["DCA", "regular investing", "averaging in", "lump sum investing", "recurring investment", "just keep buying"]
 tags: [dollar-cost-averaging, regular-investing, lump-sum, behaviour]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Dollar cost averaging
 
-Dollar cost averaging means investing a fixed amount of money at regular intervals whatever the price, instead of investing a sum all at once (a lump sum). Because the amount is fixed, it buys more shares when prices are low and fewer when they are high ([[yang-investing-2026-beginners-guide|Yang 2025]], 13:50). Most of the sources recommend it. None of them offers evidence that it produces a better result than investing at once.
+Dollar cost averaging means investing a fixed amount of money at regular intervals whatever the price, instead of investing a sum all at once (a lump sum). Because the amount is fixed, it buys more shares when prices are low and fewer when they are high ([[yang-investing-2026-beginners-guide|Yang 2025]], 13:50). Most of the sources recommend it. None of them offers evidence that it produces a better result than investing at once, beyond one example on a slide.
 
 ## How it works
 
@@ -60,7 +60,9 @@ Asked where she would put $1,000, Cathie Wood says she would average into an ETF
 | [[doac-cathie-wood-interview\|Wood 2025]] | Averaging into her own funds | None. Her forecast for the funds |
 | [[fink-2026-chairmans-letter\|Fink 2026]] | Investing "consistently" | A family anecdote (p. 2) |
 
-No source compares the two methods with data. The creator videos follow one script and repeat one another, so the number of them that recommend averaging adds nothing.
+One talk gives an example. Burton Malkiel shows a slide on which regular purchases made more in a volatile, flat market than in a rising one, and adds at once: "if the market is continuously rising you wanna put all your money in at the beginning" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 11:10). What averaging does, he says, is lower the risk and the regret of having put everything in at a market top ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 11:48). Tier 3; one example on a slide that the capture does not show, not a study.
+
+No source compares the two methods with data beyond that slide. The creator videos follow one script and repeat one another, so the number of them that recommend averaging adds nothing.
 
 ## Criticisms and limits
 
@@ -79,7 +81,7 @@ No source compares the two methods with data. The creator videos follow one scri
 
 ## Synthesis
 
-The question a textbook would ask, whether a lump sum does better invested at once or spread out, is raised only by Yang and answered only as a matter of comfort. His own argument for investing "as soon as you can" points toward investing a lump sum at once; he does not reconcile the two, and his windfalls went in at once. Every other source is describing something simpler: investing from income as it arrives, automatically, and not stopping when prices fall. That is a habit rule, and the reasons given for it are behavioural (see [[investor-behaviour]]), not a claim about returns. Rests on [[yang-investing-2026-beginners-guide|Yang 2025]], the Tilbury pages, [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]], the Shah pages and [[doac-cathie-wood-interview|Wood 2025]].
+The question a textbook would ask, whether a lump sum does better invested at once or spread out, is raised by Yang, who answers it as a matter of comfort, and by Malkiel, who concedes that a lump sum does better in a rising market and shows one example. Yang's own argument for investing "as soon as you can" points toward investing a lump sum at once; he does not reconcile the two, and his windfalls went in at once. Every other source is describing something simpler: investing from income as it arrives, automatically, and not stopping when prices fall. That is a habit rule, and the reasons given for it are behavioural (see [[investor-behaviour]]), not a claim about returns. Rests on [[yang-investing-2026-beginners-guide|Yang 2025]], the Tilbury pages, [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]], the Shah pages and [[doac-cathie-wood-interview|Wood 2025]].
 
 ## Gaps
 

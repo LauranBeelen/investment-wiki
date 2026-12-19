@@ -9,7 +9,7 @@ frequency:
 tracked: false
 tags: [concentration, us-equities, index-funds, ai]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # S&P 500 top-10 weight
@@ -32,7 +32,7 @@ The sources do not all count ten. Some give three companies, five or seven, so t
 | June 2026 | Apple, Microsoft, Nvidia, Amazon, Alphabet, Meta, Tesla | "A surprisingly large amount". No number. Each company worth more than $1 trillion | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 02:34–03:06 |
 | September 2026 | "Apple, Microsoft, Nvidia, and other mega-cap companies" | None given | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:07:48 |
 
-For comparison, the ten largest stocks make up about 2% of an equal-weighted S&P 500 fund ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 04:06).
+For comparison, Tilbury puts the ten largest stocks at about 2% of an equal-weighted S&P 500 fund ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 04:06), which is what ten of 500 equal holdings come to (this page's arithmetic).
 
 > [!warning] Conflict
 > The two top-ten readings are "a third" in October 2025 and 40% in early 2026, seven points apart in about four months. Both may be loose. Fin Tek names an origin, Goldman Sachs, without a report or date. Tilbury names none. Fin Tek's figure is slightly better supported for that reason, and both are tier 4. Index or fund data with dates would settle it.

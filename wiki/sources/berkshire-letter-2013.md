@@ -293,7 +293,8 @@ This is a letter, not a study. It reports a company's figures and then argues fr
 
 ## Feeds into
 
-- Concepts: [[index-funds]], [[intrinsic-value]], [[long-run-asset-returns]], [[margin-of-safety]], [[value-investing]]
-- Entities: [[berkshire-hathaway]], [[warren-buffett]]
+- Concepts: [[compounding]], [[index-funds]], [[intrinsic-value]], [[long-run-asset-returns]], [[margin-of-safety]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[s-and-p-500]], [[warren-buffett]]
+- Strategies: [[monthly-index-fund-investing]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

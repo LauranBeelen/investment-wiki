@@ -4,12 +4,12 @@ title: Asset allocation
 aliases: ["stock/bond mix", "three-fund portfolio", "target-date funds", "core and satellite", "rebalancing", "portfolio allocation"]
 tags: [allocation, bonds, cash, gold, rebalancing]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Asset allocation
 
-Asset allocation is the split of a portfolio between kinds of asset (shares, bonds, cash, and smaller holdings such as gold) together with the rule for changing that split as the investor ages or as the date the money is needed comes closer. The sources that give percentages are all tier 4 creator videos. The one tier 3 voice, Jeremy Grantham, argues from valuation instead of age and reaches a different answer for 2026.
+Asset allocation is the split of a portfolio between kinds of asset (shares, bonds, cash, and smaller holdings such as gold) together with the rule for changing that split as the investor ages or as the date the money is needed comes closer. Most of the percentages come from tier 4 creator videos; three tier 3 voices (Bogle, Malkiel and Siegel) give rules of thumb. Jeremy Grantham (tier 3) argues from valuation instead of age and reaches a different answer for 2026, and David Swensen (tier 2 for his own account) works from fixed targets.
 
 ## How it works
 
@@ -57,7 +57,7 @@ William Sharpe's prize lecture of 1990 sets out the capital asset pricing model,
 
 ### An endowment manager's account: Swensen
 
-David Swensen ran Yale's endowment from 1985. In a guest lecture recorded in spring 2011 he sets out how he thinks about a portfolio (tier 2 for his own account; the studies he quotes are second-hand and he shows no document).
+David Swensen ran Yale's endowment from 1985 ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 00:35). In a guest lecture recorded in spring 2011 he sets out how he thinks about a portfolio (tier 2 for his own account; the studies he quotes are second-hand and he shows no document).
 
 - **Three sources of return:** the choice of asset classes, the timing of the market and the choice of securities. He calls the first "far and away the most important tool" ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 11:55, 15:39).
 - **Why.** He credits Roger Ibbotson with the finding that over 90% of the variation in institutions' returns comes from the mix of asset classes, and argues that the mix explains more than all of the return, because timing and selection lose money after costs for investors as a whole ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 19:58, 20:30).
@@ -128,7 +128,7 @@ The emergency fund comes first and is covered on [[financial-order-of-operations
 
 ## Evidence
 
-No source shows the return or the worst fall of any mix it proposes. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
+No source shows the worst fall of any mix it proposes, and only one shows a return: Malkiel's figure for a 60/40 mix from 1996 to 2009, under Rebalancing below. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
 
 ## Criticisms and limits
 
@@ -150,7 +150,7 @@ No source shows the return or the worst fall of any mix it proposes. The percent
 
 ### Rebalancing
 
-- A portfolio drifts. An 80% stock, 20% bond mix becomes 90% stocks after a strong year, which is more risk than the investor chose ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 59:35).
+- A portfolio drifts. Tilbury's illustration: a mix of 80% stocks and 20% bonds is "at 90% stocks" after "a brilliant year", which is more risk than the investor chose ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 59:35). With the bonds unchanged the shares would have to rise by 125% to get there, so his figures are loose (this page's arithmetic).
 - Tilbury gives two remedies: sell some of what has grown and buy what lags, or send new monthly contributions to the laggards. He prefers the second, because it avoids selling winners and a possible capital gains tax bill. Checking once or twice a year is "more than enough" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:00:06–1:00:38).
 - Some funds do it internally: a target date fund ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36), and a global fund between countries ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47).
 - A script attributed to Buffett (unverified) says the opposite: do not rebalance, let winners run, sell only if the business changes, and let the allocation drift. Its reason is a US capital gains tax of "20% or more" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 25:06–26:08). Both sources agree on steering new money instead of selling. They disagree on whether the original mix should be restored. Both are tier 4, and the script's attribution is false on the evidence of its source page, so neither settles it.
@@ -160,13 +160,13 @@ No source shows the return or the worst fall of any mix it proposes. The percent
 
 ## Synthesis
 
-Two logics are in play. The creator videos set the mix by age and by when the money is needed (Tilbury, Crosshill, Yang, Call to Leap, Shah). Grantham sets it by how expensive the market is. The most consistent rule across the creator sources is that money needed within a few years, most often put at five, does not belong in shares; they follow one another's scripts, so this is repetition, not confirmation. Everything else, including each percentage and the small place given to gold, is one person's illustration with no data behind it.
+Three logics are in play. The creator videos set the mix by age and by when the money is needed (Tilbury, Crosshill, Yang, Call to Leap, Shah). Grantham sets it by how expensive the market is. Swensen sets fixed targets and rebalances to them. The most consistent rule across the creator sources is that money needed within a few years, most often put at five, does not belong in shares; they follow one another's scripts, so this is repetition, not confirmation. Everything else, including each percentage and the small place given to gold, is one person's illustration with no data behind it, apart from Malkiel's one figure on rebalancing.
 
 ## Gaps
 
 - Historical returns and drawdowns of stock and bond mixes, from primary data, including periods such as 1964–1981 and 2000–2010.
 - How target date funds change their mix, from fund documents.
-- Evidence on whether and how often to rebalance. Swensen describes the practice and shows no test.
+- Evidence on whether and how often to rebalance, beyond Malkiel's one period (1996 to 2009, no costs or taxes stated). Swensen describes the practice and shows no test.
 - Gold's record against inflation.
 - The Swiss case: what the bond and cash parts of a portfolio should be held in for someone who spends francs.
 

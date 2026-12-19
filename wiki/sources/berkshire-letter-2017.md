@@ -194,6 +194,6 @@ Berkshire's own shares "have suffered four truly major dips" in 53 years (p. 9).
 ## Feeds into
 
 - Concepts: [[bonds]], [[index-funds]], [[leverage]], [[long-run-asset-returns]]
-- Entities: [[berkshire-hathaway]], [[warren-buffett]]
+- Entities: [[berkshire-hathaway]], [[s-and-p-500]], [[warren-buffett]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

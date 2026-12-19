@@ -86,7 +86,7 @@ An interview and not a study. Siegel speaks from memory about a book the wiki do
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[bonds]], [[time-in-the-market]]
+- Concepts: [[asset-allocation]], [[bonds]], [[long-run-asset-returns]], [[time-in-the-market]]
 - Indicators: [[s-and-p-500-pe-ratio]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

@@ -4,12 +4,12 @@ title: Global diversification
 aliases: ["US versus global funds", "home bias", "country diversification", "international diversification", "world fund", "S&P 500 only"]
 tags: [diversification, global, us-equities, home-bias]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Global diversification
 
-Global diversification means spreading the share part of a portfolio across many countries instead of holding one country's market. In the wiki's sources the question is almost always the same: an S&P 500 fund alone, or a fund of the whole world. Home bias is the habit of holding mostly one country's shares. For the UK creators here the favoured country is the United States, not their own. All the sources are tier 4 except Grantham (tier 3), who argues for something different from any of them.
+Global diversification means spreading the share part of a portfolio across many countries instead of holding one country's market. In the wiki's sources the question is almost always the same: an S&P 500 fund alone, or a fund of the whole world. Home bias is the habit of holding mostly one country's shares. For the UK creators here the favoured country is the United States, not their own. The positions come from tier 4 videos and from Grantham (tier 3), who argues for something different from any of them. Two tier 3 talks add the term home bias, and one tier 2 paper gives returns by country.
 
 ## How it works
 
@@ -65,14 +65,14 @@ Companies the sources name as missing from a US-only fund: TSMC, Samsung, Toyota
 
 ## Evidence
 
-Thin. One talk gives a figure for a stated period: over the decade from 2000 to 2010, when world shares ended about where they began, "emerging markets gave you a 10% annual rate of return" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 18:16–18:51). It is spoken from a slide with no source named, by a speaker who works with a seller of China funds. No other source gives the returns of US and non-US shares over a stated period. "14 years" of US dominance, "much cheaper" and "since the beginning of last year" come with no figures. The 1900 market shares are read from a chart with no named source. The Japanese episode is told from memory by Tilbury and Grantham, and their accounts agree in outline.
+Thin. One talk gives a figure for a stated period: over the decade from 2000 to 2010, when world shares ended about where they began, "emerging markets gave you a 10% annual rate of return" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 18:16–18:51). It is spoken from a slide with no source named, by a speaker who works with a seller of China funds. No creator gives the returns of US and non-US shares over a stated period; the one paper that does follows below. "14 years" of US dominance, "much cheaper" and "since the beginning of last year" come with no figures. The 1900 market shares are read from a chart with no named source. The Japanese episode is told from memory by Tilbury and Grantham, and their accounts agree in outline.
 
 **Long-run data by country.** A working paper with yearly returns for 16 rich countries gives the first sourced figures on this page ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]]). Over each country's own sample, to 2015, shares returned between 3.25% a year after inflation in France and 9.98% in Finland; the United States is at 8.39% and Switzerland at 6.71% ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 24). That supports the argument that no country can be counted on to lead. It also qualifies the case for a world fund: over the two decades to 2015 share returns in different countries came to move together, and "A well-diversified global equity portfolio has become less of a hedge against country-specific risk" ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 23). Housing returns in different countries did not converge in the same way. See [[long-run-asset-returns]].
 
 ## Criticisms and limits
 
 > [!warning] Conflict
-> The sources disagree on how much of a share portfolio should be American. Yang, Call to Leap and the unverified script say all of it. Tilbury and Shah say most of it, plus a world fund. Grantham says none. Grantham is the only tier 3 source and the only one who argues from price, but he gives no valuation figures for the markets he prefers, no date, and no timing, and "don't own US stocks" sits oddly beside his own first rule, "always be diversified" ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49). The US-only creators give no argument against owning other countries; they do not raise the question. The opposite reading of the same US market is on [[grantham-versus-wood-on-valuation]].
+> The sources disagree on how much of a share portfolio should be American. Yang, Call to Leap and the unverified script say all of it. Tilbury and Shah say most of it, plus a world fund. Grantham says none. Grantham is the only source above tier 4 in this dispute and the only one who argues from price, but he gives no valuation figures for the markets he prefers, no date, and no timing, and "don't own US stocks" sits oddly beside his own first rule, "always be diversified" ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49). The US-only creators give no argument against owning other countries; they do not raise the question. The opposite reading of the same US market is on [[grantham-versus-wood-on-valuation]].
 
 - **No source says how much of a global fund is still American.** Tilbury concedes that such funds are "still heavily dominated by US companies" and that his world fund overlaps "quite a lot" with the S&P 500 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:47; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 24:51). Neither he nor Shah gives a weight, so the videos cannot show how much concentration the shift removes.
 - **No source discusses currency risk for an investor who does not spend dollars.** The funds and figures are in dollars or pounds. Francs are mentioned once, by an anonymous video that treats them as a refuge for dollar savers ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 04:09).

@@ -278,6 +278,6 @@ How the text came about:
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[index-funds]], [[investor-behaviour]], [[market-efficiency-and-return-predictability]]
+- Concepts: [[asset-allocation]], [[bonds]], [[index-funds]], [[investor-behaviour]], [[market-efficiency-and-return-predictability]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

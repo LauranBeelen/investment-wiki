@@ -4,7 +4,7 @@ title: Long-run asset returns
 aliases: ["historical returns", "long-run returns", "real returns", "return on wealth", "equity premium"]
 tags: [returns, equities, housing, bonds, long-run, academic, switzerland]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Long-run asset returns
@@ -108,6 +108,7 @@ The return on everything a country owns, weighted by how much of each asset it h
 | 9.2% a year, the S&P 500 with dividends, 1965 to 2011 | Before inflation and costs | [[berkshire-letter-2011\|Buffett letter 2011]], p. 1. Tier 2 |
 | 5.2% a year for shares and 1.3% for real estate, worldwide, 1900 to 2017, after inflation | As a creator reports a bank's yearbook | [[felix-renting-vs-buying-5-percent-rule\|Felix 2019]], 03:39. Tier 4 report of an unread source |
 | 7.19% a year, S&P 500, after inflation, "over the past 30 years" | US shares | [[yang-renting-vs-buying\|Yang May 2023]], 03:38–04:09. Tier 4, no source named |
+| 6.7% a year after inflation, from 1802, and the same when updated to June 2022 | Shares, as the author of a book on their long-run return recalls his own figure | [[wharton-siegel-stocks-for-the-long-run-interview\|Siegel interview 2023]], 00:35. Tier 3, spoken from memory; see [[time-in-the-market]] |
 | 8% or 10% a year in compounding examples | Assumptions | Creators, tier 4; the table is on [[compounding]] |
 
 - **The creators' 10% is close to a figure before inflation.** The pooled return on shares before inflation is 10.81% a year ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 26), and the letter's 9.8% is also before inflation. After inflation the simple average is 6.89% and the compound rate 4.64% ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 15). An example that compounds 10% a year and reads the result in today's money mixes the two (this page's reading).
@@ -159,3 +160,4 @@ The wiki had no measured long-run returns before this paper. With it, three thin
 - [[time-in-the-market]]: staying invested through falls.
 - [[market-efficiency-and-return-predictability]]: whether returns can be predicted.
 - [[asset-allocation]]: how the pieces are combined.
+- [[volatility]]: how far returns swing and how that is measured.

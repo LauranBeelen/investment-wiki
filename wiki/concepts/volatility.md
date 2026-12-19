@@ -4,7 +4,7 @@ title: Volatility
 aliases: ["implied volatility", "VIX", "GARCH", "value at risk", "volatility skew"]
 tags: [risk, options, systematic, tracker]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Volatility
@@ -34,7 +34,7 @@ Volatility is how widely an asset's returns vary, measured as the square root of
 - **Many assets at once.** For the correlations among a large number of assets, "the best method to do this has not yet been discovered" ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 22).
 - **Whether volatility is risk at all** is disputed. Buffett rejects it as the measure ([[berkshire-letter-1993|Buffett letter 1993]], para. 84), and Markowitz calls a measure that counts only shortfalls more plausible ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 8). See [[asset-allocation]].
 - **Buffett's fullest statement** is in the letter for 2014. Using volatility as a stand-in for risk "is dead wrong: Volatility is far from synonymous with risk." ([[berkshire-letter-2014|Buffett letter 2014]], p. 17). He grants that over a day, a week or a year shares are riskier than cash; see [[asset-allocation]].
-- **Two more practitioners side with Buffett's wording.** John Bogle, asked what risk is, begins with what "it is not volatility" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 22:29–23:02). Howard Marks defines risk without mentioning volatility at all ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 13:52). Both tier 3. See [[asset-allocation]].
+- **Two more practitioners define risk without volatility.** John Bogle, asked what risk is, begins with what "it is not volatility" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 22:29–23:02). Howard Marks defines risk without mentioning volatility at all, so he cannot be cited as rejecting it ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 13:52). Both tier 3. See [[asset-allocation]].
 - **The source.** Engle judges his own models. The data are one US index and end in November 2003, with no dividends, costs or taxes.
 
 ## In practice
@@ -47,7 +47,7 @@ Volatility is how widely an asset's returns vary, measured as the square root of
 
 - The exchange's own description of how the VIX is calculated.
 - Whether sizing positions by forecast volatility improves results after costs.
-- Volatility of markets other than the United States, the Swiss market among them.
+- Daily or monthly volatility of markets other than the United States, the Swiss market among them. Standard deviations of yearly returns after inflation for 16 countries together are on [[long-run-asset-returns]].
 
 ## Related
 
@@ -57,3 +57,4 @@ Volatility is how widely an asset's returns vary, measured as the square root of
 - [[asset-allocation]]
 - [[position-sizing]]
 - [[market-efficiency-and-return-predictability]]
+- [[long-run-asset-returns]]

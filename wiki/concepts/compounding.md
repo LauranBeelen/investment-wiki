@@ -4,7 +4,7 @@ title: Compounding
 aliases: ["compound interest", "compound growth", "compound returns", "eighth wonder of the world"]
 tags: [compounding, return-assumptions, beginner-investing, long-term]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Compounding
@@ -53,7 +53,7 @@ Every illustration depends on its rate, and every creator quotes the rate withou
 - About 10% ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 03:37; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 02:02; [[nischa-changing-how-i-invest|Shah Jun 2026]], 00:00; [[hormozi-4-paths-to-wealth|Hormozi 2026]], 18:10).
 - 7 to 12% ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 06:44), and 7 to 11% for both shares and property "looking at centuries of data" ([[crosshill-investing-2026-europe|Crosshill 2025]], 05:40).
 - None names an index provider, a study or exact dates, and none says whether the figure is before or after inflation, costs or tax. The videos follow one script skeleton, so their agreement on "8 to 10%" is repetition and not corroboration.
-- The one sourced figure in the wiki is narrower: 9% a year total return for the S&P 500 from 1999 to 31 December 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16, citing S&P Global). It covers one period and one country.
+- Sourced figures for the S&P 500 are narrower: 9% a year total return from 1999 to 31 December 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16, citing S&P Global) and 9.8% a year with dividends from 1965 to 2013 ([[berkshire-letter-2013|Buffett letter 2013]], p. 1), both before inflation. Each covers one period and one country.
 
 ## Criticisms and limits
 
@@ -62,7 +62,7 @@ What the illustrations leave out, as far as the sources themselves say:
 - **Not guaranteed.** Tilbury says his example rests on historical averages and "isn't guaranteed" ([[tilbury-68k-month-stocks|Tilbury 2023]], 02:33). Yang says the average holds only "if things continue the way they have been" ([[yang-investing-2026-beginners-guide|Yang 2025]], 16:24–16:55). A single year can be down 20% or up 20% ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 06:44).
 - **Costs.** No illustration deducts a fee. Tilbury himself says a fee of 1 or 2% a year over 30 or 40 years "can swallow a huge amount of wealth" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:12:30). Fink's footnote notes that nobody can invest directly in an index ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1). Fund costs are on [[index-funds]].
 - **Tax.** No illustration applies tax. Tilbury says the account type alone can leave one of two identical investors far richer ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32). See [[tax-advantaged-accounts]].
-- **Inflation.** The creators give inflation as the reason to invest and then quote end values that are not adjusted for it. Tilbury cites 3.8% average inflation ninety seconds before his $1 million example ([[tilbury-68k-month-stocks|Tilbury 2023]], 01:01, 02:33). Fink's figure is the only one stated after inflation. See [[inflation-and-cash]].
+- **Inflation.** The creators give inflation as the reason to invest and then quote end values that are not adjusted for it. Tilbury cites 3.8% average inflation ninety seconds before his $1 million example ([[tilbury-68k-month-stocks|Tilbury 2023]], 01:01, 02:33). Of the figures the creators and Fink give, only Fink's is stated after inflation. See [[inflation-and-cash]].
 - **Bad sequences.** A constant return hides long poor stretches, which other sources describe. The Dow closed 1964 at 864 and 1981 at 865, before dividends: "it moved one point in 17 years" ([[buffett-lecture-investor-center|Buffett lecture]], 51:17–51:50). An investor in the US market from 2000 to 2010 "simply lost money", and a Japanese investor needed 35 years to recover after 1989 ([[doac-grantham-bubble-warning|Grantham 2026]], 09:50–10:21). Grantham's firm is known for bearish calls and he quotes from memory.
 
 > [!warning] Conflict
@@ -80,11 +80,11 @@ Call to Leap says compound interest is what "Albert Einstein calls the eighth wo
 
 ## Synthesis
 
-The wiki's source pages checked several of these examples and found the arithmetic consistent with the stated inputs, for instance Tilbury's Billy and Phil totals with monthly compounding at 10% and no fees, tax or inflation ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], Evidence and method). So the weak point is the input, not the sum: a rate of 8 to 10% carried forward unchanged for 25 to 42 years, in nominal terms, before costs and tax, for the US market, with no source. Against that the wiki holds one sourced, inflation-adjusted figure (Fink's, for 1989 to 2025, from a firm that gains when people invest) and several accounts of decades in which markets went nowhere (Buffett, Grantham). Rests on the creator pages cited above, [[fink-2026-chairmans-letter|Fink 2026]], [[buffett-lecture-investor-center|Buffett lecture]] and [[doac-grantham-bubble-warning|Grantham 2026]].
+The wiki's source pages checked several of these examples and found the arithmetic consistent with the stated inputs, for instance Tilbury's Billy and Phil totals with monthly compounding at 10% and no fees, tax or inflation ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], Evidence and method). So the weak point is the input, not the sum: a rate of 8 to 10% carried forward unchanged for 25 to 42 years, in nominal terms, before costs and tax, for the US market, with no source. Against that the wiki holds Fink's inflation-adjusted figure (for 1989 to 2025, from a firm that gains when people invest), one paper's returns after inflation for 16 countries (on [[long-run-asset-returns]]) and several accounts of decades in which markets went nowhere (Buffett, Grantham). Rests on the creator pages cited above, [[fink-2026-chairmans-letter|Fink 2026]], [[buffett-lecture-investor-center|Buffett lecture]] and [[doac-grantham-bubble-warning|Grantham 2026]].
 
 ## Gaps
 
-- A primary or tier 2 source for long-run share returns: which index, which period, before and after inflation, with and without dividends.
+- A second long-run dataset beside the one paper on [[long-run-asset-returns]], and US compound rates by decade, before and after inflation.
 - How much fees and tax take from a compounded result. No source gives a worked figure.
 - The effect of the order of good and bad years on someone who pays in monthly. No source covers it.
 - Returns in Swiss francs for a Swiss investor. Every figure here is in dollars, pounds or euros, and no source discusses currency.

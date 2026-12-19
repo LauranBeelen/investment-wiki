@@ -4,7 +4,7 @@ title: Time in the market
 aliases: ["staying invested", "market timing", "missing the best days", "missed best days", "holding period", "investing at all-time highs", "stocks always recover"]
 tags: [behaviour, long-term, market-timing]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Time in the market
@@ -59,7 +59,7 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 
 ### Investing at all-time highs
 
-- The S&P 500 spends about 8.3% of trading days at an all-time high, roughly 21 days a year, and new highs are usually followed by more ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:45). No source is named.
+- Yang says the S&P 500 spends about 8.3% of trading days at an all-time high, roughly 21 days a year, and that new highs are usually followed by more ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:45). No source is named.
 - Yang quotes Nick Maggiulli's article "Just Keep Buying": "Market high or market low, just keep buying" ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:17, 11:47).
 - From the same article he reports the other side: as stocks get more expensive their future returns generally fall, and a higher price-to-earnings ratio goes with lower returns over the next five years. The 20-year quotation above is his answer to it ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:47–12:50). See [[s-and-p-500-pe-ratio]].
 - His example of a wrong warning: in 2012 many articles called the market overpriced by 50%. The S&P 500 was then around 1,400 and was "nearly 4.5x" that in November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50, 13:20). One chosen case.
@@ -67,8 +67,8 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 ### Recovery times
 
 - **SPY after 2007.** A share bought in October 2007 for $154 fell to about $73 in the 2008 crisis, was back to about $150 by February 2013, about $229 by 2015 and $300 by 2018, and stood at "around $5 to $600" in April 2025 ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 13:57–15:00). The prices are recited from a chart with no source and leave out dividends. By these figures the share needed more than five years to return to its purchase price.
-- **Averages.** Since 1932 bear markets (falls of more than 20%) have come on average every 4 years and 8 months and lasted about 289 days; bull markets usually last about 965 days ([[tilbury-next-recession|Tilbury 2024]], 01:02). No source or index is named.
-- **Size of falls.** The whole market fell by 50% in the financial crisis and by more than 30% in March 2020 ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01).
+- **Averages.** Tilbury says that since 1932 bear markets (falls of more than 20%) have come on average every 4 years and 8 months and lasted about 289 days, and that bull markets usually last about 965 days ([[tilbury-next-recession|Tilbury 2024]], 01:02). No source or index is named.
+- **Size of falls.** Crosshill says the whole market fell by 50% in the financial crisis and by more than 30% in March 2020 ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01).
 - **Experience.** Tilbury says every market he has invested in "has bounced back" after the dot-com bubble, 2008 and 2020 ([[tilbury-68k-month-stocks|Tilbury 2023]], 12:55).
 
 **Can anything be predicted?** A survey of the research draws a line the creators do not. Over short horizons returns are close to unpredictable. Over several years they are partly predictable from valuation: when prices are high against dividends, later returns have tended to be lower ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 20). That supports the statement that nobody can time the next month, and qualifies the wider one that nothing can be known. The survey gives no rule for acting on it. See [[market-efficiency-and-return-predictability]].
@@ -84,12 +84,12 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 
 - Jeremy Siegel, on the new edition of his book: the return on shares after inflation from 1802 to the end of 1992 "it was 6.7 percent real", and updated to June 2022 "it's 6.7 real exactly the same" ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 00:35). He calls the figure durable and shares "volatile in the short run" ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 01:06).
 - Tier 3: an academic on his own school's channel, promoting his book, in automatic captions that carry no speaker labels. He does not name the country in the interview; the book is about the United States (unsourced). No table is shown, and he gives no holding-period figure, so the twenty-year claims above gain nothing from him.
-- The wiki's tier 2 figure for comparison is on [[housing-as-an-investment]], from a study of sixteen countries.
+- The wiki's tier 2 figures for comparison are on [[long-run-asset-returns]], from a study of sixteen countries. Shares returned 8.39% a year after inflation in the United States over the paper's sample to 2015, as a simple average, and 4.64% a year as a compound rate for the sixteen countries together ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 24 and 26).
 
 ## Criticisms and limits
 
 - Until 17 December 2026 the only source above tier 4 that argued for the claim was an asset manager, which gains when investors stay invested. Buffett's letter for 2014 now argues it in writing (tier 2, above), from a company that holds shares. Bogle and Siegel argue it too, each with a stake. The creator videos repeat one another and count as one voice.
-- The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns. One source concedes it. Burton Malkiel, who shows the best-days figure himself, answers a listener who objects: "It's also true that your return wouldn't have been nearly as bad if you had missed the 10 worst days." ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 48:42). His reply is that nobody can do either. Fink's letter does not address the point, and neither do the three creator versions.
+- The statistic is one-sided. An investor who missed the best days would probably have missed some of the worst days too, since the two tend to fall close together, and missing the worst days raises returns. On the first point, a prize lecture on volatility says extreme returns and quiet periods alike "are clustered in time" ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 5). One source concedes it. Burton Malkiel, who shows the best-days figure himself, answers a listener who objects: "It's also true that your return wouldn't have been nearly as bad if you had missed the 10 worst days." ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 48:42). His reply is that nobody can do either. Fink's letter does not address the point, and neither do the three creator versions.
 - The figures are for an index. They leave out costs and taxes, and the letter's own footnote notes that nobody can invest directly in an index ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1).
 - **A dissent on fixed policies.** Andrew Lo holds that buying and holding a fixed mix suits stable times only, and that in unstable ones "these dynamic policies are going to have to replace the static investment policies" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 05:18). He gives no data and no rule in the talk. Tier 3.
 - **A supporter with a stake.** John Bogle: "the best way to win is to own everything and hang on to it" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 42:16). He founded the company whose index funds are held that way. Tier 3, no figures with a named source.
@@ -128,7 +128,7 @@ What the sources tell a saver to do with the claim. All of it is from tier 4 vid
 
 ## Synthesis
 
-The missed-best-days statistic reaches the wiki four times (Fink, Tilbury, Yang, Call to Leap) with four different periods and sets of numbers. Only Fink's has a stated data origin, and all four show one side. The holding-period claim loses its qualifiers as it is retold: the one version that says what it measures is limited to US stocks, after inflation, with dividends, and arrives second-hand; the versions said to camera are "never" and "always". Buffett's and Grantham's history is the counterweight, on a different basis. What would decide the matter is a total-return series after inflation for the US and for other markets, which the wiki does not hold.
+The missed-best-days statistic reaches the wiki five times (Fink, Tilbury, Yang, Call to Leap, Malkiel) with five different periods and sets of numbers. Only Fink's has a stated data origin. Four show one side; Malkiel, when challenged, concedes that missing the worst days would have helped. The holding-period claim loses its qualifiers as it is retold: the one version that says what it measures is limited to US stocks, after inflation, with dividends, and arrives second-hand; the versions said to camera are "never" and "always". Buffett's and Grantham's history is the counterweight, on a different basis. What would decide the matter is rolling 20-year returns after inflation for the US and for other markets. The wiki holds only period averages from one dataset, on [[long-run-asset-returns]].
 
 ## Gaps
 

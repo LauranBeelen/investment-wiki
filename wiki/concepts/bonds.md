@@ -4,12 +4,12 @@ title: Bonds
 aliases: ["bond", "fixed income", "government bonds", "Treasuries", "Treasury bills", "corporate bonds", "bond funds"]
 tags: [bonds, fixed-income, allocation]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Bonds
 
-A bond is a loan to a government or a company that pays a fixed rate of interest and returns the amount lent at the end of its term. The wiki's sources treat bonds as the steadier part of a portfolio. The fullest explanation is a few minutes of a tier 3 interview clip in which Jeremy Grantham corrects the host; the rest is tier 4. Every channel and yield mentioned is American.
+A bond is a loan to a government or a company that pays a fixed rate of interest and returns the amount lent at the end of its term. The wiki's sources treat bonds as the steadier part of a portfolio. The fullest explanation of the mechanics is a few minutes of a tier 3 interview clip in which Jeremy Grantham corrects the host, with tier 4 videos beside it. Measured returns come from one tier 2 paper on 16 countries, Buffett's letters and Miller's prize lecture add argument at tier 2, and one federal circular gives the Swiss tax rules (tier 1). Every buying channel and quoted yield is American.
 
 ## How it works
 
@@ -46,7 +46,7 @@ The recording date of the Grantham clip is not given, so its yields cannot be da
 
 ## Evidence
 
-No source shows a return series, a default rate or a price fall for any bond or bond fund. The statements that support holding bonds are assertions:
+The creators show no return series, default rate or price fall for any bond or bond fund. Their statements in support of holding bonds are assertions; measured long-run returns follow the list.
 
 - Bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33).
 - A bond fund is "generally less volatile than stocks" and smooths the ride ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:24).
@@ -54,6 +54,14 @@ No source shows a return series, a default rate or a price fall for any bond or 
 - Treasuries return more than a bank account and less than stocks, because their risk is low ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 07:16–07:47). Said in April 2023, with no yield quoted.
 
 **Long-run returns.** Across 16 countries from 1870 to 2015, government bonds returned 2.50% a year after inflation and bills 0.98%, against 6.89% for shares ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 15). Swiss bonds returned 2.41% a year from 1900 and 3.35% after 1980 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 8, 19). Safe did not mean steady in buying power: the average of bonds and bills lost 0.82% a year after inflation from 1950 to 1980 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 45). Through most of the period the returns on safe and risky assets rose and fell together, and only from the 1990s did they move in opposite directions ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 46), which qualifies the statement that bonds cushion a fall in shares. See [[long-run-asset-returns]].
+
+> [!warning] Conflict
+> Do bonds cushion a fall in shares? Tilbury says the two "often move in opposite directions" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 25:55).
+> Swensen says they usually respond in the same way to interest rates ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 08:34, 09:10).
+> The 16-country paper finds that the returns on safe and risky assets rose and fell together through most of 1870 to 2015 and moved in opposite directions only from the 1990s ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 46).
+> Siegel dates the same change to the 1990s and notes that both fell in 2022 ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 04:15).
+>
+> The paper is the strongest source: tier 2, with data. Swensen is tier 2 for his own account and shows no data, Siegel is tier 3 and Tilbury tier 4. On the paper's evidence the cushion belongs to one period and is not a rule (this page's reading).
 
 **One case, from Buffett's letter for 2017.** The two sides of his ten-year bet put their stakes into US Treasury bonds that pay no interest and were bought at a discount, to return 4.56% a year if held to the end ([[berkshire-letter-2017|Buffett letter 2017]], p. 11). By November 2012 the price had risen so far that the five years left would return 0.88% a year. The two sides sold the bonds and bought Berkshire shares, and the winning charity received $2,222,279 instead of $1 million ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). The case shows the mechanism described above under price against face value: a bond that has risen has less left to give. He draws a wider claim from it. Over a day, a week or a year shares are far riskier than short-term US bonds, but as the horizon lengthens a diversified holding of US shares becomes "progressively less risky than bonds", provided the shares are bought at a sensible multiple of earnings relative to interest rates ([[berkshire-letter-2017|Buffett letter 2017]], p. 12). It is one case, told by the winner, and the shares were his own company's. The long-run averages above point the same way and say nothing about one investor's horizon (this page's reading).
 
@@ -100,7 +108,7 @@ From the tax administration's circular no. 15 of 3 October 2017 (tier 1; guidanc
 
 ## Synthesis
 
-The mechanics (coupon, maturity, a market price that moves against yields) are consistent between Grantham and Tilbury and are not disputed by any source. What the wiki lacks is any measure of the thing bonds are bought for. "Stable", "safe" and "steady" are asserted by Tilbury and Wealth Rebuilds without a figure, and Tilbury himself says bonds and shares can fall together. The practical content is American throughout: Grantham's host, Tilbury and Wealth Rebuilds all point to US Treasuries.
+The mechanics (coupon, maturity, a market price that moves against yields) are consistent between Grantham and Tilbury and are not disputed by any source. Period averages and standard deviations of bond returns are now on the page, from one paper. What is still missing is the record of bond funds by maturity and their worst falls. "Stable", "safe" and "steady" are asserted by Tilbury and Wealth Rebuilds without a figure, and Tilbury himself says bonds and shares can fall together. The buying channels are American throughout: Grantham's host, Tilbury and Wealth Rebuilds all point to US Treasuries. The tax section is Swiss.
 
 ## Gaps
 

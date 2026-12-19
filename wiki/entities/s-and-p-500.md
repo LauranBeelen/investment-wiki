@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [index, us-equities]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # S&P 500
@@ -27,6 +27,10 @@ Long-run returns, each as reported by one source for one period:
 | Two decades to 31 December 2025 | $1 grew to more than $8 | Not stated whether dividends are included | [[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1, citing BlackRock and Bloomberg |
 | 1989 Q1 to 2025 Q3 | $1,000 grew to just over $18,000 | After inflation, dividends reinvested | [[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 2 |
 | 1999 to 31 December 2025 | 9% a year | Total return, starting at BlackRock's IPO | [[fink-2026-chairmans-letter\|Fink 2026]], p. 16, citing S&P Global |
+| 1965 to 2013 | 9.8% a year | With dividends, before inflation | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1 |
+| 1965 to 2014 | 9.9% a year, against 21.6% a year for Berkshire Hathaway's share | With dividends, before inflation | [[berkshire-letter-2014\|Buffett letter 2014]], p. 1 |
+| 1964 to 2014 | The index rose from 84 to 2,059 | Index level, so price only | [[berkshire-letter-2014\|Buffett letter 2014]], p. 17 |
+| 2008 to 2017 | An S&P 500 index fund gained 125.8%, which is 8.5% a year | One fund, after its costs, before inflation | [[berkshire-letter-2017\|Buffett letter 2017]], p. 11 |
 | 2000 to 2010 | About minus 3% a year. An investor "simply lost money" | Not stated. He says "US equities" and does not name the index. Recalled from memory | [[doac-grantham-bubble-warning\|Grantham 2026]], 09:50–10:21 |
 | 2000 through 2012 | "Only 2%" a year, "less than inflation" | Creator-quoted. Not stated | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 11:19 |
 | 1965 to an unstated date | "39,000%" in total, against "5.5 million%" for Berkshire Hathaway | Creator-quoted. No end date, no source | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 00:00–00:31 |
@@ -45,7 +49,7 @@ None of these figures includes investment costs or taxes.
 Level and highs:
 
 - The index stood at record highs in June 2026; no level is given ([[nischa-changing-how-i-invest|Shah Jun 2026]], 00:00). One share of VOO, an ETF that tracks it, was quoted at $611 in November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 18:57).
-- The index spends about 8.3% of trading days at an all-time high, roughly 21 days a year, and new highs are usually followed by more ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:45). No source is given. Yang uses it to argue against waiting for a lower price.
+- Yang says the index spends about 8.3% of trading days at an all-time high, roughly 21 days a year, and that new highs are usually followed by more ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:45). No source is given. He uses it to argue against waiting for a lower price.
 
 ## What sources say
 
@@ -55,7 +59,7 @@ Level and highs:
 - Two of those creators changed course in 2026. Mark Tilbury and Nischa Shah both say they are putting less new money into it and more into global funds, because of its concentration ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40; [[nischa-changing-how-i-invest|Shah Jun 2026]], 08:18). See [[global-diversification]].
 - Jeremy Grantham goes further: "Don't own US stocks" ([[doac-grantham-bubble-warning|Grantham 2026]], 08:49). He speaks of US stocks in general and does not name the index. See [[market-bubbles]].
 - Cathie Wood names it as one of the benchmarks that fund managers "hug" ([[doac-cathie-wood-interview|Wood 2025]], 26:34). See [[investment-industry-incentives]].
-- Fin Tek's host says Berkshire Hathaway's shares have averaged 20% a year since 1965, "double the return of the S&P 500" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). No source is given. See [[berkshire-hathaway]].
+- Fin Tek's host says Berkshire Hathaway's shares have averaged 20% a year since 1965, "double the return of the S&P 500" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). The video gives no source. Buffett's letter for 2014 gives 21.6% a year for the share from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). See [[berkshire-hathaway]].
 
 ### Holding it for 20 years
 
@@ -90,3 +94,5 @@ The sources name US-listed ETFs (VOO, SPY, SPLG), a US index fund (VFIAX), a UK-
 - [[global-diversification]]: the case for holding more than this one index.
 - [[time-in-the-market]] and [[compounding]]: how its return figures are used.
 - [[monthly-index-fund-investing]]: the routine most creator videos build on it.
+- [[long-run-asset-returns]]: measured returns of shares, bonds, bills and housing in 16 countries.
+- [[volatility]]: how far its returns swing.
