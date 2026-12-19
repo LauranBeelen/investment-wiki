@@ -19,14 +19,14 @@ The creator videos make the same argument in three steps:
 
 - **The best days cannot be picked.** Markets "surge when you least expect it" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 16:03). Nobody can predict whether the market will go up or down ([[tilbury-next-recession|Tilbury 2024]], 07:46), and a crash cannot be timed by selling before it and buying back later ([[fintek-buffett-advice-2026|Fin Tek 2025]], 14:25).
 - **Losses shrink with the holding period.** The longer the holding, the better the chance of getting the long-run average ([[doac-nischa-shah-interview|Shah interview 2025]], 28:15, 28:48).
-- **A fall is not a loss until it is sold.** "You haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). Tilbury says the same and adds that some stocks never recover ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28).
+- **A fall is not a loss until it is sold.** "You haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30). [[mark-tilbury|Tilbury]] says the same and adds that some stocks never recover ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:11:28).
 
 How to buy without choosing the moment is on [[dollar-cost-averaging]]. Why people sell at the bottom is on [[investor-behaviour]].
 
 ## Evidence
 
 - Over the two decades to 31 December 2025, a dollar in the [[s-and-p-500|S&P 500]] grew more than eightfold. An investor who missed the ten best days earned less than half of that ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 1, citing BlackRock and Bloomberg).
-- $1,000 in the S&P 500 in 1989 Q1, dividends reinvested, was worth just over $18,000 after inflation by 2025 Q3 ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 2).
+- $1,000 in the S&P 500 in 1989 Q1, dividends reinvested, was worth just over $18,000 after [[inflation-and-cash|inflation]] by 2025 Q3 ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 2).
 - Families who invested "broadly and consistently" through depression, war, inflation and financial crises saw their wealth grow with their economies ([[fink-2026-chairmans-letter|Fink 2026]], p. 2). This is asserted, with no data.
 
 ### Missing the best days, by source
@@ -78,7 +78,7 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 - From 1964 to 2014 the S&P 500 rose from 84 to 2,059, and over the same years the dollar lost 87% of its purchasing power ([[berkshire-letter-2014|Buffett letter 2014]], p. 17). His conclusion: "it has been far safer to invest in a diversified collection of American businesses than to invest in securities – Treasuries, for example – whose values have been tied to American currency" ([[berkshire-letter-2014|Buffett letter 2014]], p. 17).
 - For whom: investors with "a multi-decade horizon, quotational declines are unimportant" ([[berkshire-letter-2014|Buffett letter 2014]], p. 17). Anyone with "meaningful near-term needs for funds should keep appropriate sums in Treasuries or insured bank deposits" ([[berkshire-letter-2014|Buffett letter 2014]], p. 17).
 - On timing: "Market forecasters will fill your ear but will never fill your wallet." ([[berkshire-letter-2014|Buffett letter 2014]], p. 18). He advises buying Berkshire's own shares only to hold for at least five years ([[berkshire-letter-2014|Buffett letter 2014]], p. 33).
-- Tier 2 for his reasoning. He gives no return on Treasuries to set beside the index, the country is the United States, and the fifty years he chooses include 1964 to 1981, when share prices went nowhere, which the letter does not mention (this page's reading; see [[investor-behaviour]]).
+- Tier 2 for his reasoning. He gives no return on [[bonds|Treasuries]] to set beside the index, the country is the United States, and the fifty years he chooses include 1964 to 1981, when share prices went nowhere, which the letter does not mention (this page's reading; see [[investor-behaviour]]).
 
 ### A long-run figure: Siegel
 

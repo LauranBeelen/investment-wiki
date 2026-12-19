@@ -923,3 +923,38 @@ The owner asked for a lint pass on 18 December, paused it, restarted it on 19 De
 - What do Graham's chapters on Mr. Market and the margin of safety say?
 
 **For the owner to decide.** Whether to finish the open items above in a second pass; whether `check_quotes.py --paras` becomes a routine check in `CLAUDE.md` now that it stands at 0; which of the proposed pages to create.
+
+## [2026-12-19] lint | Second pass: the open findings of the first pass applied
+
+The owner asked for the open items of the entry above to be finished. They are: the three reports that had not been applied, the rest of the chart group, the overview, and the missing links. Every proposed fix was checked against the page and the capture before it was written.
+
+**Applied.**
+- *Passive investing, 13 pages.* Leads, evidence notes and gaps on `bonds`, `asset-allocation`, `compounding`, `global-diversification`, `inflation-and-cash`, `dollar-cost-averaging`, `time-in-the-market` and `monthly-index-fund-investing` now agree with the sections added on 17 December. Two `Conflict` callouts added: whether bonds cushion a fall in shares (Tilbury, Swensen, Jordà, Siegel; the paper is stronger) on `bonds`, and whether cheaper funds return more (Barber, Odean and Zheng against Malkiel; the paper is stronger) on `index-funds`. The entity page `s-and-p-500` gains four rows from Buffett's letters. Malkiel's example on averaging against a lump sum is on `dollar-cost-averaging`. `volatility` no longer counts Marks as rejecting volatility. Creator statements that stood in the wiki's voice are attributed to Yang, Tilbury, Crosshill and Shah.
+- *Valuation and behaviour, 13 pages.* `berkshire-hathaway` and `value-investing` give the share's return from the letter for 2014, 21.6% a year for 1965 to 2014 against 9.9% for the index. Counts of letters are twelve everywhere. `investor-behaviour` names three measurements of the cost of trading, explains the two sample sizes (78,000 households in the data, 66,465 used) and the two bases of the 3.8 points in Taiwan. `leverage`, `options`, `market-efficiency-and-return-predictability`, `market-bubbles` and `s-and-p-500-pe-ratio` have leads, tier notes and gaps that match their contents; the last has the aliases CAPE and cyclically adjusted price-earnings ratio. Both Buffett pages say he headed Berkshire in the sources read, the latest the letter for 2017, in place of the present tense. `options` and the two Buffett pages link to each other, and Berkshire's derivative losses and index puts are in its table.
+- *Personal finance, industry and creators, 9 pages.* The sponsor line is cited in all five Tilbury videos on `mark-tilbury` and `trading-212`. On `financial-order-of-operations` and `housing-as-an-investment` the steps written as instructions are attributed to their speakers, and the place to keep an emergency fund has a citation. The housing page no longer applies a paper that ends in 2015 to a flat bought in 2017. `investment-industry-incentives` no longer says that every source gains from being believed. `finance-video-red-flags` counts 28 videos and three regulator cases. `trading-212` dates the savings rate to the capture of the description. Three statements from general knowledge are marked `(unsourced)`.
+- *Overview.* The tier 2 row counts three further studies of trades; the research paragraph describes the two Taiwan drafts; systematic trading names Faber, Greenblatt and Mauboussin; five Grimes posts with data, not six; the broker's tax pages dated 10 December; `funded-pensions` taken off the list of pages resting on the Fink letter; "Which index?" brought up to date; "no books" corrected. Four open questions added: bonds as a cushion, fund costs and returns, mean reversion in futures and trend lines, and one clause on the trend rule. `rayner-teo` and `larry-connors` are now linked.
+- *Chart group, the rest.* One stale sentence in the conflict note on `technical-analysis`, one citation on `pullback-to-broken-swing-level`, dates on what Alvarez and Grimes sell, and circular no. 15 in the coverage note of `withholding-tax`.
+- *Links.* 63 first mentions of another page's subject linked on 43 pages. Six pairs skipped as false matches, for example "margin" in "margin of safety", which is not leverage.
+- *Wanted sources.* Seven rows added to `source-suggestions-2026-12`; its stale counts corrected.
+
+**Changed or dropped on checking.** A reader's fix is a suggestion. These did not go in as proposed:
+- The creator's "20% a year" for Berkshire's share was to be set against 19.7% from the letter for 2013. That figure is book value. The share's own figure from the letter for 2014 is used.
+- Fama and Shiller were to be named as voices on valuation with nothing to sell. Fama's own lecture declares his ties to a fund company, so only the Federal Reserve letter is named.
+- A remark that Switzerland levies no tax on sales like Taiwan's was left out. It came from no source.
+- Grimes's interview was published in December 2023, not November.
+- The locator for the turnover figures in Barber and Odean 2000 was left at pp. 21–22; the figures stand there as well as on p. 20.
+- Siegel "argues for 20" as a normal price-earnings ratio was not written; it was not checked.
+- Malkiel's cheap quarter of funds is also the one with the lowest turnover. That is now in the conflict note.
+
+**Removed.** `finance-video-red-flags` listed "$1,000 at 4.7% for ten years stated as $475 of interest" under arithmetic that does not hold. Simple interest gives $470, so the host's figure is a rounding and not an error. The item is removed and `diary-of-a-ceo` says what the figure is. This was the wiki's own mistake, not a source's.
+
+**Checks at the end.** `wiki_lint.py`: 207 pages, no problems, 3 sources queued. `check_locators.py --all`: 3957 timestamps, 1930 paragraphs and 4291 pages cited, 0 not found. `check_quotes.py`: 1166 quotations, 0 not found; with `--paras`, 2324, 0 not found. `source_stats.py`: 113 ingested, tiers 25, 39, 23 and 26, as the overview says.
+
+**Still open.**
+- Not read by anyone in either pass: the 116 source pages, `withholding-tax` from Germany to Japan, and the index line by line.
+- The pages the readers proposed are not created. They are listed in the entry above; each needs sources first or the owner's word.
+- The three queued videos.
+- `CLAUDE.md` still says the `--paras` check has open flags and is not routine. It stands at 0. Changing that line is the owner's decision.
+- A caution from one reader, from general knowledge and not from a source: in the Buffett lecture the captions give the Dow's close in 1964 as "8 864", and his published figure is 874. The source page already flags the caption reading.
+
+Working record: `tools/working/2026-12/lint-2026-12-19/`.

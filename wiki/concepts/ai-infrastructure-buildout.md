@@ -4,7 +4,7 @@ title: AI infrastructure buildout
 aliases: ["AI capex", "data center buildout", "AI and energy demand", "AI capital spending", "GPU demand"]
 tags: [theme, ai, energy, infrastructure, semiconductors]
 created: 2026-12-07
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # AI infrastructure buildout
@@ -13,7 +13,7 @@ The investment in data centers, power generation and electricity grids needed to
 
 ## Who is spending
 
-- The largest listed US companies. Nischa Shah says all seven of the biggest companies in the S&P 500 are "investing heavily" in AI, that it may pay off, and that not investing carries its own risk ([[nischa-changing-how-i-invest|Shah Jun 2026]], 03:38). Mark Tilbury says the same of eight of the ten largest ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 01:32–02:03). Their weight in the index is on [[s-and-p-500-top-10-weight]].
+- The largest listed US companies. Nischa Shah says all seven of the biggest companies in the S&P 500 are "investing heavily" in AI, that it may pay off, and that not investing carries its own risk ([[nischa-changing-how-i-invest|Shah Jun 2026]], 03:38). [[mark-tilbury|Mark Tilbury]] says the same of eight of the ten largest ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 01:32–02:03). Their weight in the index is on [[s-and-p-500-top-10-weight]].
 - Tilbury says "all these AI companies" would need about $2 trillion of revenue to justify their valuations, more than Nvidia, Microsoft, Apple, Alphabet, Amazon and Meta earned together in 2024 ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 02:03). He gives no source or method.
 - He also says that "data from Deutsche Bank actually argues" the US would already be in recession without AI spending ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 03:36). No report is named.
 - Shah and Tilbury are tier 4 sources, and no source gives a figure for the total spent.
@@ -23,7 +23,7 @@ The investment in data centers, power generation and electricity grids needed to
 Even the Magnificent 7 (Alphabet, Amazon, Apple, Meta Platforms, Microsoft, Nvidia and Tesla) turn to capital markets when they build data centers or power infrastructure ([[fink-2026-chairmans-letter|Fink 2026]], p. 3, fn 6).
 
 - Tilbury puts the same fact as a risk: the companies are financing one bet "with a ton of debt", much of it "pretty hidden", and they raise each other's valuations "by passing money around to each other". His one example is Sam Altman's willingness to commit $1.4 trillion to AI infrastructure while OpenAI earns $13 to 20 billion a year ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 02:36–03:06). These are a creator's statements with no source, and OpenAI is not one of the ten listed companies he is discussing.
-- Private AI companies depend on investors too. The host of the Grantham interview describes an unprofitable AI startup that has raised about $300 million and wants to raise more before a fall. Jeremy Grantham's answer: "If you can lock up money, I would" ([[doac-grantham-bubble-warning|Grantham 2026]], 17:04–18:06).
+- Private AI companies depend on investors too. The host of the [[jeremy-grantham|Grantham]] interview describes an unprofitable AI startup that has raised about $300 million and wants to raise more before a fall. Jeremy Grantham's answer: "If you can lock up money, I would" ([[doac-grantham-bubble-warning|Grantham 2026]], 17:04–18:06).
 
 ## Chips and computing power
 

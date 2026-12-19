@@ -75,7 +75,7 @@ A booklet Buffett issued to Berkshire's shareholders in June 1996 to explain the
 - **Value is cash, discounted.** Intrinsic value "is the discounted value of the cash that can be taken out of a business during its remaining life", and it is an estimate that moves with interest rates and forecasts ([[berkshire-owners-manual|Berkshire owner's manual]], p. 5). See [[intrinsic-value]].
 - **Book value is a rough gauge of change, not of level.** As a level, "book value is meaningless as an indicator of intrinsic value" ([[berkshire-owners-manual|Berkshire owner's manual]], p. 5).
 - **Little debt.** "We use debt sparingly", at the cost of passing up some opportunities ([[berkshire-owners-manual|Berkshire owner's manual]], p. 2). See [[leverage]].
-- **Keeping earnings has to pay.** His test of 1983 was at least a dollar of market value for each dollar kept. He later withdrew that wording, saying it had been failed in 1971 to 1975, and replaced it with two questions about book value against the S&P 500 and the share price against book value ([[berkshire-owners-manual|Berkshire owner's manual]], p. 3).
+- **Keeping earnings has to pay.** His test of 1983 was at least a dollar of market value for each dollar kept. He later withdrew that wording, saying it had been failed in 1971 to 1975, and replaced it with two questions about book value against the [[s-and-p-500|S&P 500]] and the share price against book value ([[berkshire-owners-manual|Berkshire owner's manual]], p. 3).
 - **Businesses are kept.** Good businesses that Berkshire controls are not sold whatever the price offered; the rule does not cover the shares it holds in other companies ([[berkshire-owners-manual|Berkshire owner's manual]], pp. 3–4).
 - **Lower returns ahead, in his words.** "We are certain that the rate of per-share progress will diminish in the future", because the capital is so much larger ([[berkshire-owners-manual|Berkshire owner's manual]], p. 1).
 
@@ -153,7 +153,7 @@ Checked against the caption text of the lecture:
 How the sources describe using it. None of this is a recommendation.
 
 - The whole-business test: multiply the number of shares by the price and ask "would I buy this whole business" for that sum ([[buffett-lecture-investor-center|Buffett lecture]], 52:21). It is worked through on [[intrinsic-value]].
-- The beginner videos place stock picking beside an index fund core and keep it small. Tilbury calls individual stocks "a small, optional, and higher risk portion" and shows 5% in an example allocation ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 27:58, 58:00). Shah holds about 20% herself and suggests about 5% or less for a newer investor ([[nischa-changing-how-i-invest|Shah Jun 2026]], 09:52, 10:22). Yang says picking stocks "could be a fine strategy if you know what you are doing" ([[yang-investing-2026-beginners-guide|Yang 2025]], 07:09). See [[asset-allocation]].
+- The beginner videos place stock picking beside an index fund core and keep it small. [[mark-tilbury|Tilbury]] calls individual stocks "a small, optional, and higher risk portion" and shows 5% in an example allocation ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 27:58, 58:00). Shah holds about 20% herself and suggests about 5% or less for a newer investor ([[nischa-changing-how-i-invest|Shah Jun 2026]], 09:52, 10:22). Yang says picking stocks "could be a fine strategy if you know what you are doing" ([[yang-investing-2026-beginners-guide|Yang 2025]], 07:09). See [[asset-allocation]].
 
 ## Synthesis
 

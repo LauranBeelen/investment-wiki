@@ -4,7 +4,7 @@ title: Position sizing
 aliases: ["equal weighting", "position limits", "Kelly formula", "risk parity", "bet size"]
 tags: [trading, systematic, risk, trader]
 created: 2026-12-08
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Position sizing
@@ -15,7 +15,7 @@ The rule for how much of an account goes into each trade. It decides how much on
 
 ### Equal sizes
 
-Cesar Alvarez, who tests rule-based stock strategies, uses the simplest rule there is:
+[[cesar-alvarez|Cesar Alvarez]], who tests rule-based stock strategies, uses the simplest rule there is:
 
 - Each strategy he trades gets 20% of the account, and a strategy with ten positions puts 10% in each ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:00–44:02).
 - He has tested inverse-volatility sizing, risk parity and the Kelly formula. Some are "slightly better", but equal sizing does "just as good 90% of the time" and is far easier. He adds complexity only when it buys a lot ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:32–44:02).
@@ -34,11 +34,11 @@ A position that doubles is twice the size of every new one. He sells at a profit
 
 ### Risk per trade as the unit
 
-Adam Grimes measures every trade in "R", the amount first risked. He thinks of it as a distance on the chart, from entry to stop, which multiplied by the position size gives the money at stake ([[rayner-adam-grimes-interview|Grimes 2023]], 1:32:14–1:32:44). Stops and targets are then stated in R: a stop tightened to 0.8 or 0.9 R, a profit taken at 1 R ([[rayner-adam-grimes-interview|Grimes 2023]], 1:33:15, 1:34:19). See [[order-types]].
+[[adam-grimes|Adam Grimes]] measures every trade in "R", the amount first risked. He thinks of it as a distance on the chart, from entry to stop, which multiplied by the position size gives the money at stake ([[rayner-adam-grimes-interview|Grimes 2023]], 1:32:14–1:32:44). Stops and targets are then stated in R: a stop tightened to 0.8 or 0.9 R, a profit taken at 1 R ([[rayner-adam-grimes-interview|Grimes 2023]], 1:33:15, 1:34:19). See [[order-types]].
 
 He does not say what share of his account one R is. What he does say is about the spread of outcomes: he aims for consistency, so that "no one trade is going to make my year", while one trade could still damage it badly ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:34–1:17:05). He contrasts a trader he knew who won about 11% of the time and lived on a few large trades ([[rayner-adam-grimes-interview|Grimes 2023]], 1:15:33–1:16:04).
 
-Peter Brandt, a futures trader, does size the unit. On a $1,000,000 account he wants to lose no more than $6,000 to $8,000 if the first stop is hit, which is 0.6% to 0.8% of capital, and he went to 1.1% on one trade in January 2024 ([[rayner-peter-brandt-interview|Brandt 2024]], 1:34:01–1:34:34). The number of contracts follows from that: the amount divided by the loss per contract between the entry price and the stop ([[rayner-peter-brandt-interview|Brandt 2024]], 1:33:31, 1:35:07). A wide stop therefore means a small position ([[rayner-peter-brandt-interview|Brandt 2024]], 1:38:48).
+[[peter-brandt|Peter Brandt]], a futures trader, does size the unit. On a $1,000,000 account he wants to lose no more than $6,000 to $8,000 if the first stop is hit, which is 0.6% to 0.8% of capital, and he went to 1.1% on one trade in January 2024 ([[rayner-peter-brandt-interview|Brandt 2024]], 1:34:01–1:34:34). The number of contracts follows from that: the amount divided by the loss per contract between the entry price and the stop ([[rayner-peter-brandt-interview|Brandt 2024]], 1:33:31, 1:35:07). A wide stop therefore means a small position ([[rayner-peter-brandt-interview|Brandt 2024]], 1:38:48).
 
 - He says sizing is what ends up "flunking people out" of trading more than anything else, because they get too big too quickly ([[rayner-peter-brandt-interview|Brandt 2024]], 1:32:58).
 - In his first years he risked 5% to 10% of his capital on a trade, and says the idea frightens him now ([[rayner-peter-brandt-interview|Brandt 2024]], 1:05:52–1:06:22).

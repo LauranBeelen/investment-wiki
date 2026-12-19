@@ -45,7 +45,7 @@ As an interviewer, on the three episodes read so far:
 
 As a teacher, in his beginner course of 2019:
 
-- **A framework of three steps.** Buy a stock that is above its 200-period moving average, at support, a trend line or a moving average, when a reversal candle appears ([[rayner-stock-trading-course|Teo course 2019]], 58:48–1:00:22). It is kept as the untested idea page [[trend-pullback-with-candle-trigger]].
+- **A framework of three steps.** Buy a stock that is above its 200-period [[moving-averages|moving average]], at support, a trend line or a moving average, when a reversal candle appears ([[rayner-stock-trading-course|Teo course 2019]], 58:48–1:00:22). It is kept as the untested idea page [[trend-pullback-with-candle-trigger]].
 - **A size rule.** Risk 1% of the account on a trade, and let the distance to the stop set the number of shares ([[rayner-stock-trading-course|Teo course 2019]], 1:15:27–1:15:59, 1:18:02). See [[position-sizing]].
 - **He says his examples are chosen.** "all the charts that i'm sharing with you right now they are cherry pick i repeat they are cherry picks" ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). He shows no test and no record.
 - **Income figures without a record.** Traders who make "two percent four percent five percent a month", and day traders who are profitable in most months ([[rayner-stock-trading-course|Teo course 2019]], 05:43, 1:26:18).

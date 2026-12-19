@@ -56,6 +56,6 @@ for a in sorted(topic):
         lines[i] = new
         A["body"] = "\n".join(lines); A["links"].add(b); changed = True; done += 1
     if changed and WRITE:
-        head = re.sub(r"(?m)^updated: .*$", "updated: 2026-12-18", A["head"], count=1)
+        head = re.sub(r"(?m)^updated: .*$", "updated: 2026-12-19", A["head"], count=1)
         A["path"].write_text(head + "\n---\n" + A["body"], encoding="utf-8")
 print("links:", done, "written" if WRITE else "(dry run)")

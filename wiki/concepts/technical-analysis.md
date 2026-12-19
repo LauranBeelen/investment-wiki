@@ -22,7 +22,7 @@ A 12-minute creator video runs through 22 tools. They fall into four families ([
 | Alternative charts | Heikin Ashi, Renko | Read a smoothed chart; neither shows the real price | 03:35, 04:31 |
 | Indicators | MACD, Parabolic SAR, Supertrend, RSI, stochastic, divergence, volume, volume-weighted average price | Follow the trend signal, or fade an "overbought" or "oversold" reading | 08:08, 08:46, 09:23, 09:59 |
 
-Mark Tilbury gives the same short list for beginners: trend, support and resistance, volume, and moving averages such as the 50-day ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 28:29). He places technical and fundamental analysis at two ends of a scale, with day traders at the technical end ([[tilbury-68k-month-stocks|Tilbury 2023]], 07:12).
+[[mark-tilbury|Mark Tilbury]] gives the same short list for beginners: trend, support and resistance, volume, and moving averages such as the 50-day ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 28:29). He places technical and fundamental analysis at two ends of a scale, with day traders at the technical end ([[tilbury-68k-month-stocks|Tilbury 2023]], 07:12).
 
 One creator tutorial builds a full setup from three of these tools: swing structure to define the trend, a broken support or resistance level as the place to trade, and a double top or bottom as the trigger ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 28:11). It is the only source in the wiki that states an entry, a stop and a target together, and it shows no test. See [[pullback-to-broken-swing-level]].
 

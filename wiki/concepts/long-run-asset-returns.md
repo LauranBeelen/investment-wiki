@@ -9,7 +9,7 @@ updated: 2026-12-19
 
 # Long-run asset returns
 
-What shares, housing, government bonds and bills have returned over a century and more, after inflation. Most return figures elsewhere in this wiki, the 8% or 10% a year in the creators' compounding examples among them, come with no source. This page holds the one measured long-run dataset the wiki has read: a working paper with yearly returns for 16 countries from 1870 to 2015, Switzerland among them (tier 2). It sets the other return figures in the wiki beside that dataset. It is a record of the past and predicts nothing.
+What shares, housing, government bonds and bills have returned over a century and more, after [[inflation-and-cash|inflation]]. Most return figures elsewhere in this wiki, the 8% or 10% a year in the creators' compounding examples among them, come with no source. This page holds the one measured long-run dataset the wiki has read: a working paper with yearly returns for 16 countries from 1870 to 2015, Switzerland among them (tier 2). It sets the other return figures in the wiki beside that dataset. It is a record of the past and predicts nothing.
 
 ## How it works
 

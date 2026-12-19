@@ -9,7 +9,7 @@ updated: 2026-12-19
 
 # Bonds
 
-A bond is a loan to a government or a company that pays a fixed rate of interest and returns the amount lent at the end of its term. The wiki's sources treat bonds as the steadier part of a portfolio. The fullest explanation of the mechanics is a few minutes of a tier 3 interview clip in which Jeremy Grantham corrects the host, with tier 4 videos beside it. Measured returns come from one tier 2 paper on 16 countries, Buffett's letters and Miller's prize lecture add argument at tier 2, and one federal circular gives the Swiss tax rules (tier 1). Every buying channel and quoted yield is American.
+A bond is a loan to a government or a company that pays a fixed rate of interest and returns the amount lent at the end of its term. The wiki's sources treat bonds as the steadier part of a portfolio. The fullest explanation of the mechanics is a few minutes of a tier 3 interview clip in which Jeremy Grantham corrects the host, with tier 4 videos beside it. Measured returns come from one tier 2 paper on 16 countries, [[warren-buffett|Buffett]]'s letters and Miller's prize lecture add argument at tier 2, and one federal circular gives the Swiss tax rules (tier 1). Every buying channel and quoted yield is American.
 
 ## How it works
 
@@ -17,7 +17,7 @@ A bond is a loan to a government or a company that pays a fixed rate of interest
 
 - A bond is a loan at a fixed interest rate, "let's say today 5%". It pays that rate for as long as the borrower stays creditworthy, and the US government is assumed to be ([[doac-grantham-bubble-warning|Grantham 2026]], 04:08).
 - The fixed rate is the coupon. Grantham's example: an issuer brings $10 billion of a bond to market and says "We will pay you 3 and 1/2%. That's the coupon" ([[doac-grantham-bubble-warning|Grantham 2026]], 06:12).
-- US government bonds come in many terms. Grantham lists 30-year, 10-year and 2-year bonds, and the 90-day Treasury bill ([[doac-grantham-bubble-warning|Grantham 2026]], 04:40). Tilbury gives the names: bills last a year or less, notes two to ten years, bonds 20 or 30 years ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:27–43:58).
+- US government bonds come in many terms. Grantham lists 30-year, 10-year and 2-year bonds, and the 90-day Treasury bill ([[doac-grantham-bubble-warning|Grantham 2026]], 04:40). [[mark-tilbury|Tilbury]] gives the names: bills last a year or less, notes two to ten years, bonds 20 or 30 years ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:27–43:58).
 - Buffett's contrast with a share: a bond prints its future cash payments on the certificate, and a stock does not ([[buffett-lecture-investor-center|Buffett lecture]], 17:47). See [[intrinsic-value]].
 
 ### Price against face value

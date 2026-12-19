@@ -33,7 +33,7 @@ One broker explains it for its own customers, as of 9 December 2026. This is the
 
 - An accumulating ETF does not pay dividends out. It keeps the money in the fund and reinvests it ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48). Crosshill presents this only as a way to reduce dividend tax. See "Tax by country" below.
 - In his own demonstration the search returns both an accumulating and a distributing version, and he does not say which he buys ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
-- Tilbury tells viewers to look for "accumulation or distribution in the brackets" and says he always picks accumulation because it reinvests dividends automatically ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:26). His reason is convenience. He speaks to a UK audience and does not mention tax here.
+- [[mark-tilbury|Tilbury]] tells viewers to look for "accumulation or distribution in the brackets" and says he always picks accumulation because it reinvests dividends automatically ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 11:26). His reason is convenience. He speaks to a UK audience and does not mention tax here.
 - Neither compares the costs of the two classes.
 
 ### Physical and synthetic, large cap and small cap
@@ -65,7 +65,7 @@ The Swiss tax administration's circular no. 24 speaks of funds that replicate th
 - Crosshill's description says he "will never recommend you use a specific investment platform or buy a particular investment". In the video he names five brokers and buys a named ETF on screen ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:41, 21:15).
 - After buying a fund of 500 US companies he says the money is in "different industries, different regions" ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:45). See [[global-diversification]].
 - Tilbury's broker changes with his sponsor: Trading 212 in three videos from July 2023 to March 2026, eToro in September 2026. See [[trading-212]].
-- The fund Tilbury uses as "international" is a world fund that he says overlaps heavily with the S&P 500 ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 24:51).
+- The fund Tilbury uses as "international" is a world fund that he says overlaps heavily with the [[s-and-p-500|S&P 500]] ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 24:51).
 
 ## In practice
 

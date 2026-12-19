@@ -4,7 +4,7 @@ title: Disruptive innovation investing
 aliases: ["innovation investing", "thematic investing", "Wright's Law", "ARK method", "five innovation platforms"]
 tags: [thematic, growth, active-management, ai, forecasts]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # Disruptive innovation investing
@@ -93,7 +93,7 @@ These are recorded on the source page and bear on every row of the table.
 
 Resting on [[doac-cathie-wood-interview|Wood 2025]] and [[buffett-lecture-investor-center|Buffett lecture]], with [[tilbury-changing-investing-ai|Tilbury Mar 2026]] (tier 4) as illustration.
 
-- The method has a part that could be tested, which is whether a technology's costs are falling, and a step that the interview does not argue, which is how falling costs turn into profits for shareholders. "Technology is deflationary" says the gain goes to customers as lower prices. That is close to Buffett's account of television sets and airlines.
+- The method has a part that could be tested, which is whether a technology's costs are falling, and a step that the interview does not argue, which is how falling costs turn into profits for shareholders. "Technology is deflationary" says the gain goes to customers as lower prices. That is close to [[warren-buffett|Buffett]]'s account of television sets and airlines.
 - Mark Tilbury's guess that AI models are becoming interchangeable and will compete on price is the same doubt applied to AI ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 12:30–13:33). It is a creator's forecast and proves nothing by itself.
 - The table is useful as a record. A forecast with a date and a number can be scored later. Most statements in the other sources cannot.
 

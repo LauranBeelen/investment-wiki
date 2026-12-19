@@ -15,7 +15,7 @@ A tax-advantaged account is an account type defined by a country's tax law in wh
 
 As creators in the United States and the United Kingdom describe it. Every citation in this section is tier 4, and the rules are those of their countries; the Swiss case is under "Switzerland" below.
 
-- **Ordinary account.** Yang and Tilbury say tax is due when investments are sold at a gain ([[yang-investing-2026-beginners-guide|Yang 2025]], 06:08; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32).
+- **Ordinary account.** Yang and [[mark-tilbury|Tilbury]] say tax is due when investments are sold at a gain ([[yang-investing-2026-beginners-guide|Yang 2025]], 06:08; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32).
 - **Two routes into a sheltered account:** one sponsored by an employer and one opened by the individual ([[doac-nischa-shah-interview|Shah interview 2025]], 18:30; [[yang-investing-2026-beginners-guide|Yang 2025]], 05:38).
 - **When the tax advantage arrives.** Some accounts take money before tax and tax it on the way out; others take money after tax and let it grow and come out untaxed ([[doac-nischa-shah-interview|Shah interview 2025]], 25:09; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:47–08:50).
 - **The trade-off** is usually that money is tied up until retirement ([[yang-investing-2026-beginners-guide|Yang 2025]], 05:38–06:08).

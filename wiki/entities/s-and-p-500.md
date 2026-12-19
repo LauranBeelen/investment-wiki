@@ -59,7 +59,7 @@ Level and highs:
 - Two of those creators changed course in 2026. Mark Tilbury and Nischa Shah both say they are putting less new money into it and more into global funds, because of its concentration ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40; [[nischa-changing-how-i-invest|Shah Jun 2026]], 08:18). See [[global-diversification]].
 - Jeremy Grantham goes further: "Don't own US stocks" ([[doac-grantham-bubble-warning|Grantham 2026]], 08:49). He speaks of US stocks in general and does not name the index. See [[market-bubbles]].
 - Cathie Wood names it as one of the benchmarks that fund managers "hug" ([[doac-cathie-wood-interview|Wood 2025]], 26:34). See [[investment-industry-incentives]].
-- Fin Tek's host says Berkshire Hathaway's shares have averaged 20% a year since 1965, "double the return of the S&P 500" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). The video gives no source. Buffett's letter for 2014 gives 21.6% a year for the share from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). See [[berkshire-hathaway]].
+- Fin Tek's host says Berkshire Hathaway's shares have averaged 20% a year since 1965, "double the return of the S&P 500" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). The video gives no source. [[warren-buffett|Buffett]]'s letter for 2014 gives 21.6% a year for the share from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). See [[berkshire-hathaway]].
 
 ### Holding it for 20 years
 

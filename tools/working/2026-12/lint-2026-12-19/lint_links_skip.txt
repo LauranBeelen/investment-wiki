@@ -4,3 +4,4 @@ market-efficiency-and-return-predictability peter-brandt   # "four-factor benchm
 rayner-teo price-action-patterns   # a book title
 margin-of-safety leverage       # "margin" of safety
 ross-cameron price-action-patterns # his pullback is on the strategy page
+buffett-videos-compared leverage

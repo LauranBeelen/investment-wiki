@@ -11,7 +11,7 @@ updated: 2026-12-19
 
 The tendency of a trading rule's advantage, its "edge", to shrink and eventually vanish as more people trade it. This page records one practitioner's account of how that happens and of how hard it is to tell, while trading, that a strategy has stopped working.
 
-The page rests mainly on one source, an interview with Cesar Alvarez, with one worked example from a blog post by Adam Grimes and shorter accounts from Joel Greenblatt, Peter Brandt and Ross Cameron. Alvarez sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
+The page rests mainly on one source, an interview with Cesar Alvarez, with one worked example from a blog post by Adam Grimes and shorter accounts from Joel Greenblatt, [[peter-brandt|Peter Brandt]] and Ross Cameron. Alvarez sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
 
 ## How it works
 

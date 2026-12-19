@@ -106,7 +106,7 @@ The creator sources do not discount cash. They compare the price with one year o
 | P/E of the S&P 500 | "Over 30" as of 2025-10-23, against a range of 16 to 20 the host calls historical. The earnings measure is not named | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 07:41, 08:13 |
 | P/E of the US market | 35 or 40 "depending on how you do it", against 35 in 2000. Undated, said before 2026-06-25. Tier 3 | [[doac-grantham-bubble-warning\|Grantham 2026]], 01:33 |
 
-- Tilbury's version of price against value: a great company can be a bad investment at the wrong price, like paying $500 for a $100 bill ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38, 34:08).
+- [[mark-tilbury|Tilbury]]'s version of price against value: a great company can be a bad investment at the wrong price, like paying $500 for a $100 bill ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38, 34:08).
 - He also says that in the short term a share price is driven by "excitement, headlines, and fear", and that over years it follows the business underneath. He offers no evidence ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 06:11, 06:41).
 - On gold he says it produces nothing, so a gain needs a later buyer who pays more ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 45:01–46:05).
 

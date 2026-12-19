@@ -33,7 +33,7 @@ Cesar Alvarez has traded his own account by tested rules for about twenty years 
 - **Sizing is simple.** Equal positions. See [[position-sizing]].
 - **Rules do not remove emotion.** He calls that belief "the biggest lie there is". The hardest part is to keep following the rules during losses, and the moment a trader stops is usually the worst moment to stop ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 52:16–52:47, 1:47:06).
 
-A discretionary trader's view of the same ground. Adam Grimes trades by judgment and has built systems for others:
+A discretionary trader's view of the same ground. [[adam-grimes|Adam Grimes]] trades by judgment and has built systems for others:
 
 - His own discretionary trading did "pretty consistently better" than his systems, he says, and older systematic traders told him that is normal for a good discretionary trader, of whom there are few ([[rayner-adam-grimes-interview|Grimes 2023]], 39:42–40:13).
 - He says he sold algorithmic signals to hedge funds, and that their research teams put the best holding period at about two days to two weeks, as he did ([[rayner-adam-grimes-interview|Grimes 2023]], 1:39:28–1:39:59).

@@ -49,7 +49,7 @@ Two further cautions from the same interview:
 
 ## Testing a belief about a chart level
 
-A chart trader, Adam Grimes, adds a standard for claims that some price level matters. It comes from a different kind of trader and is about a different kind of test: not a strategy's returns, but whether anything unusual happens at the level at all.
+A chart trader, [[adam-grimes|Adam Grimes]], adds a standard for claims that some price level matters. It comes from a different kind of trader and is about a different kind of test: not a strategy's returns, but whether anything unusual happens at the level at all.
 
 - **Significant and invisible do not go together.** If a level is important, a test should show unusual activity around it. A claim cannot be rescued by saying the effect does not show in the data ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02).
 - **Compare with levels that do show something.** In his intraday tests Fibonacci levels looked like coin flips, the day's high and low clearly did not, and round numbers fell between ([[rayner-adam-grimes-interview|Grimes 2023]], 2:02:02–2:02:33). The comparison is what makes the first result informative.

@@ -4,7 +4,7 @@ title: Beginner investing videos compared
 question: "Five 'how I would start investing' videos by four creators were ingested together. Where do they agree, where do they differ, and how much does their agreement count for?"
 tags: [beginners, index-funds, creators, comparison]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Beginner investing videos compared
@@ -54,7 +54,7 @@ Other differences:
 
 - **No stock and bond split.** None of the five gives one in percentages. See [[asset-allocation]].
 - **Property.** Crosshill says property and stocks returned about the same; Shah says her property did "way less" (Crosshill 05:40; Shah-buy 06:09). See [[housing-as-an-investment]].
-- **The 20-year claim.** Shah says S&P 500 holders "almost never lost money" over 20 years; Yang quotes "no real negative returns" over "any" 20-year period (Shah-buy 10:47; Yang 12:50). See [[time-in-the-market]].
+- **The 20-year claim.** Shah says [[s-and-p-500|S&P 500]] holders "almost never lost money" over 20 years; Yang quotes "no real negative returns" over "any" 20-year period (Shah-buy 10:47; Yang 12:50). See [[time-in-the-market]].
 - **Costs.** Only Call to Leap gives a number: an expense ratio under 0.5% (06:13). See [[index-funds]].
 - **Tax.** Only Crosshill says anything by country (22:16–23:51). See [[etfs-for-european-investors]] and [[tax-advantaged-accounts]].
 
