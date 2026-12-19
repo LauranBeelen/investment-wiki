@@ -4,7 +4,7 @@ title: Budget rules
 aliases: ["budget splits", "65/20/15", "70/20/10", "25/15/50/10", "savings rate", "lifestyle creep", "lifestyle inflation"]
 tags: [personal-finance, budgeting, savings-rate, beginner-investing]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # Budget rules
@@ -62,7 +62,7 @@ None of the rules comes with data.
 - **Shah gives two saving targets** in one interview: 15% in the rule and "10% minimum" later ([[doac-nischa-shah-interview|Shah interview 2025]], 1:00:13, 1:08:00).
 - **"No matter what their income."** Tilbury says his split works at any income ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 00:31). He offers no support, and his answer for someone who cannot keep essentials to 50% is to earn more ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 09:18–09:49).
 - **The sub-limits are tight.** Housing at half of essentials and the car at just under half leave little for food, utilities and insurance, as the source page notes ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], Limits and open questions).
-- **Country.** The rules are percentages and name no country, but the examples are British and American, and taxes, compulsory pension contributions and housing costs differ by country. No source applies a rule to Swiss costs or to Swiss payroll deductions.
+- **Country.** The rules are percentages and name no country, but the examples are British and American, and taxes, compulsory pension contributions and housing costs differ by country (unsourced). No source applies a rule to Swiss costs or to Swiss payroll deductions.
 
 ## Synthesis
 

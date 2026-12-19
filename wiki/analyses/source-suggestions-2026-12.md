@@ -4,7 +4,7 @@ title: Source suggestions, December 2026
 question: "Which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
 tags: [sources, reading-list, gaps]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Source suggestions, December 2026
@@ -15,7 +15,7 @@ The owner asked two things while the first batch was being ingested: what to tak
 
 ## Answer
 
-- **Channels.** The five channels hold about 4,200 videos and 1,270 hours. Ingesting them whole would fill the wiki with tier 4 material. Eighteen videos were shortlisted; 13 have transcripts and are queued, waiting for the owner to confirm or trim the list.
+- **Channels.** The five channels hold about 4,200 videos and 1,270 hours. Ingesting them whole would fill the wiki with tier 4 material. Eighteen videos were shortlisted and 13 captured. Ten of those have since been read and three are still queued.
 - **What to ingest next.** The first batch gave the wiki its vocabulary and almost no evidence: 17 of its 20 videos are tier 4. The most useful additions are primary and tier 2 sources for the claims the videos repeat, and Swiss sources, where the wiki is empty.
 
 Everything in the lists below that is not an ingested source comes from Claude's general knowledge and is marked as such. A title on this page is a suggestion to read it, not a claim about what it says.
@@ -130,13 +130,13 @@ Added on 2026-12-17, after the owner asked for research across credible sources 
 | John Bogle in the series "In Pursuit of the Perfect Portfolio" of MIT's Laboratory for Financial Engineering; Cliff Asness on factor investing at the Hoover Institution | YouTube | Not read: no captions could be downloaded | [[index-funds]], [[systematic-investing]] |
 | Campbell and Shiller, "Valuation Ratios and the Long-Run Stock Market Outlook", 1998 | Not looked for yet | Not read; the Federal Reserve letter reports its finding in one sentence | [[s-and-p-500-pe-ratio]] |
 | Shiller, "Irrational Exuberance" (book), or Campbell and Shiller's paper of 1988 | A book for the Drive folder; no open copy from the author or publisher looked for yet | Not read | [[s-and-p-500-pe-ratio]], [[market-bubbles]]: the cyclically adjusted price-earnings ratio, which his prize lecture does not mention |
-| Fama and French, "Luck versus Skill in the Cross-Section of Mutual Fund Returns", Journal of Finance, 2010 | Not looked for yet | Not read | [[index-funds]]: the size of the shortfall, which neither the survey nor Fama's lecture gives |
+| Fama and French, "Luck versus Skill in the Cross-Section of Mutual Fund Returns", Journal of Finance, 2010 | Not found on an allowed host; wanted in the Drive folder, as in the table above | Not read | [[index-funds]]: the size of the shortfall, which neither the survey nor Fama's lecture gives |
 | A source on what buyers and sellers of options have earned, and a broker's or exchange's description of contract terms | Not looked for yet | Not read | [[options]] |
 | Bailey, Borwein, López de Prado and Zhu, "Pseudo-Mathematics and Financial Charlatanism", Notices of the American Mathematical Society, May 2014 | `www.ams.org`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder | [[backtesting-pitfalls]] |
 | US Securities and Exchange Commission, "Day Trading: Your Dollars at Risk" and "Margin Rules for Day Trading" | `www.sec.gov`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder, saved as PDF | [[day-trading]] |
 | Dimson, Marsh and Staunton, UBS Global Investment Returns Yearbook 2026, public summary edition | `www.ubs.com`, allowed | Not read: the site refuses a download by script. Wanted in the Drive folder | [[long-run-asset-returns]], [[global-diversification]] |
 | Pedersen, "Sharpening the Arithmetic of Active Management", Financial Analysts Journal, 2018 | `www.aqr.com` is allowed, but its PDF links give only an abstract, for this paper and for its papers on trend following and on value and momentum; the publisher's version is on Copenhagen Business School's repository, a host not yet allowed | Not read | [[index-funds]]: the reply to Sharpe |
-| Other Berkshire Hathaway chairman's letters, 1977 to 2025 (eleven are read: 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2016, 2017) | Berkshire Hathaway's own site, reachable | Not captured | [[value-investing]], [[intrinsic-value]], [[margin-of-safety]] |
+| Other Berkshire Hathaway chairman's letters, 1977 to 2025 (twelve are read: 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2014, 2016, 2017) | Berkshire Hathaway's own site, reachable | Not captured | [[value-investing]], [[intrinsic-value]], [[margin-of-safety]] |
 | Bessembinder, "Do Stocks Outperform Treasury Bills?", Journal of Financial Economics, 2018 | The journal is behind a paywall; his school has a summary page | Not read | [[stock-return-skew]] |
 | McLean and Pontiff, "Does Academic Research Destroy Stock Return Predictability?", Journal of Finance, 2016 | Drafts on university seminar pages; no copy from the authors' own pages found | Not read | [[strategy-decay]] |
 | Fama and French, "The Cross-Section of Expected Stock Returns", Journal of Finance, 1992 | No copy from the authors or the publisher found outside the paywall | Not read; its result is summarized in the Nobel committee's survey | [[value-investing]] |
@@ -228,7 +228,7 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Source | Tier | Fills |
 |---|---|---|
 | Lo, Mamaysky and Wang, "Foundations of Technical Analysis" (2000); Park and Irwin's survey of technical-analysis studies (2007) | 2 | [[technical-analysis]]; the first is the candidate test of the shapes on [[classical-chart-patterns]] |
-| Adam Grimes, "The Art and Science of Technical Analysis" | 2 | The book behind one queued interview |
+| Adam Grimes, "The Art and Science of Technical Analysis" | 2 | The book behind one ingested interview |
 | Jack Schwager, "Unknown Market Wizards", the chapter on Peter Brandt. Added 2026-12-08 | 2 | [[peter-brandt]]'s record as reported by an author who is not a trading creator. It would decide whether his interview can move to tier 2 |
 | Peter Brandt, "Diary of a Professional Commodity Trader". Added 2026-12-08 | 2–3 | His own account of his trades over a period, and the rules he withholds in the interview. See [[classical-chart-patterns]] |
 | Edwards and Magee, "Technical Analysis of Stock Trends"; Richard Schabacker, "Technical Analysis and Stock Market Profits". Added 2026-12-08 | 2 | The books the classical chart patterns come from |

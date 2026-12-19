@@ -4,12 +4,12 @@ title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
 tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Finance video red flags
 
-Patterns that recur in finance videos and that lower how much a claim in them can be trusted. The list is drawn from the 23 videos ingested on 2026-12-07 and is this wiki's own compilation; each item points to the place where it was seen. Since 2026-12-08 it also draws on a US regulator's complaint against one seller of day-trading courses, which quotes that seller's advertising at length. Items from the complaint are the regulator's allegations. It is the reader's side of [[investment-industry-incentives]].
+Patterns that recur in finance videos and that lower how much a claim in them can be trusted. The list was first drawn from the videos ingested on 2026-12-07 and now cites 28 videos. It is this wiki's own compilation; each item points to the place where it was seen. Since 2026-12-08 it also draws on a US regulator's complaint against one seller of day-trading courses, which quotes that seller's advertising at length, and since 2026-12-17 on the same regulator's press releases about two other sellers. Items from the complaint and the releases are the regulator's allegations. It is the reader's side of [[investment-industry-incentives]].
 
 ## How it works
 
@@ -156,13 +156,12 @@ This page's reading: a method described this way cannot be shown wrong by a stud
 
 ### The interviewer has a stake
 
-- The host of two of the interviews says he is invested in two private companies the guest's fund holds, and does not challenge her forecasts ([[doac-cathie-wood-interview|Wood 2025]], 54:08, 1:22:33). See [[diary-of-a-ceo]].
+- The host of three of the ingested interviews says in one of them that he is invested in two private companies that guest's fund holds, and does not challenge her forecasts ([[doac-cathie-wood-interview|Wood 2025]], 54:08, 1:22:33). See [[diary-of-a-ceo]].
 - The host of a trading interview is a paying client of his guest, who codes his trading systems, and asks nothing sceptical ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 00:00, 03:36). See [[rayner-teo]].
 - The same host says another guest was "instrumental" to his own trading, and gives him about ten minutes to present a paid course, with a coming discount ([[rayner-adam-grimes-interview|Grimes 2023]], 00:00, 1:42:34–1:52:33).
 
 ### Arithmetic that does not hold
 
-- $1,000 at 4.7% for ten years stated as $475 of interest ([[doac-grantham-bubble-warning|Grantham 2026]], 06:42).
 - $7.93 billion of a company worth $793 billion said to make its buyer a 10% owner, as the captions have it. The division gives 1% ([[rayner-stock-trading-course|Teo course 2019]], 03:08).
 - The yearly cost of a $400,000 home under a rule of 8.71% given as "$34,320". The rule gives $34,840, which is what his own monthly figure of $2,903 comes from ([[yang-renting-vs-buying|Yang May 2023]], 06:48; this page's arithmetic).
 - A rule stated to two decimals, 8.71%, that is a sum of inputs rounded by eye: 5 points from 5.22, 1% from a range of 1% to 2%, and a loan rate of 7% from a range of 6.5% to 7.5% ([[yang-renting-vs-buying|Yang May 2023]], 00:31, 02:06–02:36, 04:40, 06:15). See [[housing-as-an-investment]].
@@ -174,8 +173,8 @@ This page's reading: a method described this way cannot be shown wrong by a stud
 
 ## Criticisms and limits
 
-- The sample is the 23 videos the owner happened to supply. It says nothing about how common each pattern is.
-- The items from the FTC's complaint are allegations about one company, which settled without admitting them. They show that the patterns exist and that a regulator acted on them, and no more.
+- The sample is the 28 videos cited here, which were not chosen to be representative. It says nothing about how common each pattern is.
+- The items from the FTC's complaint and its two press releases are allegations about three companies, in cases that were agreed and never tried. The first company settled without admitting them. They show that the patterns exist and that a regulator acted on them, and no more.
 - A red flag lowers trust in a claim; it does not make the claim false. Much of the beginner advice in these videos is ordinary and may well be supported by better sources. It is simply not supported by these.
 - Candour is not evidence either. One course says outright that its charts are picked and that losing trades are certain ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). That is more than most of these videos say, and its method is still untested.
 - Higher-tier sources have conflicts too. The Fink letter is written by the head of an asset manager, and the Grantham and Wood interviews each come from a firm with a position to defend.

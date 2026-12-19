@@ -4,7 +4,7 @@ title: Investment industry incentives
 aliases: ["career risk", "benchmark hugging", "research as marketing", "conflicts of interest in finance", "sponsored recommendations"]
 tags: [incentives, conflicts-of-interest, asset-management, creators]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Investment industry incentives
@@ -62,7 +62,7 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 ### Fees that buyers do not see: a study of US funds
 
 - From 1993 to 1999 US equity funds that charged more for marketing and distribution drew more new money, while funds with higher other expenses drew less ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 15). The authors conclude that the money follows advertising and selling effort ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 5).
-- A US rule of 1980 lets a fund take up to 1.25% of assets a year for selling and marketing; the average such fee, weighted by assets, was 0.202% in 1999 ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], pp. 13 and 16).
+- A US rule of 1980 let a fund take up to 1.25% of assets a year for selling and marketing when the paper was written, in 2005; the average such fee, weighted by assets, was 0.202% in 1999 ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], pp. 13 and 16).
 - The authors suggest that fund managers "have figured out that investors are sensitive to load fees but less so to operating expenses" ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 24).
 - In the fund supermarkets of the 1990s, where a broker sold other firms' funds without a commission, the fund companies paid the broker ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 16). That is about funds and not about shares.
 - Tier 2, US funds to 1999. The marketing fee stands in for advertising, which the study did not measure directly. See [[index-funds]].
@@ -172,14 +172,14 @@ He also recalls what a trade cost a customer when he began: $50 a contract for a
 - Grantham's evidence is one anecdote told from memory, and it flatters the teller. The event is not clearly named. The captions also have him say that "the governments of the world" never warned anyone, which may be a transcription error ([[doac-grantham-bubble-warning|Grantham 2026]], 10:52).
 - Grantham has incentives of his own. The clip is sold on his reputation for calling bubbles, and his firm manages money. The clip does not say what the firm sells today, so the link between his advice and his business cannot be judged from it.
 - The host suggests that managers invest their own money differently from what they tell clients ([[doac-grantham-bubble-warning|Grantham 2026]], 11:55–12:26). That is his speculation. Grantham does not confirm it.
-- No source measures any of this. There are no figures on how often advisers' forecasts are optimistic, on what warning early costs a firm, or on what a sponsor pays a creator. Tilbury's description does not say whether he is paid for each sign-up.
+- Apart from the fund study above, no source measures any of this. There are no figures on how often advisers' forecasts are optimistic, on what warning early costs a firm, or on what a sponsor pays a creator. Tilbury's description does not say whether he is paid for each sign-up.
 - The sources are American and British. None describes how banks, advisers or fund sellers are paid in Switzerland.
 
 ## Synthesis
 
-Resting on [[doac-grantham-bubble-warning|Grantham 2026]], [[doac-cathie-wood-interview|Wood 2025]], [[fink-2026-chairmans-letter|Fink 2026]] and the conflict notes on the creator source pages.
+Resting on [[doac-grantham-bubble-warning|Grantham 2026]], [[doac-cathie-wood-interview|Wood 2025]], [[fink-2026-chairmans-letter|Fink 2026]], [[berkshire-letter-2005|Buffett letter 2005]], [[berkshire-letter-2016|Buffett letter 2016]], [[motley-fool-bogle-index-funds-interview|Bogle interview]], [[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], [[ftc-v-warrior-trading-2022|FTC complaint 2022]] and the conflict notes on the creator source pages.
 
-- Every source in the wiki that takes a view on markets gains something if it is believed. Fink, Wood and the creators gain when the audience invests, and the creators gain most directly when a viewer opens an account through their link. Grantham gains attention for a warning. The wiki has no disinterested voice on market valuation yet.
+- Most sources in the wiki that take a view on markets gain something if they are believed. Fink, Wood and the creators gain when the audience invests, and the creators gain most directly when a viewer opens an account through their link. Grantham gains attention for a warning. Since 17 December 2026 the wiki holds one view on valuation from an author whose source page records no product to sell, an economist writing in a Federal Reserve bank's letter; see [[s-and-p-500-pe-ratio]]. The prize lecturers who write on valuation have ties of their own, recorded on their source pages.
 - Grantham's argument applies to the other sources. Fink's letter is the kind of standing optimism he describes, stated openly and with the conflict admitted. Wood's funds are the optimistic case in product form.
 - The creator videos agree with each other on "buy an index fund every month through this broker". That agreement is not independent evidence. The fund advice may still be sound; the case for it is on [[index-funds]], with better sources.
 

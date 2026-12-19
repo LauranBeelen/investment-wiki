@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [podcast, interviews, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # The Diary Of A CEO
 
 ## What it is
 
-A general-interest interview podcast and YouTube channel hosted by Steven Bartlett. Three ingested sources come from it. The host is not a finance specialist, and the show's titles and descriptions are written to sell the episode, so what matters is who the guest is.
+A general-interest interview podcast and YouTube channel hosted by Steven Bartlett. Three ingested sources come from it. The host is not a finance specialist (unsourced), and the show's titles and descriptions are written to sell the episode, so what matters is who the guest is.
 
 ## Key facts
 
@@ -34,7 +34,7 @@ A general-interest interview podcast and YouTube channel hosted by Steven Bartle
 How the show handles its material:
 
 - **Titles overstate.** Each of the three titles promises something the guest does not say. See [[finance-video-red-flags]].
-- **The host supplies facts.** In the Grantham clip he reads out how to buy US Treasuries and a bond yield, and makes an arithmetic slip in the interest calculation ([[doac-grantham-bubble-warning|Grantham 2026]], 05:10, 06:42). These are the host's words, not the guest's.
+- **The host supplies facts.** In the Grantham clip he reads out how to buy US Treasuries and a bond yield, and gives the interest on $1,000 at 4.7% over ten years as $475 ([[doac-grantham-bubble-warning|Grantham 2026]], 05:10, 06:42). The coupons alone come to $470 (this page's arithmetic). These are the host's words, not the guest's.
 - **Forecasts go unchallenged.** He does not test Wood's price targets and has stakes in two of her private holdings ([[doac-cathie-wood-interview|Wood 2025]], 54:08, 1:22:33).
 - **Opposite guests, same show.** The Wood and Grantham episodes reach opposite conclusions about the same market about a year apart. See [[grantham-versus-wood-on-valuation]].
 

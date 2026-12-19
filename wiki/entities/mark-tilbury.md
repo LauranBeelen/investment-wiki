@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [person, youtube, finance-creator, uk]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # Mark Tilbury
@@ -26,7 +26,7 @@ A UK finance YouTuber who presents himself as a self-made multimillionaire and m
 
 ## What sources say
 
-Each video promotes a broker, and the broker follows the sponsor. He introduces four of the five with the same line: he was planning to talk about them anyway and asked whether they would sponsor the segment ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:09; [[tilbury-next-recession|Tilbury 2024]], 08:18; [[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:51; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 14:29). See [[trading-212]] and [[finance-video-red-flags]].
+Each video promotes a broker, and the broker follows the sponsor. He introduces all five with the same line: he was planning to talk about them anyway and asked whether they would sponsor the segment ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:09; [[tilbury-next-recession|Tilbury 2024]], 08:18; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15; [[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:51; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 14:29). See [[trading-212]] and [[finance-video-red-flags]].
 
 | Source | Uploaded | Broker promoted | Other promotion | Title against content |
 |---|---|---|---|---|

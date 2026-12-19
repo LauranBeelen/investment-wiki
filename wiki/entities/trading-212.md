@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [broker, investing-app, sponsor]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # Trading 212
@@ -24,7 +24,7 @@ Features, as creators describe them. None has been checked against the company's
 - **Practice mode** with "fake money" and real market data ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:09).
 - **"Pies".** A pie splits each deposit across chosen holdings by percentage. In 2023 Tilbury presents it as a way to copy another investor's allocation ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41). In 2025 he builds a three-fund portfolio in one and switches on "auto invest" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:55–13:29). In 2026 he describes "model pies" as pre-built, globally diversified portfolios "put together by professional asset managers" ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:19, 09:51). The descriptions of his videos carry the line "Pies & AutoInvest is an execution-only service. Not investment advice or portfolio management."
 - **Cost.** "Signing up is completely free and there are no commissions", said in July 2023 inside the sponsored segment ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41). The description adds "Trading 212's terms and fees apply". No fee is quoted in any source.
-- **Accounts (UK).** A stocks and shares ISA can be selected at sign-up ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15). A Cash ISA paying 5.07% AER headed Tilbury's list of UK savings picks in the description of that video, as of May 2025.
+- **Accounts (UK).** A stocks and shares ISA can be selected at sign-up ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15). A Cash ISA paying 5.07% AER headed Tilbury's list of UK savings picks in the description of that video as captured on 7 December 2026. The video was uploaded in May 2025 and a description can be edited afterwards, so the date of the rate is not known.
 - **What can be bought there, as shown.** The iShares Core S&P 500 ETF in accumulating and distributing versions and in euros, pounds or dollars, including a euro listing on the German stock exchange ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13). A Vanguard S&P 500 fund, the iShares MSCI World UCITS ETF (IWDA) and a US Treasury bond ETF (IBTM) ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 10:55–11:57). The all-world fund VWRP and the iShares Physical Gold ETF ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17, 16:42).
 - **Audience.** Offered to viewers "in the UK or Europe" ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:41). No source lists the countries.
 
@@ -40,7 +40,7 @@ Features, as creators describe them. None has been checked against the company's
 | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 6 March 2026 | Trading 212 (09:51) | "The broker I personally use" (08:17). The global fund, the model pies and the gold ETF are all shown there. Refer-a-friend offer (10:23). The description marks the link as an affiliate link |
 | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 30 September 2026 | eToro (14:29) | Not mentioned. "The platform I'd recommend using is eToro" (11:54), and every demonstration is in the eToro app |
 
-In each sponsored video, the eToro one included, Tilbury uses nearly the same sentence: he was planning to talk about the company anyway and asked whether it would sponsor that part ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:09; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15; [[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:51; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 14:29). Six months after calling Trading 212 the broker he personally uses, he recommends its competitor in a video that competitor sponsors. See [[mark-tilbury]] and [[finance-video-red-flags]].
+In all five videos, the ones sponsored by Public and by eToro included, Tilbury uses nearly the same sentence: he was planning to talk about the company anyway and asked whether it would sponsor that part ([[tilbury-68k-month-stocks|Tilbury 2023]], 06:09; [[tilbury-next-recession|Tilbury 2024]], 08:18; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15; [[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:51; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 14:29). Six months after calling Trading 212 the broker he personally uses, he recommends its competitor in a video that competitor sponsors. See [[mark-tilbury]] and [[finance-video-red-flags]].
 
 ### Other sources
 

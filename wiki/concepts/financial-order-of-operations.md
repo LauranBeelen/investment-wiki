@@ -4,7 +4,7 @@ title: Financial order of operations
 aliases: ["order of operations", "steps before investing", "emergency fund", "debt before investing"]
 tags: [personal-finance, emergency-fund, debt, beginner-investing]
 created: 2026-12-07
-updated: 2026-12-07
+updated: 2026-12-19
 ---
 
 # Financial order of operations
@@ -18,10 +18,10 @@ The reasons the sources give for each step:
 - **Emergency fund before investing.** Without a cash buffer, an emergency can force a sale of investments at a bad time, or new borrowing ([[tilbury-68k-month-stocks|Tilbury 2023]], 03:35; [[doac-nischa-shah-interview|Shah interview 2025]], 16:26–16:57; [[call-to-leap-starting-from-zero|Call to Leap 2025]], 08:19–08:50; [[crosshill-investing-2026-europe|Crosshill 2025]], 15:32–16:03).
 - **Expensive debt before investing.** The interest saved is certain and a market return is not. Tilbury sees "no point trying to make 10% in the stock market if you're paying 15% to a credit card company" ([[tilbury-68k-month-stocks|Tilbury 2023]], 03:35). Shah calls paying off a 20% card "in effect a guaranteed 20% return" ([[nischa-what-id-buy-2026|Shah Jul 2026]], 03:37–04:07). Call to Leap says the same of a 25% card ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 07:16–08:19).
 - **A starter fund before the debt.** Only Shah puts one month of core costs ahead of debt repayment. She calls it a psychological step, "not the mathematically optimal thing to do" ([[doac-nischa-shah-interview|Shah interview 2025]], 08:43–09:14).
-- **Employer match.** If an employer matches pension contributions, contribute enough to get all of it. Shah and Tilbury both call the match free money ([[doac-nischa-shah-interview|Shah interview 2025]], 19:02–20:02; [[nischa-what-id-buy-2026|Shah Jul 2026]], 04:37; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:47, 08:50).
+- **Employer match.** Shah and Tilbury say to contribute enough to get all of an employer's match to a pension, and both call the match free money ([[doac-nischa-shah-interview|Shah interview 2025]], 19:02–20:02; [[nischa-what-id-buy-2026|Shah Jul 2026]], 04:37; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:47, 08:50).
 - **Tax-sheltered account.** Use one before an ordinary account. See [[tax-advantaged-accounts]].
 - **Then invest**, usually a fixed amount each month. See [[monthly-index-fund-investing]] and [[dollar-cost-averaging]].
-- **Keep short-term money out of shares.** Cash is for the emergency fund and for goals within five years ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55–16:26). Money for a house in one to two years does not belong in the stock market ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 09:20). Money needed "in the next few years" should move to lower-risk holdings ahead of time ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:03–16:34).
+- **Short-term money out of shares.** Shah says cash is for the emergency fund and for goals within five years ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55–16:26). Call to Leap says money for a house in one to two years does not belong in the stock market ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 09:20). Crosshill says money needed "in the next few years" should move to lower-risk holdings ahead of time ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:03–16:34).
 
 ### The steps by source
 
@@ -60,7 +60,7 @@ Two further Tilbury videos add cash on top of the emergency fund without giving 
 
 ## In practice
 
-- **Where to keep the fund:** an instant-access, interest-paying account, not shares or long-term bonds. Details and quoted rates are on [[inflation-and-cash]].
+- **Where to keep the fund:** Tilbury says in a savings account that pays interest and can be drawn on without penalty, and not in shares, crypto or long-term bonds ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 17:40–18:11). Tier 4. Quoted rates are on [[inflation-and-cash]].
 - **Filling it:** Tilbury moves 15% of each pay cheque into the fund until it is full, replaces any withdrawal at the next payday, then redirects the 15% to investing or spending ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 18:41–20:14).
 - **Acceptable debt:** Shah accepts borrowing for property used to make money, health care and education ([[doac-nischa-shah-interview|Shah interview 2025]], 12:19–12:50).
 - **Income first.** Shah tells someone whose 2,000 took five years to save to invest 100 and spend the rest on raising income ([[doac-nischa-shah-interview|Shah interview 2025]], 28:48–30:20). Yang says a teenager or new graduate with $100 to $1,000 may do better spending it on skills ([[yang-investing-2026-beginners-guide|Yang 2025]], 14:21–14:53).
@@ -72,7 +72,7 @@ None of the sources covers Switzerland. No source says whether a Swiss employer 
 
 ## Synthesis
 
-Across the Shah, Tilbury and Call to Leap videos the order is the same: buffer, expensive debt, three to six months of costs, employer match, tax shelter, invest. These videos follow one script skeleton and cite no common source, so their agreement shows a convention among creators and is not corroboration. The only points on which they differ are numbers: the debt threshold (8%, "7 to 12%", or none) and the size of the fund (three to nine months). Fink's letter supports the first step with survey data and says nothing on the rest. Rests on [[doac-nischa-shah-interview|Shah interview 2025]], [[nischa-what-id-buy-2026|Shah Jul 2026]], the five Tilbury pages, [[call-to-leap-starting-from-zero|Call to Leap 2025]] and [[fink-2026-chairmans-letter|Fink 2026]].
+Across the Shah, Tilbury and Call to Leap videos the steps that appear come in the same order: expensive debt, three to six months of costs, employer match, tax shelter, invest. No video has all of them: only Shah's interview puts a starter buffer first, Call to Leap and Tilbury's 2023 video have no employer match, and Tilbury's 2025 video has no debt step. These videos follow one script skeleton and cite no common source, so their agreement shows a convention among creators and is not corroboration. They also differ in numbers: the debt threshold (8%, "7 to 12%", or none) and the size of the fund (three to nine months). Fink's letter supports the first step with survey data and says nothing on the rest. Rests on [[doac-nischa-shah-interview|Shah interview 2025]], [[nischa-what-id-buy-2026|Shah Jul 2026]], the five Tilbury pages, [[call-to-leap-starting-from-zero|Call to Leap 2025]] and [[fink-2026-chairmans-letter|Fink 2026]].
 
 ## Gaps
 

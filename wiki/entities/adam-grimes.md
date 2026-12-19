@@ -30,6 +30,8 @@ All from his own account in the interview.
 
 ## What he sells
 
+As described in the interview published in December 2023:
+
 - Trading courses through his company MarketLife Trading, among them "Tradecraft", launched in 2023 and presented at length in the interview ([[rayner-adam-grimes-interview|Grimes 2023]], 1:42:34–1:52:33, 2:04:36).
 - "Power levels", a published set of support and resistance levels ([[rayner-adam-grimes-interview|Grimes 2023]], 1:57:11).
 - His blog, which he describes as free and as holding nearly all of his statistical research ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of its posts have been read, four on moving averages and two on Fibonacci ratios; see [[source-suggestions-2026-12]]. Two of them link to his book on Amazon with an affiliate tag, and one mentions a course he was preparing in 2013 ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 7; [[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], paras. 2, 9).

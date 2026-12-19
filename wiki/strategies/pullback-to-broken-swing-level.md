@@ -8,7 +8,7 @@ instruments: [stocks, etfs]
 horizon: intraday to days
 tags: [trading, technical-analysis, trend, pullback, day-trading]
 created: 2026-12-08
-updated: 2026-12-11
+updated: 2026-12-19
 ---
 
 # Pullback to a broken swing level
@@ -59,7 +59,7 @@ Not specified by the source:
 - How long to wait for the trigger, and what cancels a setup.
 - Which of the two stops applies.
 - What happens at the end of the trading day. One example is held through a gap between sessions ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 39:36).
-- The smallest ratio of target to stop worth taking. His examples reach 2.3 and 2.4 to 1.
+- The smallest ratio of target to stop worth taking. His examples reach 2.3 and 2.4 to 1 ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 31:49, 36:00).
 - Position size, the number of open positions, and any limit on losses in a day.
 - Costs.
 

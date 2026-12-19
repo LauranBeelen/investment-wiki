@@ -4,12 +4,12 @@ title: Housing as an investment
 aliases: ["rent versus buy", "renting versus buying", "property versus shares", "real estate versus stocks", "house price to income"]
 tags: [housing, real-estate, rent-vs-buy, personal-finance]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Housing as an investment
 
-Two related questions: whether buying the home one lives in builds more wealth than renting and investing the difference, and whether property or shares is the better place for money that is to be invested. The sources that address them are six creator videos (tier 4), two tier 3 sources, the BlackRock chairman's letter and an interview clip with Jeremy Grantham, and one working paper with yearly data for 16 countries from 1870 to 2015, Switzerland among them (tier 2). The creators' and the tier 3 figures are for the UK, the US or Canada.
+Two related questions: whether buying the home one lives in builds more wealth than renting and investing the difference, and whether property or shares is the better place for money that is to be invested. The sources that address them are eleven creator videos (tier 4); two tier 3 sources, the BlackRock chairman's letter and an interview clip with Jeremy Grantham; three tier 2 sources, a working paper with yearly data for 16 countries from 1870 to 2015, Switzerland among them, Shiller's prize lecture and Buffett's letter for 2008; and the federal tax act for the Swiss tax on a home (tier 1). The creators' and the tier 3 figures are for the UK, the US or Canada.
 
 ## How it works
 
@@ -66,7 +66,7 @@ What the creators and commentators say:
 > [!warning] Conflict
 > Crosshill says property and shares have returned about the same over the long run. Shah says her property returned "way less" than shares. They are not measuring the same thing: Crosshill gives an unsourced long-run average for rental property, and Shah gives one owner-occupied flat from 2017 to 2025, a period in which the host's figures have US shares more than doubling. Both are tier 4 and neither is strong evidence. The better-sourced statement is Fink's (tier 3, with a footnote to Shiller's data), that returns on housing after costs are modest and uneven. It leans Shah's way but gives no number, and BlackRock gains when savings move from housing into markets. Yang's two figures, 7.19% a year for US shares against 1.97% for median home prices, both after inflation ([[yang-renting-vs-buying|Yang May 2023]], 03:38–04:09), lean the same way on prices. They are tier 4 and unsourced, and a price series leaves out the rent a home saves or earns, so they do not measure the return on property either.
 >
-> The working paper by Jordà and others is tier 2 and the strongest source here. It shows that both creators can be right about their own period and neither about property in general. With rent counted, a country's housing and its shares returned about the same over 1870 to 2015, which is Crosshill's tie; his range of 7 to 11% is close to the paper's figures before inflation, 10.81% for shares and 11.22% for housing ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 15, 26). Since 1980, the period of Shah's flat, shares have been ahead in all 16 countries ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 24). For the United States and for Switzerland shares were ahead in every period the paper shows. The paper does not confirm Shah's own result: hers is one flat with a mortgage and no rent counted, the paper's a national average without one.
+> The working paper by Jordà and others is tier 2 and the strongest source here. It shows that Crosshill's tie fits the long record and that neither creator describes property in general. With rent counted, a country's housing and its shares returned about the same over 1870 to 2015, which is Crosshill's tie; his range of 7 to 11% is close to the paper's figures before inflation, 10.81% for shares and 11.22% for housing ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 15, 26). From 1980 to 2015, where the paper's data end, shares were ahead in all 16 countries ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 24). That is the direction of Shah's result, but her flat was bought in 2017, after the paper's last year, so the paper holds no data for her period. For the United States and for Switzerland shares were ahead in every period the paper shows. The paper does not confirm Shah's own result: hers is one flat with a mortgage and no rent counted, the paper's a national average without one.
 
 ### Buying a home: Buffett's letter for 2008
 
@@ -122,7 +122,7 @@ Grantham's figures for England, quoted from memory in a clip uploaded on 25 June
 - He says the same holds, "even worse", in China, Canada, Australia and most of Europe. This is asserted without figures.
 - His summary: property is "fine except it's pretty darn expensive by historical standards".
 
-Fink makes the related point that rising housing costs and tighter lending have made ownership harder to reach in many advanced economies, especially for the young ([[fink-2026-chairmans-letter|Fink 2026]], p. 5). Grantham's firm is known for bearish calls, and he names no data source.
+Fink makes the related point that rising housing costs and tighter lending have made ownership harder to reach in many advanced economies, especially for the young ([[fink-2026-chairmans-letter|Fink 2026]], p. 5). Grantham's firm is known for bearish calls (unsourced), and he names no data source.
 
 ## Criticisms and limits
 
@@ -139,7 +139,7 @@ Fink makes the related point that rising housing costs and tighter lending have 
 
 - **Property without buying a building.** Tilbury and Wealth Rebuilds point to REITs, companies that own many properties and trade like shares, and name US and global REIT funds ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 48:11–49:12; [[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 10:21–10:53).
 - **In a budget.** Tilbury wants housing kept to half of the "essentials" share of income, by renegotiating rent, sharing or letting a room ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 23:53–24:24). See [[budget-rules]].
-- **Deposit money.** Savings for a house within one to five years stay out of shares. See [[financial-order-of-operations]].
+- **Deposit money.** Shah keeps money for goals within five years in cash, and Call to Leap says money for a house in one to two years does not belong in shares ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55–16:26; [[call-to-leap-starting-from-zero|Call to Leap 2025]], 09:20). Both are tier 4 and give no evidence. See [[financial-order-of-operations]].
 
 ## Switzerland
 
@@ -154,7 +154,7 @@ One source, the Federal Act on Direct Federal Tax, and only for that tax. It was
 
 ## Synthesis
 
-One tier 2 source compares property and shares with data over a common period: a working paper on 16 countries from 1870 to 2015. Counting rent, housing and shares returned about the same over the whole period, housing with smaller swings, and shares have led since 1980, in Switzerland and the United States by three to four points a year. That is before tax, before the costs of buying and selling, without a mortgage and for a national average, so no source yet compares the two for one owner after costs, tax and borrowing. The creators' claims point both ways and rest on one flat and one unsourced average. One creator turns rent against buy into a single percentage of the price; worked through on its own inputs it overstates the cost of owning, because it leaves out the rise in value of the part of the home bought with the loan, and its inputs are unsourced and American. The two tier 3 sources agree on something narrower: housing has become expensive relative to income (Grantham, for England) and its returns after costs are less than price charts suggest (Fink). Both authors have an interest, Grantham in caution and Fink in moving savings into markets. The non-financial case for owning, security and forced saving, is made by Shah and Fink alike and is not something a return figure can settle. Rests on [[doac-nischa-shah-interview|Shah interview 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]], [[fink-2026-chairmans-letter|Fink 2026]], [[doac-grantham-bubble-warning|Grantham 2026]] and [[yang-renting-vs-buying|Yang May 2023]].
+One tier 2 source compares property and shares with data over a common period: a working paper on 16 countries from 1870 to 2015. Counting rent, housing and shares returned about the same over the whole period, housing with smaller swings, and shares have led since 1980, in Switzerland and the United States by three to four points a year. That is before tax, before the costs of buying and selling, without a mortgage and for a national average, so no source yet compares the two for one owner after costs, tax and borrowing. The creators' claims point both ways and rest on one flat and one unsourced average. One creator turns rent against buy into a single percentage of the price; worked through on its own inputs it overstates the cost of owning, because it leaves out the rise in value of the part of the home bought with the loan, and its inputs are unsourced and American. The two tier 3 sources agree on something narrower: housing has become expensive relative to income (Grantham, for England) and its returns after costs are less than price charts suggest (Fink). Both authors have an interest, Grantham in caution and Fink in moving savings into markets. The non-financial case for owning, security and forced saving, is made by Shah and Fink alike and is not something a return figure can settle. Rests on [[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], [[doac-nischa-shah-interview|Shah interview 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]], [[fink-2026-chairmans-letter|Fink 2026]], [[doac-grantham-bubble-warning|Grantham 2026]] and [[yang-renting-vs-buying|Yang May 2023]].
 
 ## Gaps
 

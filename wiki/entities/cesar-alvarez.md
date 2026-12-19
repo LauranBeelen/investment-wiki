@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [person, systematic, signal-seller, backtesting]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Cesar Alvarez
@@ -29,6 +29,8 @@ All self-reported, as of February 2024.
 - He trades about ten strategies of his own, five at a time ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 42:28–43:00). See [[strategy-rotation-by-recent-performance]].
 
 ## What he sells
+
+As he described it in February 2024:
 
 - **Signals.** A service he calls Tranquility Trading gives "black box" signals for strategies he trades himself. He refuses to sell the rules ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 31:35–32:07).
 - **A private trading group** with forums, on the same site ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:58:27).

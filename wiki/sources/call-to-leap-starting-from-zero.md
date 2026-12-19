@@ -128,7 +128,7 @@ Before investing he wants high-interest debt cleared and three to six months of 
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[time-in-the-market]]
+- Concepts: [[asset-allocation]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[time-in-the-market]]
 - Entities: [[interactive-brokers]], [[s-and-p-500]], [[warren-buffett]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[s-and-p-500-top-10-weight]]
