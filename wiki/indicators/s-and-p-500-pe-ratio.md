@@ -1,7 +1,7 @@
 ---
 type: indicator
 title: S&P 500 price-to-earnings ratio
-aliases: ["S&P 500 P/E", "market P/E", "price-earnings ratio", "PE ratio", "earnings multiple"]
+aliases: ["S&P 500 P/E", "market P/E", "price-earnings ratio", "PE ratio", "earnings multiple", "CAPE", "cyclically adjusted price-earnings ratio"]
 category: valuation
 data_source:
 series_id:
@@ -9,7 +9,7 @@ frequency:
 tracked: false
 tags: [valuation, us-equities]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # S&P 500 price-to-earnings ratio
@@ -20,7 +20,7 @@ The price of the index divided by the earnings of its companies: how many dollar
 
 - Jeremy Grantham puts it as "for every dollar of earnings, you have $65 of market value" when the ratio is 65 ([[doac-grantham-bubble-warning|Grantham 2026]], 01:33).
 - For a single stock, a ratio of 20 means paying about $20 for each $1 of annual earnings ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38).
-- No source says which earnings it means: the last twelve months, a forecast or an average of several years. Grantham says the US figure is 35 or 40 "depending on how you do it" ([[doac-grantham-bubble-warning|Grantham 2026]], 01:33).
+- Grantham and Fin Tek do not say which earnings they mean: the last twelve months, a forecast or an average of several years. The one defined version is below. Grantham says the US figure is 35 or 40 "depending on how you do it" ([[doac-grantham-bubble-warning|Grantham 2026]], 01:33).
 - Grantham speaks of "the US market" and does not name the S&P 500. Fin Tek's host names the S&P 500 and describes the ratio loosely as the average stock's price against the average profits of US companies ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41).
 - No source names a data series, so `data_source` is empty.
 
@@ -42,7 +42,7 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 > [!warning] Conflict
 > The two sources do not line up. Grantham compares today with 2000 and says the present market is priced higher. Fin Tek's host says the last comparable readings were in 2021 and 2008, and gives "over 30" eight months before Grantham's "35 or 40". Neither defines the earnings measure, so the gap may come from different definitions as much as from different dates. Grantham is the stronger source: tier 3, a professional recalling figures he has worked with, though from memory. Fin Tek is tier 4 and reads from a chart it does not name. A defined series from a primary source is needed before any of these readings is used.
 
-**Readings with a definition.** The CAPE averaged around 30 in the third quarter of 2017. Its earlier peaks were 43 in 2000 and 31 in 1929 ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 11). These are the only readings on this page whose measure is stated.
+**Readings with a definition.** The CAPE averaged around 30 in the third quarter of 2017. Its earlier peaks were 43 in 2000 and 31 in 1929 ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 11). These and Faber's, below, are the only readings on this page whose measure is stated.
 
 **A fund seller's readings of the same measure.** Mebane Faber, in a talk of July 2014 (tier 3: he runs a firm whose fund buys the countries with the lowest ratios, and every figure is spoken from slides that are not in the capture). For the United States he gives an average since 1881 of "around 16, 17 times earnings" ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 14:39), 45 in the late 1990s and 5 in the early 1980s ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 15:10), and "around 26" at the time of the talk ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 15:41). For Japan at its peak he reads from his chart "like 95 or maybe it's 99" ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 24:32).
 
@@ -60,14 +60,14 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 
 ## How to read it
 
-- **Against its own history.** Both sources that give readings compare them with a "normal" level: 17 for Grantham, 16 to 20 for Fin Tek. The reading assumes the ratio returns to that level.
+- **Against its own history.** Grantham and Fin Tek compare their readings with a "normal" level, 17 and 16 to 20, and Faber with a long-run average of 16 to 17. The reading assumes the ratio returns to that level.
 - **A level that moves.** Lansing's letter assumes no fixed level: the ratio near 30 in 2017 stood about 8% above what his four economic series explained ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 21), which puts his fitted level near 28 (this page's arithmetic). On that reading what counts as normal moves with interest rates, growth and inflation.
 - **What a return to normal implies.** In Grantham's show of hands in 1998–99, 400 market professionals agreed that a fall from 31 to 17 within ten years would guarantee a major bear market ([[doac-grantham-bubble-warning|Grantham 2026]], 13:28–14:32). Fin Tek's host says a return to the historical range "would take a 50% drop" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 08:13). See "Caveats" on that figure.
 - **Over which horizon.** By Maggiulli's chart, as Yang reports it, the link with returns is visible over five years and fades with time: over any 20-year period US stocks had no negative return after inflation with dividends included, and over 30 years returns "generally converged" ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:19–12:50). Yang concludes that one should keep buying whatever the ratio. See [[time-in-the-market]] and [[dollar-cost-averaging]].
 - **Not for timing.** Grantham gives no date and says his firm was two and a quarter years early in 1998–99 ([[doac-grantham-bubble-warning|Grantham 2026]], 15:33). Yang notes that the market was widely called 50% overpriced in 2012 and stood at nearly 4.5 times that level by November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50–13:20).
 - **A blunt tool, in a user's own words.** Faber shows years that began dear and still did well: "it is what we like to call a blunt tool" ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 17:46).
 - **Across countries.** He says that buying "the cheapest 25% of countries each year" by this ratio did much better than buying the dearest, and gives no figures ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 26:09). His firm sells a fund that buys the cheapest countries ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 48:50). The wiki holds no independent test.
-- **For a single company the ratio needs context.** A company growing its earnings 30% a year can reasonably trade on a higher multiple ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38–35:10). Cathie Wood sold Nvidia when its price relative to earnings reached "very heady levels" ([[doac-cathie-wood-interview|Wood 2025]], 06:16–06:47).
+- **For a single company the ratio needs context.** Tilbury says a company growing its earnings 30% a year can reasonably trade on a higher multiple ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38–35:10). Cathie Wood sold Nvidia when its price relative to earnings reached "very heady levels" ([[doac-cathie-wood-interview|Wood 2025]], 06:16–06:47).
 - **Interest rates change what counts as cheap.** Warren Buffett says that at interest rates of 15% a buyer must get two dollars back within five years for each dollar paid, while at 3% two dollars in 20 years still makes sense. Around 1950 he found sound businesses at two times earnings when rates were 2.5% ([[buffett-lecture-investor-center|Buffett lecture]], 21:26–21:57, 50:14). He is speaking of single businesses, not of the index. See [[intrinsic-value]].
 - **A critic of the adjusted ratio.** Jeremy Siegel says the measure has been too bearish. His reason is that under newer accounting rules reported earnings were too low, which "understated earnings and therefore as a result overstated the valuation of the market" ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 15:10). He also puts the normal level higher than Grantham's 17: "the right p e ratio for the market is 20 in equilibrium", because an index portfolio now costs almost nothing to hold ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 15:40). Tier 3, automatic captions, no figures shown, and the case for shares is the case of his book.
 - **The economy may explain part of a high level.** Lansing fits the CAPE to four series: an estimate of the natural rate of interest, its change over five years, the growth of potential output and core inflation ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 20). Together they account for 70% of the ratio's variance over five decades. In the third quarter of 2017 the ratio stood about 8% above the fitted value, against about 40% in early 2000 ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 21). The fit is made after the fact, the letter shows no coefficients and no test on later data, and its chart shows wide misses before 1990 (the source page's reading of the chart).
@@ -75,11 +75,11 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 
 ## Caveats
 
-- **No definition and no series.** Readings from different sources cannot be compared, and Grantham's figure for Japan may not use the same measure as his US figures.
+- **One definition and no series.** Only the cyclically adjusted readings (Lansing, Faber) state their measure. Grantham's and Fin Tek's cannot be compared with them or with each other, and Grantham's figure for Japan may not use the same measure as his US figures.
 - **From memory.** Grantham's figures are recalled in conversation. Fin Tek's are read from an unnamed chart.
 - **Fin Tek's "50% drop" is wrong on its own numbers.** A fall from 30 to the stated range of 16 to 20 is a fall of one third to just under one half, and only if earnings stay the same.
 - **The ratio can fall without prices falling**, if earnings rise faster. In Lansing's words a fall in the ratio "would imply that stock prices must grow slower than earnings" ([[frbsf-lansing-stock-market-valuation-2017|Lansing 2017]], para. 23). Slower is not lower.
-- **Second-hand.** The link between the ratio and later returns reaches the wiki through a creator's summary of someone else's chart.
+- **Second-hand.** The link between the ratio and later returns reaches the wiki through one sentence in a Federal Reserve letter, a fund seller's own count and a creator's summary of someone else's chart. The study itself is not read.
 - **Dates.** Every reading moves. Grantham's "today" has no date beyond the upload.
 - **US only.** Grantham says stocks outside the US are "much cheaper" and gives no figure ([[doac-grantham-bubble-warning|Grantham 2026]], 08:49–09:19). No source gives a ratio for a world index or for the Swiss market.
 

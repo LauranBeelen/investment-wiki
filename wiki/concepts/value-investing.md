@@ -4,16 +4,16 @@ title: Value investing
 aliases: ["Buffett's method", "circle of competence", "quality at a fair price", "cigar butt investing", "20-punch card"]
 tags: [buffett, stock-selection, fundamental-analysis, long-term]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Value investing
 
-Value investing means buying a share as a part of a business, at a price justified by what the business will pay its owners, and only when the buyer can judge that. This page records the method as Warren Buffett states it in one talk to business students in the early 2000s, which is the wiki's only higher-tier source on the subject, and then what lower-tier sources add. Buffett does not use the words "value investing" in the talk. The label is the wiki's.
+Value investing means buying a share as a part of a business, at a price justified by what the business will pay its owners, and only when the buyer can judge that. This page records the method as Warren Buffett states it in one talk to business students in the early 2000s and in his shareholder letters and owner's manual, and then what lower-tier sources add. Buffett does not use the words "value investing" in the talk. The label is the wiki's.
 
 ## How it works
 
-Every point in this section is from the lecture, with its timestamp.
+The points in this section are from the lecture, with timestamps, unless a letter or the owner's manual is cited. The parts headed In writing are from those.
 
 ### A share is a piece of a business
 
@@ -91,7 +91,7 @@ Buffett's letter to Berkshire's shareholders for 2013, dated February 2014, sets
 - **For everyone else** he recommends an index fund. See [[index-funds]].
 - **Where he learned it.** From Graham's book The Intelligent Investor, chiefly its chapters 8 and 20 ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). The book is not in the wiki.
 
-Both purchases are successes he chose to tell, and in both he had a partner or a relative who ran the asset.
+Both purchases are successes he chose to tell. In both he leaned on someone who knew the asset: a son who farms told him what the farm would produce, and a partner's family managed the property ([[berkshire-letter-2013|Buffett letter 2013]], pp. 16–17).
 
 ### In writing: value against growth, from the letter for 1992
 
@@ -111,7 +111,7 @@ The letter for 1992 sets out how he chooses shares ([[berkshire-letter-1992|Buff
 
 ## Evidence
 
-The lecture is a talk, not a study. Its support is Buffett's account of his own purchases and mistakes, counts of failed companies quoted from memory, and stories about businesses Berkshire owns ([[buffett-lecture-investor-center|Buffett lecture]], 11:29, 22:58, 1:02:46). It gives no return figure for the method. The only such figure in the wiki is a creator's unsourced statement that Berkshire stock averaged 20% a year from 1965 ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). See [[berkshire-hathaway]].
+The lecture is a talk, not a study. Its support is Buffett's account of his own purchases and mistakes, counts of failed companies quoted from memory, and stories about businesses Berkshire owns ([[buffett-lecture-investor-center|Buffett lecture]], 11:29, 22:58, 1:02:46). It gives no return figure for the method. The wiki's one sourced figure for the share is the company's own: 21.6% a year from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). A creator gives 20% a year from 1965 with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 00:00). See [[berkshire-hathaway]].
 
 Berkshire's own letter gives a different measure. Book value per share compounded at 19.7% a year from 1965 to 2013, against 9.8% for the S&P 500 with dividends; Berkshire's figure is after tax and the index's before ([[berkshire-letter-2013|Buffett letter 2013]], p. 1). That is book value and not the share price, it is the company's own yardstick, and the letter is not audited. Berkshire trailed the index in ten of those 49 years, four of them between 2009 and 2013 ([[berkshire-letter-2013|Buffett letter 2013]], pp. 1–2).
 
@@ -122,7 +122,7 @@ On cheap shares in general, a survey of the research reports that shares with a 
 All of the following are tier 4. They pass on Buffett's ideas at second hand, so their agreement with the lecture is not independent support.
 
 - **Fin Tek's clips.** The video sets four "rules" against the market of October 2025: treat a stock as a business, stay inside the circle of competence, demand a margin of safety, trade rarely. Two clips are word for word the lecture's passages on the auto companies and the circle of competence ([[fintek-buffett-advice-2026|Fin Tek 2025]], 08:43, 09:14). Three more come from other recordings and carry no date: "I look to the business to determine whether I made a good investment"; there are no called strikes in investing, so he need not be right about every company he looks at; and a second telling of the punch card, which adds that five good ideas in a lifetime are enough and that "20 punches is plenty" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 02:35, 00:00, 16:30). The host retells the Mr. Market story and credits it to Benjamin Graham ([[fintek-buffett-advice-2026|Fin Tek 2025]], 04:06, 04:38). Applying any of this to 2025 is the host's doing.
-- **Margin of safety** reaches the wiki only through those clips. See [[margin-of-safety]].
+- **Margin of safety** first reached the wiki through those clips. Buffett's own statement is in the letter for 1992 ([[berkshire-letter-1992|Buffett letter 1992]], para. 85). See [[margin-of-safety]].
 - **Tilbury on fundamental analysis.** Five steps: understand how the business makes money, read the financials (revenue, profit, margins, debt), look for a moat, judge the management, check the valuation. "If you can't explain how a company makes money in simple terms, then you probably shouldn't be investing in it" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 31:34–33:38, 32:04).
 - **Tilbury on moats.** A moat is a competitive advantage that stops others copying a profitable business: a brand, patents, a large cost advantage, or customers who find it costly to switch. He puts most weight on patents, because a cost advantage "can eventually be beaten" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 32:35, 33:06). He gives no evidence for the ranking.
 - **Tilbury on price.** A great company can be a bad investment at the wrong price ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 33:38). The multiples he lists are on [[intrinsic-value]].
@@ -166,7 +166,7 @@ This reading rests on the Buffett lecture, compared with Fin Tek 2025, Tilbury S
 
 ## Gaps
 
-- The rest of Berkshire's shareholder letters and its annual reports, including the report with the Aesop passage (20:53). The letters for 2013, 2016 and 2017 and the owner's manual are read. The manual is probably the "economic principles" he points to (30:19); the version read is later than the lecture.
+- The rest of Berkshire's shareholder letters and its annual reports, including the report with the Aesop passage (20:53). Twelve letters, for years from 1987 to 2017, and the owner's manual are read; they are listed on [[warren-buffett]]. The manual is probably the "economic principles" he points to (30:19); the version read is later than the lecture.
 - Benjamin Graham's own writing, for the cheap-stock method Buffett says he started with.
 - Returns: Berkshire's audited accounts, and the studies of value strategies themselves. A beginner trading course asserts that stocks with a low price-to-book ratio are "proven" to outperform the market and names no study ([[rayner-stock-trading-course|Teo course 2019]], 39:12). A survey of the research supports the direction, names the studies, gives no size and does not call it proven ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 40–42). The studies are not read.
 - An official recording or transcript of this talk, to fix its date and the garbled figures.

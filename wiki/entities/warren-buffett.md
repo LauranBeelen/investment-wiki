@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [person, investor, value-investing, berkshire-hathaway]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Warren Buffett
 
 ## What it is
 
-An investor and the head of [[berkshire-hathaway|Berkshire Hathaway]]. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: three letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
+An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] in every source read here, the latest of them his letter for 2017. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: twelve letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
 
 ## Key facts
 
@@ -93,6 +93,7 @@ Twelve of Berkshire's yearly letters are read, for 1987, 1992, 1993, 1996, 2002,
 - **On Mr. Market.** Graham's image of the market as a moody partner: "Mr. Market is there to serve you, not to guide you." ([[berkshire-letter-1987|Buffett letter 1987]], para. 90). See [[investor-behaviour]].
 - **On risk and diversification.** Risk is "the possibility of loss or injury" and not volatility; he concentrates, and tells investors who do not understand businesses to hold many shares through an index fund ([[berkshire-letter-1993|Buffett letter 1993]], paras. 84 and 102). See [[asset-allocation]].
 - **On bonds, cash and gold.** In February 2012 he calls currency-based investments "among the most dangerous of assets" ([[berkshire-letter-2011|Buffett letter 2011]], p. 16) and prefers productive assets to gold ([[berkshire-letter-2011|Buffett letter 2011]], p. 18). See [[inflation-and-cash]] and [[bonds]].
+- **On derivatives.** He calls them "financial weapons of mass destruction" ([[berkshire-letter-2002|Buffett letter 2002]], p. 14), and the letters for 2005 and 2008 report what Berkshire lost in closing a derivatives dealer and the index options it sold itself. See [[options]].
 - **Berkshire's record as he reports it** is on [[berkshire-hathaway]].
 
 Each letter also promotes Berkshire, whose shares he owns. On index funds he argues against his own trade, which is this page's reading of why those passages carry weight.

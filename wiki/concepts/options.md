@@ -4,12 +4,12 @@ title: Options
 aliases: ["option", "call option", "put option", "derivatives", "option pricing", "Black-Scholes formula"]
 tags: [options, derivatives, risk, theory, academic]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Options
 
-An option is a right, without an obligation, to buy or sell something at a price fixed in advance. Options and other derivatives are in this wiki's scope, and until 17 December 2026 no source explained them. This page rests on one source: the Royal Swedish Academy of Sciences' background text for the 1997 prize to Robert Merton and Myron Scholes (tier 2). It is theory and history as of October 1997. It says nothing about what buyers and sellers of options have earned, what options cost to trade, or how a private investor buys one.
+An option is a right, without an obligation, to buy or sell something at a price fixed in advance. Options and other derivatives are in this wiki's scope, and until 17 December 2026 no source explained them. The pricing logic rests on one source: the Royal Swedish Academy of Sciences' background text for the 1997 prize to Robert Merton and Myron Scholes (tier 2), which is theory and history as of October 1997. A Yale lecture by Shiller, Buffett's letters for 2002, 2005 and 2008, Engle's prize lecture and two Swiss circulars add the value at expiry, one dealer's losses, the volatility input and the federal tax treatment. No source here says what buyers and sellers of options have earned, what options cost to trade, or how a private investor buys one.
 
 ## How it works
 
@@ -91,13 +91,13 @@ What the wiki holds that bears on a Swiss resident using options, and no more:
 - **Tax status.** For direct federal tax, one of the five conditions under which trading in one's own securities is accepted as private in every case is that derivatives, options in particular, are bought and sold only to hedge one's own securities positions ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 14). Using options for anything else means that condition fails and the case is judged on all its circumstances. See [[professional-securities-trading-switzerland]].
 - **Swiss federal tax on options held as private assets.** The tax administration's circular no. 15 of 3 October 2017: "Kapitalgewinne aus Termingeschäften (Futures und Optionen) sind im Privatvermögen steuerfrei" (in English: capital gains from forward transactions, that is futures and options, are tax-free in private assets), and "Entsprechende Verluste im Privatvermögen sind steuerlich unbeachtlich." (in English: corresponding losses in private assets are disregarded for tax) ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 8). "Optionsprämien sind grundsätzlich einkommenssteuerlich nicht relevant." (in English: option premiums are in principle not relevant for income tax) ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9). Gains from dealing in forwards and options carry no withholding tax, and options and futures are not taxable securities for the stamp duties; the transfer duty is owed only where the exercise of an option or the settlement of a future delivers taxable securities ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9). Exercise with delivery counts as an ordinary purchase or sale ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 5). All of this presupposes that the holdings are private assets, which the bullet above decides. It is guidance for direct federal tax, with no rates, nothing cantonal and nothing on a broker abroad.
 - **The planned broker.** Index options outside the United States sit in a second, linked account under UK rules ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 54, 57–58 and 107). Its commissions on options were not captured. See [[interactive-brokers]].
-- **Leverage.** An option gives exposure to a share for less than the share's price, which makes it a form of borrowing power; no source in the wiki yet describes that or its risks (unsourced). See [[leverage]].
+- **Leverage.** An option gives exposure to a share for less than the share's price, which makes it a form of borrowing power (unsourced). Buffett describes leverage through another derivative, the total-return swap, which he says makes "a joke of margin requirements" ([[berkshire-letter-2002|Buffett letter 2002]], p. 14). No source in the wiki describes it for options. See [[leverage]].
 
 No strategy page uses options. One would need the gaps below filled first.
 
 ## Synthesis
 
-One tier 2 source gives the wiki the vocabulary and the logic: an option is a one-sided right, its value depends on five things of which only volatility must be guessed, and the expected return on the share is not one of them. That is enough to read other sources on options and not enough to judge any way of trading them. The source is silent on outcomes, costs and risks to the user, and it was written before the events that later tested the method.
+One tier 2 source gives the wiki the vocabulary and the logic: an option is a one-sided right, its value depends on five things of which only volatility must be guessed, and the expected return on the share is not one of them. That is enough to read other sources on options and not enough to judge any way of trading them. That source is silent on outcomes, costs and risks to the user, and it was written before the events that later tested the method. Buffett's letters add one dealer's losses and his warnings. No source gives outcomes for private buyers or sellers.
 
 ## Gaps
 
@@ -116,3 +116,4 @@ One tier 2 source gives the wiki the vocabulary and the logic: an option is a on
 - [[short-selling]]: another way to gain from a fall.
 - [[market-efficiency-and-return-predictability]]: the no-arbitrage reasoning in the wider research.
 - [[interactive-brokers]]: the planned broker's accounts.
+- [[warren-buffett]] and [[berkshire-hathaway]]: the investor whose letters report one derivatives dealer's losses, and his company.

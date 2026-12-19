@@ -110,5 +110,5 @@ A letter: argument, the company's own figures and anecdotes. No study, no sample
 
 - Concepts: [[bonds]], [[intrinsic-value]], [[margin-of-safety]], [[value-investing]]
 - Entities: [[berkshire-hathaway]], [[warren-buffett]]
-- Analyses: [[source-suggestions-2026-12]]
+- Analyses: [[buffett-videos-compared]], [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

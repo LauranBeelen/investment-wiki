@@ -4,7 +4,7 @@ title: Stock return skew
 aliases: ["skew of stock returns", "few stocks make most of the gains", "fallen giants", "concentration of wealth creation", "growing industries and investor returns"]
 tags: [stock-picking, diversification, index-funds, market-history]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Stock return skew
@@ -53,10 +53,10 @@ None of the price figures has a source, and none says whether dividends are coun
 
 ### Turnover among the largest companies
 
-- In the 1980s the largest companies were General Motors and oil and gas companies. In the early 2000s they included Exxon, Walmart and Cisco. In July 2026 they include Nvidia, Tesla and Google. Only Microsoft is on both the early-2000s list and today's ([[nischa-what-id-buy-2026|Shah Jul 2026]], 07:13). No source is given.
+- Shah says that in the 1980s the largest companies were General Motors and oil and gas companies. In the early 2000s they included Exxon, Walmart and Cisco. In July 2026 they include Nvidia, Tesla and Google. Only Microsoft is on both the early-2000s list and today's ([[nischa-what-id-buy-2026|Shah Jul 2026]], 07:13). No source is given.
 - Size did not protect the leader in Buffett's examples: Sam Walton beat Sears despite worse credit, worse supplier terms and worse sites, and Southwest beat the largest airlines ([[buffett-lecture-investor-center|Buffett lecture]], 1:00:08, 1:00:41).
 - The "Nifty 50" of great companies such as IBM and Coca-Cola peaked in 1972 and fell 65% after inflation ([[doac-grantham-bubble-warning|Grantham 2026]], 03:07). See [[market-bubbles]].
-- An index handles this by itself: a company that does poorly can be removed from the S&P 500 ([[tilbury-68k-month-stocks|Tilbury 2023]], 08:44).
+- Tilbury's answer is that an index handles this by itself: he says a company that does poorly can be removed from the S&P 500 ([[tilbury-68k-month-stocks|Tilbury 2023]], 08:44). Tier 4; the index's own methodology is not in the wiki.
 - The same argument is made for countries. See [[global-diversification]].
 
 ### Growing industries that paid investors little

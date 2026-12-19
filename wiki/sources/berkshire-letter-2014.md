@@ -101,7 +101,7 @@ In two anniversary essays Buffett calls his purchase of Berkshire a mistake, def
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[index-funds]], [[investment-industry-incentives]], [[leverage]], [[time-in-the-market]], [[volatility]]
+- Concepts: [[asset-allocation]], [[index-funds]], [[investment-industry-incentives]], [[leverage]], [[time-in-the-market]], [[value-investing]], [[volatility]]
 - Entities: [[berkshire-hathaway]], [[s-and-p-500]], [[warren-buffett]]
-- Analyses: [[source-suggestions-2026-12]]
+- Analyses: [[buffett-videos-compared]], [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

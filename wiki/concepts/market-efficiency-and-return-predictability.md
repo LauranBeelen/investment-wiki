@@ -4,12 +4,12 @@ title: Market efficiency and return predictability
 aliases: ["efficient markets", "efficient market hypothesis", "return predictability", "random walk", "value premium", "size premium", "momentum effect", "limits to arbitrage"]
 tags: [markets, academic, valuation, factors, behaviour]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Market efficiency and return predictability
 
-Whether prices already hold what is known, and so whether anything known today tells an investor what returns will be. The question sits under most of this wiki: under chart trading, under picking cheap shares, under holding an index fund, and under warnings about bubbles. This page records what one academic survey says the research has found. The survey is the scientific background that the committee for the 2013 economics prize published for the award to Eugene Fama, Lars Peter Hansen and Robert Shiller. It is tier 2 and second-hand: it reports other people's studies, mostly on US data up to 2013, and gives few magnitudes.
+Whether prices already hold what is known, and so whether anything known today tells an investor what returns will be. The question sits under most of this wiki: under chart trading, under picking cheap shares, under holding an index fund, and under warnings about bubbles. This page starts from what one academic survey says the research has found, and adds two of the laureates' own lectures, a second committee text and practitioners' replies. The survey is the scientific background that the committee for the 2013 economics prize published for the award to Eugene Fama, Lars Peter Hansen and Robert Shiller. It is tier 2 and second-hand: it reports other people's studies, mostly on US data up to 2013, and gives few magnitudes.
 
 ## How it works
 
@@ -57,7 +57,7 @@ The survey sorts the evidence by horizon and by what is being compared.
 
 All rows: [[nobel-2013-understanding-asset-prices|Nobel committee 2013]]. The survey gives no size for any of the three premia.
 
-- **Risk or mispricing.** The value premium is read by Fama and French (1995) as pay for the risk of distress, and by Lakonishok, Shleifer and Vishny (1994) as mispricing. The committee's own summary is that the higher returns "come with higher risk" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 42, 44). Fama himself is less sure in his lecture; see the next section but one.
+- **Risk or mispricing.** The value premium is read by Fama and French (1995) as pay for the risk of distress, and by Lakonishok, Shleifer and Vishny (1994) as mispricing. The committee's own summary is that the higher returns "come with higher risk" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 42, 44). Fama himself is less sure in his lecture; see the section on the laureates in their own words, below.
 
 ### Why mispricing can last
 
@@ -131,14 +131,14 @@ What it changes on other pages:
 
 ## Synthesis
 
-The survey draws a line the creator videos do not. Over days and weeks, prices are close enough to unpredictable that costs eat what is left, which fits what the wiki's one set of published chart tests found ([[moving-averages]]) and what the studies of day traders found ([[day-trading]]). Over years, valuation tells something about returns, and across shares cheapness and recent strength have paid, which gives the value investor and the trend follower each a foothold. Neither foothold comes with a number here, and both readings of it, risk and mispricing, remain open. Rests on [[nobel-2013-understanding-asset-prices|Nobel committee 2013]] alone for the research, with [[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]] for the arithmetic.
+The survey draws a line the creator videos do not. Over days and weeks, prices are close enough to unpredictable that costs eat what is left, which fits what the wiki's one set of published chart tests found ([[moving-averages]]) and what the studies of day traders found ([[day-trading]]). Over years, valuation tells something about returns, and across shares cheapness and recent strength have paid, which gives the value investor and the trend follower each a foothold. Neither foothold comes with a number here, and both readings of it, risk and mispricing, remain open. Rests on [[nobel-2013-understanding-asset-prices|Nobel committee 2013]] for the research, with the Fama and Shiller lectures and [[nobel-2017-thaler-background|Nobel committee 2017]] beside it, all of them survey or argument, and on [[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]] for the arithmetic.
 
 ## Gaps
 
 - The papers themselves, for the sizes: Fama and French 1992 and 1993 on value and size, Jegadeesh and Titman 1993 on momentum, Fama and French 2010 on mutual funds. None is in the wiki.
 - What happened to these patterns after publication and after costs. A candidate is listed on [[source-suggestions-2026-12]].
 - Evidence for markets outside the United States, and for Switzerland.
-- More replies to the efficient-markets view from practitioners with long records. Buffett's is above and Swensen's is on [[asset-allocation]].
+- More replies to the efficient-markets view from practitioners with long records. Buffett's, Marks's, Malkiel's and Swensen's are above.
 
 ## Related
 

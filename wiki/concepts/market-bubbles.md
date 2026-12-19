@@ -4,7 +4,7 @@ title: Market bubbles
 aliases: ["bubbles", "asset bubble", "stock market bubble", "dot-com bubble", "AI bubble"]
 tags: [valuation, market-history, behaviour, ai]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Market bubbles
@@ -159,7 +159,7 @@ What the people quoted say they do about it. None of this is a recommendation of
 
 Resting on [[buffett-lecture-investor-center|Buffett lecture]], [[doac-grantham-bubble-warning|Grantham 2026]] and [[doac-cathie-wood-interview|Wood 2025]], with the creator videos as illustration only.
 
-- The sources agree more on the mechanism (extrapolation, excitement, credit) than on how to measure it. Every measure offered comes without a definition.
+- The sources agree more on the mechanism (extrapolation, excitement, credit) than on how to measure it. Only one measure, the cyclically adjusted price-earnings ratio, comes with a definition; see [[s-and-p-500-pe-ratio]].
 - "AI will matter" and "AI stocks are overpriced" can both be true. Grantham holds both views, and Buffett's history of cars and airlines is the precedent. Wood's case needs two things: that the technology delivers, and that today's price leaves room for a gain. Her interview argues only the first.
 - A high valuation says little about when. Grantham's own record, Buffett's remark and Yang's 2012 example all point the same way.
 - Among the academics the dispute is over whether prices are wrong, not over timing. Neither Shiller nor Fama claims that the date of a fall can be forecast.
@@ -170,7 +170,7 @@ Resting on [[buffett-lecture-investor-center|Buffett lecture]], [[doac-grantham-
 - The full Grantham episode, to see what the clip cut.
 - What happened to Wood's dated forecasts.
 - Cases of expensive markets that did not crash.
-- A source for the cyclically adjusted price-earnings ratio. Shiller's prize lecture does not mention it.
+- Campbell and Shiller's own paper on the cyclically adjusted price-earnings ratio. A Federal Reserve letter of 2017 defines the measure and gives three readings (see [[s-and-p-500-pe-ratio]]); Shiller's prize lecture does not mention it.
 - A source on bubbles outside the US and Japan, and on the Swiss market.
 
 ## Related

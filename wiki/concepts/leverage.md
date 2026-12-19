@@ -4,12 +4,12 @@ title: Leverage
 aliases: ["borrowing to invest", "margin", "margin call", "margin debt", "gearing"]
 tags: [risk, debt, margin, property]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Leverage
 
-Leverage is investing with borrowed money. The investor keeps all of the gain or loss on an asset bought partly with someone else's money, so both are larger in proportion to the investor's own stake. A lender can also demand repayment and force a sale at a bad moment. The sources here mention leverage in passing. None studies it.
+Leverage is investing with borrowed money. The investor keeps all of the gain or loss on an asset bought partly with someone else's money, so both are larger in proportion to the investor's own stake. A lender can also demand repayment and force a sale at a bad moment. Most sources here mention leverage in passing. Buffett's letters argue against it and Miller's prize lecture treats company debt in theory. None measures how investors who borrow have fared.
 
 ## How it works
 
@@ -72,14 +72,14 @@ Merton Miller's prize lecture of 1990 is about the debt of companies and what it
 ## Criticisms and limits
 
 - **No data.** Nothing here measures how leveraged investors have fared. The support is anecdote, one invented example and one chart nobody can see.
-- **Tier.** Apart from the Buffett lecture (tier 2), one remark by Grantham (tier 3) and one sentence from a regulator's complaint (tier 1, as allegation) and one broker's own margin terms (tier 1 for those terms), every statement is from a tier 4 source.
+- **Tier.** Buffett's lecture, six of his letters (for 1996, 2002, 2005, 2008, 2014 and 2017) and Miller's prize lecture are tier 2. One remark by Grantham is tier 3. One sentence from a regulator's complaint (as allegation), one broker's own margin terms, a Swiss federal circular and the tax act are tier 1. Every other statement is from a tier 4 source.
 - **Self-interest.** The source most favourable to leverage presents fund management as the way to get "mega rich", and his firm raises money for such deals ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 20:43, 24:51).
 - **Country.** Margin terms and mortgage terms differ by broker and by country. Crosshill speaks of Europe in general and gives no terms. Tilbury's offers and examples are for the US and the UK. No source gives terms for Switzerland.
 - **Borrowing changes the tax picture in Switzerland.** For direct federal tax, the administration calls the use of borrowed money the strongest sign that a person trades securities as a business, in which case capital gains are income and not tax-free ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 4 and 6). Its safe harbour requires that the investments are not financed with debt, or that the taxable income from the securities exceeds the debt interest that falls on them ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 13). Private debt interest is deductible only up to gross investment income plus 50,000 francs ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 45). The circular is guidance from 2012 and covers that one tax. The act has the same cap in Art. 33(1)(a), in its version of 2 September 2026, and sets no cap for interest on business debts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 169). A version of the act published for 1 January 2029, not in force on 9 December 2026, drops the cap: private debt interest would be deductible only in the ratio of Swiss real estate that the taxpayer does not use themselves to total assets ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). By this wiki's reading of that wording, a person who owns no such property could deduct no private debt interest, interest on a margin loan included. The act does not say so in those words, and how the administration will apply it is not known. See [[professional-securities-trading-switzerland]].
 
 ## Synthesis
 
-This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026, Wealth Rebuilds 2023, Cameron Sep 2024 and Cameron book 2024 as comparison, and IBKR website 2026 for one broker's terms.
+This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Crosshill 2025, Hormozi 2026, Wealth Rebuilds 2023, Cameron Sep 2024 and Cameron book 2024 as comparison, IBKR website 2026 for one broker's terms, and Miller's lecture of 1990 for the theory of company debt.
 
 - The investors who speak of borrowing to buy shares say they do not do it: Buffett in the lecture and in the clip, and Tilbury in two videos. The reason given is the same in the clip and in Tilbury: a fall can force a sale.
 - At the broker planned for the trader, by its own statement, a fall can force a sale with no call and no notice. That is the reason the clip and Tilbury give for not borrowing, in its strictest form.

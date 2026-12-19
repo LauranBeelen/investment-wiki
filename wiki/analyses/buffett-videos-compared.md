@@ -4,7 +4,7 @@ title: Three "Warren Buffett" videos compared
 question: "Three of the ingested videos carry Warren Buffett's name. Which of them is actually Buffett, and what in the other two is supported by his own words?"
 tags: [buffett, credibility, comparison, attribution]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Three "Warren Buffett" videos compared
@@ -51,14 +51,15 @@ Only one is Buffett speaking at length. The second is a creator's commentary aro
 
 **What has no support in the lecture.**
 
-- From Fin Tek: the phrase "margin of safety" and the bridge analogy, Mr. Market, the 1998 "lost decade" warning, the 2001 remark on market value to GDP, the 1983 letter quotation, Berkshire's return since 1965, and every reading of the 2025 market. These may well be genuine Buffett material from elsewhere; this wiki has no source for them yet. See [[margin-of-safety]] and [[buffett-indicator]].
+- From Fin Tek: the phrase "margin of safety" and the bridge analogy, Mr. Market, the 1998 "lost decade" warning, the 2001 remark on market value to GDP, the 1983 letter quotation, Berkshire's return since 1965, and every reading of the 2025 market. See [[margin-of-safety]] and [[buffett-indicator]].
+- Three of those now have his own text in the wiki: the margin of safety ([[berkshire-letter-1992|Buffett letter 1992]], para. 85), Mr. Market ([[berkshire-letter-1987|Buffett letter 1987]], paras. 87–90) and the share's return from 1965 to 2014 ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). The bridge analogy, the 1998 warning, the 2001 remark and the 1983 quotation may well be genuine Buffett material from elsewhere; this wiki has no source for them yet.
 - From the script: the four-way portfolio and its dollar amounts, index funds, a recommendation to buy Berkshire shares, Apple, the word "moat", dividend reinvestment, regular monthly purchases, 10% return projections, personal tax advice and the list of excluded sectors.
 
 **One tension worth checking.** The script says the S&P 500 "has never had a negative return over any rolling 20-year period" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 32:50). The lecture gives the Dow at 381 in 1929 and about 180 at the end of 1948, and at 864 in 1964 and 865 in 1981 ([[buffett-lecture-investor-center|Buffett lecture]], 46:06, 51:17). His figures are price only and for a different index, so this is not a direct contradiction. See [[time-in-the-market]].
 
 ## Gaps
 
-- Berkshire Hathaway's shareholder letters and annual reports, which are the primary record for everything Fin Tek attributes to him and for current figures on the company. See [[berkshire-hathaway]].
+- The rest of Berkshire Hathaway's shareholder letters and its annual reports (twelve letters are read; see [[warren-buffett]]), which are the primary record for everything Fin Tek attributes to him and for current figures on the company. See [[berkshire-hathaway]].
 - The occasion and year of the lecture. From general knowledge it resembles Buffett's talk at the University of Georgia's Terry College of Business in 2001 (unsourced); an official recording or transcript would settle it and fix the garbled figures.
 - Benjamin Graham's own writing for margin of safety and Mr. Market.
 

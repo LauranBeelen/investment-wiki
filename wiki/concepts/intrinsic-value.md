@@ -4,7 +4,7 @@ title: Intrinsic value
 aliases: ["discounted cash flow", "DCF", "present value of future cash", "bird in the hand", "valuation multiples"]
 tags: [valuation, buffett, discounting, fundamental-analysis]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Intrinsic value
@@ -78,7 +78,7 @@ Aswath Damodaran, who teaches valuation at New York University, in a talk at Goo
 
 ## Evidence
 
-- Buffett presents the definition as logic and does not test it. The lecture contains no worked valuation apart from the $10 billion example, and no discount rate beyond "the proper discount rate" and "present interest rates" ([[buffett-lecture-investor-center|Buffett lecture]], 17:17, 20:22). He refers listeners to Berkshire's annual reports, which are not in the wiki.
+- Buffett presents the definition as logic and does not test it. The lecture contains no worked valuation apart from the $10 billion example, and no discount rate beyond "the proper discount rate" and "present interest rates" ([[buffett-lecture-investor-center|Buffett lecture]], 17:17, 20:22). He refers listeners to Berkshire's annual reports. The full reports are not in the wiki; the owner's manual and the letter for 1992, which state the definition, are (see The definition above).
 - His own market history shows price and value apart for long stretches. The Dow closed 1964 at 864 (the captions read "8 864") and 1981 at 865 while "people were living better". "Things can go on a long time that don't make sense", but they do come to an end ([[buffett-lecture-investor-center|Buffett lecture]], 51:17, 51:50). The Dow figures leave out dividends.
 
 ### How prices are set: Grantham's objection

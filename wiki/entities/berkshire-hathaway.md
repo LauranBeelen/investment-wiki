@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [company, holding-company, buffett, us-equities]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Berkshire Hathaway
 
 ## What it is
 
-The company [[warren-buffett|Warren Buffett]] runs. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. It holds three of his letters to shareholders and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
+The company [[warren-buffett|Warren Buffett]] ran in every source read here, the latest of them his letter for 2017. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. It holds twelve of his letters to shareholders, nine of which supply figures below, and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
 
 ## Key facts
 
@@ -72,11 +72,12 @@ Figures Buffett reports in the letters for 1992, 1996, 2002, 2005, 2008, 2011, 2
 | About 377,000 employees, 26 of them at headquarters | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 5 |
 | Deferred taxes and insurance float, money held that belongs to others, come to about $170 billion and do the work that borrowing does elsewhere | Undated update of the manual | [[berkshire-owners-manual\|Berkshire owner's manual]], p. 3 |
 | Two classes of share, A and B; the B shares were first sold in 1996 | 1996 | [[berkshire-owners-manual\|Berkshire owner's manual]], pp. 1 and 3 |
+| Winding down the derivatives dealer that came with General Re had cost $404 million by the end of 2005. At the end of 2008 Berkshire had sold put options on four share indices for $4.9 billion in premiums, on contracts totalling $37.1 billion. See [[options]] | 2005, 2008 | [[berkshire-letter-2005\|Buffett letter 2005]], p. 9; [[berkshire-letter-2008\|Buffett letter 2008]], p. 17 |
 | Book value per share rose 20.3% in 1992, and 23.6% a year compounded over 28 years | End of 1992 | [[berkshire-letter-1992\|Buffett letter 1992]], para. 3 |
 | Book value per share rose 4.6% in 2011; from 1965 to 2011 it rose 19.8% a year, against 9.2% for the S&P 500 with dividends | End of 2011 | [[berkshire-letter-2011\|Buffett letter 2011]], p. 1 |
 | A working level of $20 billion of cash equivalents, with $10 billion as the absolute minimum | February 2012 | [[berkshire-letter-2011\|Buffett letter 2011]], p. 17 |
 
-The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year for the share, in the next table, is a different measure and still has no source. Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
+The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year, in the next table, is for the share and not for book value. The letter for 2014 gives the share itself: 21.6% a year compounded from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). The creator's totals and his end date still have no source. Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
 
 ### Later figures, from tier 4 sources
 
@@ -116,9 +117,9 @@ Berkshire's annual report, a tier 1 source, would settle all of these. Nothing b
 - Current market value, cash, debt, employees and headquarters staff.
 - The list of businesses owned and of shares held, with dates, including when Apple was bought.
 - Dividend and buyback policy today.
-- The long-run return of the share, as opposed to book value, against the S&P 500, to check the 20% a year figure.
+- The return of the share against the S&P 500 after 2014. The letter for 2014 gives 21.6% a year for 1965 to 2014; see the table above.
 - Book value today and the price-to-book ratio. Book value per share at the end of 2013 is in the table above.
-- Tickers and share classes. No ingested source gives them.
+- Tickers. No ingested source gives them. The two share classes are in the table above.
 - Who runs the company now.
 - The date of the owner's manual as read, and the annual report it is printed in. The manual itself, probably the "economic principles" section Buffett refers to, is read.
 

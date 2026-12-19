@@ -4,12 +4,12 @@ title: Investor behaviour
 aliases: ["investor behavior", "behavioural finance", "panic selling", "temperament", "behaviour gap", "extrapolation"]
 tags: [behaviour, psychology, market-timing, long-term]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Investor behaviour
 
-Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. Three academic sources measure neighbouring things: what frequent trading cost households at one broker, which shares investors sell, and, in a survey of the research, how private investors fare in several countries. For single shares the measured habit runs against the claim on the selling side: investors sell what has risen and keep what has fallen. The Synthesis section sorts out which parts have more behind them.
+Investor behaviour is what investors do with their holdings: when they buy, when they sell and whether they hold on. It is separate from what the investments themselves return. The claim that runs through the wiki's sources is that people buy after prices have risen and sell after they have fallen, and so end up with less than their assets would have given them. Most of the support for that claim is assertion. Academic sources, all tier 2, measure neighbouring things: what trading cost households at one US broker and all individual investors in Taiwan, which shares investors sell and how the shares they buy do afterwards, and, in a survey of the research, how private investors fare in several countries. For single shares the measured habit runs against the claim on the selling side: investors sell what has risen and keep what has fallen. The Synthesis section sorts out which parts have more behind them.
 
 ## How it works
 
@@ -97,7 +97,7 @@ Three limits. It is one broker in one country in a market that rose about 18% a 
 
 A later study by the same two authors (tier 2, published in a journal in 2002).
 
-- **The sample.** 1,607 households that moved from placing trades by telephone to placing them by computer, found among the 78,000 households of the study above ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 8). The authors say the earlier study used "the same dataset from which the sample analyzed here is drawn" ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 5). It is a closer look at part of one sample and not a second one.
+- **The sample.** 1,607 households that moved from placing trades by telephone to placing them by computer, found among the 78,000 households in the broker's data ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 8). The study above uses the 66,465 of them that held common stocks ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 6). The authors say the earlier study used "the same dataset from which the sample analyzed here is drawn" ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 5). It is a closer look at part of one sample and not a second one.
 - **Before the move.** They beat the market by 35 basis points a month before costs, 4.2% a year, and by 20 basis points after costs, which the paper calls not statistically significant ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 18).
 - **After the move.** After costs they trailed the market by 29 basis points a month, 3.5% a year, with a p-value of 0.13. Against the portfolios they held at the start of each year, their trading cost them 3.6% a year, and households of similar size that stayed on the telephone 1.4%; both figures and the gap between them are significant at the 1% level ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 23).
 - **More trading.** Their turnover rose from 73.7% to 95.5% a year. Afterwards the households that stayed on the telephone turned over 48.2% ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 21).
@@ -121,7 +121,7 @@ Limits. One broker, 1987 to 1993. Accounts that closed are missing, and taxed an
 The same two authors reviewed the research on private investors in a handbook chapter of 2013 ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]]). It is second-hand, covers single shares and not funds, counts every return before tax, and uses no sample later than 2009.
 
 - **The verdict.** The average private investor in shares does worse than the market both before and after costs ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 3). Individuals as a group "would be better off had they invested in a low-cost index fund" ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 15).
-- **Not only costs.** At a US discount broker from 1987 to 1993 the shares individuals bought trailed the shares they sold by 23 basis points a month over the following twelve months, before costs ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 8). In Taiwan from 1995 to 1999 a portfolio that copied individuals' trades lost 75 basis points a month before costs. After commissions and the tax on sales, individuals as a group earned 3.8 percentage points less than the market, a loss equal to 2.2% of Taiwan's GDP ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 9). Both studies have since been read first-hand; see the next section.
+- **Not only costs.** At a US discount broker from 1987 to 1993 the shares individuals bought trailed the shares they sold by 23 basis points a month over the following twelve months, before costs ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 8). In Taiwan from 1995 to 1999 a portfolio that copied individuals' trades lost 75 basis points a month before costs. After commissions and the tax on sales, individuals as a group earned 3.8 percentage points less than the market, a loss equal to 2.2% of Taiwan's GDP ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 9). The survey words the 3.8 points as a shortfall against the market; the paper itself measures a reduction in the return on what individuals held, and is the first-hand source (see the Taiwan study below). Both studies have since been read first-hand; see the next section.
 - **Selling winners, in other samples.** At a US broker from 1991 to 1996 a share up 18% to 22% since it was bought was sold at 1.77 times the rate of a share down by as much ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], pp. 21–22). In Taiwan from 1995 to 1999 individuals were nearly four times as likely to sell a winner as a loser ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 24).
 - **More trading than any need explains.** Yearly turnover was 250% for the most active fifth at the US broker, 300% in Taiwan and 500% in China, which the authors find hard to square with trading for any purpose but speculation ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 15).
 - **Few holdings.** Investors at the US broker held four stocks on average ([[barber-odean-behavior-of-individual-investors|Barber and Odean 2013]], p. 29). Why that matters is on [[asset-allocation]].
@@ -230,7 +230,7 @@ This page's reading: the book of 2024 describes these patterns as errors to be t
 
 - **Hindsight.** Every price history offered against selling (SPY from 2007, Tesla, the Lynch stock) was chosen after it recovered.
 - **Who gains.** "Stay invested" is also what asset managers, brokers and course sellers earn from. Larry Fink concedes that his belief in long-term investing "is obviously shaped by my job" ([[fink-2026-chairmans-letter|Fink 2026]], p. 2).
-- **Country.** The price histories and both household studies are American. The December pattern in the study of selling comes from US tax rules; nothing else here depends on account or tax rules.
+- **Country.** The price histories and the studies of one US discount broker's customers are American; the one market-wide study is from Taiwan. The December pattern in the study of selling comes from US tax rules, and about a third of the Taiwan loss is that country's tax on sales. Nothing here is measured on Swiss investors.
 
 ## In practice
 
@@ -256,24 +256,24 @@ Which statements rest on more than assertion. This reading draws on the Buffett 
 | Institutions bought least when stocks were cheapest | One figure from Buffett (9% in 1978) with a pointer to a 1979 Forbes article. The comparison figure is lost in the captions |
 | Professionals follow the crowd because of career risk | Grantham's first-hand account of his firm losing half its clients, plus one anecdote. Self-reported, from an interested party |
 | Missing the best days costs most of the return | The one statistic here with a footnoted source and period ([[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1). It is one-sided and comes from an asset manager. See [[time-in-the-market]] |
-| Fund investors earn less than their funds | A name (Fidelity) with no document, and a Morningstar study as Swensen retells it. Not yet read first-hand |
+| Fund investors earn less than their funds | A name (Fidelity) with no document; a Morningstar study as Swensen retells it, DALBAR's figures as Malkiel retells them and one unnamed fund from Greenblatt; and a study of which funds households bought, not of what they earned. No study of the gap read first-hand |
 | Panic selling is how most people lose money | Assertion, illustrated by recoveries picked afterwards |
 | Temperament matters more than brains | Buffett's judgement, backed by his anecdotes. An opinion from a strong source |
 | "The biggest risk is your own behaviour"; "close your eyes" | Assertion only. The second comes from the seller of the fund |
 | "You haven't lost anything unless you sell"; "the stock market always wins" | Assertion, and contradicted by Buffett and Grantham |
 
-- The direction of the claims is consistent across tiers 2, 3 and 4. For buying high and selling in a fall, the size of any effect is not established by anything in the wiki. For trading too much there is one measurement, at one US broker from 1991 to 1996: 2.3 points a year between the average household's return before and after trading costs ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 14; this page's arithmetic).
+- The direction of the claims is consistent across tiers 2, 3 and 4. For buying high and selling in a fall, the size of any effect is not established by anything in the wiki. For trading too much there are three measurements. At one US broker from 1991 to 1996 there were 2.3 points a year between the average household's return before and after trading costs ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 14; this page's arithmetic). Households there that moved to trading by computer lost 3.6% a year against the portfolios they held at the start of each year ([[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 23). In Taiwan from 1995 to 1999 individuals as a group lost 3.8 points a year off the return on what they held ([[barber-lee-liu-odean-how-much-do-investors-lose-2009|Barber et al. 2009]], p. 3).
 - The tier 4 sources are not independent of each other. The dead-account-holders story appears in two of them with opposite labels.
 - Buffett and Grantham describe crowd behaviour as something an investor can stand apart from. The creator videos turn the same idea into a rule never to sell. The stronger sources do not say that.
 
 ## Gaps
 
-- A published study of investor returns against fund returns. The usual references are Morningstar's "Mind the Gap" and Dalbar's annual study (unsourced). Neither is in the wiki.
+- A published study of investor returns against fund returns. The usual references are Morningstar's "Mind the Gap" and Dalbar's annual study (unsourced). Both are cited here only as others retell them; neither has been read.
 - The Fidelity study, if it exists.
 - Buffett's 1979 Forbes article, for the pension fund figures.
 - Index data with dividends for the periods Buffett and Grantham cite.
 - Academic work on extrapolation, momentum and career risk.
-- The studies the survey names, read directly, for other countries and periods; the same measurement at today's commissions; and any of it with tax counted.
+- The other studies the survey names, read directly (two are read, above), for other countries and periods; the same measurement at today's commissions; and any of it with tax counted.
 
 ## Related
 
