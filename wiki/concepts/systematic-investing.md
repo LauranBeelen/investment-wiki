@@ -4,14 +4,14 @@ title: Systematic investing
 aliases: ["quantitative investing", "quant investing", "systematic strategies", "systematic trading", "rule-based trading"]
 tags: [systematic, approach]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Systematic investing
 
 An approach that uses large datasets, research-driven models and disciplined processes to evaluate thousands of securities consistently and at scale, instead of relying only on individual judgment ([[fink-2026-chairmans-letter|Fink 2026]], p. 5).
 
-This is one of the wiki's four approaches, and the one an automated trader would build on. The wiki holds two very different pictures of it: an asset manager describing a product line, and one individual who writes and tests trading rules for a living.
+This is one of the wiki's four approaches, and the one an automated trader would build on. The wiki holds four pictures of it: an asset manager describing a product line, one individual who writes and tests trading rules for a living, and two fund managers describing their own tests.
 
 ## What sources say
 
@@ -47,7 +47,7 @@ See [[discretionary-trading]], where the disagreement with Alvarez is marked.
 - **Value by country.** Each year buy the quarter of countries with the lowest cyclically adjusted price-earnings ratio ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 26:09); see [[s-and-p-500-pe-ratio]].
 - **Trend.** Buy what is above its long-term trend and sell what is below. His summary: "Historically, that doesn't add to returns. But it vastly reduces the drawdown and volatility." ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 57:44). He names no length of average in the talk.
 - **Who is speaking.** His firm managed about $430 million in July 2014 ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 05:15), and he says all his own money is in its funds ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 48:50). The tests are his own, shown on slides that are not in the capture, with no costs, taxes or data sources stated. Tier 3, and a seller's results.
-- A claim that a trend rule lowers losses without adding return is the opposite of what most sellers of such rules promise (this page's reading). Grimes's tables on [[moving-averages]] are the wiki's only published test of a rule of this kind.
+- A claim that a trend rule lowers losses without adding return is the opposite of what most sellers of such rules promise (this page's reading). The wiki holds no test of a rule of this kind. Grimes's table on [[moving-averages]] sorts S&P 500 days by whether the index was above its 200-day average and does not simulate the rule; on volatility it points the way Faber describes.
 
 ### A value manager's ranking, without the ranking: Greenblatt
 
@@ -58,10 +58,10 @@ See [[discretionary-trading]], where the disagreement with Alvarez is marked.
 
 ## Criticisms and limits
 
-- **Both sources sell what they describe.** BlackRock gives money raised and no performance. Alvarez sells signals, gives a few figures from memory, and withholds every rule.
-- **Nothing here can be tested.** No source in the wiki states a strategy exactly or shows a result.
+- **Every source sells what it describes.** BlackRock gives money raised and no performance. Alvarez sells signals, gives a few figures from memory, and withholds every rule. Faber and Greenblatt sell funds built on the rules they describe.
+- **Nothing here can be reproduced.** No source on this page states a strategy exactly together with its results. The only result tables in the wiki are Grimes's tests of chart tools, on [[moving-averages]] and [[fibonacci-levels]].
 - **The two pictures barely overlap.** The letter is about models that weigh thousands of securities for institutions. Alvarez describes a handful of price-based rules on US stocks in a personal account. Neither says anything about the other.
-- **Research is missing.** Nothing has been ingested on factors, on measured returns to any rule, or on trading costs.
+- **Research is thin.** One survey covers momentum, on [[market-efficiency-and-return-predictability]], and one study gives trading costs for US retail accounts from 1991 to 1996, on [[day-trading]]. Nothing has been ingested on factors or on measured returns to a trend or value rule.
 - **Little on Switzerland**: which markets and products a Swiss resident can trade this way is open. How frequent trading is looked at for federal tax is on [[professional-securities-trading-switzerland]]: a systematic approach is a lesser sign there, and turnover, holding period and borrowing weigh most ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 24–28 and 38).
 
 ## Gaps

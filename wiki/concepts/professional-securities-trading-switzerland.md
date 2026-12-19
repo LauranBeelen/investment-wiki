@@ -4,7 +4,7 @@ title: Professional securities trading (Switzerland)
 aliases: ["gewerbsmässiger Wertschriftenhandel", "Wertschriftenhändler", "Swiss professional trader status", "private asset management (Switzerland)", "Swiss tax on capital gains", "quasi securities trading"]
 tags: [switzerland, tax, capital-gains, day-trading, leverage, options, trader]
 created: 2026-12-09
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Professional securities trading (Switzerland)
@@ -58,7 +58,7 @@ Every case outside the test is judged on all its circumstances. Any one sign can
 
 - **Gains are income.** The gain is the proceeds less the cost and the selling costs, and the taxpayer has to prove the cost ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 40).
 - **Losses count too.** Losses on business assets are deductible when they have been recorded, which takes books or at least statements of assets, income and withdrawals ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 41).
-- **For how long a loss counts.** Losses from the seven business years before the tax period can be deducted as far as they could not be used in those years ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 188). A version of the act published for 1 January 2028, not in force on 9 December 2026, makes it ten years and leaves losses from before tax period 2020 under the seven-year rule ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 975 and 979). The act has no carry-forward for losses on private assets.
+- **For how long a loss counts.** Losses from the seven business years before the tax period can be deducted as far as they could not be used in those years ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 188). A version of the act published for 1 January 2028, not in force on 9 December 2026, makes it ten years and leaves losses from before tax period 2020 under the seven-year rule ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 975 and 979). The parts of the act read have no carry-forward for losses on private assets (this page's reading). For futures and options the administration says such losses on private assets are disregarded for tax ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 8).
 - **Per tax period, at the sale.** The securities are business assets in the period in which the signs are met, and the question is assessed when sales happen ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 42–43).
 - **Debt interest.** Private debt interest is deductible up to gross investment income plus 50,000 francs; business debt interest without limit ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 45). The act has the same cap in Art. 33(1)(a) and sets none for interest on business debts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 169). A version of the act published for 1 January 2029, not in force on 9 December 2026, replaces the private cap with a ratio of Swiss real estate that the taxpayer does not use themselves to total assets ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). See [[leverage]].
 - **Advance rulings** are given "nur in eindeutigen Fällen" (in English: only in clear cases) ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 44).
@@ -76,7 +76,7 @@ Every case outside the test is judged on all its circumstances. Any one sign can
 - **The test is a safe harbour and not a definition.** Meeting it settles the matter in the taxpayer's favour. Failing it settles nothing ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 9 and 15).
 - **One tax.** The circular cites only the Federal Act on Direct Federal Tax. It does not mention cantonal or communal taxes, and it says nothing on what else follows from being classed as self-employed.
 - **Its date.** July 2012. It stood on the administration's list of circulars on 9 December 2026, and decisions since 2011 are not in it.
-- **A rule with an end date.** The 50,000 francs in the circular follow the act's wording of today. In the version of the act published for 1 January 2029 that wording is gone ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). The circular predates the change, and whether it will be revised is not known.
+- **A rule with an end date.** The 50,000 francs in the circular follow the act's wording of today. In the version of the act published for 1 January 2029 that wording is gone ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 989). The circular predates the change, and whether it will be revised is not known. A version of the act for 1 January 2027 changes franc amounts in Art. 14, 24, 33 and 36 and was not captured; whether the 50,000 francs is among them was not checked.
 - **A cut both ways.** On the business side losses are deductible ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 41). The circular quotes a Federal Councillor saying this is a risk for the treasury ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 51).
 
 ## Synthesis
@@ -122,7 +122,7 @@ What the circular asks a taxpayer to be able to show, whichever side they are on
 
 - [[estv-circular-36-securities-trading-2012]]: the source.
 - [[swiss-direct-federal-tax-act-2026]]: the statute behind the circular, with the versions published for 2028 and 2029.
-- [[swiss-securities-transfer-duty]]: the other Swiss levy the wiki has an official source for. Its "securities dealer" is a separate term with its own list in the Stamp Duties Act, and has nothing to do with the test on this page.
+- [[swiss-securities-transfer-duty]]: the federal duty on trades. Its "securities dealer" is a separate term with its own list in the Stamp Duties Act, and has nothing to do with the test on this page.
 - [[day-trading]], [[low-float-momentum-pullback]]: the style the foreground signs describe.
 - [[leverage]]: borrowed money, the sign the circular calls strongest.
 - [[llm-trading-agents]]: the planned trader.

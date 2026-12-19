@@ -4,7 +4,7 @@ title: Trend following and breakouts
 aliases: ["trend following", "breakout trading", "momentum trading"]
 tags: [trading, systematic, momentum]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Trend following and breakouts
@@ -83,7 +83,7 @@ None is shown.
 - **Recalled, not specified.** Every number in the table is "I think" or "somewhere around". None of this is precise enough to code.
 - **One conflicted source.** He sells signals for strategies of this kind.
 - **A strategy of this family failed on him**, by his own account, with no explanation beyond the edge disappearing. See [[strategy-decay]].
-- **Chart tools without tests.** New highs and moving averages are among the tools on [[technical-analysis]], where the wiki holds no test of any of them. Alvarez says he tests everything and shows nothing.
+- **Chart tools with one set of tests.** The only tests of moving averages in the wiki are Grimes's, on [[moving-averages]], and they find nothing for the average as a level or as a crossover. No source tests a new-high rule. Alvarez says he tests everything and shows nothing.
 - **Momentum at market scale.** Jeremy Grantham describes buying what is rising as what feeds bubbles ([[doac-grantham-bubble-warning|Grantham 2026]], 18:06). See [[market-bubbles]].
 
 > [!warning] Conflict

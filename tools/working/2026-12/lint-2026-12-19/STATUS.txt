@@ -1,0 +1,23 @@
+Lint pass of 18 and 19 December 2026: working record. Not maintained.
+
+The six report-*.txt files are the readers' reports as delivered. A reader's
+report is a list of suspected problems, not a list of facts: each fix has to be
+checked against the page and the capture before it is written.
+
+Applied to the wiki:
+  report-1 (day trading)            applied, commit ec10aa8. Its two overview items are open.
+  report-2 (Swiss tax)              applied, commit "lint: 2026-12-19". Its two overview items
+                                    and the Coverage note on withholding-tax line 15 are open.
+  report-3 (chart and systematic)   applied in part, same commit. Open: technical-analysis
+                                    "cannot settle this until it holds a source that tests the
+                                    tools on data"; pullback-to-broken-swing-level "His examples
+                                    reach 2.3 and 2.4 to 1." (no citation); dating "What he
+                                    sells" on cesar-alvarez and adam-grimes; its overview items.
+Not applied (the owner asked to round up):
+  report-4 (passive investing)      nothing applied
+  report-5 (valuation, behaviour)   nothing applied
+  report-6 (personal finance, overview)  nothing applied
+  lint_links.py                     not run with --write (68 first-mention links, dry run only)
+
+Scripts: lint_lib.py is the helper the others import; the paths inside them point
+to a scratch folder that no longer exists.

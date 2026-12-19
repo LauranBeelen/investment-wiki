@@ -873,3 +873,53 @@ Last batch of the second research stretch.
 - The layout table in `CLAUDE.md` now has a row for `tools/working/` and one for `docs/method/reader-brief.md`. The owner asked for both on 18 December, in answer to the question left open in the entry above.
 - No rule changed. The scripts stay a record and are not maintained; where the brief and `CLAUDE.md` differ, `CLAUDE.md` holds.
 
+
+## [2026-12-19] lint | Full pass begun 18 December: checks clean, six readers, three groups fixed, three left open
+
+The owner asked for a lint pass on 18 December, paused it, restarted it on 19 December with a limit of 45 minutes, and then asked to round up. The pass is not complete. What was done and what is open:
+
+**Checks by script (all clean at the end).**
+- `wiki_lint.py`: 207 pages, no problems; 3 sources queued.
+- `check_locators.py --all`: 3939 timestamps, 1926 paragraphs and 4265 pages cited, 0 not found.
+- `check_quotes.py`: 1162 quotations, 0 not found. `check_quotes.py --paras`: 2320 quotations, 0 not found. The 15 flags open since 17 December are cleared (commit `02966dd`). Their true breakdown, which that commit's message gets wrong: 9 were locators or quotation marks the checker could not place, 4 were quotations cited to the wrong capture or part, 1 was a figure caption present only in an image and confirmed by viewing it, and 1 was a real overstatement (a page said the golden cross "is the buy signal", which the capture does not say).
+- Source pages against the template: 89 pages had the heading "Limits" and now have "Limits and open questions" like the other 24 (commit `a3131ec`); two FTC source pages gained the `drive_id` key. 34 source pages have no "Evidence and method" section because legal texts, press releases and some videos use other headings; left as it is. Every raw capture has a source page.
+
+**Checks by reading.** Six readers each read one group of topic pages in full and opened captures for the citations they doubted: day trading; Swiss tax, pensions and the broker; chart and systematic trading; passive investing; valuation and investor behaviour; personal finance, industry and creators, with the whole overview. Not read by anyone: the 116 source pages, `withholding-tax` from the section on Germany to the one on Japan, and the index line by line. `source-suggestions-2026-12` was read for its status lines only.
+
+**Fixed.**
+- Day trading group (commit `ec10aa8`): ten topic pages and one source page. Stale statements, missing attributions and missing links.
+- Swiss group (this commit): `funded-pensions`, `swiss-securities-transfer-duty`, `etfs-for-european-investors`, `tax-advantaged-accounts`, `professional-securities-trading-switzerland`, `withholding-tax`, `interactive-brokers`. An uncited claim replaced by a gap, editions and dates of circulars and captures stated, one reading marked as the page's own. The reader checked about 100 cited figures against the captures and found no mismatch.
+- Chart and systematic group (this commit, in part): 13 pages. Statements that the wiki holds no test of chart tools or no result tables were out of date and are corrected; the count of Grimes's posts with tables is five, not six; two `Conflict` callouts added (mean reversion in futures, Alvarez against Grimes; trend lines, Brandt against Grimes; in both neither source is stronger); Faber's statement that a trend rule does not add to returns is on `moving-averages`; the pages that use Grimes's tables now say the figures were read from images; the 600-stock sample is no longer called undated without the note that a sister post dates a universe of the same size to ten years from 2001.
+
+**Open: found and not fixed.** The three remaining reports and the rest of the third are saved as delivered in `tools/working/2026-12/lint-2026-12-19/`, with a `STATUS.txt` that says which were applied. Each proposed fix still has to be checked against page and capture before it is written. The main items:
+- *Overview.* Line 17 counts two US-broker studies where three are read; line 33 describes the two Taiwan drafts loosely; lines 47 and 49 are behind on systematic trading (Faber, Greenblatt, Mauboussin) and say six Grimes posts show data; line 53 should say 9 and 10 December; line 55 still lists `funded-pensions` as resting on the Fink letter alone; line 70 "Which index?" is behind; line 76 lacks Faber; line 92 says "no books" although an audiobook is read. `rayner-teo` and `larry-connors` are the only topic pages the overview does not link. A new open question is due: do bonds cushion shares (Tilbury, Swensen, Jordà and Siegel differ).
+- *Passive investing (nothing applied).* Leads and gaps written before 17 December now contradict newer sections of the same pages: `bonds`, `asset-allocation`, `compounding`, `global-diversification`, `inflation-and-cash`, `monthly-index-fund-investing`, `dollar-cost-averaging`. `time-in-the-market` counts four sources where five apply and points to the wrong page for long-run returns. `volatility` counts Marks as rejecting volatility as risk while `asset-allocation` says he cannot be cited so. `index-funds` needs a `Conflict` callout: Barber, Odean and Zheng find no clear link between expenses and performance for most funds, Malkiel shows the cheapest quarter ahead of the dearest. The entity page `s-and-p-500` was last updated on 7 December and lacks the figures from Buffett's letters. Several sentences resting on tier 4 alone are in the wiki's voice and need attributing to the speaker.
+- *Valuation and behaviour (nothing applied).* `berkshire-hathaway` and `value-investing` say the share's return has no source although the letter for 2014 gives 21.6% a year for 1965 to 2014. Counts of Buffett letters other than twelve remain on `warren-buffett` (line 17), `berkshire-hathaway` (line 17), `margin-of-safety` (line 39) and `value-investing` (line 169). `investor-behaviour` says there is one measurement of the cost of trading where the page now holds three, gives two sizes for one study (78,000 households in the data, 66,465 used) without saying why, and gives two bases for the same 3.8 points. `leverage`, `options`, `market-efficiency-and-return-predictability`, `market-bubbles` and `s-and-p-500-pe-ratio` have leads or gaps that ignore their newer sections; the last says no source defines the ratio although the page defines the cyclically adjusted one. Both Buffett pages say he "runs" Berkshire in the present tense on sources that end in February 2018. `options` and the two Buffett pages do not link to each other although the letters' account of derivative losses is on `options`.
+- *Personal finance, industry and creators (nothing applied).* `mark-tilbury` and `trading-212` name different sets of four videos for the sponsor line that the captures show in all five. `financial-order-of-operations` line 75 says the videos differ only in numbers, which the page's own table contradicts, and three of its steps and one line of `housing-as-an-investment` are imperatives in the wiki's voice resting on tier 4 alone. `housing-as-an-investment` line 69 applies a paper whose data end in 2015 to a flat bought in 2017. `investment-industry-incentives` still says the wiki has no disinterested voice on valuation. `finance-video-red-flags` says 23 videos where it cites 28, and lists as an arithmetic slip a figure ($475 on $1,000 at 4.7% for ten years) that is right to within $5 without compounding. `trading-212` dates a savings rate to May 2025 that comes from a description captured in December 2026. `source-suggestions-2026-12` has stale counts.
+- *Chart group, the rest.* One sentence on `technical-analysis` ("cannot settle this until it holds a source that tests the tools on data"), one uncited sentence on `pullback-to-broken-swing-level`, and "What he sells" on `cesar-alvarez` and `adam-grimes` without a date.
+- *Links.* A script found 68 first mentions of another page's subject without a link. Not applied.
+
+**Tier 4 alone.** Apart from the items above, the readers found no claim that rests on tier 4 without saying so. No page tells the owner what to buy or sell apart from the imperatives named above; no page has a "My view" section.
+
+**Sources still queued.** Three videos: `nischa-financial-literacy-54-minutes`, `nischa-how-to-invest-for-beginners`, `yang-stock-market-for-beginners`.
+
+**Needs a new source, and where to look.**
+- The Direct Federal Tax Act in its version of 1 January 2027 (Art. 33 and 36): Fedlex.
+- The US rule on pattern day trading and the notice of its replacement: FINRA's rule text and regulatory notice. Trading halts: the exchanges' limit up, limit down plan and the SEC's page.
+- Day traders outside Taiwan: Garvey and Murphy 2005, Jordan and Diltz 2003. Momentum and factors: Jegadeesh and Titman 1993, Fama and French 1992 and 2010. A test of chart rules: Brock, Lakonishok and LeBaron 1992. The cyclically adjusted ratio: Campbell and Shiller 1998.
+- Whether fund investors earn less than their funds: Morningstar's "Mind the Gap" and Dalbar's study, first-hand.
+- Who runs Berkshire now and what the share has returned since 2014: its latest annual report.
+- How a company leaves the S&P 500: the index provider's methodology.
+- Pillar 3a: the federal ordinance (BVV 3). The broker's option contract terms.
+
+**Pages proposed and not created** (each needs sources first, or the owner's word): trading halts; the pattern day trading rule; trading costs; dividends; momentum; drawdown; rebalancing; average true range; candlestick patterns; the cyclically adjusted price-earnings ratio (at least as an alias); the Swiss credit for foreign tax at source; the Kursliste; entity pages for the Swiss Federal Tax Administration, Vanguard, John Bogle, Burton Malkiel, David Swensen, Benjamin Graham, Robert Shiller, Eugene Fama, Terrance Odean and Brad Barber, Tom Crosshill.
+
+**Questions worth asking next** (from the readers).
+- Do bonds cushion a fall in shares, and over which periods?
+- What do private buyers and sellers of listed options earn?
+- How large an emergency fund have households needed, and does research support repaying debt before investing? That page rests on tier 4 and one conflicted letter.
+- How do economists write the yearly cost of owning a home?
+- For Switzerland: what stands in for the employer match and the tax-sheltered account, and what are current mortgage terms and rents, from official sources?
+- What do Graham's chapters on Mr. Market and the margin of safety say?
+
+**For the owner to decide.** Whether to finish the open items above in a second pass; whether `check_quotes.py --paras` becomes a routine check in `CLAUDE.md` now that it stands at 0; which of the proposed pages to create.

@@ -98,7 +98,7 @@ Slips: out-performance where the context is the opposite (40:04). The 4% and 5% 
 
 ## Feeds into
 
-- Concepts: [[global-diversification]], [[market-bubbles]], [[systematic-investing]]
+- Concepts: [[global-diversification]], [[market-bubbles]], [[moving-averages]], [[systematic-investing]]
 - Indicators: [[s-and-p-500-pe-ratio]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

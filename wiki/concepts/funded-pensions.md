@@ -4,7 +4,7 @@ title: Pay-as-you-go and funded pensions
 aliases: ["funded pensions", "pay-as-you-go", "PAYG", "pension reform"]
 tags: [retirement, policy, capital-flows]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Pay-as-you-go and funded pensions
@@ -57,11 +57,11 @@ Franco Modigliani's prize lecture of 1985 (tier 2 for his account of his own the
 
 ## Switzerland
 
-The letter does not mention the Swiss pension system, and the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) are not open to a Swiss resident. The one Swiss source is the Federal Act on Direct Federal Tax, in its version of 2 September 2026, and it has only the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). How the three are organised and funded, and what they pay, is in no source. See [[tax-advantaged-accounts]].
+The letter does not mention the Swiss pension system. Whether a Swiss resident can use the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) is in no source; see the gaps on [[tax-advantaged-accounts]]. The one Swiss source is the Federal Act on Direct Federal Tax, in its version of 2 September 2026, and it has only the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). How the three are organised and funded, and what they pay, is in no source. See [[tax-advantaged-accounts]].
 
 ## Criticisms and limits
 
-- The only source so far argues for funded pensions and comes from a firm that manages pension money: more than half of BlackRock's assets are linked to retirement ([[fink-2026-chairmans-letter|Fink 2026]], p. 14).
+- The only source on pension reform, the Fink letter, argues for funded pensions and comes from a firm that manages pension money: more than half of BlackRock's assets are linked to retirement ([[fink-2026-chairmans-letter|Fink 2026]], p. 14).
 - The letter does not discuss who bears the investment risk when pension money moves into markets.
 - No figures are given for returns or costs of the funded systems it praises.
 

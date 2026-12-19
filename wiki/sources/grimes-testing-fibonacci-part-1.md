@@ -102,6 +102,6 @@ Across about 83,000 pullbacks that stayed within the move before them, the avera
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[fibonacci-levels]], [[technical-analysis]]
+- Concepts: [[backtesting-pitfalls]], [[fibonacci-levels]], [[mean-reversion-trading]], [[moving-averages]], [[technical-analysis]]
 - Entities: [[adam-grimes]]
 - Analyses: [[source-suggestions-2026-12]]

@@ -4,14 +4,14 @@ title: Strategy decay
 aliases: ["edge erosion", "strategy death", "when a strategy stops working", "broken strategy", "capacity"]
 tags: [systematic, trading, risk]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Strategy decay
 
 The tendency of a trading rule's advantage, its "edge", to shrink and eventually vanish as more people trade it. This page records one practitioner's account of how that happens and of how hard it is to tell, while trading, that a strategy has stopped working.
 
-The page rests mainly on one source, an interview with Cesar Alvarez, with one worked example from a blog post by Adam Grimes. He sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
+The page rests mainly on one source, an interview with Cesar Alvarez, with one worked example from a blog post by Adam Grimes and shorter accounts from Joel Greenblatt, Peter Brandt and Ross Cameron. Alvarez sells trading signals and keeps their rules secret, which bears on several claims below. See [[cesar-alvarez]].
 
 ## How it works
 
@@ -52,7 +52,7 @@ When a strategy does stop working he does not search for new parameters, because
 
 His own experience, without figures. Strategies he says he has dropped: several mean reversion strategies that Larry Connors published while Alvarez was trading them, the one that lost its data, and a breakout-style strategy on S&P 500 stocks that was flat for two years ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:20:47–1:22:20). No results are shown for any of them.
 
-A second practitioner agrees in one sentence. Adam Grimes says academics publish legitimate research that can be traded, and that "when it's published it usually stops working" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:56:09). He gives no example. He is a discretionary trader with no signals of this kind to protect, so the remark does not carry Alvarez's conflict of interest, but it is no more than a remark.
+A second practitioner agrees in one sentence. Adam Grimes says academics publish legitimate research that can be traded, and that "when it's published it usually stops working" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:56:09). He gives no example. He trades by judgment and sells courses, not a signal service whose rules he must keep secret, though he says he once sold algorithmic signals to hedge funds (see [[adam-grimes]]). The remark carries less of Alvarez's conflict of interest, and it is no more than a remark.
 
 A third describes decay in a method that was never written as rules. Peter Brandt has traded classical chart patterns in futures since 1978. He says charts in the 1970s and 80s "were magic" and patterns seldom failed, and that now "they fail all the time", with false breakouts and patterns that change shape as the norm. His response is to trade more patterns and to cut the failures quickly ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23–1:55:56). He puts the change down to wider participation and to high-frequency and algorithmic traders ([[rayner-peter-brandt-interview|Brandt 2024]], 1:56:27–1:56:59). See [[classical-chart-patterns]].
 

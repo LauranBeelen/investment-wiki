@@ -4,7 +4,7 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Technical analysis
@@ -46,7 +46,7 @@ A second creator teaches four of the same shapes as entry triggers: the hammer a
 The creator videos show none. Two practitioners describe tests in interviews, and one of them, Adam Grimes, publishes result tables on his blog. A third, Peter Brandt, describes fifty years of practice and no test.
 
 - The glossary video shows each tool on one hand-picked chart and offers no test, hit rate or sample, including for its statement that one Fibonacci level is "the most common level where price tends to reverse" ([[data-trader-every-trading-strategy|Data Trader 2024]], 00:00). It presents moon phases in the same voice as moving averages ([[data-trader-every-trading-strategy|Data Trader 2024]], 04:04).
-- Statements that most short-term traders lose are just as unsupported. One creator says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58).
+- Two creators say most short-term traders lose and name no source. One says "the vast majority" of day, forex and options traders "end up as losers", with no figure ([[crosshill-investing-2026-europe|Crosshill 2025]], 03:37). Another says "90% of traders lose money", with no source ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58). Measured outcomes are on [[day-trading]]: in two studies of every day trader in Taiwan from 1992 to 2006, 87% of the more active ones lost in a year after costs.
 
 - The tutorial with the full setup shows three winning examples and claims about 50% winners at two to one, from its author's own trading and with no sample ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 31:18, 40:37). He says of chart examples on YouTube that people cherry-pick them and "i do it too" ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 11:58).
 - The beginner course shows five charts and says outright that they were picked: "all the charts that i'm sharing with you right now they are cherry pick i repeat they are cherry picks" ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). It gives no win rate at all.
@@ -67,7 +67,7 @@ Adam Grimes trades from charts by judgment and teaches it. He says he tested sev
 | How clean a pattern looks | "No difference whatsoever" across 800 to 1,000 of his own trades | 1:01:05 |
 | Indicators such as MACD | He uses them only to teach, and reads momentum from price | 1:22:50 |
 
-His standard is that a level "can't be both really important and invisible" in the data: if it matters, a test should show unusual activity around it ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02). He shows none of the tests in the interview and says nearly all of them are published on his blog ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of his posts have been read and do show tables: four on moving averages, gathered on [[moving-averages]], and two on Fibonacci ratios, on [[fibonacci-levels]].
+His standard is that a level "can't be both really important and invisible" in the data: if it matters, a test should show unusual activity around it ([[rayner-adam-grimes-interview|Grimes 2023]], 2:01:29–2:02:02). He shows none of the tests in the interview and says nearly all of them are published on his blog ([[rayner-adam-grimes-interview|Grimes 2023]], 1:52:33–1:53:05). Six of his posts have been read and five show tables: four on moving averages, gathered on [[moving-averages]], and one on Fibonacci ratios, with a second post of conclusions, on [[fibonacci-levels]].
 
 The same posts test the two crossover signals the financial media quote most, the death cross and the golden cross (the terms are on [[moving-averages]]). Over 56 events of each on the Dow since 1925 he finds no effect ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 3). A one-week fall after the death cross in the Russell 2000 rests on 19 events and did not repeat ([[grimes-death-cross|Grimes Sep 2014a]], para. 10). He adds that tests of chart patterns rarely report statistical significance at all ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 10).
 
@@ -98,7 +98,12 @@ Peter Brandt has traded futures from classical chart patterns since 1978, by his
 
 He adds that the patterns work less well than they did: "charts don't work as well", and they "fail all the time now" ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23). See [[strategy-decay]].
 
-Set beside Grimes: both treat indicator settings as beside the point. Grimes found no moving-average length special in his tests ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11), and Brandt refuses the argument. They differ on trend lines, which Brandt rejects and Grimes uses for entries ([[rayner-adam-grimes-interview|Grimes 2023]], 1:08:21). Grimes tested and published; Brandt reports practice. Neither supports the glossary's presentation of every tool as usable.
+Set beside Grimes: both treat indicator settings as beside the point. Grimes found no moving-average length special in his tests ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], paras. 10–11), and Brandt refuses the argument. They differ on trend lines; see the conflict below. Grimes tested and published; Brandt reports practice. Neither supports the glossary's presentation of every tool as usable.
+
+> [!warning] Conflict
+> Brandt says he despises trend lines and enters only on horizontal boundaries ([[rayner-peter-brandt-interview|Brandt 2024]], 1:11:41–1:12:14). Grimes enters pullbacks on the break of a small trend line ([[rayner-adam-grimes-interview|Grimes 2023]], 1:08:21).
+>
+> Neither is stronger. Both are tier 3 and neither shows a test of trend lines. They also use them differently: Brandt for the boundary of a pattern weeks long, Grimes for a trigger inside a pullback.
 
 **What the research says about price history.** A survey by the committee for the 2013 economics prize separates horizons. Over days and weeks returns are close to unpredictable, and an early test of trading rules found nothing that survived costs ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 13, 16). Over 3 to 12 months, shares that have risen most go on to do better over the following year ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 43). So past prices are not empty of information, which qualifies the flat dismissals above, but the survey tests no moving average, chart pattern or candle shape. See [[market-efficiency-and-return-predictability]].
 
@@ -122,7 +127,7 @@ Before any of these tools could become a [[systematic-investing|systematic]] rul
 
 - Tests of chart rules on data, with costs: academic work on momentum and trend following, and practitioner books that publish their tests.
 - The momentum studies the survey names, first of all Jegadeesh and Titman 1993, for sizes, costs and what happened after publication.
-- Measured outcomes for retail day traders. Studies of brokerage account data would be tier 2 sources.
+- Measured outcomes for retail traders outside Taiwan, and for trades held days to weeks. The Taiwan day-trader studies are on [[day-trading]].
 - A published test of the classical chart patterns with exact definitions. A candidate is listed on [[source-suggestions-2026-12]].
 - A test of candle shapes as entry signals. No source in the wiki has one. A candidate is listed on [[source-suggestions-2026-12]].
 

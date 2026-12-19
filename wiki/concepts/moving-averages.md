@@ -4,12 +4,12 @@ title: Moving averages
 aliases: ["moving average", "200-day moving average", "50-day moving average", "simple moving average", "SMA", "death cross", "golden cross", "moving average crossover"]
 tags: [trading, technical-analysis, trend-following, backtest]
 created: 2026-12-08
-updated: 2026-12-18
+updated: 2026-12-19
 ---
 
 # Moving averages
 
-A moving average is the average of the last N closing prices, recalculated each day, so that it trails the price as a smoothed line (unsourced; no source in the wiki defines it). The 50-day and 200-day averages are the ones most often quoted. This page gathers the ways sources use a moving average and the one set of tests the wiki holds, from four blog posts by Adam Grimes.
+A moving average is the average of the last N closing prices, recalculated each day, so that it trails the price as a smoothed line (unsourced; no source in the wiki defines it). The 50-day and 200-day averages are the ones most often quoted (unsourced). This page gathers the ways sources use a moving average and the one set of tests the wiki holds, from four blog posts by Adam Grimes.
 
 Those posts are the first sources in the wiki that show result tables for any trading tool. They are one author's self-published work; see [[adam-grimes]] and "Criticisms and limits".
 
@@ -86,6 +86,7 @@ Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-in
 - **As a switch for the whole market, the question is open.** The one table leans the switch's way, with a higher return and a much lower volatility above the average. Its author says the return gap is indistinguishable from chance. Both can be true: a p-value of 0.39 means the data cannot rule out luck, not that the gap is zero.
 - **The table does not test a switch.** It sorts days. It does not simulate holding the index above the average and cash below, with trading costs, dividends and interest on the cash.
 - **Volatility is the part nobody argues about.** 12.3% against 22.2% is a large difference and Grimes does not discuss it. Whether lower volatility is worth a possibly lower return is a different question from whether the average predicts returns.
+- **A fund manager states the same split.** Mebane Faber says of buying above the long-term trend and selling below: "Historically, that doesn't add to returns." He says it does cut drawdown and volatility ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 57:44). He names no average length, his tests were on slides that are not in the capture, and he sells funds; tier 3. See [[systematic-investing]].
 - **The interview is more sweeping than the posts.** In 2023 he says "there's just no statistical edge to a moving average" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:09:57). In 2014 he writes that the results "are not crystal clear" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 18).
 
 > [!warning] Conflict
@@ -100,7 +101,8 @@ Rests on the four posts above and on the two interviews, [[rayner-adam-grimes-in
 - **One author, self-published.** No review, no code, no data, and nobody in the wiki has repeated any of it.
 - **No costs anywhere.** Every figure is a raw price return.
 - **Survivorship in the stock sample.** It contains no company that later failed, by his own statement ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 17).
-- **Samples end in 2014**, and the stock sample covers about ten years that he does not date.
+- **The stock sample is not dated in the post.** It is 600 stocks over "the past 10 years" ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 14). His Fibonacci post describes a universe of the same size as ten years from 2001 ([[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], para. 2), so the sample may end about 2011 and not in 2014 (this page's reading). The index tests end in 2014.
+- **The tables are images.** Their figures were read from the images in the posts on 8 December 2026 and are not in the text captures; the source pages say which.
 - **Partly unshown.** The other periods, the exponential averages and the fading of the 200-day effect are reported in words.
 - **Significance is handled unevenly.** Two posts give p-values or significance marks. Two tell the reader what is significant.
 - **He has a view.** The posts open with the conclusion that popular tools are "meaningless" ([[grimes-death-cross|Grimes Sep 2014a]], para. 1). The tests support much of that, and the 200-day table less than he says.

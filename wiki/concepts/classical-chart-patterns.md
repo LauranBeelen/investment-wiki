@@ -4,12 +4,12 @@ title: Classical chart patterns
 aliases: ["chart patterns", "head and shoulders", "rectangle pattern", "right-angle triangle", "cup and handle", "measured move"]
 tags: [trading, technical-analysis, patterns, futures, breakouts]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Classical chart patterns
 
-Named shapes on a price chart, such as the head and shoulders, the rectangle and the triangle, that were catalogued in books of the 1930s and 1940s. The trader waits for the price to leave the shape and trades in that direction. This page records how one futures trader, Peter Brandt, says he uses them, and separates what he specifies from what he withholds. It is a description, not a tested method.
+Named shapes on a price chart, such as the head and shoulders, the rectangle and the triangle, that were catalogued in books from the 1930s on. The trader waits for the price to leave the shape and trades in that direction. This page records how one futures trader, Peter Brandt, says he uses them, and separates what he specifies from what he withholds. It is a description, not a tested method.
 
 See [[peter-brandt]] for who he is, [[price-action-patterns]] for the different patterns Adam Grimes trades, and [[technical-analysis]] for the wider toolkit.
 

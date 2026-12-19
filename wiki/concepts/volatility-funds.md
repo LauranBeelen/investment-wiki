@@ -4,7 +4,7 @@ title: Volatility funds
 aliases: ["VIX funds", "volatility ETFs", "VIXY", "SVXY", "XIV", "inverse volatility", "short volatility"]
 tags: [derivatives, etfs, risk, trading]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Volatility funds
@@ -15,7 +15,7 @@ Exchange-traded funds whose price follows the VIX, an index of expected stock ma
 
 Cesar Alvarez trades a strategy that holds one of two such funds or cash, and sells its signals. See [[cesar-alvarez]].
 
-- **The two funds.** VIXY is long the VIX. SVXY is short the VIX at half size ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:10:26–1:10:56).
+- **The two funds, as he described them in February 2024.** VIXY is long the VIX. SVXY is short the VIX at half size ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:10:26–1:10:56).
 - **When each pays.** SVXY makes money when volatility is flat or falling, which he says is most of the time: a quiet rising market, or the weeks after a scare as fear subsides. VIXY makes money when the market turns volatile, which usually means it is falling ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:10:56–1:12:27).
 - **His strategy** tries to judge which regime the market is in. It sits in cash when its signals disagree ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:12:27–1:12:59).
 - **Result claimed.** 50% or 51% in 2023, spread through the year. He expected a bad year to follow ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:12:59, 1:16:37). Nothing is shown.
@@ -38,7 +38,7 @@ Cesar Alvarez trades a strategy that holds one of two such funds or cash, and se
 
 - The funds' own prospectuses and the index provider's description of the VIX: tier 1 sources for how these products work and why they lose value.
 - An account of the 2018 event from a primary source.
-- Whether a Swiss resident can buy these US-listed funds at all. No source says.
+- Whether a Swiss resident can buy these US-listed funds. The planned broker blocks US-listed funds for retail clients in the EEA and the UK and does not say where a Swiss resident stands; see [[etfs-for-european-investors]].
 
 ## Related
 

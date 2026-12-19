@@ -4,12 +4,12 @@ title: Discretionary trading
 aliases: ["discretionary trader", "discretionary vs systematic", "gray box", "grey box", "black box system", "trading by judgment"]
 tags: [trading, systematic, behaviour]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Discretionary trading
 
-Trading in which a person decides each entry and exit by judgment, as opposed to [[systematic-investing|systematic]] trading, where written and tested rules decide. This page records what one discretionary trader says about the difference, and how it compares with the wiki's one systematic trader.
+Trading in which a person decides each entry and exit by judgment, as opposed to [[systematic-investing|systematic]] trading, where written and tested rules decide. This page records what two discretionary traders say about the difference, and how their accounts compare with the wiki's one systematic trader.
 
 The page rests on interviews with two chart traders: Adam Grimes, who sells courses that teach discretionary trading, and Peter Brandt. See [[adam-grimes]] and [[peter-brandt]].
 

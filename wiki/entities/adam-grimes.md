@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [person, trader, author, trading-educator, technical-analysis]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Adam Grimes
@@ -40,7 +40,7 @@ Anything he says about how traders should learn, or about the value of his patte
 
 - **Tools that showed no edge in his tests:** buying at a moving average, Fibonacci levels, published pivot levels, and the visual quality of his own setups. See [[technical-analysis]].
 - **Moving averages, with tables.** Four blog posts from 2014 test averages as levels, as crossover signals and as a dividing line for index returns. They are the first result tables in the wiki. See [[moving-averages]]. The posts are more careful than the interview: there he says moving averages have no statistical edge, and in the post on the 200-day average he writes that the results "are not crystal clear" ([[grimes-200-day-moving-average|Grimes Oct 2014a]], para. 18).
-- **Fibonacci ratios, with tables.** Two posts from 2013 measure where pullbacks end and find no clustering at the ratios. See [[fibonacci-levels]]. He says he used the ratios himself before he learned statistics ([[grimes-fibonacci-conclusions-part-2|Grimes Nov 2013b]], para. 7).
+- **Fibonacci ratios, with tables.** Two posts from 2013: the first measures where pullbacks end and finds no clustering at the ratios, and the second draws conclusions and shows no data. See [[fibonacci-levels]]. He says he used the ratios himself before he learned statistics ([[grimes-fibonacci-conclusions-part-2|Grimes Nov 2013b]], para. 7).
 - **Discretion against systems:** his own discretionary results were better than his systems, and he cannot reduce his method to rules. See [[discretionary-trading]].
 - **Patterns:** the failure test, the pullback, the complex pullback and the "anti" or snap pullback. See [[price-action-patterns]].
 - **Trade management:** stops outside the pattern, tightened and almost never widened, with profits often taken at one unit of risk. See [[order-types]] and [[position-sizing]].

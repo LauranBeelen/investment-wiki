@@ -4,7 +4,7 @@ title: Withholding tax on investment income
 aliases: ["withholding tax", "Verrechnungssteuer", "Swiss withholding tax", "tax at source", "Quellensteuer", "dividend withholding tax"]
 tags: [tax, switzerland, dividends, funds, etf, withholding-tax, country-specific]
 created: 2026-12-10
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Withholding tax on investment income
@@ -23,7 +23,7 @@ A withholding tax is taken out of a dividend or an interest payment by the payer
 - **The rate** is 35 percent of the taxable payment, and the Federal Council may lower it to 30 percent ([[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], paras. 103–104).
 - **The payer deducts it,** and from everyone: the payment is reduced by the tax "ohne Rücksicht auf die Person des Gläubigers" (in English: regardless of who the creditor is) ([[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], para. 108). The payer is the one who owes the tax to the state, and has to give the recipient the details needed to claim the refund ([[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], paras. 85 and 109).
 - **When.** The tax claim arises when the payment falls due ([[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], para. 94).
-- **Derivatives.** Gains from dealing in forwards and options are not subject to the withholding tax ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9). For a bond issued at a discount the tax is levied at maturity on the original discount ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], pp. 8 and 18).
+- **Derivatives.** By the administration's circular no. 15 of 2017, gains from dealing in forwards and options are not subject to the withholding tax ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9). For a bond issued at a discount the tax is levied at maturity on the original discount ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], pp. 8 and 18).
 - **Share buy-backs.** Where a company buys back its own shares to reduce its capital, the difference between the price and the paid-in nominal value is subject to the tax; where it buys them without reducing capital, the same applies if it does not resell them within six years ([[swiss-withholding-tax-act-2025|Withholding Tax Act 2025]], paras. 30–31).
 
 ### Getting it back, for an individual resident in Switzerland

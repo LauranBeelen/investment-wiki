@@ -4,7 +4,7 @@ title: Mean reversion trading
 aliases: ["mean reversion", "buying pullbacks", "pullback trading", "short-term reversal"]
 tags: [trading, systematic, short-term]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Mean reversion trading
@@ -53,7 +53,12 @@ Two stars mark significance at the 0.01 level and one star at 0.05, as printed.
 - A related observation from another post: in the days after a "death cross", which fires after falling prices, stocks closed higher 55% to 61% of the time against a normal 50.6% ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 13, table).
 - The sample contains no company that was delisted or went bankrupt, as he says himself ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 17). That flatters a rule that buys falling stocks.
 
-This agrees with Alvarez on stocks and on currencies, where he has not seen mean reversion work. It differs on futures, where Alvarez says he has seen it work in tests for clients and Grimes's one rule shows nothing. The two are not testing the same rule, and neither shows enough to say more.
+This agrees with Alvarez on stocks and on currencies, where he has not seen mean reversion work. On futures the two differ.
+
+> [!warning] Conflict
+> Alvarez says he has seen mean reversion work in futures in tests for clients ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:09:55). Grimes's one rule shows almost nothing in futures ([[grimes-moving-averages-digging-deeper|Grimes Oct 2014b]], para. 14).
+>
+> Neither is stronger. Both are tier 3. Grimes shows a table for one simple rule; Alvarez shows nothing. They are not testing the same rule, and neither shows enough to say more.
 
 ### Alvarez's account
 
@@ -64,7 +69,7 @@ This agrees with Alvarez on stocks and on currencies, where he has not seen mean
 
 ## Criticisms and limits
 
-- **The numbers are thin.** One blog post, one simple rule, ten undated years, no failed companies and no costs. An excess of 20 basis points over five days has to pay for two trades.
+- **The numbers are thin.** One blog post, one simple rule, ten years that the post does not date, no failed companies and no costs. His Fibonacci post describes a universe of the same size as ten years from 2001 ([[grimes-testing-fibonacci-part-1|Grimes Nov 2013a]], para. 2), so the sample may be that one (this page's reading). The table is an image in the post; its figures were read from the image on 8 December 2026 and are not in the text capture. An excess of 20 basis points over five days has to pay for two trades.
 - **A conflicted main source.** He sells mean reversion signals and co-wrote books promoting the approach with Connors ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 47:40–48:10).
 - **Large single losses.** By his own account a long position can lose 75% and a short position can double against the trader overnight ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 39:23, 59:29).
 - **Hard to follow.** He ranks it as harder to trade than trend following, because the trader buys what is falling ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 54:50–55:22).

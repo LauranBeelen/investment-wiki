@@ -4,14 +4,14 @@ title: Backtesting pitfalls
 aliases: ["backtest", "backtesting", "overfitting", "curve fitting", "look-ahead bias", "out-of-sample testing", "strategy verification"]
 tags: [systematic, testing, trader]
 created: 2026-12-08
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Backtesting pitfalls
 
-A backtest runs a trading rule over past prices to see what it would have earned (unsourced; the one source here uses the word without defining it). This page collects the ways a backtest misleads and the checks a practitioner recommends. It matters here because this project's trader rules require a strategy to be backtested before it is paper traded.
+A backtest runs a trading rule over past prices to see what it would have earned (unsourced; no source here defines the word). This page collects the ways a backtest misleads and the checks a practitioner recommends. It matters here because this project's trader rules require a strategy to be backtested before it is paper traded.
 
-The page rests on one source: an interview with Cesar Alvarez, who has tested strategies for about twenty years and sells testing as a service. See [[cesar-alvarez]].
+The first sections rest on one interview with Cesar Alvarez, who has tested strategies for about twenty years and sells testing as a service. See [[cesar-alvarez]]. Later sections add a chart trader's published tests, examples from course sellers, a regulator's case, and notes from Sharpe and Mauboussin.
 
 ## How it works
 
@@ -172,7 +172,7 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - [[strategy-decay]]: what happens after a sound backtest.
 - [[systematic-investing]]
 - [[strategy-rotation-by-recent-performance]]: his answer to not knowing when a strategy has died.
-- [[technical-analysis]]: chart tools, none of which the wiki holds a test for.
+- [[technical-analysis]]: chart tools; the wiki holds one author's tests of two of them, on [[moving-averages]] and [[fibonacci-levels]].
 - [[llm-trading-agents]]: a trading setup with nothing to backtest.
 - [[discretionary-trading]]: a method its own user says cannot be backtested.
 - [[moving-averages]]: four posts that apply these points.

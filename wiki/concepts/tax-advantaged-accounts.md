@@ -4,7 +4,7 @@ title: Tax-advantaged accounts
 aliases: ["tax-sheltered accounts", "tax wrappers", "ISA", "Roth IRA", "401(k)", "TFSA", "NISA", "retirement accounts"]
 tags: [accounts, tax, retirement, country-specific, switzerland]
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Tax-advantaged accounts
@@ -13,7 +13,9 @@ A tax-advantaged account is an account type defined by a country's tax law in wh
 
 ## How it works
 
-- **Ordinary account.** Tax is due when investments are sold at a gain ([[yang-investing-2026-beginners-guide|Yang 2025]], 06:08; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32).
+As creators in the United States and the United Kingdom describe it. Every citation in this section is tier 4, and the rules are those of their countries; the Swiss case is under "Switzerland" below.
+
+- **Ordinary account.** Yang and Tilbury say tax is due when investments are sold at a gain ([[yang-investing-2026-beginners-guide|Yang 2025]], 06:08; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 15:00–15:32).
 - **Two routes into a sheltered account:** one sponsored by an employer and one opened by the individual ([[doac-nischa-shah-interview|Shah interview 2025]], 18:30; [[yang-investing-2026-beginners-guide|Yang 2025]], 05:38).
 - **When the tax advantage arrives.** Some accounts take money before tax and tax it on the way out; others take money after tax and let it grow and come out untaxed ([[doac-nischa-shah-interview|Shah interview 2025]], 25:09; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:47–08:50).
 - **The trade-off** is usually that money is tied up until retirement ([[yang-investing-2026-beginners-guide|Yang 2025]], 05:38–06:08).
@@ -79,8 +81,8 @@ From the Nobel committee's survey of Richard Thaler's work ([[nobel-2017-thaler-
 ## In practice
 
 - **Check the limit for the current year** with the tax authority; every figure above is a creator's, with its date ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 17:33).
-- **Opening is not investing.** Many people open these accounts, pay in every month and never buy anything ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 09:21).
-- **Tax should not drive the decision.** Paying tax on a profit can be better than keeping a bad investment ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:06:47).
+- **Opening is not investing.** Tilbury says many people open these accounts, pay in every month and never buy anything ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 09:21).
+- **Tax should not drive the decision.** Tilbury's point is that paying tax on a profit can be better than keeping a bad investment ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:06:47).
 
 ## Switzerland
 
@@ -89,10 +91,10 @@ What the sources say about the Swiss case, in full:
 - Crosshill names Switzerland once, among four countries where accumulating ETFs do not shield the investor from dividend tax ([[crosshill-investing-2026-europe|Crosshill 2025]], 22:48–23:19). That is a point about funds, not accounts, and it is recorded on [[etfs-for-european-investors]].
 - In the next sentence he lists countries with special reduced-tax accounts: the UK, France and Denmark. Switzerland is not among them ([[crosshill-investing-2026-europe|Crosshill 2025]], 23:19–23:51). He does not say that Switzerland has no such account.
 - Tilbury's on-screen list of other countries' accounts is not in the transcript, so it is unknown whether Switzerland appears on it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 08:50–09:21).
-- An official circular on the securities transfer duty lists, among Swiss pension institutions, "Bankstiftungen, die im Rahmen der Säule 3a Gelder zur Altersvorsorge entgegennehmen" (in English: bank foundations that take in money for old-age provision under pillar 3a) ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 5). That shows such foundations exist. The circular says nothing on what pillar 3a is, who may pay in, the limits or the tax treatment. The act behind the circular speaks of institutions of occupational pension provision and of tied pension provision (*gebundene Vorsorge*) and names their carriers by pointing to other laws ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 104–105). It does not describe them either.
-- An official circular on federal income tax says capital gains on private assets are tax-free for direct federal tax unless the trading counts as a business ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 3). The exemption it describes attaches to private assets and not to a type of account (this page's reading). See [[professional-securities-trading-switzerland]].
+- An official circular of March 2011 on the securities transfer duty lists, among Swiss pension institutions, "Bankstiftungen, die im Rahmen der Säule 3a Gelder zur Altersvorsorge entgegennehmen" (in English: bank foundations that take in money for old-age provision under pillar 3a) ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 5). That shows such foundations exist. The circular says nothing on what pillar 3a is, who may pay in, the limits or the tax treatment. The act behind the circular speaks of institutions of occupational pension provision and of tied pension provision (*gebundene Vorsorge*) and names their carriers by pointing to other laws ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 104–105). It does not describe them either.
+- An official circular of July 2012 on federal income tax says capital gains on private assets are tax-free for direct federal tax unless the trading counts as a business ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 3). The exemption it describes attaches to private assets and not to a type of account (this page's reading). See [[professional-securities-trading-switzerland]].
 - The Federal Act on Direct Federal Tax, in its version of 2 September 2026, has the tax side of pension saving. Contributions to occupational pension schemes and to "anerkannten Formen der gebundenen Selbstvorsorge" (in English: recognised forms of tied self-provision) are deducted from income, and the Federal Council sets the recognised forms and the deductible amounts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 200). The act itself gives no amount. Payouts are taxable income, lump sums included ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 141). A lump sum is taxed apart from other income, at one fifth of the ordinary tariff ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 256–259). The act never uses the word pillar, so it does not say whether tied self-provision is what the circular calls pillar 3a, and it does not say what such a scheme may hold. See [[swiss-direct-federal-tax-act-2026]].
-- No other source mentions Swiss accounts, pensions or investment taxes.
+- No other source describes a Swiss account or pension scheme. Swiss investment taxes are on [[withholding-tax]], [[etfs-for-european-investors]] and [[swiss-securities-transfer-duty]].
 
 Gaps, not filled in here:
 

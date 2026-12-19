@@ -4,14 +4,14 @@ title: Swiss securities transfer duty
 aliases: ["Umsatzabgabe", "Swiss stamp duty", "Swiss stamp tax", "transfer stamp duty", "Stempelabgabe", "Swiss securities turnover tax"]
 tags: [switzerland, tax, stamp-duty, costs, etf, brokers, options]
 created: 2026-12-09
-updated: 2026-12-17
+updated: 2026-12-19
 ---
 
 # Swiss securities transfer duty
 
 The securities transfer duty (*Umsatzabgabe*) is a Swiss federal stamp duty on the paid transfer of ownership of shares, bonds and fund units, charged when a securities dealer (*Effektenhändler*), as the law defines one, is a party to the trade or arranges it. It is a cost of each purchase and each sale, separate from the broker's commission.
 
-This page rests on two official sources. The first is the Federal Act on Stamp Duties in its version of 1 January 2024, the newest that the federal law portal listed on 9 December 2026. The second is the federal tax administration's circular no. 12 of 10 March 2011, which explains how dealers apply the act. The act gives the rules and not the practice. The circular is guidance, is written for dealers, is dated 2011 and does not claim to be complete ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 1). Both are in German; the English renderings are this wiki's. Where a sentence names an article, "Art. 13(3)" means paragraph 3 of article 13 of the act.
+This page rests on four official sources: the act and three circulars of the tax administration. Two carry most of it. The first is the Federal Act on Stamp Duties in its version of 1 January 2024, the newest that the federal law portal listed on 9 December 2026. The second is the federal tax administration's circular no. 12 of 10 March 2011, which explains how dealers apply the act. The act gives the rules and not the practice. The circular is guidance, is written for dealers, is dated 2011 and does not claim to be complete ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 1). Circulars no. 15 and no. 24, both of 2017, are used for derivatives and for funds. All four are in German; the English renderings are this wiki's. Where a sentence names an article, "Art. 13(3)" means paragraph 3 of article 13 of the act.
 
 ## How it works
 
@@ -83,13 +83,13 @@ What a dealer declares for its own client ([[estv-circular-12-transfer-duty-2011
 
 ## Evidence
 
-The two sources are the statute and the administration's own explanation of it. They are the strongest kind of source the wiki has for what a Swiss dealer has to declare. Neither holds data: nothing on what dealers actually charge clients, and nothing on how much the duty raises.
+The sources are the statute and the administration's own explanations of it. They are the strongest kind of source the wiki has for what a Swiss dealer has to declare. None holds data: nothing on what dealers actually charge clients, and nothing on how much the duty raises.
 
 ## Criticisms and limits
 
 - **Dates.** The act is read as of 1 January 2024; a change passed since and not yet in force would not show. The circular is of March 2011 and stood on the administration's list on 9 December 2026. The rates and the four letters of the list of dealers are the same in both. Two sentences of the act, on banks and central counterparties as dealers and on foreign counterparties, have a wording of 2016 that the circular predates ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 112 and 169).
 - **A dealer's view.** The circular says what a bank or broker declares. What reaches the client's statement is left to the dealer, since the law has no rule on who bears the duty ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 12).
-- **Not complete.** The circular says so of itself ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 1), and it refers to two further circulars, on derivatives and on collective investment schemes. The first has since been read in its version of 2017 ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9), and the second was not read ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 35 and 88). The ordinance to the act and the Banking Act, whose term for a bank the act borrows, were not read either.
+- **Not complete.** The circular says so of itself ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 1), and it refers to two further circulars, on derivatives and on collective investment schemes. The first has since been read in its version of 2017 ([[estv-circular-15-bonds-and-derivatives-2017|ESTV circular 15]], p. 9), and the second in its edition of 20 November 2017, where circular no. 12 refers to the edition of 1 January 2009 ([[estv-circular-24-collective-investment-schemes-2017|ESTV circular 24]], paras. 57 and 294; [[estv-circular-12-transfer-duty-2011|ESTV circular 12]], paras. 35 and 88). The ordinance to the act and the Banking Act, whose term for a bank the act borrows, were not read either.
 - **No private investor in either.** Neither source addresses a resident who trades through a broker abroad.
 
 ## In practice
@@ -133,7 +133,7 @@ By the act's list a resident person is a securities dealer only where the activi
 
 - **Trades through a foreign broker.** A source that says outright whether any transfer duty arises when a Swiss resident trades through a broker with no Swiss entity: a publication of the administration or a court decision.
 - **Two texts the reading leaves unread:** the Banking Act's definition of a bank, and the ordinance on stamp duties.
-- **Practice since 2011:** any publication of the administration on the duty later than circular no. 12.
+- **Practice since 2017:** any publication of the administration on the duty later than circulars no. 15 and no. 24 of 2017.
 - **What Swiss brokers charge:** whether and how the duty appears on a client's statement. No Swiss broker has been read.
 - **Exchange-traded funds by name.** Both sources speak of collective investment schemes. How a fund set up abroad and listed on the Swiss exchange is treated is read here from the general rule.
 - **Options delivered into shares at a foreign broker,** which depends on the first gap.
@@ -145,7 +145,7 @@ By the act's list a resident person is a securities dealer only where the activi
 - [[estv-circular-12-transfer-duty-2011]]: the administration's guidance for dealers.
 - [[estv-circular-24-collective-investment-schemes-2017]]: the administration's guidance on funds under the stamp duties.
 - [[withholding-tax]]: the other federal levy that touches a fund holding.
-- [[professional-securities-trading-switzerland]]: the other Swiss tax question with an official source.
+- [[professional-securities-trading-switzerland]]: the federal line between investing and trading as a business.
 - [[etfs-for-european-investors]]: funds, share classes and brokers for a European resident.
 - [[interactive-brokers]]: the planned broker and its commissions.
 - [[investment-industry-incentives]]: costs around an order.

@@ -4,7 +4,7 @@ title: Fibonacci levels
 aliases: ["Fibonacci retracement", "Fibonacci ratios", "Fibonacci", "golden ratio", "Golden Mean", "retracement levels"]
 tags: [trading, technical-analysis, backtest]
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-19
 ---
 
 # Fibonacci levels
@@ -40,6 +40,7 @@ Grimes measured how far pullbacks retraced the move before them, on ten years of
 
 ## Criticisms and limits
 
+- **The tables are images.** Their figures were read from the images in the post on 8 December 2026 and are not in the text capture; the source page says which.
 - **Where pullbacks end is one question.** Whether a rule that buys at a level makes money, and whether price reacts when it reaches a level, are two others. The posts test only the first.
 - **No statistical test**, only tables and histograms.
 - **The mean is close to 61.8%.** That impresses nobody who sees the spread of 21 points and the same mean in random data, but it is the kind of number a believer would quote.
