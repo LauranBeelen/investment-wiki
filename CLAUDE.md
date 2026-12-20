@@ -22,7 +22,7 @@ This file and `templates/` are the schema. When a convention stops fitting, prop
 | `templates/` | Skeleton for each page type. |
 | `tools/wiki_lint.py` | Mechanical health check: `uv run tools/wiki_lint.py`. |
 | `tools/check_locators.py` | Checks that every timestamp, paragraph number or page number cited beside a source link exists in that source's capture: `python3 tools/check_locators.py --all`. |
-| `tools/check_quotes.py` | Checks that a quotation cited to a page of a captured PDF stands on that page: `python3 tools/check_quotes.py`. With `--paras` it also checks quotations cited to a numbered paragraph; that mode still has open flags from older pages and is not yet part of the routine checks. |
+| `tools/check_quotes.py` | Checks that a quotation cited to a page of a captured PDF, or to a numbered paragraph of a captured article, stands there: `python3 tools/check_quotes.py --paras`. A quotation is checked against the locator that follows it on the same line. Without `--paras` only page citations are checked. |
 | `tools/source_stats.py` | Counts the sources by status, tier and kind, to check the figures in the overview: `python3 tools/source_stats.py`. |
 | `tools/youtube_capture.py` | Captures a YouTube video's captions, chapters and description into `raw/transcripts/`. |
 | `tools/article_capture.py` | Captures a web article's text into `raw/articles/`, with numbered paragraphs for citing. |
@@ -135,7 +135,7 @@ One source at a time, with the owner involved. A batch only when the owner asks 
 6. Revise `wiki/overview.md` if the big picture moved.
 7. Add new pages to `wiki/index.md`.
 8. Append to `wiki/log.md`.
-9. Run `python3 tools/feeds_into.py`, then `uv run tools/wiki_lint.py`, `python3 tools/check_locators.py --all` and `python3 tools/check_quotes.py`, and fix what they report. If the overview's source counts changed, check them with `python3 tools/source_stats.py`.
+9. Run `python3 tools/feeds_into.py`, then `uv run tools/wiki_lint.py`, `python3 tools/check_locators.py --all` and `python3 tools/check_quotes.py --paras`, and fix what they report. If the overview's source counts changed, check them with `python3 tools/source_stats.py`.
 10. Commit as `ingest: <source title>`.
 11. Tell the owner which pages changed and anything that turned out differently from the note.
 
@@ -170,7 +170,7 @@ When the owner points at a whole channel, feed or archive, list what is there, p
 
 ### Lint
 
-1. Run `uv run tools/wiki_lint.py`: broken links, orphan pages, pages missing from the index, missing frontmatter. Run `python3 tools/check_locators.py --all`: cited timestamps, paragraph numbers and page numbers that are not in the capture. Run `python3 tools/check_quotes.py`: quotations that do not stand on the page they are cited to.
+1. Run `uv run tools/wiki_lint.py`: broken links, orphan pages, pages missing from the index, missing frontmatter. Run `python3 tools/check_locators.py --all`: cited timestamps, paragraph numbers and page numbers that are not in the capture. Run `python3 tools/check_quotes.py --paras`: quotations that do not stand on the page or the numbered paragraph they are cited to.
 2. Then check by reading: contradictions between pages, dated facts older than a year, claims with no citation, concepts mentioned on several pages that lack their own page, pages that discuss the same thing without linking to each other, claims that rest on tier 4 sources alone, sources still queued, an overview that has fallen behind.
 3. Fix what can be fixed. List what needs a new source and suggest where to look, and suggest questions worth asking next.
 4. Log it and commit as `lint: <date>`.

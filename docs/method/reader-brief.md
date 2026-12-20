@@ -56,7 +56,7 @@ Body, in this order:
 - Three voices: (a) what the source says, with locator; (b) your own arithmetic or reading, marked `(this page's arithmetic)` or `(this page's reading)`; (c) nothing else. No advice to buy or sell. No views of the owner. No general knowledge: if you must add a fact the source does not contain, mark it `(unsourced)`.
 - Dates on facts: every return, rate, cost or count carries its period or as-of date in the sentence.
 - Plain English, your own words, short sentences. No headings beyond those listed. Kebab-case links only to pages that exist; do not invent links (you may link `[[<slug>-raw]]` and existing wiki pages named in your task).
-- When done, run from the repo root: `python3 tools/check_locators.py --all` and `python3 tools/check_quotes.py`. Fix every PROBLEM line that names your page. (Lint will complain that your page is not in the index yet; that is expected and not yours to fix.)
+- When done, run from the repo root: `python3 tools/check_locators.py --all` and `python3 tools/check_quotes.py --paras`. Fix every PROBLEM line that names your page. (Lint will complain that your page is not in the index yet; that is expected and not yours to fix.)
 
 ## Report (your final message; it is read by the coordinator, not the owner)
 

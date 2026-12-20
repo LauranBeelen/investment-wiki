@@ -958,3 +958,9 @@ The owner asked for the open items of the entry above to be finished. They are: 
 - A caution from one reader, from general knowledge and not from a source: in the Buffett lecture the captions give the Dow's close in 1964 as "8 864", and his published figure is 874. The source page already flags the caption reading.
 
 Working record: `tools/working/2026-12/lint-2026-12-19/`.
+
+## [2026-12-20] schema | The stricter quotation check is now a routine check
+
+- `CLAUDE.md`: the ingest and lint steps now run `python3 tools/check_quotes.py --paras`, which checks quotations cited to a numbered paragraph as well as those cited to a page. The row for the tool in the layout table says so and no longer says the mode has open flags. The owner approved the change on 20 December, in answer to the question left open in the lint entry above.
+- The mode stood at 0 flags after the lint of 19 December. `docs/method/reader-brief.md` and the note at the top of the tool are brought in line.
+- No other rule changed.

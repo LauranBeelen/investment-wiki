@@ -22,10 +22,10 @@ quotation marks and dashes are ignored. A quotation with an omission, written
 ... or […], is checked part by part.
 
 Captures with page marks are always checked. Captures with one run of numbered
-paragraphs are checked only with --paras: that check is new, and its first run
-flagged older quotations that have not yet been gone through one by one (a
-term of art in quotation marks, a figure label, a quotation inside a quotation
-and a real misquotation all look the same to it). Transcripts, and captures
+paragraphs are checked only with --paras, which the routine checks use. A term
+of art in quotation marks, a figure label, a quotation inside a quotation and
+a real misquotation all look the same to it; the flags of its first run were
+gone through one by one in December 2026. Transcripts, and captures
 made of several numbered parts, are not checked by this tool.
 
 Exit status is 1 if a quotation is not found.
