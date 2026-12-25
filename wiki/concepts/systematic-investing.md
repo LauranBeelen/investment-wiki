@@ -67,9 +67,9 @@ Both tier 3, talks of 2015 and 2017 with automatic captions; each presents his o
 ## Criticisms and limits
 
 - **Every source sells what it describes.** BlackRock gives money raised and no performance. Alvarez sells signals, gives a few figures from memory, and withholds every rule. Faber and Greenblatt sell funds built on the rules they describe.
-- **Nothing here can be reproduced.** No source on this page states a strategy exactly together with its results. The only result tables in the wiki are Grimes's tests of chart tools, on [[moving-averages]] and [[fibonacci-levels]].
+- **Little here can be reproduced.** No source on this page states a strategy exactly together with its results; the factor and trend papers on [[factor-premia]] and [[trend-following-and-breakouts]] do, on public data in the first case. The only result tables in the wiki are Grimes's tests of chart tools, on [[moving-averages]] and [[fibonacci-levels]].
 - **The two pictures barely overlap.** The letter is about models that weigh thousands of securities for institutions. Alvarez describes a handful of price-based rules on US stocks in a personal account. Neither says anything about the other.
-- **Research is thin.** One survey covers momentum, on [[market-efficiency-and-return-predictability]], and one study gives trading costs for US retail accounts from 1991 to 1996, on [[day-trading]]. Nothing has been ingested on factors or on measured returns to a trend or value rule.
+- **Research is thin.** One survey covers momentum, on [[market-efficiency-and-return-predictability]], and one study gives trading costs for US retail accounts from 1991 to 1996, on [[day-trading]]. Since 25 December 2026 the wiki holds measured returns for factors and for one trend rule, on [[factor-premia]] and [[trend-following-and-breakouts]]: all before or with assumed costs, and all from one asset manager's researchers.
 - **Little on Switzerland**: which markets and products a Swiss resident can trade this way is open. How frequent trading is looked at for federal tax is on [[professional-securities-trading-switzerland]]: a systematic approach is a lesser sign there, and turnover, holding period and borrowing weigh most ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], paras. 24–28 and 38).
 
 ## Gaps

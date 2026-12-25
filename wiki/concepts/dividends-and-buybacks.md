@@ -9,7 +9,7 @@ updated: 2026-12-25
 
 # Dividends and buybacks
 
-The two ways a company hands money to its shareholders: a dividend is cash paid on every share, and a buyback is the company buying its own shares, which leaves fewer shares to own the same business. The wiki holds one investor's framework, written across four of his shareholder letters, and one university lecture. It holds no data on what either has earned investors, and the tax statements in both are American.
+The two ways a company hands money to its shareholders: a dividend is cash paid on every share, and a buyback is the company buying its own shares, which leaves fewer shares to own the same business. The wiki holds one investor's framework, written across five of his shareholder letters, and one university lecture. It holds no data on what either has earned investors, and the tax statements in both are American.
 
 ## How it works
 
@@ -36,6 +36,7 @@ No source in the wiki measures returns. What follows is Buffett's reasoning abou
 - The other side of the test: "Value is destroyed when purchases are made above intrinsic value." ([[berkshire-letter-2012|Buffett letter 2012]], p. 19).
 - Berkshire's own ceiling was 110% of book value from September 2011 ([[berkshire-letter-2011|Buffett letter 2011]], p. 5) and 120% from December 2012, a year in which it spent $1.3 billion on its shares ([[berkshire-letter-2012|Buffett letter 2012]], pp. 2 and 18). By the letter for 2018 it expected to be "a significant repurchaser of its shares", at prices above book value and below his estimate of intrinsic value ([[berkshire-letter-2018|Buffett letter 2018]], pp. 2 and 6).
 - **The latest fact.** "There were no share repurchases in 2025." ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 81), a year in which the share trailed the index. The report for 2025 also confirms the single dividend: "Berkshire has not declared a cash dividend since 1967." ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 58).
+- **Stated again in February 2024.** Repurchases "should be price-dependent" ([[berkshire-letter-2023|Buffett letter 2023]], p. 8), and Berkshire calls its own "100% discretionary" ([[berkshire-letter-2023|Buffett letter 2023]], p. 7). The letter gives no amount and no ceiling in terms of book value.
 
 ### Selling shares instead of receiving a dividend
 

@@ -78,6 +78,7 @@ Jeremy Grantham extends the argument to professionals. "The stock market hinges 
 - A second named study, also second-hand. Malkiel cites the firm DALBAR: from 1988 to 2007 the market returned 11.6% a year and "the average investor got only 4½%" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 08:53–09:29). He notes that the period ends at a market top. The study has not been read here, and how it computes the investor's return is not explained in the talk. Tier 3.
 
 - A third, with the study unnamed. Joel Greenblatt: the best US mutual fund of 2000 to 2010 was up 18% a year, and its average investor, weighted by when the money was in the fund, "managed to lose 11% a year" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 18:23–18:54). He names neither the fund nor the study. Tier 3.
+- **Chasing past returns, measured in flows.** Across actively managed US equity funds from 1996 to 2011, money followed past performance, and it followed returns that came from a fund's style about as readily as returns from skill ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 26). In three tests the authors find that "the less sophisticated investors respond more to a fund's alpha" without separating it from style ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 37). The study shows where money went and not what those investors earned, so the claim that fund investors earn less than their funds stays without a first-hand source here.
 
 ### What trading cost households at one broker
 
@@ -248,6 +249,31 @@ A second paper splits the same broker's households by the gender of the person w
 - **What people expected.** In Gallup surveys from June 1998 to January 2000 men expected to beat the market by 2.8% and women by 2.1% ([[barber-odean-boys-will-be-boys-2001|Barber and Odean 2001]], p. 6).
 
 The paper reads the difference as overconfidence. It does not measure overconfidence: gender stands in for it, and who in a household placed the trades is not observed (this page's reading; see the limits on the source page).
+
+### A lecturer's retelling: Shiller in 2011
+
+A Yale lecture of February 2011 (tier 3). Every study in it is retold from memory without title or sample, and his only data are shows of hands, so it is a pointer to studies and not a second voice for the entries above.
+
+- **Overconfidence, in the room.** In a quiz the students' 90% ranges held the true answer far less often than nine times in ten, by a show of hands judged by eye ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 48:10–49:47).
+- **Small losses weigh too much.** Retelling prospect theory, he says the kink at the reference point leaves people "spooked and deterred by small losses, and less encouraged by small gains" ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 26:03). His inference: "Insurance should be concentrated on the really big things, like life insurance." ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 26:37).
+- **Fund investors who did not know.** He retells a study in which investors who stayed in badly performing mutual funds "didn't even know how badly the fund has done" ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 1:00:23).
+- **Advisers.** He retells a study with actors as clients: told that nearly all savings were in the employer's shares, "only 40% of the financial advisors" advised getting out ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 1:04:07). The study is not named and the figure is unchecked.
+- **Can it be unlearned?** He thinks so: "It's not like Kahneman and Tversky are representing immutable errors." ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 32:56). Kahneman's own account above is less hopeful.
+
+> [!warning] Conflict
+> On overconfidence Shiller tells his class: "There's no important sex difference here." ([[yale-shiller-behavioral-finance-2011|Shiller behavioural finance lecture 2011]], 51:23). The study of one broker's households found men turning over about 77% of their portfolio a year against 53% for women, and losing more to trading ([[barber-odean-boys-will-be-boys-2001|Barber and Odean 2001]], p. 15). The study is the stronger source: tier 2, measured on trades, against a remark in a lecture. The two may not be about the same thing, since his remark concerns a classroom quiz and the study concerns trading.
+
+### Buying back, averaging down and investment clubs
+
+Two more papers from the group behind the household studies above (tier 2). Both use the same discount-broker records, the first with a second broker's, so they deepen that voice and do not add an independent one.
+
+- **Buying back what was sold at a gain.** In taxable accounts, shares sold at a gain were bought back at 2.28 times the rate of shares sold at a loss at a US discount broker from 1992 to 1996, and 1.36 times at a US retail broker from 1998 to June 1999 ([[strahilevitz-odean-barber-once-burned-twice-shy-2011|Strahilevitz, Odean and Barber 2011]], pp. 6–8). Shares that had risen since the sale were bought back at about half the rate of shares that had fallen ([[strahilevitz-odean-barber-once-burned-twice-shy-2011|Strahilevitz, Odean and Barber 2011]], pp. 8–9).
+- **Averaging down.** On days when they bought, investors at the discount broker added to 8.28% of the shares they held at a loss against 5.55% of those held at a gain, 1991 to 1996 ([[strahilevitz-odean-barber-once-burned-twice-shy-2011|Strahilevitz, Odean and Barber 2011]], p. 15).
+- **New shares are chased.** For shares not owned in the past year the same investors bought after rises: "In general, investors chase performance rather than bet on mean reversion." ([[strahilevitz-odean-barber-once-burned-twice-shy-2011|Strahilevitz, Odean and Barber 2011]], p. 16).
+- **Did it cost them?** The paper tests returns for one case only, shares sold at a gain and bought back cheaper, and finds a shortfall of about seven points a year on one model and none that can be told from zero on another, before costs ([[strahilevitz-odean-barber-once-burned-twice-shy-2011|Strahilevitz, Odean and Barber 2011]], p. 14). The authors propose regret and pride as the cause and do not show it.
+- **Clubs did no better than individuals.** From February 1991 to January 1997 the average of 166 US investment clubs earned 17.0% a year before costs and 14.1% after, against 17.8% for an index fund of large US companies and 16.4% after costs for the same broker's average individual ([[barber-odean-too-many-cooks-2000|Barber and Odean 2000 (clubs)]], p. 5). After costs 39.8% of the clubs beat the index, against the 60% that a survey by the clubs' association had claimed ([[barber-odean-too-many-cooks-2000|Barber and Odean 2000 (clubs)]], p. 7). The average club turned over more than 65% of its portfolio a year, and a round trip cost about 7% in commission and 1% in spread ([[barber-odean-too-many-cooks-2000|Barber and Odean 2000 (clubs)]], pp. 2–3).
+
+Adding to one falling share is not the regular investing described on [[dollar-cost-averaging]]. The clubs' commissions are those of a 1990s US broker and far above today's; the 166 accounts are a small sample, and the article does not say it was refereed.
 
 ## Criticisms and limits
 

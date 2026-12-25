@@ -75,6 +75,16 @@ Barber, Odean and Zheng studied US equity mutual funds from 1970 to 1999 and the
 - Tilbury says that in an equal-weighted S&P 500 fund the ten largest stocks are about 2% of the fund instead of 40% ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 04:06). Tilbury rejects it as a full answer. It sells part of a company as it rises and buys companies that have not risen, and it trades more, which costs more ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 04:38–05:08). He "wouldn't expect it to perform anywhere near as well" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:08:51). He gives no cost figure and no comparison of returns.
 - **The "passive feedback loop".** Tilbury says larger companies attract more passive money, which raises their prices and their index weight, which attracts more passive money ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 03:06–03:36). He offers no evidence, and no other source in the wiki makes the claim. See [[market-bubbles]] for the wider valuation debate.
 
+### What fund buyers respond to: a study of which returns they reward
+
+Barber, Huang and Odean studied flows into actively managed US equity funds from 1996 to 2011 (tier 2, published 2016; index funds are excluded from the sample).
+
+- **Buyers adjust for the market and little else.** A simple market-adjusted measure, alpha under the capital asset pricing model, predicted monthly flows best: one point more went with 0.474 points more new money, against 0.221 for the return above the market ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 22).
+- **Style returns are rewarded as if they were skill.** Return that came from a fund's exposure to the market drew 29% as much new money as its alpha, return related to small companies 86%, to cheap companies 75%, and to momentum about as much as alpha ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 26). The authors conclude that fund buyers "behave as if they are concerned about market risk, but are largely unaware of other factors that drive equity returns" ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 40).
+- **The funds themselves.** The sample's mean alpha against seven factors was −2.3 basis points a month, about −0.28% a year ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 17).
+
+The study measures where money went and never what it earned afterwards. Its bearing here is that a low-cost fund tilted to small or cheap companies would deliver the returns that buyers were paying active managers for (this page's reading).
+
 ## Evidence
 
 ### The case against picking stocks
@@ -132,7 +142,7 @@ That most private investors are best served by low-cost index funds is widely he
 What a check against the strongest sources found:
 
 - Sharpe's arithmetic is logic and holds: the average actively managed dollar trails after costs. It does not say that every index fund is cheap or well built, or that no manager wins.
-- The fund studies are in the wiki only at second hand, through the Nobel committee's paper, Fama's lecture and the survey. None has been read here. The study by Fama and French of 2010 is the one to get.
+- The fund studies are in the wiki only at second hand, through the Nobel committee's paper, Fama's lecture and the survey. One study of fund flows read here reports its sample's mean alpha at first hand, slightly negative for 1996 to 2011 ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 17). No study of fund performance has been read. The study by Fama and French of 2010 is the one to get.
 - One measured case, Buffett's ten-year bet, and one measured group, the households at a US broker.
 - The same voices disagree at the edges: on institutions with their own staff (the conflict above), and on whether prices are right, which Marks, Lo and Thaler doubt while giving the same advice.
 - Every source above tier 4 in this list is American. None tests the advice for a Swiss resident, for whom the fund's country, withholding tax and the securities transfer duty change the costs; see [[withholding-tax]] and [[swiss-securities-transfer-duty]].

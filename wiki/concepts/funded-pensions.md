@@ -55,9 +55,30 @@ Franco Modigliani's prize lecture of 1985 (tier 2 for his account of his own the
 > [!warning] Conflict
 > Modigliani denies that households are short-sighted savers: "such myopia is not supported empirically" ([[modigliani-nobel-lecture-1985|Modigliani lecture 1985]], p. 12). The research surveyed by the Nobel committee in 2017 rests on the opposite view, that people plan to save and then do not, and reports that compulsory and automatic plans raise total saving ([[nobel-2017-thaler-background|Nobel committee 2017]], pp. 15 and 17). Both are tier 2. The later research is the stronger source on this point: it reports tests on data from after 1985, while the lecture is a review by the author of the theory under dispute.
 
+## United States: company pensions, as a lecture tells it
+
+From a Yale lecture of April 2011 (tier 3; American law told from memory, with several names and dates inexact by the reader's check).
+
+- **Two kinds of promise.** In a defined benefit plan the employer promises the pension and bears the investment risk. By contrast, "a defined contribution pension plan doesn't promise what you'll get in retirement" ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 54:37), and the employee chooses the investments and bears the result.
+- **A public insurer for the first kind.** Under the US act of 1974 a government body backs defined benefit plans: if the employer fails, "the PBGC will come in and replace the lost income" ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 51:27).
+- **Why some do not join.** Shiller puts it down to people not thinking ahead, which sides with the behavioural account above and against the pure life-cycle model below; he gives a share of non-joiners without a source.
+
+Nothing here is Swiss. Which kind a Swiss pension fund is, and who insures it, is a question for the occupational pensions act.
+
 ## Switzerland
 
 The letter does not mention the Swiss pension system. Whether a Swiss resident can use the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) is in no source; see the gaps on [[tax-advantaged-accounts]]. The Federal Act on Direct Federal Tax, in its version of 2 September 2026, has the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). Two ordinances, read on 25 December 2026, fill part of the rest. For the second pillar, the ordinance on occupational pensions sets what a pension fund may invest in; see [[asset-allocation]]. Only funds that insure nothing but salary parts above one and a half times the upper limit amount may let members choose among investment strategies, at most ten ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 35–36), and the result of a chosen strategy is credited to those who chose it ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 39). For a salary above 22,680 francs from one employer at least 3,780 francs must be insured, amounts in force since 1 January 2025 ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 76 and 85). A plan may let members retire at 58 at the earliest ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 51). For the third pillar see [[swiss-pillar-3a]]. What the first and second pillars pay, how they are funded, and the acts above the two ordinances are in no source. See [[tax-advantaged-accounts]].
+
+**The occupational pensions act (*BVG*), read in part on 25 December 2026, in its version of 1 January 2025** (tier 1; a version dated 1 January 2027 is listed and unread). It sets minimums, and a pension fund may go beyond most of them.
+
+- **Who is insured.** Employees past their 17th year who earn more than 22,680 francs a year from one employer ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 15).
+- **On what salary.** The coordinated salary is the part of the yearly salary from 26,460 up to and including 90,720 francs ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 39 and 42). The insurable salary overall is limited to ten times the upper amount ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 750).
+- **Who pays.** The employer contributes at least as much as all its employees together ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 652).
+- **From savings to pension.** The minimum conversion rate is 6.8 per cent at the reference age of 65 ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 92): each 100,000 francs of minimum old-age assets gives a pension of 6,800 francs a year (this page's arithmetic). Benefits can be drawn from the completed 63rd year and deferred until the 70th ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 79).
+- **Pension or capital.** There is a right to a quarter of the old-age assets as a lump sum, and a fund's rules may allow a lump sum in place of the whole pension ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 271 and 273).
+- **If the fund fails.** The Security Fund covers benefits above the statutory ones only up to a salary of one and a half times the upper limit amount ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 503).
+
+Left to the Federal Council and not in the act: the minimum interest rate and the pillar 3a deduction. Not read: the vested benefits act, which governs what happens to the money when a job ends.
 
 ## Criticisms and limits
 

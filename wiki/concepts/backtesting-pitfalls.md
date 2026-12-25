@@ -176,6 +176,8 @@ For this project (this page's reading): a strategy page with status `backtested`
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
 
+- **A worked case of the checks.** A simulation of a trend rule over 1880 to 2016 shows what three of them do to a result: assumed costs take 7 of 18 points of yearly return, a fee takes almost 4 more, and trading one month late cuts the fastest signal's Sharpe ratio by two thirds ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], pp. 4–5). The authors extend the test to decades and markets that the rule was not built on, and still say the early history could not have been traded as described ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 14).
+
 ## Criticisms and limits
 
 - **He sells the remedy.** Alvarez is paid to verify and test strategies, so advice to have strategies independently verified is also advice to hire someone like him.

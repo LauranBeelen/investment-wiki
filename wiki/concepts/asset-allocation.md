@@ -151,7 +151,7 @@ Tier 1 for what the rules say. They are limits for institutions with pensions to
 
 ## Evidence
 
-No source shows the worst fall of any mix it proposes, and only one shows a return: Malkiel's figure for a 60/40 mix from 1996 to 2009, under Rebalancing below. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
+None of the creators shows the worst fall of the mix they propose. A simulation by an asset manager's researchers puts the worst drawdown of a US mix of 60% shares and 40% bonds between 1880 and 2016 at 62.3% ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 8). Only one source shows a return: Malkiel's figure for a 60/40 mix from 1996 to 2009, under Rebalancing below. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
 
 ## Criticisms and limits
 

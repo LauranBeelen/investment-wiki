@@ -22,6 +22,8 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 - A firm that fights a bubble loses business. The timing is so uncertain that the market keeps rising for longer than clients will wait (11:23).
 - Managers are not fired for doing badly in a bear market, when "everyone freezes". They are fired "instantly" for lagging in a bull market (16:03).
 - His own firm warned in 1998–99, was two and a quarter years early, and lost half its "book of business" in that time (15:33).
+- **A legal cause of following the crowd.** Shiller on the rule that a trustee must invest as a prudent person would: "you don't do what you think is smart, you do what you think other people think is smart" ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 21:51). He says fear of that rule kept US university endowments in government bonds for much of the twentieth century ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 22:23), and counts the freer reading of prudence that followed among the causes of the bubble before 2008, without evidence ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 23:23). Tier 3, a lecture told from memory.
+- **Who may call themselves an adviser.** In the United States of 2011 advisers were licensed, but "if you call yourself a financial planner, you don't have to go through this licensing" ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 30:59). The lecture's one price: advisers in one US association typically charged $75 to $300 an hour in April 2011 ([[yale-shiller-professional-money-managers-2011|Shiller money managers lecture 2011]], 29:56–30:28). The lecture has nothing on managers' pay or on fund fees.
 
 ### Benchmark hugging
 
@@ -68,6 +70,7 @@ Sharpe told a fable of the same kind 29 years earlier. Money managers with nothi
 - The authors suggest that fund managers "have figured out that investors are sensitive to load fees but less so to operating expenses" ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 24).
 - In the fund supermarkets of the 1990s, where a broker sold other firms' funds without a commission, the fund companies paid the broker ([[barber-odean-zheng-out-of-sight-fund-expenses-2005|Barber, Odean and Zheng 2005]], p. 16). That is about funds and not about shares.
 - Tier 2, US funds to 1999. The marketing fee stands in for advertising, which the study did not measure directly. See [[index-funds]].
+- **The sales channel.** Flows into US funds sold through brokers, 1996 to 2011, responded more than flows into funds sold directly to every style-related return except momentum ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 34).
 
 ### Creators: sponsors, affiliate links and their own products
 
@@ -178,7 +181,7 @@ He also recalls what a trade cost a customer when he began: $50 a contract for a
 - Grantham's evidence is one anecdote told from memory, and it flatters the teller. The event is not clearly named. The captions also have him say that "the governments of the world" never warned anyone, which may be a transcription error ([[doac-grantham-bubble-warning|Grantham 2026]], 10:52).
 - Grantham has incentives of his own. The clip is sold on his reputation for calling bubbles, and his firm manages money. The clip does not say what the firm sells today, so the link between his advice and his business cannot be judged from it.
 - The host suggests that managers invest their own money differently from what they tell clients ([[doac-grantham-bubble-warning|Grantham 2026]], 11:55–12:26). That is his speculation. Grantham does not confirm it.
-- Apart from the fund study above, no source measures any of this. There are no figures on how often advisers' forecasts are optimistic, on what warning early costs a firm, or on what a sponsor pays a creator. Tilbury's description does not say whether he is paid for each sign-up.
+- Apart from the two fund studies above, no source measures any of this. There are no figures on how often advisers' forecasts are optimistic, on what warning early costs a firm, or on what a sponsor pays a creator. Tilbury's description does not say whether he is paid for each sign-up.
 - The sources are American and British. None describes how banks, advisers or fund sellers are in fact paid in Switzerland. The Swiss Financial Services Act gives the legal condition only: a provider may keep payments from third parties if the client was expressly told beforehand and waived them, and otherwise passes them on in full ([[swiss-financial-services-act-2026|FIDLEG]], para. 91). See [[swiss-financial-services-rules]].
 
 ## Synthesis

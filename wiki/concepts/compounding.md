@@ -19,6 +19,7 @@ Compounding is growth on growth: the return earned in one period is added to the
 - **Time is the main input.** In the examples, starting ten years earlier outweighs paying in more ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 02:36–04:09). Shah's phrase is "time matters more than timing" ([[nischa-what-id-buy-2026|Shah Jul 2026]], 03:37).
 - **It is slow at first.** [[mark-tilbury|Tilbury]] says the first 10 to 20 years feel painfully slow, and that this is when most people give up ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 03:37). Shah says compounding makes people rich but "it will take 25-30 years" ([[doac-nischa-shah-interview|Shah interview 2025]], 28:48–30:20). Hormozi calls investing "by far the slowest" of his four routes to wealth ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 14:27).
 - **Doubling time.** At 10% a year money doubles in about seven years ([[hormozi-4-paths-to-wealth|Hormozi 2026]], 18:10).
+- **How often interest is added.** A yearly rate can be compounded yearly, half-yearly or more often; in bond markets the half-year is the usual unit, because "by convention, a lot of bonds pay coupons every six months" ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 34:24).
 
 ## Evidence
 

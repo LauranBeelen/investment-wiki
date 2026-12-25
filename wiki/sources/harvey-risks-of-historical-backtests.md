@@ -266,5 +266,5 @@ Where the figures stand:
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[market-efficiency-and-return-predictability]], [[strategy-decay]], [[systematic-investing]]
+- Concepts: [[backtesting-pitfalls]], [[factor-premia]], [[market-efficiency-and-return-predictability]], [[strategy-decay]], [[systematic-investing]]
 - Not yet on any page: filed in the batch of 2026-12-25.

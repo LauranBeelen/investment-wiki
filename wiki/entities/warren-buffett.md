@@ -14,7 +14,7 @@ updated: 2026-12-25
 
 ## What it is
 
-An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] as chief executive until the end of 2025 and, aged 95, remains its chairman; Greg Abel became chief executive on 1 January 2026 ([[berkshire-annual-report-2025|Berkshire annual report 2025]], pp. 51 and 58). His last letter as chief executive is the one for 2024, dated 22 February 2025. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: seventeen letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
+An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] as chief executive until the end of 2025 and, aged 95, remains its chairman; Greg Abel became chief executive on 1 January 2026 ([[berkshire-annual-report-2025|Berkshire annual report 2025]], pp. 51 and 58). His last letter as chief executive is the one for 2024, dated 22 February 2025. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: nineteen letters to Berkshire's shareholders and the owner's manual. One practitioner article analyses his record from outside; see [[berkshire-hathaway]]. Everything else here is other people quoting him, clipping him or writing in his name.
 
 ## Key facts
 
@@ -78,7 +78,7 @@ These remarks are about US corporate tax, not personal tax.
 
 ### In his shareholder letters
 
-Seventeen of Berkshire's yearly letters are read, for 1984, 1987, 1988, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2012, 2013, 2014, 2016, 2017, 2018 and 2024, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
+Nineteen of Berkshire's yearly letters are read, for 1984, 1987, 1988, 1992, 1993, 1996, 2000, 2002, 2005, 2008, 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2023 and 2024, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
 
 - **On index funds.** For the investor who is not a professional he recommends a low-cost [[s-and-p-500|S&P 500 index]] fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
 - **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
@@ -103,6 +103,10 @@ Each letter also promotes Berkshire, whose shares he owns. On index funds he arg
 - **Keeping or paying out earnings.** The test of one dollar of market value for each dollar retained is set out in the letter for 1984. See [[dividends-and-buybacks]].
 - **Mistakes.** "The cardinal sin is delaying the correction of mistakes"; of buying Berkshire itself he writes that it "was a mistake – my mistake" ([[berkshire-letter-2024|Buffett letter 2024]], pp. 1 and 5).
 - **Not timing.** "The risks of being out of the game are huge compared to the risks of being in it." ([[berkshire-letter-2012|Buffett letter 2012]], p. 5). See [[time-in-the-market]].
+- **Where the wonderful-business line comes from.** In February 2024 he wrote that Munger told him in 1965 to buy "wonderful businesses purchased at fair prices", since Graham's method "works but only when practiced at small scale" ([[berkshire-letter-2023|Buffett letter 2023]], p. 1).
+- **On size and what is left.** With net worth of $561 billion at the end of 2023: "we have no possibility of eye-popping performance" ([[berkshire-letter-2023|Buffett letter 2023]], p. 5).
+- **On markets today.** "markets now exhibit far more casino-like behavior than they did when I was young", and panics "will happen" ([[berkshire-letter-2023|Buffett letter 2023]], p. 6).
+- **On speculation, February 2001.** He defined it as a focus "on what the next fellow will pay for it" ([[berkshire-letter-2000|Buffett letter 2000]], p. 13), and called it "both deceptive and dangerous for CEOs to predict growth rates for their companies" ([[berkshire-letter-2000|Buffett letter 2000]], p. 17).
 
 ### How he is used in other sources
 

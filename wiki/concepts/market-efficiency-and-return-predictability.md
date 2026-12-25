@@ -22,6 +22,9 @@ The survey sorts the evidence by horizon and by what is being compared.
 
 ## Evidence
 
+> [!warning] Conflict
+> Two statements above are contradicted by figures in later articles. The survey says the size premium has largely disappeared in more recent data; an article of 2014 computes 3.3% a year for US shares from 1991 to 2013, with a Sharpe ratio of 0.29 ([[asness-frazzini-israel-moskowitz-fact-fiction-momentum-2014|Asness et al. 2014]], p. 3). Fama says the value pattern was found in data back to 1927 with similar results; an article of 2015 computes 1.3% a year for the US value factor from 1926 to 1962, with a t-statistic of 0.63 ([[asness-frazzini-israel-moskowitz-fact-fiction-value-2015|Asness et al. 2015]], p. 13). On the numbers the articles are the stronger sources, since they print them and the survey and the lecture do not. Their authors are principals of a firm that sells factor funds, though the weak early value result cuts against their interest. The statements may also differ in what they measure: a premium can be positive and still too uncertain to tell from zero.
+
 ### Short horizons
 
 - Short-horizon stock returns are slightly predictable, but "hardly any unexploited trading profits remain, once transaction costs are taken into account" ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], p. 16).
@@ -128,6 +131,18 @@ Shiller teaches the hypothesis as "you cannot beat the market, because the marke
 - **Investors expected the opposite.** Surveyed investors expected high returns when the ratio was high ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], para. 23). That fits poorly with the reading that a high price reflects a low return knowingly accepted, and well with extrapolation; the letter is one side of the dispute and both readings remain open.
 - **A third reading: luck.** Harvey adds that many published patterns are neither risk nor mispricing but chance findings among many tests; on his raised hurdle the long-standing, very significant factors hold up and newer ones mostly do not ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 1:09:07–1:09:39). See [[backtesting-pitfalls]].
 - **Indexing needs the others.** Sharpe, arguing for index funds, grants that not everyone can index: active managers' research keeps prices near value and lets indexed investors "catch a free ride without paying the costs" ([[sharpe-indexed-investing-prosaic-way|Sharpe indexed investing talk]], para. 50).
+- **Which risks fund buyers act on.** Buyers of US funds, 1996 to 2011, adjusted past returns for market risk and for little else ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 40). The authors say this shows what investors attend to and not which risks are priced ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], pp. 7–8).
+
+### Four famous records set against factors
+
+A practitioner article by three AQR employees (tier 3) regresses four well-known records on factor portfolios.
+
+- **Berkshire Hathaway, 1977 to May 2016:** market, quality, low-risk and value exposure account for all but 3.6 points of 17.6 a year above cash, and the rest has a t-statistic of 1.03 ([[brooks-tsuji-villalon-superstar-investors-2019|Brooks, Tsuji and Villalon 2019]], p. 5).
+- **Magellan under Peter Lynch, May 1977 to May 1990:** 20.8% a year above cash before fees, of which seven factors left 8.3 points unexplained, with a t-statistic of 4.53 ([[brooks-tsuji-villalon-superstar-investors-2019|Brooks, Tsuji and Villalon 2019]], p. 9).
+- **The Quantum Fund, March 1985 to May 2004:** 20.2% a year above cash after fees; the regression assigns 10.6 points to a trend factor across asset classes and leaves −2.5 points ([[brooks-tsuji-villalon-superstar-investors-2019|Brooks, Tsuji and Villalon 2019]], p. 7).
+- **PIMCO's Total Return Fund, January 1994 to September 2014:** before fees, four bond factors account for all but 0.3 points of 4.3% a year above cash ([[brooks-tsuji-villalon-superstar-investors-2019|Brooks, Tsuji and Villalon 2019]], p. 6).
+
+The article reads this as support for factor investing, which its authors' firm sells. Its own caveat is that it "picks four managers, out of thousands, who happened to do very, very well" ([[brooks-tsuji-villalon-superstar-investors-2019|Brooks, Tsuji and Villalon 2019]], p. 4). One of the four keeps a large unexplained return, before fees. The factors are measured before costs and several were defined decades after the records began, so the exercise cannot show that the managers had no skill; see [[berkshire-hathaway]].
 
 ## Criticisms and limits
 
@@ -150,7 +165,7 @@ What it changes on other pages:
 
 ## Synthesis
 
-The survey draws a line the creator videos do not. Over days and weeks, prices are close enough to unpredictable that costs eat what is left, which fits what the wiki's one set of published chart tests found ([[moving-averages]]) and what the studies of day traders found ([[day-trading]]). Over years, valuation tells something about returns, and across shares cheapness and recent strength have paid, which gives the value investor and the trend follower each a foothold. Neither foothold comes with a number here, and both readings of it, risk and mispricing, remain open. Rests on [[nobel-2013-understanding-asset-prices|Nobel committee 2013]] for the research, with the Fama and Shiller lectures and [[nobel-2017-thaler-background|Nobel committee 2017]] beside it, all of them survey or argument, and on [[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]] for the arithmetic.
+The survey draws a line the creator videos do not. Over days and weeks, prices are close enough to unpredictable that costs eat what is left, which fits what the wiki's one set of published chart tests found ([[moving-averages]]) and what the studies of day traders found ([[day-trading]]). Over years, valuation tells something about returns, and across shares cheapness and recent strength have paid, which gives the value investor and the trend follower each a foothold. Sizes for both are now on [[factor-premia]] and [[trend-following-and-breakouts]], before costs and from authors who sell the strategies; both readings of it, risk and mispricing, remain open. Rests on [[nobel-2013-understanding-asset-prices|Nobel committee 2013]] for the research, with the Fama and Shiller lectures and [[nobel-2017-thaler-background|Nobel committee 2017]] beside it, all of them survey or argument, and on [[sharpe-arithmetic-of-active-management-1991|Sharpe 1991]] for the arithmetic.
 
 ## Gaps
 

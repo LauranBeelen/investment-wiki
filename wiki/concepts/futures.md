@@ -28,7 +28,7 @@ A forward is an agreement between two parties to trade something at a set price 
 
 ## Evidence
 
-None measured. The lecture's prices for rice, wheat and oil were read aloud from charts that are not captured. The wiki has no source on what private investors who trade futures have earned; the studies of day traders on [[day-trading]] cover shares.
+One simulation measures a strategy that uses them: a trend rule across up to 67 futures and forward markets from 1880 to 2016, on [[trend-following-and-breakouts]]. Its appendix says that returns built from spot prices, without the cost of holding and rolling the contract, are "not implementable", and its cost estimate leaves the roll out ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 14). The lecture's prices for rice, wheat and oil were read aloud from charts that are not captured. The wiki has no source on what private investors who trade futures have earned; the studies of day traders on [[day-trading]] cover shares.
 
 ## Criticisms and limits
 

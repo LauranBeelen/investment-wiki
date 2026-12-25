@@ -23,7 +23,16 @@ The Swiss form of tax-favoured private retirement saving: contributions are dedu
 
 ## The ceiling in francs
 
-The ordinance gives percentages of an amount set elsewhere. The occupational pensions ordinance lists its limit amounts, in force since 1 January 2025, as 22,680, 3,780, 26,460 and 90,720 francs ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 76 and 85), without labelling which is the upper limit amount. If it is 90,720 francs, the ceilings are 7,257.60 francs for a person with a pension fund and 36,288 francs for a person without one (this page's arithmetic on this page's reading). The tax administration publishes the amounts each year; that publication is not yet captured, so the figures stay a reading until it is.
+The ordinance gives percentages of an amount set elsewhere. The occupational pensions ordinance lists its limit amounts, in force since 1 January 2025, as 22,680, 3,780, 26,460 and 90,720 francs ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 76 and 85), without labelling which is the upper limit amount. The act settles it: the coordinated salary runs from 26,460 up to and including 90,720 francs, in force since 1 January 2025, and other articles call the top of that range the upper limit amount ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 39, 42 and 750). Eight and forty per cent of 90,720 francs are 7,257.60 and 36,288 francs (this page's arithmetic).
+
+The tax administration's own notices confirm the result. Its notice of 17 November 2025 says the deduction stays unchanged for tax year 2026 and that the maximum deductions are also the limits for paying in ([[estv-pillar-3a-maximum-deductions-2026-2027|ESTV pillar 3a notices]], para. 10). Its notice of 5 October 2026 gives the amounts: "Der maximal erlaubte Steuerabzug im Rahmen der gebundenen Selbstvorsorge (Säule 3a) beträgt neu 7373 Franken (heute 7258 Franken)" (in English: the maximum permitted tax deduction within tied self-provision (pillar 3a) is now 7,373 francs (today 7,258 francs)) for people who have a second pillar, and 36,864 francs, today 36,288, for people without one, from 1 January 2027 ([[estv-pillar-3a-maximum-deductions-2026-2027|ESTV pillar 3a notices]], para. 21).
+
+| Tax year | With a pension fund | Without one | Source |
+|---|---|---|---|
+| 2026 | 7,258 francs | 36,288 francs | [[estv-pillar-3a-maximum-deductions-2026-2027\|ESTV pillar 3a notices]], paras. 10 and 21 |
+| 2027 | 7,373 francs | 36,864 francs | [[estv-pillar-3a-maximum-deductions-2026-2027\|ESTV pillar 3a notices]], para. 21 |
+
+For a person without a pension fund the amount is a cap on the percentage rule above and not an allowance.
 
 ## Tax
 
@@ -35,7 +44,7 @@ The ordinance gives percentages of an amount set elsewhere. The occupational pen
 
 - **Rules, not products.** No source in the wiki covers the fees, the funds on offer or the returns of any pillar 3a foundation or insurer.
 - **One version.** The ordinance as of 1 January 2025; a version dated 1 June 2027 is listed by the official site and was not read.
-- **What sits in other laws.** The upper limit amount, the reference age in years and the cash-payment cases are in the occupational pensions act and the vested benefits act, neither of which is read.
+- **What sits in other laws.** The occupational pensions act is now read in part: it gives the upper limit amount, names 65 as the reference age where it sets the conversion rate, and leaves the deduction for tied self-provision to the Federal Council with the cantons ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 42, 92 and 764). The cash-payment cases are in the vested benefits act, which is not read.
 - **Tax at payout by canton** depends on the canton's own tariff, which no source here gives.
 
 ## In practice

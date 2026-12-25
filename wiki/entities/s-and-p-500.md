@@ -27,6 +27,7 @@ Long-run returns, each as reported by one source for one period:
 | Two decades to 31 December 2025 | $1 grew to more than $8 | Not stated whether dividends are included | [[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1, citing BlackRock and Bloomberg |
 | 1989 Q1 to 2025 Q3 | $1,000 grew to just over $18,000 | After inflation, dividends reinvested | [[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 2 |
 | 1999 to 31 December 2025 | 9% a year | Total return, starting at BlackRock's IPO | [[fink-2026-chairmans-letter\|Fink 2026]], p. 16, citing S&P Global |
+| 2000, and 1965 to 2000 | Down 9.1% in 2000 with dividends; 11.8% a year over 1965 to 2000 | Performance table in Buffett's letter for 2000 | [[berkshire-letter-2000\|Buffett letter 2000]], p. 1 |
 | 1965 to 2013 | 9.8% a year | With dividends, before inflation | [[berkshire-letter-2013\|Buffett letter 2013]], p. 1 |
 | 1965 to 2014 | 9.9% a year, against 21.6% a year for Berkshire Hathaway's share | With dividends, before inflation | [[berkshire-letter-2014\|Buffett letter 2014]], p. 1 |
 | 1964 to 2014 | The index rose from 84 to 2,059 | Index level, so price only | [[berkshire-letter-2014\|Buffett letter 2014]], p. 17 |
@@ -38,6 +39,7 @@ Long-run returns, each as reported by one source for one period:
 | 1965 to 2024 | 10.4% a year and 39,054% in total, with dividends. The creator's total in the row above is this figure rounded | Performance table in Buffett's letter for 2024 | [[berkshire-letter-2024\|Buffett letter 2024]], p. 15 |
 | 11 March 1942 to 31 January 2019 | 11.8% a year with dividends reinvested, before tax | One start date Buffett chose; no fees | [[berkshire-letter-2018\|Buffett letter 2018]], p. 12 |
 | 2023 and 2024 | Up 26.3% and 25.0%, with dividends | Performance table in Buffett's letter for 2024 | [[berkshire-letter-2024\|Buffett letter 2024]], p. 15 |
+| 1965 to 2023 | 10.2% a year, with dividends | Performance table in Buffett's letter for 2023 | [[berkshire-letter-2023\|Buffett letter 2023]], p. 16 |
 | 2025, and 1965 to 2025 | Up 17.9% in 2025 with dividends; 10.5% a year over 1965 to 2025 | Performance table in Berkshire's annual report for 2025 | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 24 |
 | Start of 1960 to June 2026 | $100 grew to about $71,218 | Creator-quoted. All dividends reinvested. No source | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 01:34 |
 | 1 January 1980 to 31 December 2022 | $10,000 in an S&P 500 index fund grew to $1,082,009 | Creator-quoted, attributed to Fidelity. Not stated | [[tilbury-next-recession\|Tilbury 2024]], 10:53 |

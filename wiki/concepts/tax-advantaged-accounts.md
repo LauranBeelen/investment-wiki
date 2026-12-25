@@ -121,6 +121,7 @@ The sources agree on a general shape (employer plan up to the match, then an ind
 - Official sources for every limit and rule in the table.
 - The correct names and rules of the French and Danish accounts that the captions garble.
 - The two on-screen lists of other countries' accounts, which the captures do not contain.
+- Two of the items above are now filled from the occupational pensions act, read in part: the reference age is 65 where the act sets the conversion rate ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 92), and the employer pays at least as much as all its employees together ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 652). The pillar 3a ceilings in francs for 2026 and 2027 are on [[swiss-pillar-3a]], from the tax administration's notices.
 
 ## Related
 

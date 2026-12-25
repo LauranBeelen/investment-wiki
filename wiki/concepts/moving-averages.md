@@ -4,7 +4,7 @@ title: Moving averages
 aliases: ["moving average", "200-day moving average", "50-day moving average", "simple moving average", "SMA", "death cross", "golden cross", "moving average crossover"]
 tags: [trading, technical-analysis, trend-following, backtest]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Moving averages
@@ -119,6 +119,7 @@ A moving-average rule is one of the few ideas on the wiki's trading pages that c
 - A simulated 200-day switch with costs, dividends and the return on cash.
 - Anything after 2014.
 - Whether the lower volatility above the average is stable across periods and countries. Nothing on Swiss or European indexes.
+- A trend rule on futures with stated costs is now on [[trend-following-and-breakouts]]. It tests the sign of past returns and no moving average, so the two gaps above stand.
 
 ## Related
 

@@ -42,6 +42,9 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[swiss-occupational-pensions-ordinance-bvv2-2026]]: The Swiss ordinance on occupational pensions (BVV 2) in its version of 1 August 2026, in German, read in part: what a pension fund may invest in and the ceilings by category, the choice of strategies for high salary parts, and the limit amounts in francs.
 - [[swiss-financial-services-act-2026]]: The Swiss Financial Services Act (FIDLEG) in its version of 1 October 2026, in German, read in full: client classes, execution-only service, the key information document, payments from third parties, the register for foreign advisers and the ombudsman. It does not settle whether a Swiss resident may buy US-listed funds.
 - [[swiss-tax-harmonisation-act-2025]]: The federal act that frames the cantons' taxes (StHG) in its version of 1 January 2025, in German, read in part: the taxes every canton must levy, the exemption of private gains on movable assets, wealth tax and the tax on gains from land. No rates.
+- [[swiss-financial-services-ordinance-fidlev-2022]]: The ordinance to the Financial Services Act (FIDLEV), version of 1 January 2022, in German, read in part: what an offer is, when a foreign provider is outside the act, and the one foreign document accepted in place of the Swiss key information document.
+- [[swiss-collective-investment-schemes-act-kag-2026]]: The Swiss fund act (KAG), version of 1 October 2026, in German, read in part: approval of foreign funds offered to non-qualified investors, who counts as qualified, redemption, and the penalty on the offeror.
+- [[swiss-occupational-pensions-act-bvg-2025]]: The occupational pensions act (BVG), version of 1 January 2025, in German, read in part: who is insured, the coordinated salary and its limit amounts, the conversion rate, lump sums, home withdrawals and the Security Fund.
 - [[berkshire-annual-report-2025]]: Berkshire Hathaway's annual report for 2025 with its audited accounts, read in part: Greg Abel chief executive from 1 January 2026 with Buffett as chairman, $369 billion in cash and Treasury bills, the share holdings, no buybacks in 2025. The PDF is not in Drive.
 
 ### Tier 2
@@ -49,6 +52,12 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[buffett-lecture-investor-center]]: Warren Buffett speaking to business students in the early 2000s, re-uploaded by a third party. Tier 2 for his own words. His method, his mistakes, a century of Dow history.
 - [[sharpe-arithmetic-of-active-management-1991]]: William Sharpe's short article of 1991: before costs the average actively managed dollar earns the market return, after costs less. Logic, no data.
 - [[barber-odean-trading-is-hazardous-2000]]: Barber and Odean's study of 66,465 households at a US discount broker, 1991 to 1996. The more they traded, the less they kept.
+- [[barber-odean-too-many-cooks-2000]]: Barber and Odean on 166 US investment clubs at the same broker, 1991 to 1997: after costs the average club trailed an index fund and the average individual.
+- [[strahilevitz-odean-barber-once-burned-twice-shy-2011]]: Which shares private investors buy again: those sold at a gain and those that fell since, at two US brokers in the 1990s. Regret is proposed as the cause and not shown.
+- [[barber-huang-odean-which-factors-matter-2016]]: Which past returns draw money into US active funds, 1996 to 2011: buyers adjust for the market and reward style returns as if they were skill.
+- [[hurst-ooi-pedersen-century-of-trend-following-2017]]: AQR principals simulate a trend rule across up to 67 futures markets, 1880 to 2016, with assumed costs and fees. Tier 2, narrowly; the firm runs such strategies.
+- [[asness-frazzini-israel-moskowitz-fact-fiction-momentum-2014]]: AQR principals answer ten objections to momentum with US figures for 1927 to 2013, before costs. Own calculations tier 2; the rest second-hand.
+- [[asness-frazzini-israel-moskowitz-fact-fiction-value-2015]]: The same authors on value, 1926 to 2014: strong among small US companies, weak among large ones and before 1963, better mixed with momentum.
 - [[barber-lee-liu-odean-day-trading-skill]]: Working draft on every day trader in Taiwan, 1992 to 2006: most lose after costs, fewer than 1% stay profitable.
 - [[barber-lee-liu-odean-day-traders-learn]]: Working draft on the same data, dated 2017: day traders who lose go on trading. Visibly unfinished.
 - [[jorda-rate-of-return-on-everything-2017]]: Working paper with yearly returns on shares, housing, bonds and bills for 16 countries, 1870 to 2015, Switzerland included.
@@ -90,6 +99,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[berkshire-letter-2012]]: Buffett's letter for 2012: why Berkshire pays no dividend, selling shares as the alternative, and the buyback ceiling raised to 120% of book value.
 - [[berkshire-letter-2018]]: Buffett's letter for 2018: book value dropped as his yardstick, a new accounting rule, buybacks, and an index fund held since 1942.
 - [[berkshire-letter-2024]]: Buffett's letter for 2024, dated February 2025: mistakes, Greg Abel named as the coming chief executive, the one dividend of 1967, and the performance table to 2024.
+- [[berkshire-letter-2000]]: Buffett's letter for 2000, dated February 2001: the Aesop passage on valuing any asset, speculation and bubble companies, and a mistake paid for in shares.
+- [[berkshire-letter-2023]]: Buffett's letter for 2023, dated February 2024: Munger's part in the method, why size rules out high returns, the Japanese holdings, and the performance table to 2023.
 - [[sharpe-adaptive-asset-allocation-policies-2010]]: William Sharpe's paper on allocation by fixed percentages, in a copy dated November 2009: rebalancing to fixed weights is a contrarian policy that not all investors can follow at once, and he proposes weights that move with market values.
 - [[scott-sharpe-watson-4-percent-rule-2008]]: Working draft by Scott, Sharpe and Watson on the 4% retirement spending rule: fixed spending from a volatile portfolio either fails or leaves money unspent. Figures from their own model; the authors are tied to an advisory firm.
 - [[sharpe-indexed-investing-prosaic-way]]: Sharpe's talk of May 2002: the arithmetic of active management in spoken form, with his estimates of what index funds and active funds cost.
@@ -141,6 +152,9 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[yale-shiller-efficient-markets-2011]]: Shiller's lecture on efficient markets, a half-truth in his words: random walks, chart patterns and slow reversion.
 - [[yale-shiller-corporate-stocks-2011]]: Shiller's lecture on shares: dividends, dilution and buybacks, and debt against equity.
 - [[yale-shiller-real-estate-2011]]: Shiller's lecture on property finance: how the amortising mortgage came about, REITs, and mortgage securities in the crisis of 2008.
+- [[yale-shiller-behavioral-finance-2011]]: Shiller's lecture on behavioural finance: prospect theory, overconfidence and studies of investors and advisers, all retold from memory.
+- [[yale-shiller-professional-money-managers-2011]]: Shiller's lecture on money managers: the prudent person rule, adviser licensing, the legal form of funds and US company pensions. Nothing on fees or performance.
+- [[yale-shiller-theory-of-debt-2011]]: Shiller's lecture on interest rates: where they come from, bond pricing formulas, forward rates and the expectations theory. No data.
 - [[yale-shiller-forwards-and-futures-2011]]: Shiller's lecture on forwards and futures: margin, daily settlement, contango and fair value.
 - [[yale-shiller-monetary-policy-2011]]: Shiller's lecture on central banks: how they began, how they set rates, and reserve and capital rules.
 - [[yale-shiller-exchanges-brokers-dealers-2011]]: Shiller's lecture on exchanges: brokers and dealers, order types, the order book and payment for order flow.
@@ -152,6 +166,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[aqr-understanding-the-volatility-risk-premium-2018]]: AQR's paper of May 2018 on selling index options: backtests of buying puts and of selling them hedged, 1996 to 2016. From a firm that offers the strategy.
 - [[aqr-capital-market-assumptions-2026]]: AQR's expected returns for the main asset classes over 5 to 10 years, from prices at 31 December 2025. Estimates, not results.
 - [[aqr-hold-the-dip]]: AQR's test of 196 rules for buying the S&P 500 after a fall, 1965 to 2025: on average they trailed holding the index. The note then argues for trend following, which the firm sells.
+- [[brooks-tsuji-villalon-superstar-investors-2019]]: Three AQR employees regress the records of Buffett, Lynch, Soros and Gross on factor portfolios. A practitioner article; the factors are largely the firm's own.
 
 ### Tier 4
 
@@ -220,6 +235,7 @@ None. Every captured source is filed as of 25 December 2026.
 
 - [[time-in-the-market]]: The claim that staying invested beats timing; "missing the best days"; long flat periods as the counter-evidence.
 - [[market-efficiency-and-return-predictability]]: What research finds about predicting prices: little at short horizons after costs, more at long ones, and the value, size and momentum patterns.
+- [[factor-premia]]: Sizes of the value, momentum and size premia in US shares before costs, where they sit, their crashes, and why the figures come from interested authors.
 - [[sharpe-ratio]]: Return above a benchmark against the variability of that difference: definition, how to read a figure, and what the measure misses. One source, no data.
 - [[volatility]]: How widely returns vary: why it can be forecast when direction cannot, the VIX, value at risk and the skew in option prices. One source, one index.
 - [[value-at-risk]]: One number for how much a set of positions could lose at a stated probability: how a bank computes it, what it depends on, and what one lecture leaves out.
@@ -281,7 +297,7 @@ None. Every captured source is filed as of 25 December 2026.
 
 ### People
 
-- [[warren-buffett]]: What he says in the lecture and in seventeen shareholder letters, and how other videos use his name.
+- [[warren-buffett]]: What he says in the lecture and in nineteen shareholder letters, and how other videos use his name.
 - [[jeremy-grantham]]: What the interview clip establishes about him and his 2026 position.
 - [[cathie-wood]]: Founder of ARK Invest; her stated record and conflicts.
 - [[cesar-alvarez]]: Programmer and trader who tests rule-based strategies and sells signals; what he says and how to weigh it.

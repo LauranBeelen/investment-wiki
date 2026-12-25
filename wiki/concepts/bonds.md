@@ -24,6 +24,8 @@ A bond is a loan to a government or a company that pays a fixed rate of interest
 
 - After issue a bond changes hands at a market price. Bought through a broker, it comes from one of its existing owners and no longer sells "at the original 100. It's now selling at 92 or 107" ([[doac-grantham-bubble-warning|Grantham 2026]], 05:41–06:12). The host had described this as lending the company money; Grantham corrects him.
 - Held to maturity, a Treasury repays the original investment unless the government defaults. Sold earlier, it may fetch more or less. The yield is the return at the current market price, and prices and yields generally move in opposite directions: when new bonds pay higher rates, older lower-paying ones become less attractive and their price usually falls ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 43:58–44:29).
+- **The arithmetic, from a lecture.** A bond that pays only $100 after T years costs 100 divided by (1 + r) to the power T with yearly compounding, and r is its yield to maturity ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 30:26 and 31:37). A bond that pays for ever is worth its payment divided by the interest rate ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 43:47). An ordinary bond is "a combination of an annuity and a discount bond" ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 46:01). The formulas are this page's reading of his speech, since the blackboard is not captured.
+- **Six months as the unit.** "in finance, six months is more natural. Because, by convention, a lot of bonds pay coupons every six months." ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 34:24).
 
 ### Government and corporate
 
@@ -46,9 +48,13 @@ The recording date of the Grantham clip is not given, so its yields cannot be da
 
 An asset manager's estimate as of 31 December 2025: ten-year US Treasuries yield 4.2%, to which it adds 0.6% for the gain as a bond moves down a sloping curve and from which it takes 2.4% of forecast inflation, giving 2.4% a year after inflation; US investment-grade and high-yield bonds come out at 2.8% and 2.7% ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], pp. 14–15). Estimates, not results.
 
+In spring 2011, by Shiller's round figures from memory, one-year money cost about 1% and under 1% in the United States, ten-year about 3.5% and thirty-year 4% or 5% ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 51:46 and 52:18). No instrument is named.
+
 ### The yield curve
 
 The yield curve is "the graph of interest rates across all available maturities", and a term spread is "the difference between a long-term and a short-term interest rate" ([[frbsf-bauer-mertens-yield-curve-recessions-2018|Bauer and Mertens Aug 2018]], paras. 6 and 8). The curve is inverted "when short-term interest rates are higher than long-term rates" ([[frbsf-bauer-mertens-yield-curve-recessions-2018|Bauer and Mertens Aug 2018]], para. 6). A long-term rate can be read as the short-term rates expected over the bond's life plus a term premium for holding it ([[frbsf-bauer-mertens-yield-curve-forecasts-2018|Bauer and Mertens Mar 2018]], para. 22). What an inversion has meant for the US economy is on [[yield-curve-spread]].
+
+- **Forward rates.** From the one-year and two-year yields a rate for the second year follows: 1 + f = (1 + r2)² / (1 + r1), a concept Shiller credits to Hicks in 1939 ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 49:03 and 57:47). Hicks's objection to reading them as forecasts: "the forward rates tend to be above the optimally forecasted future spot rates" ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 1:01:27). The central bank letter above estimates that premium near zero or negative for its own period; the two are about different decades.
 
 ## Evidence
 

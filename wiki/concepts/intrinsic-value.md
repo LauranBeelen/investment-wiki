@@ -36,6 +36,7 @@ The intrinsic value of a business is what all the cash it will ever pay its owne
 - The interest rate sets the exchange between now and later. At 15%, two birds must come out of the bush within five years to equal the one in the hand. At 3%, two birds in 20 years are still worth giving up the one in the hand. "It all gets back to discounting against an interest rate" ([[buffett-lecture-investor-center|Buffett lecture]], 21:57).
 - The figures fit compound discounting. At 15% a year money doubles in about five years. At 3% it takes about 23 years, so two birds after 20 years are worth slightly more than one today (the wiki's arithmetic).
 - By this example, the same future cash is worth more today when interest rates are low. He puts the Berkshire question as whether it can pay out enough, soon enough, "to make it sensible at present interest rates" ([[buffett-lecture-investor-center|Buffett lecture]], 19:51, 20:22).
+- **The same passage in writing.** In the letter for 2000, dated February 2001, he values any asset by three questions: how certain the cash is, when and how much, and the risk-free rate, "which we consider to be the yield on long-term U.S. bonds" ([[berkshire-letter-2000|Buffett letter 2000]], p. 12). So he does name a rate there: the government bond yield, with no premium added for risk. Price ratios and growth rates are only "clues to the amount and timing of cash flows", and growth can destroy value ([[berkshire-letter-2000|Buffett letter 2000]], p. 12). The lecture's facts about Berkshire match this letter, which suggests the talk was given about 2001 (this page's reading).
 
 ### Valuing the whole company
 
@@ -147,7 +148,7 @@ This reading rests on the Buffett lecture and Grantham 2026, with Tilbury Sep 20
 
 ## Gaps
 
-- The Berkshire annual report with the Aesop passage, and the others he says set out the method (20:53).
+- The other annual reports he says set out the method (20:53). The one with the Aesop passage, the letter for 2000, is now read.
 - A textbook treatment of discounted cash flow, including the choice of discount rate.
 - Grantham's full interview and his firm's published forecasting method, to see what yardstick he uses.
 - Market values of Coca-Cola and Berkshire at the date of the talk, from primary data. They would also help date the talk.

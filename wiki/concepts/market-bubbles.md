@@ -54,6 +54,8 @@ The rows from [[mark-tilbury|Tilbury]], Shah, Yang, Fin Tek, Crosshill and Call 
 > [!warning] Conflict
 > Two letters from the same central bank read the same boom differently. In October 2004 the price-rent ratio was 18% above its long-run average, and the authors judged that bubbles "do not appear to be empirically important" for it ([[frbsf-krainer-wei-house-prices-fundamental-value-2004|Krainer and Wei 2004]], paras. 16 and 24). In 2012 their colleagues described the same years as a bubble that ended in a fall of nearly 40%. The later letter is the stronger source on what happened, because it has the outcome; the earlier one shows what the measure and careful staff said at the time. Together they are evidence for the claim on this page that a bubble is far easier to name afterwards.
 
+- **Buffett in February 2001, after the turn.** "a bubble market has allowed the creation of bubble companies", which enriched promoters and investment bankers at the public's cost ([[berkshire-letter-2000|Buffett letter 2000]], p. 13). He names no company, index or loss, and the letter was written after prices had fallen.
+
 ### Signs that sources name
 
 | Sign | Source |

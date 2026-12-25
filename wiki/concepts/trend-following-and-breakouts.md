@@ -1,7 +1,7 @@
 ---
 type: concept
 title: Trend following and breakouts
-aliases: ["trend following", "breakout trading", "momentum trading"]
+aliases: ["trend following", "breakout trading", "momentum trading", "time-series momentum"]
 tags: [trading, systematic, momentum]
 created: 2026-12-08
 updated: 2026-12-25
@@ -31,6 +31,7 @@ The locators refer to [[rayner-cesar-alvarez-interview|Alvarez 2024]]. He stress
 - **Stops** for both sit between 10% and 20%, because a stock bought for its strength should not fall back straight away ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:04:11).
 - **Profit targets** are there for a reason other than taking profit. Without one, a single holding such as Apple, Tesla or Nvidia can grow until the whole result depends on it. Selling at the target and often buying back soon after resets the position to normal size ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:04:42–1:06:46). See [[position-sizing]].
 - **Ranking** by how much a stock has risen over three, six or nine months is common for both. For trend following he finds that choosing low volatility stocks gives good returns and much smaller drawdowns ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:42:25–1:43:30).
+- **Not the same as momentum in the academic sense.** Momentum ranks shares against each other; trend following looks at a market's own price change ([[asness-frazzini-israel-moskowitz-fact-fiction-momentum-2014|Asness et al. 2014]], p. 16). The sizes of the momentum premium are on [[factor-premia]].
 
 ### Breakouts from a chart pattern, by judgment
 
@@ -78,6 +79,20 @@ The practitioners below show none. One asset manager's note gives figures for a 
 
 **An academic relative.** A survey of the research reports that winners of the past 3 to 12 months outperform over the following year, a pattern the standard three-factor model does not capture, while single shares tend to reverse from one day to the next ([[nobel-2013-understanding-asset-prices|Nobel committee 2013]], pp. 16, 43). Both can hold at once because the horizons differ. The survey tests no breakout rule and no 200-day rule, and gives no size or cost. See [[market-efficiency-and-return-predictability]].
 
+### A futures trend rule simulated over 137 years
+
+A paper by three principals of the asset manager AQR (tier 2, narrowly: rule, data and assumed costs are stated in full; its case for holding the strategy is advocacy, and the firm runs such strategies).
+
+- **The rule.** Each month, in up to 67 futures and forward markets, go long a market whose own return over the past 1, 3 and 12 months was positive and short otherwise, with equal volatility per position and a target of 10% for the portfolio, simulated for 1880 to 2016 ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 3). It is a different rule from the breakouts in single shares on this page: long and short, across asset classes, by the sign of the past return.
+- **The result.** 18.0% a year above cash before costs, 11.0% after assumed trading costs and 7.3% after a hypothetical fee of 2% of assets and 20% of gains, a Sharpe ratio of 0.76 ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 4). Every decade was positive, but before costs the two weakest were the last: 11.6% a year in 2000 to 2009 and 7.6% in 2010 to 2016 ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 4).
+- **Costs are assumed.** They are the firm's own estimate for 2012, doubled for 1993 to 2002 and multiplied by six for 1880 to 1992, without the cost of rolling futures ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 14).
+- **Against shares and bonds.** Correlation with US shares was −0.01 and with US ten-year bonds −0.03 over the whole period, with single decades between −0.37 and 0.33 ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 4). In the ten largest drawdowns of a US portfolio of 60% shares and 40% bonds the strategy, before fees, gained in eight and lost in 1937 to 1938 and in autumn 1987 ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 8).
+- **Its own drawdowns.** The ten largest, before fees, ran from 14.1% to 24.7%, and the one begun in March 2015 was still open in December 2016 ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 9).
+- **Speed matters.** Trading one month late cut the Sharpe ratio before costs from 1.38 to 0.45 for the one-month signal and from 1.32 to 1.04 for the twelve-month signal ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 5).
+- **The authors' own caveat.** "we are not claiming that this strategy as described would have been implementable back in the 1880s" ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 14).
+
+The fund index figures above cover 2000 to 2025 and show a much lower Sharpe ratio than the simulation; the two are not the same thing, since one is what funds earned after their fees and the other a rule on paper (this page's reading). Not tested in the paper: single shares, breakouts, moving averages, stops, or long-only use.
+
 ## Criticisms and limits
 
 - **Recalled, not specified.** Every number in the table is "I think" or "somewhere around". None of this is precise enough to code.
@@ -90,6 +105,8 @@ The practitioners below show none. One asset manager's note gives figures for a 
 > Grimes writes that short-term mean reversion in single stocks "is also why quantitative trend following systems have trouble with individual stocks" ([[grimes-death-and-golden-crosses|Grimes Sep 2014b]], para. 13). Alvarez trades trend following and breakout strategies on single stocks and describes them as part of his mix ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:00:33–1:01:37).
 >
 > They may not be describing the same horizon. Grimes's tests measure the days after a sharp close. Alvarez's rules aim at gains of 50% or more and give a breakout about six months, and he reports that one breakout strategy of his did fail. Neither shows a test of a trend rule on stocks, so neither is stronger. The research on momentum listed in [[source-suggestions-2026-12]] is where this would be settled.
+
+- **The one long simulation is on futures, by an interested firm.** It says nothing about the breakout trades in shares that the practitioners here describe, and seven of its eighteen points of yearly return go to assumed costs ([[hurst-ooi-pedersen-century-of-trend-following-2017|Hurst, Ooi and Pedersen 2017]], p. 4).
 
 ## Gaps
 

@@ -40,6 +40,7 @@ The wiki holds no reading after July 2018 and nothing on what followed.
 - **The sign matters more than the level.** The best threshold is very close to zero: "a negative term spread is much more worrisome for the economic outlook than a low but positive term spread" ([[frbsf-bauer-mertens-yield-curve-forecasts-2018|Bauer and Mertens Mar 2018]], para. 15).
 - **As a probability.** A statistical model gives a recession probability of 24% at a spread of zero, and gave 11% for February 2018 ([[frbsf-bauer-mertens-yield-curve-forecasts-2018|Bauer and Mertens Mar 2018]], para. 16).
 - **It is slow.** A recession followed an inversion by six months to two years in the record above.
+- **A textbook reading of an upward slope.** Long yields contain the short rates implied for later years, and by Hicks's account a premium on top: "the forward rates tend to be above the optimally forecasted future spot rates" ([[yale-shiller-theory-of-debt-2011|Shiller debt lecture 2011]], 1:01:27). The lecture says nothing about inverted curves or recessions.
 
 ## Caveats
 
