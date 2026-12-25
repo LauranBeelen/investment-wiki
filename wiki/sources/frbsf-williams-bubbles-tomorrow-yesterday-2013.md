@@ -122,4 +122,6 @@ Williams concludes that expectations are extrapolated from experience. Models bu
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]], [[investor-behaviour]], [[market-bubbles]], [[market-efficiency-and-return-predictability]]
+- Indicators: [[house-price-to-rent-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

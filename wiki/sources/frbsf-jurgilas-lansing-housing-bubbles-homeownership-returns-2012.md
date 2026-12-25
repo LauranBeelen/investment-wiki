@@ -135,4 +135,6 @@ The letter is dated 25 June 2012. Where it says *currently*, that date is the la
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]], [[investor-behaviour]], [[market-bubbles]]
+- Indicators: [[house-price-to-rent-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

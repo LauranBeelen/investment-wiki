@@ -4,7 +4,7 @@ title: Strategy decay
 aliases: ["edge erosion", "strategy death", "when a strategy stops working", "broken strategy", "capacity"]
 tags: [systematic, trading, risk]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Strategy decay
@@ -55,6 +55,9 @@ His own experience, without figures. Strategies he says he has dropped: several 
 A second practitioner agrees in one sentence. Adam Grimes says academics publish legitimate research that can be traded, and that "when it's published it usually stops working" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:56:09). He gives no example. He trades by judgment and sells courses, not a signal service whose rules he must keep secret, though he says he once sold algorithmic signals to hedge funds (see [[adam-grimes]]). The remark carries less of Alvarez's conflict of interest, and it is no more than a remark.
 
 A third describes decay in a method that was never written as rules. Peter Brandt has traded classical chart patterns in futures since 1978. He says charts in the 1970s and 80s "were magic" and patterns seldom failed, and that now "they fail all the time", with false breakouts and patterns that change shape as the norm. His response is to trade more patterns and to cut the failures quickly ([[rayner-peter-brandt-interview|Brandt 2024]], 1:55:23–1:55:56). He puts the change down to wider participation and to high-frequency and algorithmic traders ([[rayner-peter-brandt-interview|Brandt 2024]], 1:56:27–1:56:59). See [[classical-chart-patterns]].
+
+- **Decay of published factors, from memory.** Harvey cites an unnamed study of about 80 published factors: performance fell about 30% for the 60 that replicate, and over 50% counting the 20 that do not ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 1:10:45–1:11:17). The figures are spoken from memory and the study is not in the wiki.
+- **It may never have worked.** A real track record can be luck, and a skilled manager can look bad through bad luck ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 1:05:14, 1:08:00). López de Prado's main account of why quant funds fail is false discovery in backtests and not decay ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 04:52–06:57).
 
 ### A published rule, before and after
 

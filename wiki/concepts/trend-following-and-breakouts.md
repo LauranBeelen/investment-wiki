@@ -4,7 +4,7 @@ title: Trend following and breakouts
 aliases: ["trend following", "breakout trading", "momentum trading"]
 tags: [trading, systematic, momentum]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Trend following and breakouts
@@ -68,7 +68,7 @@ A creator's beginner course states the rule outright, for someone picking stocks
 
 ## Evidence
 
-None is shown.
+The practitioners below show none. One asset manager's note gives figures for a fund index, not for a rule: from 2000 to September 2025 the SG Trend Index, an index of trend-following funds, had a Sharpe ratio of 0.30 and an alpha of 4.7% a year with a t-statistic of 1.8 ([[aqr-hold-the-dip|AQR Hold the Dip]], p. 10). In the four falls of the S&P 500 of more than 20% since 2000 it gained 28.6% on average while the index lost 40.2%, though it lost 2.4% in February and March 2020 ([[aqr-hold-the-dip|AQR Hold the Dip]], p. 12). The firm declares its belief in trend following, the period is 26 years, and a t-statistic of 1.8 is below the usual hurdle.
 
 - He says trend following is the easiest of his strategies to stay with, since a rising position is comfortable to hold. Breakouts are harder to enter, because the price has just risen ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 54:19–55:22).
 - A breakout-style strategy of his on S&P 500 stocks stopped working for two years and he dropped it. In early 2024 he was researching a replacement ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:21:49–1:22:20, 1:53:48–1:54:19).

@@ -45,6 +45,7 @@ Prices of two shares, or a price and an indicator, are wandering series of this 
 - **The opposite rule.** If picking the most volatile candidates helps, also test picking the least volatile. If the result is unchanged, the ranking is doing nothing ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:44:02–1:45:02).
 - **Dependence on one holding.** Check that the result is not owed to one stock bought at the right moment. He names Apple, Tesla and Nvidia, and caps each position's gain so that none can dominate ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:04:42–1:06:46).
 - **Gut feel.** He lists it first among his signs of overfitting ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:34:39).
+- **A bank risk officer's habits, from a lecture.** Graph the data before using it ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 29:35), check a calculation by hand ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 43:17–44:19), fill gaps in the series before computing anything from them ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 54:49), and be alarmed when the answer moves with an assumption such as how past days are weighted ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 58:32). The setting is a bank's risk measure and not a trading rule.
 
 ## What a backtest cannot show
 
@@ -142,7 +143,7 @@ From William Sharpe's article of 1994 on the ratio (tier 2; algebra and illustra
 - **It is a significance test in other units.** The historic ratio times the square root of the number of returns equals the t-statistic of the average differential return ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 19). A high ratio from few returns therefore proves little (this page's reading).
 - **The period changes the figure.** "The Sharpe Ratio is not independent of the time period over which it is measured" ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 20). He advises measuring over short periods such as months and then annualizing ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], paras. 25–26).
 - **History is not a forecast.** Using unadjusted historic ratios as predictions "is subject to serious question" ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 100).
-- **Silent on many tries.** The article says nothing about the best ratio among many strategies tested. A paper on that is listed on [[source-suggestions-2026-12]].
+- **Silent on many tries.** The article says nothing about the best ratio among many strategies tested. Two talks do; see "Many tries: the best of many tests" below.
 
 ## Judging a record where luck is large
 
@@ -154,6 +155,23 @@ Michael Mauboussin, an investment strategist, in a talk on his book about skill 
 - **What to judge instead.** "as you have more luck, you need to focus more on process" ([[google-talk-mauboussin-success-equation|Mauboussin Google talk]], 43:17). Howard Marks says the same of single decisions ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 10:41).
 - For a trading rule this means that a short run of gains, in a test or in a paper account, says little about the rule (this page's reading). The talk gives no number for how long a record must be.
 
+## Many tries: the best of many tests
+
+Two talks by researchers who publish on the subject. Both are tier 3: talks with automatic captions and no slides, each presenting the speaker's own remedies. The papers behind them are not yet in the wiki.
+
+- **A lucky backtest looks like a good one.** Harvey shows a backtest with a Sharpe ratio of one that is the best of 200 random series built to have zero expected return ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 13:13–14:17). López de Prado says that among 100 backtests of a strategy with no edge the best is expected to show a Sharpe ratio near 2.5, as the captions give the figure ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 52:02–54:08).
+- **The usual hurdle fits one test.** With 20 independent tries the chance of at least one lucky pass of the two-sigma test is 64%, and with 50 it is 92% ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 20:49, 25:14). Failed ideas go unpublished, so the true count of tests is above the published one, while variants that move together count as one ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 29:41–30:49).
+- **Harvey's remedies.** His simplest adjustment multiplies the p-value by the number of tests ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 34:44), and he advises a hurdle of three sigma in place of two ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 52:20). Of 316 published factors he finds over half insignificant under the raised hurdle ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 38:31). He calls halving a backtested Sharpe ratio crude: his own haircut is small for very high ratios and can reach 100% for lower ones ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 39:36–40:48).
+- **López de Prado's remedy.** No Sharpe ratio is high enough to trust without the number of trials behind it; his deflated Sharpe ratio adjusts for the trials and the length of the sample ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 54:40–55:12).
+- **Held-out data is weaker than it looks.** A researcher who knows the history has in effect seen the held-out years, and re-tuning after a failure is overfitting; Harvey still wants the test, under a protocol fixed beforehand ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 42:20–43:25, 1:03:35). López de Prado adds that cross-validation leaks in finance because outcomes overlap in time; he removes the overlapping training observations and a stretch after each test set ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 47:21–50:28), and weights overlapping outcomes as fewer observations ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 45:15–46:19).
+- **Costs.** Academic factor studies are published without transaction costs, and adding them lowers significance ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 55:12).
+- **What held up.** Long-standing, very significant factors held up out of sample, while new ones have a high chance of being false ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 1:09:07–1:09:39).
+- **A worked case.** An asset manager tested 196 rules for buying the S&P 500 after a fall, 1965 to September 2025. Sixteen passed the usual hurdle of a t-statistic of 1.96 and none the 3.52 the authors require for that many related tests ([[aqr-hold-the-dip|AQR Hold the Dip]], p. 7).
+
+Both speakers qualify the practitioner's checks above. A plain significance figure misleads after many tests, and an out-of-sample check is unsafe unless it was fixed in advance. Alvarez distrusts his best results most, while Harvey's haircut is smallest for the highest ratios; the first is about one surprising result, the second about ranking results once the number of tests is known (this page's reading).
+
+For this project (this page's reading): a strategy page with status `backtested` should state how many variants were tried, and the test log should keep every run and not only the ones that worked.
+
 ## Evidence
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).
@@ -163,7 +181,7 @@ For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-av
 - **He sells the remedy.** Alvarez is paid to verify and test strategies, so advice to have strategies independently verified is also advice to hire someone like him.
 - **Gut feel is not a test.** One of his three signs cannot be written down or checked by anyone else.
 - **Costs are missing.** The interview does not say how his tests treat commissions, the gap between buying and selling prices, taxes, or companies that left the market. He mentions commissions once, in another context ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:55:51).
-- **Many tries.** He has tested hundreds of strategies. The interview does not discuss how testing many ideas on the same data raises the chance that one looks good by luck.
+- **Many tries.** He has tested hundreds of strategies. The interview does not discuss how testing many ideas on the same data raises the chance that one looks good by luck. Two researchers do; see "Many tries: the best of many tests" above.
 - **Data quality** comes up only as trust: he says he trusts data for the US, Canada and Australia ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:08:52–1:09:23).
 
 ## In practice

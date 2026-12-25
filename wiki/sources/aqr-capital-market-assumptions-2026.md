@@ -271,4 +271,6 @@ The note's worked example, expected returns before inflation as of 31 December 2
 
 ## Feeds into
 
+- Concepts: [[asset-allocation]], [[bonds]], [[global-diversification]], [[inflation-and-cash]], [[long-run-asset-returns]]
+- Indicators: [[s-and-p-500-pe-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

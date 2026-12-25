@@ -321,4 +321,6 @@ This is a company's annual report: a letter, a table, a regulatory filing with a
 
 ## Feeds into
 
+- Concepts: [[dividends-and-buybacks]], [[inflation-and-cash]], [[leverage]], [[value-investing]]
+- Entities: [[berkshire-hathaway]], [[s-and-p-500]], [[warren-buffett]]
 - Not yet on any page: filed in the batch of 2026-12-25.

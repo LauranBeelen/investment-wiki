@@ -213,4 +213,5 @@ The article reports three overlapping windows for the S&P 500 and one for seven 
 
 ## Feeds into
 
+- Concepts: [[backtesting-pitfalls]], [[dollar-cost-averaging]], [[time-in-the-market]], [[trend-following-and-breakouts]]
 - Not yet on any page: filed in the batch of 2026-12-25.

@@ -260,4 +260,5 @@ Where the figures come from:
 
 ## Feeds into
 
+- Concepts: [[bonds]], [[housing-as-an-investment]], [[leverage]], [[market-bubbles]]
 - Not yet on any page: filed in the batch of 2026-12-25.

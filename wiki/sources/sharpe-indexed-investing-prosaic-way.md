@@ -149,4 +149,5 @@ A deductive argument, one invented example and a set of figures stated from the 
 
 ## Feeds into
 
+- Concepts: [[index-funds]], [[market-efficiency-and-return-predictability]]
 - Not yet on any page: filed in the batch of 2026-12-25.

@@ -65,4 +65,5 @@ A fable. No data, no figures, no period and no real market. The capture gives no
 
 ## Feeds into
 
+- Concepts: [[investment-industry-incentives]]
 - Not yet on any page: filed in the batch of 2026-12-25.

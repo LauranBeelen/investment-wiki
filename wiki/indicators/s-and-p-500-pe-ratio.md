@@ -9,7 +9,7 @@ frequency:
 tracked: false
 tags: [valuation, us-equities]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # S&P 500 price-to-earnings ratio
@@ -48,6 +48,8 @@ Fin Tek's host adds that the ratio was last this high before the 2021 correction
 
 > [!warning] Conflict
 > Japan at its peak is 65 in Grantham's recollection and about 95 on Faber's chart. The United States in 2000 is 35 for Grantham, 43 for Lansing and 45 for Faber (all cited above). Lansing is the strongest source: tier 2, in writing, with the measure defined. Faber names the same measure and comes close to him. Grantham defines none, so his figures may be for another ratio. For Japan the wiki has no tier 2 reading.
+
+**A dated reading with a method, from an asset manager.** At the start of 2026 the cyclically adjusted price-earnings ratio of US shares stood at "nearly 40", the 96th percentile since 1980; other developed markets were near their median and the MSCI Emerging Markets index stood at 23 ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], p. 4). The reading sits inside Grantham's range above and below the peak of 43 that Lansing gives for 2000. From it the firm derives a low expected return without assuming that the ratio falls; see [[long-run-asset-returns]].
 
 ## Why it matters
 

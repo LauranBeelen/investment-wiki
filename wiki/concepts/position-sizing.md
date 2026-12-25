@@ -4,7 +4,7 @@ title: Position sizing
 aliases: ["equal weighting", "position limits", "Kelly formula", "risk parity", "bet size"]
 tags: [trading, systematic, risk, trader]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Position sizing
@@ -18,7 +18,7 @@ The rule for how much of an account goes into each trade. It decides how much on
 [[cesar-alvarez|Cesar Alvarez]], who tests rule-based stock strategies, uses the simplest rule there is:
 
 - Each strategy he trades gets 20% of the account, and a strategy with ten positions puts 10% in each ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:00–44:02).
-- He has tested inverse-volatility sizing, risk parity and the Kelly formula. Some are "slightly better", but equal sizing does "just as good 90% of the time" and is far easier. He adds complexity only when it buys a lot ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:32–44:02).
+- He has tested inverse-volatility sizing, risk parity and the Kelly formula. Some are "slightly better", but equal sizing does "just as good 90% of the time" and is far easier. He adds complexity only when it buys a lot ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 43:32–44:02). What risk parity means is on [[risk-parity]].
 - He lists the belief that complicated sizing is the answer among the things traders wrongly hold true ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:46:36).
 
 The interview does not explain what the other three methods are.
@@ -130,6 +130,7 @@ One finding from research bears on sizing by how a loss feels. In experiments mo
 - **"Statistically" green.** Cameron says that if he keeps 60% to 70% accuracy after an early loss, "over the next 10 trades statistically I'll be able to finish the day green as long as I don't increase my size" ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 48:48). Whether a day ends ahead depends on the size of wins and losses as well as their number. On his own figures for losing days, half the trades win and the average loss is more than twice the average win ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06). He makes the claim conditional on staying disciplined, which by his own account is what fails on those days.
 - **A seller's rule.** He teaches it to paying members, and the only result offered for it is his own. See [[finance-video-red-flags]].
 - **Limits in a prompt are not limits.** Herk writes his into the model's instructions. This project requires them in code. See [[llm-trading-agents]].
+- **No formula for the limit itself.** A bank's risk officer says that how large a limit should be is "where intuition and experience" come in ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 04:41). His measure of how much a set of positions could lose is on [[value-at-risk]].
 
 ## In practice
 

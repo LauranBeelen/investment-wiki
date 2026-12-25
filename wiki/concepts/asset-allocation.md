@@ -160,7 +160,7 @@ No source shows the worst fall of any mix it proposes, and only one shows a retu
 
 - **Tilbury's numbers do not agree with each other.** Bonds for a young investor are 10% at one point of the September 2026 video and 15% at another; for an older one 40% and 45% ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 23:16, 58:00). Gold and property get sections of their own and appear in neither allocation.
 - **Grantham's advice pulls two ways.** "Don't own US stocks" is absolute, while his first rule is to be diversified ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49).
-- **Country and currency.** The bond funds named hold US Treasuries in dollars. No source discusses what that means for a private investor who spends another currency, and none of the creators mentions Swiss francs. The Swiss pension ordinance caps unhedged foreign currency at 30 percent, for institutions; see "Limits the law sets for Swiss pension funds" above. The tax point in the rebalancing advice is UK and US only.
+- **Country and currency.** The bond funds named hold US Treasuries in dollars. One asset manager's note puts a figure on it for the euro: a euro investor's global 60/40 portfolio with unhedged shares is 39% in dollars, and hedging has seemed expensive "especially for EUR- and CHF-domiciled investors" ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], pp. 11–12). None of the creators mentions Swiss francs. The Swiss pension ordinance caps unhedged foreign currency at 30 percent, for institutions; see "Limits the law sets for Swiss pension funds" above. The tax point in the rebalancing advice is UK and US only.
 - **The age rules ignore price, and the valuation view ignores age.** No source combines them.
 
 ## In practice
@@ -182,6 +182,15 @@ No source shows the worst fall of any mix it proposes, and only one shows a retu
 - **A first figure for rebalancing.** Malkiel: a mix of 60% in a total US stock index fund and 40% in a broad bond index, from January 1996 to December 2009, returned 8¾% a year when left alone, and rebalanced once a year "well over 1% point higher" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 13:25–15:01). His own work, shown on a slide: one period, which holds two market crashes, with no costs or taxes stated. Tier 3.
 - **Who can rebalance, by arithmetic.** Sharpe: rebalancing to a mix set earlier means "selling relative winners and buying relative losers" ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 10). Every sale needs a buyer, so "It is impossible for all investors to follow traditional asset allocation policies" ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 13). With no superior knowledge, only an investor "less concerned than the average investor about inferior returns in very bad or very good markets" should rebalance to a fixed mix ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 15). That argues against Swensen's discipline as advice for everyone (this page's reading).
 - **Why one period proves little.** A fixed mix beats buy-and-hold when markets reverse and loses when they trend, so "the outcomes of empirical tests with past data can be highly period-dependent" ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 16). Malkiel's 1996 to 2009 held two reversals. See [[rebalancing]].
+
+## Goals first, and weighting by risk: an MIT lecture
+
+A former trading manager lecturing at MIT in 2013 (tier 3; invented examples, no data).
+
+- **The goal comes before the mix.** A portfolio's job is to "generate those cash flows to balance your earning versus your spending" ([[mit-18s096-portfolio-management|MIT portfolio management lecture 2013]], 16:07).
+- **What mixing buys.** "When you have less than perfectly correlated, positively correlated assets, you can actually achieve the same return but having a lower standard deviation." ([[mit-18s096-portfolio-management|MIT portfolio management lecture 2013]], 33:48). With perfect positive correlation a mix gains nothing, and three uncorrelated assets of equal volatility cut the standard deviation only to one over the square root of three ([[mit-18s096-portfolio-management|MIT portfolio management lecture 2013]], 34:19, 41:54).
+- **Why managers stay near the benchmark.** "if they are wrong they get killed first. They lose their jobs." ([[mit-18s096-portfolio-management|MIT portfolio management lecture 2013]], 1:17:27). See [[investment-industry-incentives]].
+- **Weighting by risk.** See [[risk-parity]].
 
 ## Synthesis
 

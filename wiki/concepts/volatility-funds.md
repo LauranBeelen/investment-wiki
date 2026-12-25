@@ -4,7 +4,7 @@ title: Volatility funds
 aliases: ["VIX funds", "volatility ETFs", "VIXY", "SVXY", "XIV", "inverse volatility", "short volatility"]
 tags: [derivatives, etfs, risk, trading]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Volatility funds
@@ -26,6 +26,7 @@ Cesar Alvarez trades a strategy that holds one of two such funds or cash, and se
 - **It can still happen at half size.** On a sudden market fall a holder of SVXY "could easily lose 50%" of the position overnight ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:14:03–1:14:33).
 - **The risk is lopsided.** Volatility rarely drops from very high to very low overnight. It jumps from very low to very high overnight, "that's what kills you" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:14:33–1:15:04).
 - **Who it is for.** "Definitely not something I recommend for beginners" or for intermediate traders ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:13:30).
+- **The same shape with numbers, for index options.** An asset manager's backtest of selling index puts with a daily hedge, 1996 to 2016, shows small steady returns and losses in sudden moves in either direction, such as September 2008 and March 2000 ([[aqr-understanding-the-volatility-risk-premium-2018|AQR volatility premium paper]], pp. 6–8). The paper does not mention the VIX or the funds built on it.
 
 ## Criticisms and limits
 

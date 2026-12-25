@@ -121,6 +121,14 @@ Shiller teaches the hypothesis as "you cannot beat the market, because the marke
 - **Where he does not.** His own guess is that prices are not a pure random walk but revert slowly, so that "there are profit opportunities, but they take a long time to come" ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 1:06:01).
 - **His close.** "You can beat the market, but simple trading rules like Edwards and McGee are not powerful, short-run profit opportunities." ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 1:07:08). The video's description says he concludes that the slowly reverting model fits better; in the speech he says maybe.
 
+### Valuation, later returns and what investors expected
+
+- **The ratio does not forecast the payout.** For US shares "the price-to-dividend ratio is uncorrelated with future real dividend growth" ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], para. 16).
+- **It goes before low returns.** "a high price-to-dividend ratio today predicts relatively low average future stock returns", stated without a size or a horizon ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], para. 38).
+- **Investors expected the opposite.** Surveyed investors expected high returns when the ratio was high ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], para. 23). That fits poorly with the reading that a high price reflects a low return knowingly accepted, and well with extrapolation; the letter is one side of the dispute and both readings remain open.
+- **A third reading: luck.** Harvey adds that many published patterns are neither risk nor mispricing but chance findings among many tests; on his raised hurdle the long-standing, very significant factors hold up and newer ones mostly do not ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 1:09:07–1:09:39). See [[backtesting-pitfalls]].
+- **Indexing needs the others.** Sharpe, arguing for index funds, grants that not everyone can index: active managers' research keeps prices near value and lets indexed investors "catch a free ride without paying the costs" ([[sharpe-indexed-investing-prosaic-way|Sharpe indexed investing talk]], para. 50).
+
 ## Criticisms and limits
 
 - **One survey, second-hand.** None of the papers it names has been read. It was written to explain a prize, and it reports almost no magnitudes: no size for the value, size or momentum premium, for the shortfall of funds or for costs.

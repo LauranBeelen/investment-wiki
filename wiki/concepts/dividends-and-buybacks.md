@@ -35,6 +35,7 @@ No source in the wiki measures returns. What follows is Buffett's reasoning abou
 - Two conditions in the letter for 2011: the company has ample funds for its needs, and the stock sells at a material discount to a conservative estimate of [[intrinsic-value|intrinsic value]] ([[berkshire-letter-2011|Buffett letter 2011]], p. 5).
 - The other side of the test: "Value is destroyed when purchases are made above intrinsic value." ([[berkshire-letter-2012|Buffett letter 2012]], p. 19).
 - Berkshire's own ceiling was 110% of book value from September 2011 ([[berkshire-letter-2011|Buffett letter 2011]], p. 5) and 120% from December 2012, a year in which it spent $1.3 billion on its shares ([[berkshire-letter-2012|Buffett letter 2012]], pp. 2 and 18). By the letter for 2018 it expected to be "a significant repurchaser of its shares", at prices above book value and below his estimate of intrinsic value ([[berkshire-letter-2018|Buffett letter 2018]], pp. 2 and 6).
+- **The latest fact.** "There were no share repurchases in 2025." ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 81), a year in which the share trailed the index. The report for 2025 also confirms the single dividend: "Berkshire has not declared a cash dividend since 1967." ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 58).
 
 ### Selling shares instead of receiving a dividend
 

@@ -122,6 +122,23 @@ The return on everything a country owns, weighted by how much of each asset it h
 
 A lecture adds two second-hand figures. Citing Siegel, Shiller gives US shares 6.8% a year after inflation from 1871 to 2006 and short-term government debt 2.8%, and says "the difference is 4% a year" ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 18:44, 19:14). Citing Dimson, Marsh and Staunton, he says that over much of the twentieth century "all of the countries had an equity premium", from 3% in Belgium to 6% in Sweden ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 20:19, 20:54). Neither book is in the wiki; he states the 6.8% once as 6.5%, and his slides are not captured. He treats shares as the asset that beat all others and never mentions housing, which the sixteen-country study above ranks level with or above shares; that study is the stronger source.
 
+### Expected returns from today's prices: one manager's estimates for 2026
+
+An asset manager's yearly note (tier 3: estimates built from yields, with no scorecard of earlier editions; its section on its own strategies is promotion and is left out here). All figures are per year, after inflation, compound, in each market's own currency, over 5 to 10 years, from prices at 31 December 2025.
+
+| Asset | Estimate | Source |
+|---|---|---|
+| US large-company shares | 3.9% | [[aqr-capital-market-assumptions-2026\|AQR assumptions 2026]], p. 14 |
+| Developed markets outside the US | 4.9% | [[aqr-capital-market-assumptions-2026\|AQR assumptions 2026]], p. 14 |
+| Emerging markets | 5.1% | [[aqr-capital-market-assumptions-2026\|AQR assumptions 2026]], p. 14 |
+| Ten-year US Treasuries | 2.4% | [[aqr-capital-market-assumptions-2026\|AQR assumptions 2026]], p. 14 |
+| A global mix of 60% shares and 40% bonds | 3.4%, against 3.5% a year earlier | [[aqr-capital-market-assumptions-2026\|AQR assumptions 2026]], p. 1 |
+| Commodities | 4.3% | [[aqr-capital-market-assumptions-2026\|AQR assumptions 2026]], p. 15 |
+
+- **How a share estimate is built.** It averages the dividend yield plus assumed growth in earnings with a figure from the cyclically adjusted earnings yield, and assumes that valuations stay where they are ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], pp. 4 and 14). A fall in valuations is therefore not in the central case.
+- **How sure.** The firm calls its estimates "highly uncertain, and not intended for market timing" and puts at 50% the chance that shares miss the estimate by more than 3 points a year over 10 years ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], p. 3).
+- **Against measured history.** The estimate for shares is below the long-run measured returns on this page and the estimate for bonds above them (this page's reading); the note itself sets its 60/40 figure against a "long-term U.S. average of nearly 5% since 1900" ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], p. 1).
+
 ## Criticisms and limits
 
 - **A working paper.** The version read is the Federal Reserve Bank of San Francisco's working paper of 2017, not the later journal article.

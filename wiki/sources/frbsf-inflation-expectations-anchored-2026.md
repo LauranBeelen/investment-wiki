@@ -123,4 +123,5 @@ All are estimates of the sensitivity measure for the United States. The window i
 
 ## Feeds into
 
+- Concepts: [[bonds]], [[inflation-and-cash]]
 - Not yet on any page: filed in the batch of 2026-12-25.

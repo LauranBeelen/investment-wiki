@@ -74,6 +74,17 @@ Tier 2 for his reasoning and for Berkshire's own figures, which are unaudited in
 - **His objection to the formula for long terms.** By the formula a 100-year put on $1 billion of the S&P 500, struck at 903, is worth $2.5 million. He sets his own odds against it: even at a 1% chance that the index has halved after a century, the expected loss is $5 million, which the premium would cover if invested at 0.7% a year ([[berkshire-letter-2008|Buffett letter 2008]], p. 19). He blames the use of past price swings as the volatility input, and grants that it is "a useful – but far from foolproof – concept in valuing short-term options" ([[berkshire-letter-2008|Buffett letter 2008]], p. 20). The committee's text says that two people need not agree on a share's expected return to agree on an option's value (above). For very long terms Buffett values the option from his own view of the outcome, which is a disagreement with that reading and not with the arithmetic (this page's reading).
 - **Leverage without margin.** See [[leverage]].
 
+### What two index option strategies earned in one backtest
+
+An asset manager's paper of May 2018 (tier 3, at its lower edge: the firm offers the strategy, and the document says of itself that it is not research). The figures are hypothetical backtests on one index, 1996 to 2016.
+
+- **Buying protection.** The S&P 500 held with a one-month put 5% out of the money, renewed monthly, returned 1.8% a year over cash against 5.1% for the index. Volatility was 12.7% against 16.1%, and the worst fall 57% against 62%, after estimated transaction costs ([[aqr-understanding-the-volatility-risk-premium-2018|AQR volatility premium paper]], p. 5).
+- **Selling it, hedged.** Selling the same put monthly and hedging its exposure to the index daily returned 1.5% a year over cash, with volatility of 2.2% and a worst fall of 10%, after estimated transaction costs and before fees ([[aqr-understanding-the-volatility-risk-premium-2018|AQR volatility premium paper]], p. 6).
+- **Where the seller loses.** The authors name sudden, large market moves as a hedged seller's main risk. A second backtest, before all costs, lost in months such as September 2008 and March 2000, when the index fell and rose about 10% ([[aqr-understanding-the-volatility-risk-premium-2018|AQR volatility premium paper]], pp. 7–8).
+- **Their explanation.** Option buyers pay more than the cover has been worth, because they dislike risk and overrate the chance of a crash. Implied volatility has tended to exceed the volatility that followed, even in calm markets; the paper cites a study for that and shows no figures ([[aqr-understanding-the-volatility-risk-premium-2018|AQR volatility premium paper]], pp. 3 and 8).
+
+A put did limit the holder's loss month by month, but renewed monthly it cut the worst fall of the period only from 62% to 57% (this page's reading of p. 5). The backtest covers one period and one rule, includes neither 1929 nor 1987, and says nothing about fees, margin, tax or private investors.
+
 ## Criticisms and limits
 
 - **Theory and history only.** Nothing on returns to buyers or sellers, on prices, on costs or on how contracts are specified.
@@ -82,7 +93,7 @@ Tier 2 for his reasoning and for Berkshire's own figures, which are unaudited in
 - **The hedge is approximate.** It holds for small price moves and has to be redone as prices change ([[nobel-1997-derivatives-background|Nobel committee 1997]], paras. 15–16).
 - **Normal distributions.** Shiller says the formula "assumes normality of distributions, and so, it's not always reliable" ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 1:08:50). Engle's figures on how often extreme returns occur are on [[volatility]].
 - **The formula itself is not on this page.** It stood in two images that the capture did not take. Only the text's description in words is used.
-- **Few sources.** The pricing logic rests on the committee's text alone. Buffett's letters add criticism and one dealer's losses, a Swiss circular adds the federal tax treatment, Engle's lecture the volatility input, and a Yale lecture by Shiller the value at expiry. None reports what buyers or sellers of listed options have earned. One creator says that most options traders lose, with no figure; see [[day-trading]].
+- **Few sources.** The pricing logic rests on the committee's text alone. Buffett's letters add criticism and one dealer's losses, a Swiss circular adds the federal tax treatment, Engle's lecture the volatility input, and a Yale lecture by Shiller the value at expiry. One asset manager's backtest reports what two index option strategies would have earned; none reports what private investors earned. One creator says that most options traders lose, with no figure; see [[day-trading]].
 
 ## In practice
 
@@ -101,7 +112,7 @@ One tier 2 source gives the wiki the vocabulary and the logic: an option is a on
 
 ## Gaps
 
-- What buyers and sellers of options have earned, from data: studies of private investors' option trading, and of strategies such as selling calls against shares held.
+- What private investors' option trading has earned, from data, and independent studies of strategies such as selling calls against shares held. The one backtest here comes from a firm that offers the strategy.
 - A worked payoff table for combinations of options. The value of a single call and put on the last day is now under "What an option is".
 - Contract terms and costs: contract size, exercise and assignment, margin for sold options, and the planned broker's commissions and rules.
 - Cases in which hedging by formula failed. One dealer's losses and Buffett's criticism are above; no source describes a hedge that broke down.

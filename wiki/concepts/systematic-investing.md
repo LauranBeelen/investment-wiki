@@ -4,7 +4,7 @@ title: Systematic investing
 aliases: ["quantitative investing", "quant investing", "systematic strategies", "systematic trading", "rule-based trading"]
 tags: [systematic, approach]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Systematic investing
@@ -55,6 +55,14 @@ See [[discretionary-trading]], where the disagreement with Alvarez is marked.
 - **The one rule he states.** Customers of an earlier service of his had to choose at least 20 shares from a ranked list of 30 or 50 and update every quarter ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 22:01). Over two years, which he does not date, those who chose for themselves gained 59%, the accounts that bought the list automatically 84%, and the S&P 500 62% ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 22:33–23:05). His reading is that the customers' own choices cost them more than the whole advantage of the list.
 - **The ranking is not given.** Asked for an open version of his measures, he answers "I think I'm a nice guy but not that nice" ([[google-talk-greenblatt-little-book|Greenblatt Google talk]], 54:16).
 - Tier 3 and a seller's own results: his firm sells funds that hold the cheap shares and sell the dear ones short. Nothing here can be reproduced.
+
+### Two researchers on how quant research goes wrong
+
+Both tier 3, talks of 2015 and 2017 with automatic captions; each presents his own published methods.
+
+- **Alone against a team.** López de Prado says quant funds often fail because researchers work alone, and each either backtests into a false discovery or settles for a weak published factor ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 04:52–06:57). He gives one person alone a lottery winner's chance of finding and running a strategy and proposes research as an industrial process of specialists ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 09:06–09:36). That is the opposite of the one-trader picture above; neither side shows evidence.
+- **How outcomes are scored.** He labels each observation by what is touched first, a profit target, a stop-loss or a time limit, since real positions get stopped out ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 33:35–34:37). In what he calls meta-labelling a second model decides whether, and with what size, to act on a first model's call ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 35:09–36:14).
+- **How many factors.** Harvey counts 316 published factors and finds over half insignificant once the number of tests is allowed for ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 38:31). See [[backtesting-pitfalls]].
 
 ## Criticisms and limits
 

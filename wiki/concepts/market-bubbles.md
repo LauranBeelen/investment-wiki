@@ -17,6 +17,7 @@ A bubble is a stretch in which the price of a market, or of one kind of stock, r
 - Warren Buffett's explanation is that investors look "in the rearview mirror". After good years they pile in, sometimes with borrowed money. After flat years they stay away, whatever the businesses are doing ([[buffett-lecture-investor-center|Buffett lecture]], 48:11–48:42). See [[investor-behaviour]] and [[leverage]].
 - Buffett's own example is the internet boom that had just ended when he spoke: companies valued at many billions with "practically no prospects of making any money" ([[buffett-lecture-investor-center|Buffett lecture]], 51:50).
 - A technology can change the world and still be overpriced for a time. Nischa Shah draws this lesson from the dot-com years ([[nischa-changing-how-i-invest|Shah Jun 2026]], 04:39). Buffett makes a similar point with cars, airlines and radio: the industries grew and most of their investors made nothing ([[buffett-lecture-investor-center|Buffett lecture]], 11:29–15:07). See [[stock-return-skew]].
+- **A definition by borrowing.** Dalio defines a bubble by credit and not by price: when many people buy assets with borrowed money, "we call it a bubble" ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 14:55). He dates long-term debt peaks to 1929 in the United States, 1989 in Japan and 2008, and gives all three one cause ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 16:30). Tier 3, a model without data.
 
 ## Evidence
 
@@ -47,6 +48,12 @@ The rows from [[mark-tilbury|Tilbury]], Shah, Yang, Fin Tek, Crosshill and Call 
 > [!warning] Conflict
 > Grantham says US equities lost about 3% a year from 2000 to 2010. Fin Tek says the market returned 2% a year from 2000 through 2012. The periods differ, and neither says whether dividends or inflation are counted, so both could be right. Grantham is the stronger source for his own figure: he reports his firm's forecast and its outcome, though from memory. Fin Tek names no source.
 
+- **US housing, 2000s.** The price-rent ratio rose about 50% in the five years to 2006 ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], para. 14). Real house prices peaked in 2006 and had dropped nearly 40% by June 2012 ([[frbsf-jurgilas-lansing-housing-bubbles-homeownership-returns-2012|Jurgilas and Lansing 2012]], para. 33). Shiller, lecturing in 2011, says many mortgage securities rated AAA "ended up defaulting and losing money for their investors" ([[yale-shiller-real-estate-2011|Shiller real estate lecture 2011]], 1:02:50), and blames in part the government's instruction to the two mortgage agencies to lend more in low-income areas; he gives no figures ([[yale-shiller-real-estate-2011|Shiller real estate lecture 2011]], 1:00:10–1:00:41).
+- **Norway, 2012: expensive and not yet fallen.** As of June 2012 the price-rent ratio stood about 50% above its previous major peak, household debt was around 210% of disposable income, and the share of households expecting prices to keep rising had gone from 10% in 2008 to around 70% in 2011 ([[frbsf-jurgilas-lansing-housing-bubbles-homeownership-returns-2012|Jurgilas and Lansing 2012]], paras. 34–36). The letter makes no forecast and the wiki holds nothing on what followed.
+
+> [!warning] Conflict
+> Two letters from the same central bank read the same boom differently. In October 2004 the price-rent ratio was 18% above its long-run average, and the authors judged that bubbles "do not appear to be empirically important" for it ([[frbsf-krainer-wei-house-prices-fundamental-value-2004|Krainer and Wei 2004]], paras. 16 and 24). In 2012 their colleagues described the same years as a bubble that ended in a fall of nearly 40%. The later letter is the stronger source on what happened, because it has the outcome; the earlier one shows what the measure and careful staff said at the time. Together they are evidence for the claim on this page that a bubble is far easier to name afterwards.
+
 ### Signs that sources name
 
 | Sign | Source |
@@ -66,6 +73,8 @@ The rows from [[mark-tilbury|Tilbury]], Shah, Yang, Fin Tek, Crosshill and Call 
 - Only the Buffett and Grantham entries rest on something better than a tier 4 source.
 
 The sign of a favourable economy and easy money has a tier 2 description in the survey for the 2022 economics prize: crises tend to follow a credit boom after a long rise in asset prices ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 48). Before 2007 it lists fast-rising house prices, "very high levels of household indebtedness" and short-term debt that needed constant renewal ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 50). The survey tests no predictor and gives no threshold.
+
+On credit, a second central bank letter states it as a regularity: sustained rapid credit expansion together with booming asset prices is "almost always followed by periods of financial stress" ([[frbsf-jurgilas-lansing-housing-bubbles-homeownership-returns-2012|Jurgilas and Lansing 2012]], para. 40).
 
 ### How bubbles end, by the sources' accounts
 
@@ -124,6 +133,8 @@ Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree a
 > [!warning] Conflict
 > Shiller says the market as a whole moves far more than later dividends justify, and calls it a bubble when enthusiasm for rising prices spreads from person to person ([[shiller-nobel-lecture-2013|Shiller lecture 2013]], pp. 2 and 11). Fama says nobody has shown that falls can be predicted and that the word has no content ([[fama-nobel-lecture-2013|Fama lecture 2013]], pp. 11–12). Neither is the stronger source. Both are tier 2, each is one side's own account, and the committee honoured both in the same year. What the two share is that neither offers a way to tell when a fall will come. The practitioners on this page who name a level or a date for one go beyond what either laureate supports (this page's reading).
 
+A third voice from the same year takes Shiller's side. The president of the Federal Reserve Bank of San Francisco argues that standard models have failed to detect bubbles and that models in which investors extrapolate hold more promise. His evidence is that high prices against dividends have gone before low returns, while surveyed investors expected high ones at those times ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], paras. 23 and 38). He concedes that "Researchers have yet to coalesce around one preferred model." ([[frbsf-williams-bubbles-tomorrow-yesterday-2013|Williams 2013]], para. 39). The letter defines no bubble and runs no test of its own.
+
 ### Three statements made close to the events
 
 - **February 2003, three weeks before the low.** Buffett found shares still not cheap after three years of falls: "the hangover may prove to be proportional to the binge" ([[berkshire-letter-2002|Buffett letter 2002]], p. 15).
@@ -151,7 +162,7 @@ Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree a
 - Grantham's episodes are all bubbles that burst. Markets that stayed expensive for a long time are not discussed.
 - No practitioner or creator names a data series for any figure on this page. The two lectures name theirs, and both series are American.
 - The creators' signs are impressions described after the event. Agreement among the creator videos is not corroboration, because they repeat the same story of 2000 and 2008.
-- Everything here concerns the US market, with Japan as the one foreign case. No source says what a US bubble means for an investor in Switzerland or for a portfolio held in Swiss francs.
+- Everything here concerns the US market, with Japan and, for housing in 2012, Norway as the foreign cases. No source says what a US bubble means for an investor in Switzerland or for a portfolio held in Swiss francs.
 
 ## In practice
 

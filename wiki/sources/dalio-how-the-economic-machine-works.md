@@ -260,4 +260,5 @@ Where the figures and dates come from:
 
 ## Feeds into
 
+- Concepts: [[bonds]], [[inflation-and-cash]], [[leverage]], [[market-bubbles]]
 - Not yet on any page: filed in the batch of 2026-12-25.

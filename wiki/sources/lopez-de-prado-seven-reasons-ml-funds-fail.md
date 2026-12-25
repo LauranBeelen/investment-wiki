@@ -208,4 +208,5 @@ Figures and their caption problems:
 
 ## Feeds into
 
+- Concepts: [[backtesting-pitfalls]], [[sharpe-ratio]], [[strategy-decay]], [[systematic-investing]]
 - Not yet on any page: filed in the batch of 2026-12-25.

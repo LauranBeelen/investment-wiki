@@ -52,6 +52,8 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 - **Advisers,** in the letter for 2014: "Most advisors, however, are far better at generating high fees than they are at generating high returns." ([[berkshire-letter-2014|Buffett letter 2014]], p. 18). A few managers are very good, he grants, but in the short run luck and skill are hard to tell apart.
 - For the arithmetic behind it see [[index-funds]]. For a measured case of who gained from whom, see the Taiwan study on [[investor-behaviour]].
 
+Sharpe told a fable of the same kind 29 years earlier. Money managers with nothing left to do bet with one another, with their clients' money, and "the losses always exceeded the gains, for a certain amount was deducted from each bet"; in the end "everyone but the casino owner lived happily ever after" ([[sharpe-parable-of-the-money-managers-1976|Sharpe parable 1976]], para. 1). It is a fable and supports no fact; it shows how old the argument is.
+
 ### Who owns the fund company: Bogle
 
 - John Bogle, who founded Vanguard: "this industry is run for the managers". The people who put up the capital for a management company are the ones it serves, and they sell out to financial conglomerates ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 13:35). Of his own company he says it puts the investor first ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 02:06).

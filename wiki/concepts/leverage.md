@@ -36,6 +36,8 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 > For an account at this broker its own statement is the stronger source: tier 1 for its own practice, against a tier 4 description of platforms in general. Tilbury names no broker, so he is not shown wrong about others. Both agree on the outcome he warns of, a sale forced at a bad moment. At this broker it can come with no warning. See [[interactive-brokers]].
 
 - **Futures margin.** A futures contract is leverage by design. In Shiller's invented example: "You're only putting up $5,000, I'll let you buy and sell $100,000 worth of rice." ([[yale-shiller-forwards-and-futures-2011|Shiller futures lecture 2011]], 34:01). Gains and losses are settled into the margin account every day, and when it runs short, "if you don't put up more margin, the broker closes you out and says, here's your money" ([[yale-shiller-forwards-and-futures-2011|Shiller futures lecture 2011]], 36:36). See [[futures]].
+- **Short positions.** In an MIT lecture: "Whenever you go short you introduce leverage" ([[mit-18s096-portfolio-management|MIT portfolio management lecture 2013]], 58:56). A bank's risk officer describes equity as the buffer that a risk measure is there to protect ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 14:29–15:31); see [[value-at-risk]].
+- **A household case of short-term debt.** In the 1930s US home loans of two to five years could not be renewed after prices fell, and owners who had paid half the price in cash still lost the house ([[yale-shiller-real-estate-2011|Shiller real estate lecture 2011]], 29:42–31:46). The term of a loan, and not only its size, decided who was forced out.
 
 ## Evidence
 
@@ -50,6 +52,7 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 - In the letter for 1996 he gives the reason as a rule of avoiding any outcome Berkshire could not bear, however unlikely: "That is why we don't borrow big amounts" ([[berkshire-letter-1996|Buffett letter 1996]], para. 60).
 - On leverage hidden in derivatives, in the letter for 2002: contracts called total-return swaps let a party hold a share position with no money down, and "make a joke of margin requirements". Derivatives "severely curtail the ability of regulators to curb leverage" ([[berkshire-letter-2002|Buffett letter 2002]], p. 14). In 2008 he reports that only a small part of Berkshire's own contracts can require it to post collateral ([[berkshire-letter-2008|Buffett letter 2008]], p. 17). See [[options]].
 - In his letter for 2018: "We use debt sparingly", because "At rare and unpredictable intervals, however, credit vanishes and debt becomes financially fatal." ([[berkshire-letter-2018|Buffett letter 2018]], p. 9).
+- **The accounts, end of 2025.** The parent company owed $22.7 billion, while the railroad's $24.1 billion and the utilities' $59.3 billion of debt are not guaranteed by it ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 81). Against that stood $369.0 billion of cash and Treasury bills. The sparing use of debt he describes shows in the audited figures, and so does the fact that the group as a whole borrows.
 
 ### A company's debt: Miller's account
 
@@ -83,6 +86,17 @@ Merton Miller's prize lecture of 1990 is about the debt of companies and what it
 - **Collateral calls.** In the run on secured lending of 2007 and 2008, lenders demanded more collateral until the weakest firms could not borrow even against Treasury securities, and forced sales widened the yield gaps on nearly all private credit ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 19). Falling collateral values and forced sales feed each other ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 48 and 57).
 - **Debt deflation.** In the Depression falling prices raised the real burden of debt on borrowers who had geared up beforehand ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 37–38).
 - These are accounts of banks, dealers and companies. They describe the same mechanism as an investor's margin call at a larger scale (this page's reading); the wiki still has no data on investors who borrow. See [[bank-runs-and-deposit-insurance]].
+
+### The debt cycle as one investor tells it: Dalio
+
+An animated video of 2013 narrated by the founder of a large hedge fund (tier 3 for the narration: a model, with no data, sources or tests; the description promotes his books and site).
+
+- **Credit is created by agreement.** "Any two people can agree to create credit out of thin air!" ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 04:11). One person's spending is another's income, so borrowing raises incomes, which supports more borrowing.
+- **Two cycles.** "Productivity matters most in the long run, but credit matters most in the short run." ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 06:21). A short-term debt cycle lasts 5 to 8 years and "is controlled primarily by the central bank" ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 13:52). Debt divided by income is his debt burden ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 14:55).
+- **When rates cannot fall.** A deleveraging differs from a recession because "interest rates can't be lowered to save the day" ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 18:06). Debt burdens then fall in four ways: spending cuts, defaults and restructurings, redistribution, and money printed by the central bank ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 19:12).
+- **His rules of thumb.** Debt should not grow faster than income, income should not grow faster than productivity, and productivity should be raised ([[dalio-how-the-economic-machine-works|Dalio economic machine 2013]], 29:42–30:16).
+
+Set beside the tier 2 sources above (this page's reading): the 2022 prize survey agrees that falling collateral values and credit booms feed on themselves ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 47–48), but it and Bernanke place the damage of 2007 to 2009 in runs on lenders more than in borrowers' debt ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 52; [[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 22), and deposit insurance and lending of last resort are absent from the video. No tier 2 source here supports a long cycle of a fixed length or a debt threshold.
 
 ## Criticisms and limits
 

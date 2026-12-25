@@ -196,4 +196,5 @@ Three backtests on one index, and one survey series taken from others. No live r
 
 ## Feeds into
 
+- Concepts: [[options]], [[volatility]], [[volatility-funds]]
 - Not yet on any page: filed in the batch of 2026-12-25.

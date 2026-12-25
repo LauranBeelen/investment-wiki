@@ -32,6 +32,9 @@ None. The source shows no fund's ratio and tests nothing. On the ratio as a fore
 - **The author's stake.** He writes about the measure that carries his name, and the article recommends his own method of sorting funds by style ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 40).
 - **Not read.** The article's equations and its one exhibit are images and are not in the capture. The formula for several periods ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], paras. 21–23) was not read.
 - **It can be raised without skill.** A manager judged by the ratio can lift it by selling both tails of the return distribution, through options sold far from the current price; Shiller credits a paper by Goetzmann and co-authors ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 07:56, 08:27). His example, told from memory: an art museum lost almost all of $43 million in 2001 in a hedge fund that worked this way ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 09:00, 09:39). The paper itself is not in the wiki.
+- **The best of many is inflated.** A ratio picked as the best of many backtests overstates what to expect; two researchers propose adjustments that need the number of tests. See [[backtesting-pitfalls]].
+- **It rewards hidden tail risk.** López de Prado says that judging managers by the ratio rewards negative skewness and positive excess kurtosis, that is, small steady gains with rare large losses ([[lopez-de-prado-seven-reasons-ml-funds-fail|López de Prado talk]], 55:44–56:14). It is the same weakness Shiller describes above.
+- **Borrowing leaves it unchanged.** In an MIT lecture, borrowing to hold twice as much of an asset doubles the standard deviation and leaves the ratio where it was ([[mit-18s096-portfolio-management|MIT portfolio management lecture 2013]], 58:23, 1:02:15).
 
 ## In practice
 
@@ -41,7 +44,7 @@ None. The source shows no fund's ratio and tests nothing. On the ratio as a fore
 ## Gaps
 
 - Any study of how well past ratios forecast later ones, and the ratios of real funds or indices.
-- How testing many strategies inflates the best ratio found. A paper on that is listed on [[source-suggestions-2026-12]].
+- The papers behind the two talks on how testing many strategies inflates the best ratio found (Harvey's haircut and López de Prado's deflated ratio). The talks are on [[backtesting-pitfalls]].
 - Measures that count only losses. Markowitz calls one more plausible than variance ([[markowitz-nobel-lecture-1990|Markowitz lecture 1990]], p. 8).
 
 ## Related

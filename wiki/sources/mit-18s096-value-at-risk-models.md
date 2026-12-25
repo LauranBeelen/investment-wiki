@@ -230,4 +230,5 @@ Where the figures come from:
 
 ## Feeds into
 
+- Concepts: [[backtesting-pitfalls]], [[leverage]], [[position-sizing]], [[value-at-risk]]
 - Not yet on any page: filed in the batch of 2026-12-25.

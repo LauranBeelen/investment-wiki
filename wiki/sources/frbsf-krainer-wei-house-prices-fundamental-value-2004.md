@@ -118,4 +118,6 @@ What the letter concluded at the time is this. Prices were high against rents. N
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]], [[market-bubbles]]
+- Indicators: [[house-price-to-rent-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

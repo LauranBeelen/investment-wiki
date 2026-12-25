@@ -14,7 +14,7 @@ updated: 2026-12-25
 
 ## What it is
 
-The company [[warren-buffett|Warren Buffett]] ran in every source read here, the latest of them his letter for 2024, dated February 2025. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. It holds seventeen of his letters to shareholders, twelve of which supply figures below, and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
+The company [[warren-buffett|Warren Buffett]] ran as chief executive until the end of 2025. The board appointed Greg Abel in May 2025 and he became chief executive on 1 January 2026; Buffett, aged 95, remains chairman ([[berkshire-annual-report-2025|Berkshire annual report 2025]], pp. 51 and 58). By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds one annual report with audited accounts, for 2025, read in part. It also holds seventeen of his letters to shareholders, twelve of which supply figures below, and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
 
 ## Key facts
 
@@ -116,6 +116,29 @@ A script attributed to Buffett (unverified) makes further claims. They are not h
 > [!warning] Conflict
 > Two cash figures. Tilbury gives $347.7 billion as of Q1 2025 (17:44). The script, uploaded eight months after that quarter, says "over $150 billion" with no date (07:51). The two can both be literally true, but they describe very different amounts. Both sources are tier 4 and neither names a filing. Tilbury's figure is the stronger because it is exact and dated. The script's source page judges its figure to be stale text. Neither should be used until checked against Berkshire's own reports.
 
+### From the annual report for 2025
+
+The report holds the accounts audited by Deloitte and, for the first time, a letter by Greg Abel instead of Buffett (tier 1 for the accounts; the letter and the management discussion are the company's own account). 96 of its 154 pages were read. All figures are as of 31 December 2025 or for the year 2025.
+
+| Fact | Figure | Source |
+|---|---|---|
+| Chief executive | Greg Abel from 1 January 2026; Buffett chairman | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], pp. 51 and 58 |
+| Cash, cash equivalents and US Treasury bills, net of unsettled purchases | $369.0 billion | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 81 |
+| Listed shares | Worth $297.8 billion, at a cost of $85.4 billion | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 105 |
+| Five largest holdings | American Express, Apple, Bank of America, Coca-Cola and Chevron: 65% of that value | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 106 |
+| Japanese trading houses | Cost $15.4 billion, worth $35.4 billion | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 20 |
+| Shares bought and sold in 2025 | $16.9 billion bought, $30.7 billion sold | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 81 |
+| Buybacks | "There were no share repurchases in 2025." | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 81 |
+| Dividend | "Berkshire has not declared a cash dividend since 1967." | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 58 |
+| Insurance float | About $176 billion, at negative cost in each of 2023 to 2025 | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 67 |
+| Debt | The parent owed $22.7 billion; the railroad's $24.1 billion and the utilities' $59.3 billion are not guaranteed by it | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 81 |
+| Net earnings | $67.0 billion in 2025 against $89.0 billion in 2024, after $8.3 billion of write-downs on Kraft Heinz and Occidental | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 60 |
+| The share against the index | Up 10.9% in 2025 against 17.9% for the S&P 500 with dividends; 19.7% against 10.5% a year over 1965 to 2025 | [[berkshire-annual-report-2025\|Berkshire annual report 2025]], p. 24 |
+
+- **Abel on cash.** "We will always aim for ownership of productive businesses over U.S. Treasuries." ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 9).
+- **On Buffett.** Abel writes that he is "in the office five days a week" ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 5).
+- **What the report settles about the tier 4 figures below.** The cash figure a creator quoted for early 2025, $347.7 billion, lies between the year-end figures for 2024 and 2025 and is plausible but not confirmed for its quarter. A script's figure of over $150 billion is far below both. Its statement that the parent has no meaningful debt is contradicted by $22.7 billion of parent debt, set against far larger cash. The lecture's remark that stocks are rarely sold sits badly with $30.7 billion of sales in 2025.
+
 ## What sources say
 
 - **Buffett uses Berkshire as his example of valuing a whole company.** The question he poses is whether a buyer paying about $105 billion would get enough cash back, soon enough, at the interest rates of the time ([[buffett-lecture-investor-center|Buffett lecture]], 19:51, 20:22). See [[intrinsic-value]].
@@ -130,11 +153,11 @@ Berkshire's annual report, a tier 1 source, would settle all of these. Nothing b
 
 - Current market value, cash, debt, employees and headquarters staff.
 - The list of businesses owned and of shares held, with dates, including when Apple was bought.
-- Dividend and buyback policy after 2018. The letters for 1984, 2011, 2012 and 2018 give it to then; see [[dividends-and-buybacks]].
+- Whether the buyback policy changed under the new chief executive. The letters for 1984, 2011, 2012 and 2018 give the policy and the report for 2025 the fact that nothing was bought back that year; see [[dividends-and-buybacks]].
 - The return of the share against the S&P 500 year by year after 2014. The letter for 2024 gives 19.9% a year for 1965 to 2024, against 10.4% for the index. The letter for 2014 gives 21.6% a year for 1965 to 2014; see the table above.
 - Book value today and the price-to-book ratio. Book value per share at the end of 2013 is in the table above.
 - Tickers. No ingested source gives them. The two share classes are in the table above.
-- Who runs the company after February 2025, when Buffett wrote that Greg Abel would soon replace him as chief executive.
+- The 58 pages of the report for 2025 that were not read: the notes on segments, tax and contingencies, and the discussion by business. Not in the report at all: the share price at year-end and book value per share.
 - The date of the owner's manual as read, and the annual report it is printed in. The manual itself, probably the "economic principles" section Buffett refers to, is read.
 
 ## Related

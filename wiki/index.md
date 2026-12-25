@@ -208,6 +208,7 @@ None. Every captured source is filed as of 25 December 2026.
 - [[dollar-cost-averaging]]: Investing on a schedule against a lump sum.
 - [[asset-allocation]]: Stock and bond mix by age and horizon, three-fund and target-date portfolios, core and satellite, cash, gold.
 - [[rebalancing]]: Bringing a portfolio back to fixed weights: what it does, who is on the other side, and Sharpe's objection that not everyone can do it.
+- [[risk-parity]]: Weighting asset classes by risk instead of by money, with borrowing to restore the return. One lecture, no data.
 - [[retirement-withdrawal-rates]]: The 4% rule and what one working draft finds wrong with it. American, model-based.
 - [[bonds]]: How a bond works and where the sources place bonds.
 - [[order-types]]: Market, limit, recurring, fractional and stop orders as the sources demonstrate them, and as one broker defines them.
@@ -221,6 +222,7 @@ None. Every captured source is filed as of 25 December 2026.
 - [[market-efficiency-and-return-predictability]]: What research finds about predicting prices: little at short horizons after costs, more at long ones, and the value, size and momentum patterns.
 - [[sharpe-ratio]]: Return above a benchmark against the variability of that difference: definition, how to read a figure, and what the measure misses. One source, no data.
 - [[volatility]]: How widely returns vary: why it can be forecast when direction cannot, the VIX, value at risk and the skew in option prices. One source, one index.
+- [[value-at-risk]]: One number for how much a set of positions could lose at a stated probability: how a bank computes it, what it depends on, and what one lecture leaves out.
 - [[investor-behaviour]]: Temperament, panic selling, extrapolation, what trading cost households at one broker, the gap between fund and investor returns.
 - [[global-diversification]]: US-only against global funds, country leadership over time, home bias.
 - [[stock-return-skew]]: Few stocks make most of the gain; fallen giants; growing industries that paid investors little.
@@ -319,6 +321,7 @@ None. Every captured source is filed as of 25 December 2026.
 - [[buffett-indicator]]: Total market value to GDP, as one creator presents it.
 - [[s-and-p-500-top-10-weight]]: Weight of the largest holdings in the index.
 - [[yield-curve-spread]]: Long minus short US Treasury yields and their record before recessions, from two central bank letters of 2018. Not tracked; no reading after July 2018.
+- [[house-price-to-rent-ratio]]: House prices against rents, as three central bank letters use it. US readings to 2012 and one for Norway; not tracked, nothing Swiss.
 
 ## Analyses
 

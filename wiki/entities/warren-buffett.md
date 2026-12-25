@@ -14,7 +14,7 @@ updated: 2026-12-25
 
 ## What it is
 
-An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] in every source read here, the latest of them his letter for 2024, dated 22 February 2025. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: seventeen letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
+An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] as chief executive until the end of 2025 and, aged 95, remains its chairman; Greg Abel became chief executive on 1 January 2026 ([[berkshire-annual-report-2025|Berkshire annual report 2025]], pp. 51 and 58). His last letter as chief executive is the one for 2024, dated 22 February 2025. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: seventeen letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
 
 ## Key facts
 
@@ -122,7 +122,8 @@ None of the following is a statement by Buffett about the present. The compariso
 - The 1979 Forbes article.
 - A primary source for what he has said about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes. His words on index funds are now read in the letters.
 - The date and place of the lecture.
-- His role at Berkshire after February 2025. On 22 February 2025 he was chief executive and chairman and wrote that Greg Abel would soon replace him as chief executive, without a date ([[berkshire-letter-2024|Buffett letter 2024]], p. 2).
+- His own words after he stepped down. The report for 2025 carries Abel's letter and none by Buffett; it says that his shares go to philanthropy over about ten years after his death ([[berkshire-annual-report-2025|Berkshire annual report 2025]], p. 5).
+- What he still decides as chairman. On 22 February 2025 he was chief executive and chairman and wrote that Greg Abel would soon replace him as chief executive, without a date ([[berkshire-letter-2024|Buffett letter 2024]], p. 2).
 
 ## Related
 
