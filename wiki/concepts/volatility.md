@@ -4,7 +4,7 @@ title: Volatility
 aliases: ["implied volatility", "VIX", "GARCH", "value at risk", "volatility skew"]
 tags: [risk, options, systematic, tracker]
 created: 2026-12-17
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Volatility
@@ -27,6 +27,8 @@ Volatility is how widely an asset's returns vary, measured as the square root of
 - **One index.** On daily S&P 500 returns from 1963 to November 2003 volatility was 15% a year, and 17% from 1990. Kurtosis, a measure of how often extreme values occur, was 41 against 3 for a normal distribution ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 11).
 - **Value at risk, worked.** For a portfolio of the S&P 500 on 24 November 2003 the loss that one day in a hundred would exceed was 1.77% if returns were normal and 2% with the distribution as it was. Over ten days it was 5.6% by the usual square-root rule ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 17) and 6.5% when the asymmetry and the extreme values were simulated ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 18).
 - **Does more volatility pay more?** He says the evidence "has been mixed" ([[engle-nobel-lecture-2003|Engle lecture 2003]], p. 7).
+- **A second fitted example.** A standard model of changing volatility (GARCH) fitted to 2,000 daily S&P 500 returns from 16 May 1995 to 29 April 2003 put weights of 0.091 on the latest squared surprise and 0.899 on the previous day's variance: "90% of a variance shock remains the next day, and the half-life equals six days" ([[nobel-2003-time-series-background|Nobel committee 2003]], p. 17).
+- **What that does to a risk figure.** With that model the largest one-day loss expected 99 days in 100 on $1,000,000 in the S&P 500 was $12,400 for 5 September 1995 and $61,500 for 1 August 2002, five times as much for the same holding. The survey calls its own example "artificial", because the model was fitted on data that ran to April 2003 ([[nobel-2003-time-series-background|Nobel committee 2003]], p. 23).
 
 ## Criticisms and limits
 
@@ -36,6 +38,7 @@ Volatility is how widely an asset's returns vary, measured as the square root of
 - **Buffett's fullest statement** is in the letter for 2014. Using volatility as a stand-in for risk "is dead wrong: Volatility is far from synonymous with risk." ([[berkshire-letter-2014|Buffett letter 2014]], p. 17). He grants that over a day, a week or a year shares are riskier than cash; see [[asset-allocation]].
 - **Two more practitioners define risk without volatility.** John Bogle, asked what risk is, begins with what "it is not volatility" ([[motley-fool-bogle-index-funds-interview|Bogle interview]], 22:29–23:02). Howard Marks defines risk without mentioning volatility at all, so he cannot be cited as rejecting it ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 13:52). Both tier 3. See [[asset-allocation]].
 - **The source.** Engle judges his own models. The data are one US index and end in November 2003, with no dividends, costs or taxes.
+- **Volatility can be forecast far better than returns.** Granger: "Much less forecastable are inflation rates and returns from speculative markets, such as stocks, bonds, and exchange rates" ([[granger-nobel-lecture-2003|Granger lecture 2003]], p. 5). Neither prize text reports an out-of-sample score for any volatility forecast.
 
 ## In practice
 

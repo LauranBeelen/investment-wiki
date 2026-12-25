@@ -27,6 +27,8 @@ The sources below give mixes. The reasoning for holding a mix at all comes from 
 
 How the returns on shares, housing and bonds have in fact moved together is on [[long-run-asset-returns]].
 
+- **The same argument in a lecture hall.** Shiller: "The more different kinds of assets you can put in, the lower you can get the standard deviation of your return, for any given expected return." ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 54:53). Risks that are independent of each other average out in a large portfolio, and the risk that moves with the whole market stays ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 1:13:58). Because borrowing or lending can then move the mix to any level of risk, "there is no best investment. There's only a trade-off between risk and return." ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 38:49). Tier 3, a lecture that shows no test; his charts are not in the capture.
+
 ### The opposite case: Buffett on concentration and on what risk is
 
 [[warren-buffett|Buffett]]'s letters argue the other side for an investor who can judge businesses (tier 2; his reasoning and his own practice, with no return data on the point).
@@ -90,6 +92,9 @@ David Swensen ran Yale's endowment from 1985 ([[yale-swensen-guest-lecture-2011|
 
 [[mark-tilbury|Tilbury]] names three inputs: risk tolerance (could you sit through a 30% drop), time horizon and goal ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 56:26–57:29). Shah says the right allocation is the one a person can hold through a fall, not only the one with the highest expected return ([[doac-nischa-shah-interview|Shah interview 2025]], 50:56). The reason given for more risk when young is that losses can be made up from wages and time ([[yang-investing-2026-beginners-guide|Yang 2025]], 15:53; [[tilbury-68k-month-stocks|Tilbury 2023]], 15:33). Shah's rule by age gives 6 to 10 points less in bonds than Bogle's rule of a bond share equal to age (this page's arithmetic). Neither comes with a test.
 
+> [!warning] Conflict
+> The Siegel interview says, from simulations it does not show, that a retiree is less likely to run out of money with 75% in shares than with 60% ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 21:54–22:25). A model by Scott, Sharpe and Watson gives the opposite: 4% a year drawn from a portfolio with 60% in equity fails in 5.7% of scenarios, and by its table the mix with 75% fails more often at every rate tested ([[scott-sharpe-watson-4-percent-rule-2008|Scott, Sharpe and Watson 2008]], p. 10; the comparison across the table is this page's reading). The same paper reports a historical study in which the success rate rose from 95% to 98% as the share in stocks went from 50% to 75%, which supports Siegel ([[scott-sharpe-watson-4-percent-rule-2008|Scott, Sharpe and Watson 2008]], p. 4). The paper is the stronger source, tier 2 with its method stated, but it is a draft by authors tied to one advice firm and its result rests on one set of assumed returns. Not settled. See [[retirement-withdrawal-rates]].
+
 ### The three-fund portfolio
 
 - Tilbury attributes it to the Bogleheads: a domestic equity fund, an international fund and a bond fund ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 22:45). In 2025 he describes the three as a US stock fund, a fund of companies outside the US, and a bond fund for stability ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 09:53–10:24).
@@ -133,6 +138,17 @@ The emergency fund comes first and is covered on [[financial-order-of-operations
 - Yang lists gold and silver among the alternatives and chooses stocks ([[yang-investing-2026-beginners-guide|Yang 2025]], 03:06).
 - **Buffett, February 2012:** gold's faults are "being neither of much use nor procreative" ([[berkshire-letter-2011|Buffett letter 2011]], p. 17). His comparison: all the world's gold, about 170,000 metric tons and worth $9.6 trillion at $1,750 an ounce, against all US cropland and 16 companies the size of Exxon Mobil for the same money. The second pile yields crops and profits every year and the first yields nothing ([[berkshire-letter-2011|Buffett letter 2011]], p. 18). He grants that the fear of paper money behind gold buying is justified ([[berkshire-letter-2011|Buffett letter 2011]], p. 17). This is a thought experiment about the century ahead, with no past return for gold. It is the one tier 2 statement in this list, and it agrees with Tilbury's point that gold produces nothing.
 
+### Limits the law sets for Swiss pension funds
+
+The only Swiss rules on a mix of assets in the wiki bind pension institutions and not private investors. As of the version of 1 August 2026 of the ordinance on occupational pensions (*BVV 2*):
+
+- **Ceilings by category (Art. 55).** At most 50 percent of total assets in shares, 30 percent in property (at most a third of it abroad), 15 percent in alternative investments, 30 percent in foreign currencies without hedging, 10 percent in infrastructure and 5 percent in unlisted debt and equity of Swiss companies. The list has no line for bonds or cash ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 559).
+- **Single holdings (Art. 54 to 54b).** At most 10 percent per debtor, 5 percent per company and 5 percent per property ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 544, 549 and 552).
+- **Spreading (Art. 50).** The fund must spread its money "auf verschiedene Anlagekategorien, Regionen und Wirtschaftszweige" (in English: over different categories of investment, regions and sectors) ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 502). It may go beyond most of the limits if its regulations allow it and it shows in its annual accounts that safety and risk spreading are kept ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 503).
+- **No leverage through derivatives (Art. 56a).** Derivatives are allowed only on permitted investments, every obligation from them must be covered, and they may not lever the total assets ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 575–578).
+
+Tier 1 for what the rules say. They are limits for institutions with pensions to pay, and the ordinance does not offer them as a guide for a private portfolio (this page's reading). About a third of the ordinance was read.
+
 ## Evidence
 
 No source shows the worst fall of any mix it proposes, and only one shows a return: Malkiel's figure for a 60/40 mix from 1996 to 2009, under Rebalancing below. The percentages are illustrations, and Tilbury says not to take his exactly ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 58:00). The supporting statements are general: the market rises in three years out of four ([[crosshill-investing-2026-europe|Crosshill 2025]], 15:01), bonds are "far more stable than stocks" ([[tilbury-68k-month-stocks|Tilbury 2023]], 15:02–15:33). Grantham argues from past bubbles, which are set out on [[market-bubbles]].
@@ -144,7 +160,7 @@ No source shows the worst fall of any mix it proposes, and only one shows a retu
 
 - **Tilbury's numbers do not agree with each other.** Bonds for a young investor are 10% at one point of the September 2026 video and 15% at another; for an older one 40% and 45% ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 23:16, 58:00). Gold and property get sections of their own and appear in neither allocation.
 - **Grantham's advice pulls two ways.** "Don't own US stocks" is absolute, while his first rule is to be diversified ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49).
-- **Country and currency.** The bond funds named hold US Treasuries in dollars. No source discusses what that means for an investor who spends another currency, and none mentions Swiss francs. The tax point in the rebalancing advice is UK and US only.
+- **Country and currency.** The bond funds named hold US Treasuries in dollars. No source discusses what that means for a private investor who spends another currency, and none of the creators mentions Swiss francs. The Swiss pension ordinance caps unhedged foreign currency at 30 percent, for institutions; see "Limits the law sets for Swiss pension funds" above. The tax point in the rebalancing advice is UK and US only.
 - **The age rules ignore price, and the valuation view ignores age.** No source combines them.
 
 ## In practice
@@ -164,16 +180,20 @@ No source shows the worst fall of any mix it proposes, and only one shows a retu
 - Swensen rebalances to fixed targets as a discipline. His warning is what institutions did after the crash of October 1987: they sold shares for bonds and took six years to bring their share holdings back ([[yale-swensen-guest-lecture-2011|Swensen 2011]], 36:05, 36:38). He reports this from memory and names no study.
 
 - **A first figure for rebalancing.** Malkiel: a mix of 60% in a total US stock index fund and 40% in a broad bond index, from January 1996 to December 2009, returned 8¾% a year when left alone, and rebalanced once a year "well over 1% point higher" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 13:25–15:01). His own work, shown on a slide: one period, which holds two market crashes, with no costs or taxes stated. Tier 3.
+- **Who can rebalance, by arithmetic.** Sharpe: rebalancing to a mix set earlier means "selling relative winners and buying relative losers" ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 10). Every sale needs a buyer, so "It is impossible for all investors to follow traditional asset allocation policies" ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 13). With no superior knowledge, only an investor "less concerned than the average investor about inferior returns in very bad or very good markets" should rebalance to a fixed mix ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 15). That argues against Swensen's discipline as advice for everyone (this page's reading).
+- **Why one period proves little.** A fixed mix beats buy-and-hold when markets reverse and loses when they trend, so "the outcomes of empirical tests with past data can be highly period-dependent" ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 16). Malkiel's 1996 to 2009 held two reversals. See [[rebalancing]].
 
 ## Synthesis
 
 Three logics are in play. The creator videos set the mix by age and by when the money is needed (Tilbury, Crosshill, Yang, Call to Leap, Shah). Grantham sets it by how expensive the market is. Swensen sets fixed targets and rebalances to them. The most consistent rule across the creator sources is that money needed within a few years, most often put at five, does not belong in shares; they follow one another's scripts, so this is repetition, not confirmation. Everything else, including each percentage and the small place given to gold, is one person's illustration with no data behind it, apart from Malkiel's one figure on rebalancing.
 
+A fourth logic comes from Sharpe and uses no forecast: hold the asset classes in proportions that move with their total market values, shifted once for one's own tolerance of risk. In his example a mix of 80/20 set in February 1984 becomes 71.43/28.57 in October 1990 ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 23). Unlike a fixed mix, it is a policy every investor could follow at once ([[sharpe-adaptive-asset-allocation-policies-2010|Sharpe 2010]], p. 24). Rests on [[sharpe-adaptive-asset-allocation-policies-2010]], whose author co-founded an advice firm with a similar approach.
+
 ## Gaps
 
 - Historical returns and drawdowns of stock and bond mixes, from primary data, including periods such as 1964–1981 and 2000–2010.
 - How target date funds change their mix, from fund documents.
-- Evidence on whether and how often to rebalance, beyond Malkiel's one period (1996 to 2009, no costs or taxes stated). Swensen describes the practice and shows no test.
+- Evidence on whether and how often to rebalance, beyond Malkiel's one period (1996 to 2009, no costs or taxes stated). Swensen describes the practice and shows no test; Sharpe gives the logic and no return comparison. See [[rebalancing]].
 - Gold's record against inflation.
 - The Swiss case: what the bond and cash parts of a portfolio should be held in for someone who spends francs.
 

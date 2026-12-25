@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [company, holding-company, buffett, us-equities]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Berkshire Hathaway
 
 ## What it is
 
-The company [[warren-buffett|Warren Buffett]] ran in every source read here, the latest of them his letter for 2017. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. It holds twelve of his letters to shareholders, nine of which supply figures below, and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
+The company [[warren-buffett|Warren Buffett]] ran in every source read here, the latest of them his letter for 2024, dated February 2025. By his account it began as a textile business that he bought because it was cheap, and he then used it as the platform for buying better businesses, among them insurance, See's Candy and the Buffalo News ([[buffett-lecture-investor-center|Buffett lecture]], 22:58, 24:33, 25:04). The wiki holds no filing or annual report for it. It holds seventeen of his letters to shareholders, twelve of which supply figures below, and the owner's manual, which are the company describing itself. Every other fact below is either Buffett speaking from memory in the early 2000s or a later claim by a tier 4 source.
 
 ## Key facts
 
@@ -49,7 +49,10 @@ How he says it is run:
 - Business units are kept small on purpose, for "nimbleness" ([[buffett-lecture-investor-center|Buffett lecture]], 1:01:45).
 - It hires for intelligence, energy and integrity ([[buffett-lecture-investor-center|Buffett lecture]], 06:16).
 - It uses low-income housing tax credits, a small part of its value, and will not reincorporate in Bermuda ([[buffett-lecture-investor-center|Buffett lecture]], 35:03, 36:08).
-- It stays out of internet and technology companies ([[buffett-lecture-investor-center|Buffett lecture]], 15:40). This had changed by 2024: see below.
+- It stays out of internet and technology companies ([[buffett-lecture-investor-center|Buffett lecture]], 15:40). This had changed by the end of 2018, when Berkshire held 5.4% of Apple at a cost of $36,044 million ([[berkshire-letter-2018|Buffett letter 2018]], p. 11): see below.
+
+> [!warning] Conflict
+> In the lecture Buffett says Berkshire has never distributed anything to its shareholders. His letter for 2024 records one cash dividend, paid on 3 January 1967 ([[berkshire-letter-2024|Buffett letter 2024]], p. 6). The letter is the stronger source: his own dated writing against a remark in a talk. The remark holds if it is read as no dividend since then.
 
 ### From the shareholder letters and the owner's manual
 
@@ -77,7 +80,18 @@ Figures Buffett reports in the letters for 1992, 1996, 2002, 2005, 2008, 2011, 2
 | Book value per share rose 4.6% in 2011; from 1965 to 2011 it rose 19.8% a year, against 9.2% for the S&P 500 with dividends | End of 2011 | [[berkshire-letter-2011\|Buffett letter 2011]], p. 1 |
 | A working level of $20 billion of cash equivalents, with $10 billion as the absolute minimum | February 2012 | [[berkshire-letter-2011\|Buffett letter 2011]], p. 17 |
 
-The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year, in the next table, is for the share and not for book value. The letter for 2014 gives the share itself: 21.6% a year compounded from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). The creator's totals and his end date still have no source. Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
+The 19.7% is the growth of book value, an accounting figure, and not the return on the share. The creator's figure of 20% a year, in the next table, is for the share and not for book value. The letter for 2014 gives the share itself: 21.6% a year compounded from 1965 to 2014, against 9.9% for the S&P 500 with dividends ([[berkshire-letter-2014|Buffett letter 2014]], p. 1). The creator's totals are those of the performance table in the letter for 2024: 5,502,284% for Berkshire's share against 39,054% for the S&P 500 with dividends, from 1964 to 2024, which is 19.9% against 10.4% a year ([[berkshire-letter-2024|Buffett letter 2024]], p. 15). Buffett says of his own yardstick that what counts is intrinsic value and that book value is a rough stand-in for it ([[berkshire-letter-2013|Buffett letter 2013]], p. 2; the second half is this page's reading of that passage).
+
+Later letters, read on 25 December 2026, add:
+
+- **Results to 2012, 2018 and 2024.** In 2012 book value per share rose 14.4% against 16.0% for the S&P 500 with dividends, and from 1965 to 2012 it compounded at 19.7% a year against 9.4% ([[berkshire-letter-2012|Buffett letter 2012]], p. 1). In 2018 book value per share rose 0.4% and the share 2.8% while the index lost 4.4%; from 1965 to 2018 the rates are 18.7%, 20.5% and 9.7% a year, and he drops book value as his yardstick ([[berkshire-letter-2018|Buffett letter 2018]], pp. 1–2). In 2024 the share rose 25.5% against 25.0% for the index ([[berkshire-letter-2024|Buffett letter 2024]], p. 15).
+- **Reported earnings and a new rule.** Earnings for 2018 were $4.0 billion against operating earnings of $24.8 billion, after a $20.6 billion fall in unrealised gains that a new accounting rule put into earnings; he calls the rule not sensible ([[berkshire-letter-2018|Buffett letter 2018]], p. 2).
+- **Buybacks.** The ceiling went from 110% to 120% of book value in December 2012 ([[berkshire-letter-2012|Buffett letter 2012]], pp. 2 and 18). See [[dividends-and-buybacks]].
+- **Succession.** "At 94, it won't be long before Greg Abel replaces me as CEO and will be writing the annual letters." ([[berkshire-letter-2024|Buffett letter 2024]], p. 2). No date is given.
+- **Shares and cash at the end of 2024.** Listed holdings fell from $354 billion to $272 billion in 2024, yet "the great majority of your money remains in equities" ([[berkshire-letter-2024|Buffett letter 2024]], p. 7). The letter gives no figure for cash; the letter for 2018 gives $112 billion at the end of that year ([[berkshire-letter-2018|Buffett letter 2018]], p. 5).
+- **Japan.** The five Japanese trading companies, bought from July 2019, had cost $13.8 billion and were worth $23.5 billion at the end of 2024, with yen borrowing set against them ([[berkshire-letter-2024|Buffett letter 2024]], pp. 10–11).
+- **Tax and size.** Berkshire paid the US tax authority $26.8 billion in 2024, by his account about 5% of all US corporate income tax ([[berkshire-letter-2024|Buffett letter 2024]], pp. 5–6), and it has 189 subsidiaries ([[berkshire-letter-2024|Buffett letter 2024]], p. 6).
+- **Not flattering by decade.** By the source pages' arithmetic from the letters' own tables, the share trailed the index over 2009 to 2018 and over 2015 to 2024.
 
 ### Later figures, from tier 4 sources
 
@@ -116,11 +130,11 @@ Berkshire's annual report, a tier 1 source, would settle all of these. Nothing b
 
 - Current market value, cash, debt, employees and headquarters staff.
 - The list of businesses owned and of shares held, with dates, including when Apple was bought.
-- Dividend and buyback policy today.
-- The return of the share against the S&P 500 after 2014. The letter for 2014 gives 21.6% a year for 1965 to 2014; see the table above.
+- Dividend and buyback policy after 2018. The letters for 1984, 2011, 2012 and 2018 give it to then; see [[dividends-and-buybacks]].
+- The return of the share against the S&P 500 year by year after 2014. The letter for 2024 gives 19.9% a year for 1965 to 2024, against 10.4% for the index. The letter for 2014 gives 21.6% a year for 1965 to 2014; see the table above.
 - Book value today and the price-to-book ratio. Book value per share at the end of 2013 is in the table above.
 - Tickers. No ingested source gives them. The two share classes are in the table above.
-- Who runs the company now.
+- Who runs the company after February 2025, when Buffett wrote that Greg Abel would soon replace him as chief executive.
 - The date of the owner's manual as read, and the annual report it is printed in. The manual itself, probably the "economic principles" section Buffett refers to, is read.
 
 ## Related

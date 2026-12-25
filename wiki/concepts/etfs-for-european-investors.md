@@ -4,7 +4,7 @@ title: ETFs for European investors
 aliases: ["UCITS ETFs", "accumulating versus distributing", "European ETFs", "ETFs in Switzerland", "justETF"]
 tags: [etf, europe, switzerland, taxes, brokers]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # ETFs for European investors
@@ -26,7 +26,7 @@ One broker explains it for its own customers, as of 9 December 2026. This is the
 
 - A packaged investment product needs a key information document before it can be offered to "retail investors domiciled in the EEA and the UK". Without one the product "will be restricted from trading for EEA and UK retail clients" ([[interactive-brokers-website-2026-12|IBKR website 2026]], para. 2687).
 - Issuers of US-listed funds usually produce none, so the broker "is required to block direct trading of US ETFs for retail clients in the EEA and UK" ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2692 and 2749).
-- The alternatives it names: the European versions that many US fund firms issue, contracts for difference on the US funds, or reclassification as a professional client ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2694–2696).
+- The alternatives it names: the European versions that many US fund firms issue, contracts for difference on the US funds, or reclassification as a professional client ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 2694–2696). For Switzerland the act sets the thresholds for a private person who wants to count as professional: assets of at least 2 million francs, or 500,000 francs plus the knowledge to understand the risks, as of 1 October 2026 ([[swiss-financial-services-act-2026|FIDLEG]], paras. 36–37 and 43).
 - The broker's pages do not use the term UCITS. That the European versions are the funds with "UCITS" in their names is this page's reading, not a statement in any source.
 
 ### Accumulating and distributing share classes
@@ -149,7 +149,7 @@ The following are answered by no source, or only in part where a line says so. T
 - **Brokers:** Interactive Brokers says it takes Swiss residents through its UK company; see [[interactive-brokers]]. Whether the other brokers named do, and which Swiss brokers exist, is open. No Swiss broker is named anywhere.
 - **Stamp duty:** the Swiss securities transfer duty is on [[swiss-securities-transfer-duty]], from the statute and a circular of 2011. For a trade placed with a broker abroad that page records the wiki's reading of the statute, which no source confirms outright. Also open: what Swiss brokers charge clients for the duty.
 - **Currency risk in francs:** which listing currency to choose, what a fund of US or global stocks means for someone who spends francs, and whether hedged share classes exist.
-- **US-listed ETFs:** whether a Swiss resident can buy them. One broker blocks them for retail clients in the EEA and the UK and does not say where a Swiss resident stands.
+- **US-listed ETFs:** whether a Swiss resident can buy them. One broker blocks them for retail clients in the EEA and the UK and does not say where a Swiss resident stands. The Swiss Financial Services Act is now read and does not settle it: Switzerland has its own key information document, the duty to draw one up is the producer's and is triggered by an offer to private clients, and an execution-only provider need not hand one over if none exists ([[swiss-financial-services-act-2026|FIDLEG]], paras. 50 and 209). Open are whether a broker's screen is an offer and which foreign documents count as equivalent. See [[swiss-financial-services-rules]].
 - **Physical against synthetic** replication: what each means, which is which among the funds named, and what it changes beyond the Swiss income-tax rule for swap-based funds noted above.
 - **Costs:** fund fees for the funds named, spreads, and broker fees beyond one broker's own price list ([[interactive-brokers]]).
 

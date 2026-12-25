@@ -45,6 +45,10 @@ The expense ratio is the yearly fee for running a fund, taken out of the investm
 
 The thresholds differ: 0.5% in one video, 0.2% in another. Tilbury adds that a fee of 1 or 2% a year over 30 or 40 years "can swallow a huge amount of wealth" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:12:30). No creator quotes a broker fee, a spread or a currency conversion charge. One study measures the first two, for shares and not for funds: at a US discount broker from 1991 to 1996 the average trade over $1,000 cost 1.58% in commission to buy and 1.45% to sell, plus a spread of 0.31% and 0.69%, about 4% for the round trip ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 8). Those are the commissions of that time and place. See [[order-types]]. Yang's line that "if you just invest in index funds you will hit that market return" leaves the fund's costs out ([[yang-stock-market-for-beginners|Yang Jan 2025]], 17:57).
 
+**A cost that shows in neither the fee nor the tracking.** When every fund that tracks an index trades its changes together, "This trading lowers the returns of the index itself", so a fund can match its benchmark while its holders lose ([[hendershott-hidden-costs-of-changing-indices|Hendershott index note]], p. 1). The note's one case is a $71.7 billion emerging-markets fund that changed index provider in 2013, at an estimated cost to holders of 51 to 57 basis points ([[hendershott-hidden-costs-of-changing-indices|Hendershott index note]], pp. 5–6). It is tier 3: a competitor of the fund's manager paid for the research ([[hendershott-hidden-costs-of-changing-indices|Hendershott index note]], p. 6), and one event is not a test. See [[trading-costs]].
+
+**What 1% a year did over 77 years.** Buffett's example in his letter for 2018: a tax-free institution paying 1% of assets a year to managers and consultants would have had its gain from 1942 to 2019 "cut in half", $2.65 billion against $5.3 billion for each $1 million invested in the index ([[berkshire-letter-2018|Buffett letter 2018]], pp. 12–13). The letter uses the index fund as a yardstick and does not tell anyone to buy one.
+
 ### What fund buyers respond to: a study of US fund fees
 
 Barber, Odean and Zheng studied US equity mutual funds from 1970 to 1999 and the fund purchases of households at one US discount broker from 1991 to 1996 (tier 2, published in a journal in 2005; US fee types, no exchange-traded funds).
@@ -206,7 +210,7 @@ Every beginner video in the batch reaches the same recommendation, but they foll
 - The Morningstar Active/Passive Barometer itself: edition, fund categories, and whether the result holds for funds sold in Europe.
 - The fund studies the survey names, above all Fama and French's of 2010, for the size of the shortfall, and a study of funds sold in Europe.
 - The published reply to Sharpe's arithmetic, which starts from the trading that passive investors must do. It is listed on [[source-suggestions-2026-12]].
-- A fund's own documents for what it costs beyond the expense ratio and how closely it follows its index.
+- A fund's own documents for what it costs beyond the expense ratio and how closely it follows its index. One sponsored note on the cost of index changes is under "Costs"; the published studies it cites are not read.
 - An index provider's methodology for the S&P 500, and a return and turnover comparison of the equal-weight version.
 - Any study for or against the passive feedback loop.
 

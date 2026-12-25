@@ -4,7 +4,7 @@ title: Options
 aliases: ["option", "call option", "put option", "derivatives", "option pricing", "Black-Scholes formula"]
 tags: [options, derivatives, risk, theory, academic]
 created: 2026-12-17
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Options
@@ -106,7 +106,7 @@ One tier 2 source gives the wiki the vocabulary and the logic: an option is a on
 - Contract terms and costs: contract size, exercise and assignment, margin for sold options, and the planned broker's commissions and rules.
 - Cases in which hedging by formula failed. One dealer's losses and Buffett's criticism are above; no source describes a hedge that broke down.
 - Swiss tax on options at cantonal level and for contracts held at a broker abroad. The federal treatment for private assets is under "In practice".
-- Futures, in the same detail.
+- Futures: the mechanics and pricing are now on [[futures]], from one lecture. Contract terms, costs and results are not in any source.
 
 ## Related
 

@@ -4,7 +4,7 @@ title: Backtesting pitfalls
 aliases: ["backtest", "backtesting", "overfitting", "curve fitting", "look-ahead bias", "out-of-sample testing", "strategy verification"]
 tags: [systematic, testing, trader]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Backtesting pitfalls
@@ -24,6 +24,17 @@ Alvarez names three ways a good-looking backtest is wrong ([[rayner-cesar-alvare
 | Overfitting | The rules are tuned to the past data so closely that they describe its accidents |
 
 His working assumption is that a very good result is one of these until shown otherwise. A client's ten-year test with 110% a year and a 15% drawdown is one he "can almost guarantee" is flawed. Even 50% a year with a 30% drawdown would make him look for a mistake ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 30:03–31:04).
+
+### Two wandering series that seem related
+
+A pitfall from the statistics of time series, which the trading sources on this page do not name. Granger and Newbold found "in a small simulation published in 1974" that a regression of one independent wandering series on another very often seems to find a relationship, "whereas in fact there was none" ([[granger-nobel-lecture-2003|Granger lecture 2003]], p. 4). The series were independent random walks, yet a zero coefficient "was rejected much more frequently than standard theory predicts" ([[nobel-2003-time-series-background|Nobel committee 2003]], p. 5).
+
+- **The usual cure and its cost.** Stating the relation in changes instead of levels avoids the false finding and loses any long-run relation between the levels ([[nobel-2003-time-series-background|Nobel committee 2003]], pp. 5–6).
+- **When a relation in levels is real.** Two series are cointegrated when each wanders but one minus a fixed multiple of the other does not. "Most pairs of integrated series will not have the property, so that cointegration should be considered as a surprise when it occurs" ([[granger-nobel-lecture-2003|Granger lecture 2003]], p. 2).
+- **A gap can stay open.** Where adjusting has a cost, "an adjustment will not occur unless the deviation from the equilibrium or desired value exceeds a certain threshold value" ([[nobel-2003-time-series-background|Nobel committee 2003]], p. 10). For exchange rates against relative prices, "Typical results suggest half-lives of deviations from PPP of between 3 and 7 years" ([[nobel-2003-time-series-background|Nobel committee 2003]], p. 12).
+- **Tests can fail to decide.** On the survey's own yen and dollar data neither the presence nor the absence of such a relation is rejected: "The results are sensitive to the choice of null hypothesis" ([[nobel-2003-time-series-background|Nobel committee 2003]], p. 14).
+
+Prices of two shares, or a price and an indicator, are wandering series of this kind, so a rule tested on their levels can pass for these reasons alone. That link to trading rules is this page's reading: neither source discusses backtests, pairs of shares or costs.
 
 ## Checks he uses
 

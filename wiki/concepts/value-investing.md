@@ -4,7 +4,7 @@ title: Value investing
 aliases: ["Buffett's method", "circle of competence", "quality at a fair price", "cigar butt investing", "20-punch card"]
 tags: [buffett, stock-selection, fundamental-analysis, long-term]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Value investing
@@ -62,6 +62,7 @@ The points in this section are from the lecture, with timestamps, unless a lette
 - Wholly owned businesses are not for sale whatever is offered, even three times their worth. He says he "may be wrong" in this and that it is how he wants to live ([[buffett-lecture-investor-center|Buffett lecture]], 30:51, 31:23).
 - With stocks the inclination is not to sell unless he becomes discouraged with the management or the economics of the business change "in a big way". He does not sell because the price looks too high, though "you can't make that 100%". It might be different, he adds, if Berkshire were short of funds ([[buffett-lecture-investor-center|Buffett lecture]], 31:23, 31:55).
 - A case between the two sides of the conflict above: in the letter for 1996 he writes that the risk of overpaying may be high for nearly all shares, his own favourites included ([[berkshire-letter-1996|Buffett letter 1996]], para. 110), and in the same letter reports little change in the portfolio ([[berkshire-letter-1996|Buffett letter 1996]], para. 98) and calls doing nothing intelligent behaviour: "Inactivity strikes us as intelligent behavior." ([[berkshire-letter-1996|Buffett letter 1996]], para. 99).
+- **In the letter for 1988:** "when we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever" ([[berkshire-letter-1988|Buffett letter 1988]], para. 100). The same letter reports large gains from short-term arbitrage in announced deals, so the sentence is about one kind of holding and not all of Berkshire's activity (this page's reading).
 
 ### Expectations
 

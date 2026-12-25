@@ -4,7 +4,7 @@ title: Bonds
 aliases: ["bond", "fixed income", "government bonds", "Treasuries", "Treasury bills", "corporate bonds", "bond funds"]
 tags: [bonds, fixed-income, allocation]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Bonds
@@ -44,6 +44,10 @@ A bond is a loan to a government or a company that pays a fixed rate of interest
 
 The recording date of the Grantham clip is not given, so its yields cannot be dated more closely than "by June 2026". All are in US dollars.
 
+### The yield curve
+
+The yield curve is "the graph of interest rates across all available maturities", and a term spread is "the difference between a long-term and a short-term interest rate" ([[frbsf-bauer-mertens-yield-curve-recessions-2018|Bauer and Mertens Aug 2018]], paras. 6 and 8). The curve is inverted "when short-term interest rates are higher than long-term rates" ([[frbsf-bauer-mertens-yield-curve-recessions-2018|Bauer and Mertens Aug 2018]], para. 6). A long-term rate can be read as the short-term rates expected over the bond's life plus a term premium for holding it ([[frbsf-bauer-mertens-yield-curve-forecasts-2018|Bauer and Mertens Mar 2018]], para. 22). What an inversion has meant for the US economy is on [[yield-curve-spread]].
+
 ## Evidence
 
 The creators show no return series, default rate or price fall for any bond or bond fund. Their statements in support of holding bonds are assertions; measured long-run returns follow the list.
@@ -68,6 +72,8 @@ The creators show no return series, default rate or price fall for any bond or b
 **Buffett on bonds in early 2012.** He counts bonds, money-market funds, mortgages and bank deposits as investments denominated in a currency. They are thought safe and are "among the most dangerous of assets" ([[berkshire-letter-2011|Buffett letter 2011]], p. 16), because inflation and tax can take more than the interest pays. High interest rates can pay for that risk, and did in the early 1980s. Of the rates of early 2012 he writes "Right now bonds should come with a warning label." ([[berkshire-letter-2011|Buffett letter 2011]], p. 17). In early 1988 he had put it in one line: "Bonds are no better than the currency in which they are denominated" ([[berkshire-letter-1987|Buffett letter 1987]], para. 127). He does not say bonds are always the poorer holding: when the calculation of value shows bonds to be the more attractive investment, they should be bought ([[berkshire-letter-1992|Buffett letter 1992]], para. 82). The figures behind the argument of 2012 are on [[inflation-and-cash]]. The wiki has no source for what bonds returned after 2012.
 
 - **Bonds as a hedge for shares, and its price.** Jeremy Siegel says that from the 1990s bonds moved against shares, and that this lowered what they pay: "a negative beta asset is going to have a lower rate of return" ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 04:15). In 2022 the two fell together, as he notes in the same breath. US inflation-protected Treasury bonds were first sold in January 1997 at a real yield of three and a half percent ([[wharton-siegel-stocks-for-the-long-run-interview|Siegel interview 2023]], 02:07). Tier 3, automatic captions, figures from memory.
+- **Credit spreads in a crisis.** The gap between the yields of lower-rated (Baa) and top-rated (Aaa) US company bonds rose from 2.5 percentage points in 1929–30 to about 8 in mid-1932 ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 11). After 2008, bond markets recovered sooner than bank lending ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 54).
+- **A safe label can fail.** In the housing crisis of 2008–09 mortgage defaults became highly correlated and "senior mortgage-backed securities became, unexpectedly, much riskier" ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 11). Shiller, in a lecture of April 2011: "some AAA securities lost almost everything" ([[yale-shiller-monetary-policy-2011|Shiller monetary policy lecture 2011]], 50:55).
 
 ## Criticisms and limits
 

@@ -120,6 +120,8 @@ The return on everything a country owns, weighted by how much of each asset it h
 >
 > A second creator shows a ranking that puts real estate last of ten assets at 3% a year over 100 years ([[yang-stock-market-for-beginners|Yang Jan 2025]], 02:04). It names no source and does not say what is measured, so it is weaker than either figure above.
 
+A lecture adds two second-hand figures. Citing Siegel, Shiller gives US shares 6.8% a year after inflation from 1871 to 2006 and short-term government debt 2.8%, and says "the difference is 4% a year" ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 18:44, 19:14). Citing Dimson, Marsh and Staunton, he says that over much of the twentieth century "all of the countries had an equity premium", from 3% in Belgium to 6% in Sweden ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 20:19, 20:54). Neither book is in the wiki; he states the 6.8% once as 6.5%, and his slides are not captured. He treats shares as the asset that beat all others and never mentions housing, which the sixteen-country study above ranks level with or above shares; that study is the stronger source.
+
 ## Criticisms and limits
 
 - **A working paper.** The version read is the Federal Reserve Bank of San Francisco's working paper of 2017, not the later journal article.

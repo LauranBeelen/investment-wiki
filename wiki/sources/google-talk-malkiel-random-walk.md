@@ -111,6 +111,6 @@ A talk and not a study: he reads results from slides and shows no test.
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[dollar-cost-averaging]], [[global-diversification]], [[index-funds]], [[investor-behaviour]], [[market-efficiency-and-return-predictability]], [[time-in-the-market]]
+- Concepts: [[asset-allocation]], [[dollar-cost-averaging]], [[global-diversification]], [[index-funds]], [[investor-behaviour]], [[market-efficiency-and-return-predictability]], [[rebalancing]], [[time-in-the-market]]
 - Analyses: [[source-suggestions-2026-12]]
 - Not yet on any page: filed in the batch of 2026-12-17.

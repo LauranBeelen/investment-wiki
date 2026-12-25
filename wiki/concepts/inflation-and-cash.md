@@ -44,6 +44,9 @@ Inflation is a general rise in prices, so the same sum of money buys less as tim
 
 No source gives a Swiss inflation figure, and none cites a statistical agency or central bank for any figure.
 
+- **A dated forecast, kept as one.** In February 1985 Buffett wrote: "We believe substantial inflation lies ahead, although we have no idea what the average rate will turn out to be." ([[berkshire-letter-1984|Buffett letter 1984]], para. 115). He added that "there is not much to choose between bonds and stocks (as a class) when annual inflation is in the 5%-10% range", and that in runaway inflation shares would lose heavily and bonds already issued far more ([[berkshire-letter-1984|Buffett letter 1984]], para. 117).
+- **How a central bank answers inflation.** In Shiller's account, when inflation built up "the Fed would raise interest rates, and the higher interest rates would cool down the economy" ([[yale-shiller-monetary-policy-2011|Shiller monetary policy lecture 2011]], 24:10). On 1 April 2011 the federal funds rate was 0.13% with unemployment at 8.8% ([[yale-shiller-monetary-policy-2011|Shiller monetary policy lecture 2011]], 32:49, 33:22). The lecture states no inflation target.
+
 ### What cash was said to earn
 
 | Source | Product | Rate | As of |
@@ -98,8 +101,8 @@ Where the sources say to hold cash, and how much:
 
 - **Emergency fund:** three to nine months of costs, depending on the source. The sizes are on [[financial-order-of-operations]].
 - **Where to keep it.** Tilbury's three rules: reachable within 24 hours with no penalty, "zero risk" (not shares, "not even the safe stuff", and not long-term bonds), and earning interest so that inflation does not erode it ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 17:08–18:11). Shah: somewhere easy to reach that pays high interest ([[nischa-what-id-buy-2026|Shah Jul 2026]], 04:07). Crosshill: a high-yield savings account ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:03).
-- **Insurance.** Tilbury names US banks that are "FDIC insured" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 18:11–18:41). US and UK schemes are the only ones any source names.
-- **Money needed soon:** cash for goals within five years ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55–16:26); bond index funds, money market funds or term deposits for money needed in the next few years ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:03–16:34).
+- **Insurance.** Tilbury names US banks that are "FDIC insured" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 18:11–18:41). US and UK schemes are the only ones any source names. What such insurance is for, and its limit: it removes a depositor's reason to join a run, and works only if the insurer can pay, which Diamond puts as needing "a very solvent government (not all governments are)" ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 15). See [[bank-runs-and-deposit-insurance]].
+- **Money needed soon:** cash for goals within five years ([[doac-nischa-shah-interview|Shah interview 2025]], 15:55–16:26); bond index funds, money market funds or term deposits for money needed in the next few years ([[crosshill-investing-2026-europe|Crosshill 2025]], 16:03–16:34). A money market fund is not a deposit: such funds had runs in 2008 and in March 2020 ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 14) and are outside deposit insurance ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 52–53).
 - **No more than that.** Shah: "know when to stop saving and start investing", because beyond those two uses inflation eats the value ([[doac-nischa-shah-interview|Shah interview 2025]], 16:26).
 - **Extra cash as a reserve for crashes** is Tilbury's addition. It is covered, with cash as a portfolio holding, on [[asset-allocation]].
 

@@ -34,6 +34,10 @@ Long-run returns, each as reported by one source for one period:
 | 2000 to 2010 | About minus 3% a year. An investor "simply lost money" | Not stated. He says "US equities" and does not name the index. Recalled from memory | [[doac-grantham-bubble-warning\|Grantham 2026]], 09:50–10:21 |
 | 2000 through 2012 | "Only 2%" a year, "less than inflation" | Creator-quoted. Not stated | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 11:19 |
 | 1965 to an unstated date | "39,000%" in total, against "5.5 million%" for Berkshire Hathaway | Creator-quoted. No end date, no source | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 00:00–00:31 |
+| 1965 to 2018 | 9.7% a year, with dividends | Performance table in Buffett's letter for 2018 | [[berkshire-letter-2018\|Buffett letter 2018]], pp. 1–2 |
+| 1965 to 2024 | 10.4% a year and 39,054% in total, with dividends. The creator's total in the row above is this figure rounded | Performance table in Buffett's letter for 2024 | [[berkshire-letter-2024\|Buffett letter 2024]], p. 15 |
+| 11 March 1942 to 31 January 2019 | 11.8% a year with dividends reinvested, before tax | One start date Buffett chose; no fees | [[berkshire-letter-2018\|Buffett letter 2018]], p. 12 |
+| 2023 and 2024 | Up 26.3% and 25.0%, with dividends | Performance table in Buffett's letter for 2024 | [[berkshire-letter-2024\|Buffett letter 2024]], p. 15 |
 | Start of 1960 to June 2026 | $100 grew to about $71,218 | Creator-quoted. All dividends reinvested. No source | [[nischa-changing-how-i-invest\|Shah Jun 2026]], 01:34 |
 | 1 January 1980 to 31 December 2022 | $10,000 in an S&P 500 index fund grew to $1,082,009 | Creator-quoted, attributed to Fidelity. Not stated | [[tilbury-next-recession\|Tilbury 2024]], 10:53 |
 | Ten years to July 2023 | 13.6% a year | Creator-quoted. Not stated | [[tilbury-68k-month-stocks\|Tilbury 2023]], 09:46 |

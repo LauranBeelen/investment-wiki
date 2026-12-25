@@ -4,7 +4,7 @@ title: Day trading
 aliases: ["day trader", "intraday trading", "swing trading", "swing trader"]
 tags: [trading, risk, behaviour]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Day trading
@@ -61,6 +61,10 @@ Cameron's book says which shares he day trades and when. It gives no entry, stop
 | Aim | 10 to 15 cents a share each day, "as a minimum" | 3:54:32–3:55:05 |
 
 - **Why these shares, on his account.** Market-making algorithms "turn off" when volatility rises, and day traders then trade "without competing against institutional traders" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:15:55–2:16:27). He gives no evidence. In another chapter he says "we're competing against machines that can execute orders a thousand times faster than we can" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 1:41:00).
+
+> [!warning] Conflict
+> The one study in the wiki that measures it found the opposite for its sample: on NASDAQ in 2008 and 2009, on each stock's most volatile tenth of days, high-frequency firms did not reduce the liquidity they supplied ([[brogaard-hendershott-riordan-hft-price-discovery-2014|Brogaard, Hendershott and Riordan 2014]], p. 25). The study is the stronger source, tier 2 and measured against a seller's remark. It covers whole days in listed large and small stocks and not his low-priced shares in the minutes after news, so his claim is unsupported and not disproved. His other remark, that day traders compete against faster machines, fits the study. See [[high-frequency-trading]].
+
 - **Who is on the other side.** He calls these stocks "a breeding ground for irrational trading" and aims to "capitalize on FOMO", the fear of missing out ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:51:25–3:51:56). This page's reading: on his own description the profit comes from other traders' mistakes in the same shares.
 - **Halts.** Shares that move this fast can be halted, and a halted share can reopen "far below your maximum acceptable loss" ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:57:00). See [[order-types]].
 - **What is missing.** Indicators are "beyond the scope of this book", and his trading plan goes to paying members ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 3:41:36–3:42:07, 4:19:26).
@@ -120,6 +124,8 @@ From the same complaint unless marked. These are US rules for stock accounts.
 Thin. Grimes appeals to statistics without naming them, and the creators give no source. The FTC's complaint adds two findings about one company's customers. The simulator figure is specific and comes from the company's own records, and it measures practice trades. The broker finding concerns real money and comes with no numbers. Both are allegations in a case that was settled without a ruling. Their limits are listed on [[ftc-v-warrior-trading-2022]]. The seller's video of 2024 adds his own results as he states them, and nobody else's. His book adds his first three years, which by his account began with $100,000 and ended behind and in debt ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 22:47, 29:30–31:33). His video of January 2021 adds one day on which he lost about $65,000 ([[cameron-biggest-red-day|Cameron Jan 2021]], 02:18–02:50).
 
 What the sources share is a direction: nobody in the wiki says day trading pays for most people who try it. That now includes a regulator and, in its own small print, the company that sold the courses. Agreement between unsupported statements proves nothing by itself. For one market the measurement is now in the wiki.
+
+**Who is on the other side.** On NASDAQ in 2008 and 2009, 26 high-frequency firms took part in about four dollars in ten traded in large US stocks ([[brogaard-hendershott-riordan-hft-price-discovery-2014|Brogaard, Hendershott and Riordan 2014]], pp. 7–8). Their order flow predicted prices for two to four seconds ([[brogaard-hendershott-riordan-hft-price-discovery-2014|Brogaard, Hendershott and Riordan 2014]], p. 9), and they earned "approximately $0.43 per $10,000 traded" after exchange fees ([[brogaard-hendershott-riordan-hft-price-discovery-2014|Brogaard, Hendershott and Riordan 2014]], p. 24). The study measures no day trader, so it does not say what a private person loses to them.
 
 ### What the Taiwan studies measured
 

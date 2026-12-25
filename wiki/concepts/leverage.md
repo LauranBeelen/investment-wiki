@@ -4,7 +4,7 @@ title: Leverage
 aliases: ["borrowing to invest", "margin", "margin call", "margin debt", "gearing"]
 tags: [risk, debt, margin, property]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Leverage
@@ -35,6 +35,8 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 >
 > For an account at this broker its own statement is the stronger source: tier 1 for its own practice, against a tier 4 description of platforms in general. Tilbury names no broker, so he is not shown wrong about others. Both agree on the outcome he warns of, a sale forced at a bad moment. At this broker it can come with no warning. See [[interactive-brokers]].
 
+- **Futures margin.** A futures contract is leverage by design. In Shiller's invented example: "You're only putting up $5,000, I'll let you buy and sell $100,000 worth of rice." ([[yale-shiller-forwards-and-futures-2011|Shiller futures lecture 2011]], 34:01). Gains and losses are settled into the margin account every day, and when it runs short, "if you don't put up more margin, the broker closes you out and says, here's your money" ([[yale-shiller-forwards-and-futures-2011|Shiller futures lecture 2011]], 36:36). See [[futures]].
+
 ## Evidence
 
 ### What Buffett says
@@ -47,6 +49,7 @@ Leverage is investing with borrowed money. The investor keeps all of the gain or
 - In the letter for 2005: "Except for token amounts, we shun debt". He names three exceptions, among them short-term financing of holdings of US government securities ([[berkshire-letter-2005|Buffett letter 2005]], pp. 18–19).
 - In the letter for 1996 he gives the reason as a rule of avoiding any outcome Berkshire could not bear, however unlikely: "That is why we don't borrow big amounts" ([[berkshire-letter-1996|Buffett letter 1996]], para. 60).
 - On leverage hidden in derivatives, in the letter for 2002: contracts called total-return swaps let a party hold a share position with no money down, and "make a joke of margin requirements". Derivatives "severely curtail the ability of regulators to curb leverage" ([[berkshire-letter-2002|Buffett letter 2002]], p. 14). In 2008 he reports that only a small part of Berkshire's own contracts can require it to post collateral ([[berkshire-letter-2008|Buffett letter 2008]], p. 17). See [[options]].
+- In his letter for 2018: "We use debt sparingly", because "At rare and unpredictable intervals, however, credit vanishes and debt becomes financially fatal." ([[berkshire-letter-2018|Buffett letter 2018]], p. 9).
 
 ### A company's debt: Miller's account
 
@@ -58,6 +61,11 @@ Merton Miller's prize lecture of 1990 is about the debt of companies and what it
 - **Where the gain in buyouts came from.** The tax deduction for interest cannot explain the premiums of more than 40% paid in the buyouts of the 1980s, which he credits to reorganising the businesses ([[miller-nobel-lecture-1990|Miller lecture 1990]], pp. 1–2). He gives no source for the figure.
 - **Limits.** His premise that an investor can borrow on personal account as a company can leaves out the forced sale, which the rest of this page documents (this page's reading).
 
+> [!warning] Conflict
+> Miller counts the costs of financial distress as mainly private. For banks and their borrowers the work behind the 2022 prize says otherwise. Bernanke argues that where lenders and borrowers are not equally informed, a forced transfer of assets destroys value ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 13), and that borrowers' distress deepened and prolonged the Depression ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], pp. 12 and 14). The committee's survey limits the proposition Miller shared his prize for to a world without such frictions ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 18–19). Miller writes about non-financial companies and Bernanke about banks, so both can hold in part. Where they overlap, on the 1930s, the later work is the stronger: it rests on published studies, and Miller's lecture is argument without data.
+
+- **The same point in a lecture.** Shiller: "the debt leverages up the risk of the company, because you as a shareholder now are paid only after the debtors are paid" ([[yale-shiller-corporate-stocks-2011|Shiller stocks lecture 2011]], 37:28).
+
 ### Margin debt as a market signal
 
 - Fin Tek's host says a chart shows stock bought with borrowed money growing faster than the market over the past 30 years, so that "more and more of the market's current value is just built on debt". This is his first of four warning signs as of 2025-10-23. The chart is not in the captions and no source or series is named ([[fintek-buffett-advice-2026|Fin Tek 2025]], 01:33).
@@ -68,6 +76,13 @@ Merton Miller's prize lecture of 1990 is about the debt of companies and what it
 
 - Nischa Shah accepts borrowing for property used to make money, health care and education ([[doac-nischa-shah-interview|Shah interview 2025]], 12:19, 12:50).
 - In one of her sample cases she says that if a mortgage rate is not above 8%, investing should earn more than paying the mortgage down ([[doac-nischa-shah-interview|Shah interview 2025]], 1:41:25–1:43:00). Rates as of July 2025. The comparison sets a certain saving against an uncertain return. See [[financial-order-of-operations]] and [[housing-as-an-investment]].
+
+### The lender's side: short-term debt and forced sales
+
+- **Short-term debt is where crises start.** Diamond: financial crises in the private sector are "always due to the problems of short-term debt" ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 14), and short-term creditors can force the liquidation of a borrower that is worth more as a going concern ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 22).
+- **Collateral calls.** In the run on secured lending of 2007 and 2008, lenders demanded more collateral until the weakest firms could not borrow even against Treasury securities, and forced sales widened the yield gaps on nearly all private credit ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 19). Falling collateral values and forced sales feed each other ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 48 and 57).
+- **Debt deflation.** In the Depression falling prices raised the real burden of debt on borrowers who had geared up beforehand ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 37–38).
+- These are accounts of banks, dealers and companies. They describe the same mechanism as an investor's margin call at a larger scale (this page's reading); the wiki still has no data on investors who borrow. See [[bank-runs-and-deposit-insurance]].
 
 ## Criticisms and limits
 

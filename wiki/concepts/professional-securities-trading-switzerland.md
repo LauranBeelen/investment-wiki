@@ -4,7 +4,7 @@ title: Professional securities trading (Switzerland)
 aliases: ["gewerbsmässiger Wertschriftenhandel", "Wertschriftenhändler", "Swiss professional trader status", "private asset management (Switzerland)", "Swiss tax on capital gains", "quasi securities trading"]
 tags: [switzerland, tax, capital-gains, day-trading, leverage, options, trader]
 created: 2026-12-09
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Professional securities trading (Switzerland)
@@ -69,6 +69,8 @@ Every case outside the test is judged on all its circumstances. Any one sign can
 - The source is the administration's own account of its practice and of the case law it follows. It is the strongest kind of source the wiki has for what the administration does. It is not evidence of how courts have decided since 2011, and it gives no count of how many taxpayers are classed as professional.
 - The only statement on frequency is a quotation from a parliamentary debate of March 1999, in which a Federal Councillor calls the cases rare ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 51). That is a politician's remark from 1999 and not a figure.
 - The same footnotes give the stated intent: no capital gains tax "durch die Hintertüre" (in English: through the back door) for ordinary investors, even those who manage a portfolio by modern methods ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 52).
+
+The act that frames cantonal taxes, read on 25 December 2026, has the same two categories of assets, the same cap on debt interest and the same seven-year carry-forward of business losses ([[swiss-tax-harmonisation-act-2025|StHG]], paras. 52, 99–100, 120 and 143). The words for securities trading as a business do not occur in it, so it does not say whether a canton applies the federal test. See [[swiss-cantonal-taxes]].
 
 ## Criticisms and limits
 

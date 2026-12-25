@@ -198,7 +198,7 @@ None in the usual sense. The video names no study, dataset or index provider. It
 
 ## Feeds into
 
-- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[order-types]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
+- Concepts: [[asset-allocation]], [[bonds]], [[budget-rules]], [[compounding]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[financial-order-of-operations]], [[global-diversification]], [[housing-as-an-investment]], [[index-funds]], [[inflation-and-cash]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[leverage]], [[market-bubbles]], [[order-types]], [[rebalancing]], [[stock-return-skew]], [[tax-advantaged-accounts]], [[technical-analysis]], [[time-in-the-market]], [[value-investing]]
 - Entities: [[berkshire-hathaway]], [[mark-tilbury]], [[trading-212]], [[warren-buffett]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]

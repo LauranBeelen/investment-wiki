@@ -4,7 +4,7 @@ title: Technical analysis
 aliases: ["chart analysis", "charting", "price action", "day trading tools"]
 tags: [trading, short-term, charts]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Technical analysis
@@ -52,6 +52,7 @@ The creator videos show none. Two practitioners describe tests in interviews, an
 - The beginner course shows five charts and says outright that they were picked: "all the charts that i'm sharing with you right now they are cherry pick i repeat they are cherry picks" ([[rayner-stock-trading-course|Teo course 2019]], 1:03:26). It gives no win rate at all.
 - Grimes says of day traders that "the statistics overwhelmingly say you're not going to make money", and names no statistics ([[rayner-adam-grimes-interview|Grimes 2023]], 1:40:31). See [[day-trading]].
 - A tester of trading rules says that when he began checking what he read in magazines and on websites, around 2000, a lot of it "really didn't test out" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 22:47). He goes on to describe families of price-based rules that he says do pass his tests, on [[mean-reversion-trading]] and [[trend-following-and-breakouts]]. He gives neither the rules nor the results.
+- **An academic's aside, without a study.** Shiller on the classic chart-pattern textbook: "Later, there were people who did look at some of Edwards and McGee's points, and they found some element of truth to them." ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 46:10). He names no study, and adds: "But it's not going to make you rich, either." ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 46:45). He says he asked Malkiel for the studies behind his book's dismissal of technical analysis: "I couldn't find them, where are they?" ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 45:39). The gap for a published test of chart patterns stays open; see [[classical-chart-patterns]].
 
 ### Tools a chart trader says failed his tests
 

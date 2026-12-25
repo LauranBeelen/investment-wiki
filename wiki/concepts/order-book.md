@@ -4,7 +4,7 @@ title: Order book
 aliases: ["level 2", "level two", "market depth", "bid and ask", "bid-ask spread", "time and sales", "tape reading", "order routing", "dark pool", "market maker"]
 tags: [trading, market-structure, orders, day-trading, costs]
 created: 2026-12-09
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Order book
@@ -29,6 +29,7 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 - Sizes are displayed in hundreds of shares ([[cameron-level-2-market-data|Cameron Dec 2016]], 04:43).
 - What depth is for, in his example: someone selling 10,000 shares can see whether a buyer of that size is waiting. If only 100 shares are bid at the best price, the rest of the order sells at lower prices ([[cameron-level-2-market-data|Cameron Dec 2016]], 04:11–05:14).
 - The spacing of the price levels shows how far one order can move the price. With levels a cent apart the price moves slowly. With levels spaced out, one 10,000-share order can take a $10 share to $9.64 ([[cameron-level-2-market-data|Cameron Dec 2016]], 06:17–06:48).
+- Shiller's lecture gives the same picture and adds the rule of priority: the book lists unfilled orders, bids sorted downwards and offers upwards, the earlier order first at one price ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 31:33, 33:09), and the first level shows only "the inside spread" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 34:42).
 
 ### Thin and thick markets
 
@@ -44,6 +45,12 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 - By his account US shares were quoted in fractions until 2001, when an eighth was 12.5 cents. He says thinly traded shares have had wider spreads since the change to cents, because market makers have less reason to quote them ([[cameron-level-2-market-data|Cameron Dec 2016]], 08:20–09:23).
 - When a share turns volatile, he says, market-making algorithms "turn off" and spreads widen ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:15:55–2:16:58). He gives no evidence. See [[day-trading]].
 
+> [!warning] Conflict
+> A study of 26 high-frequency firms on NASDAQ in 2008 and 2009 found that on each stock's most volatile tenth of days spreads were wider, yet "at a daily frequency HFTs do not reduce their liquidity supply in times of market stress" ([[brogaard-hendershott-riordan-hft-price-discovery-2014|Brogaard, Hendershott and Riordan 2014]], p. 25). That confirms the wider spreads and contradicts the withdrawal, for its sample. The study is the stronger source, tier 2 and measured, but it covers whole days in listed large and small stocks, not the minutes after news in the low-priced shares he trades. See [[high-frequency-trading]].
+
+- **Broker and dealer, in a lecture.** A broker "acts on behalf of others as an agent to earn a commission" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 06:20), while a dealer trades "acting as a principal, not an agent, and profits from a markup" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 06:51). A dealer must set the spread "wide enough, that you can be picked off and still make a profit" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 1:02:57), which is the lecture's reason a spread exists at all. Tier 3, United States, April 2011, with no measured spread.
+
+
 ### Routes and fees
 
 - An order reaches the market through a route. The ones he lists are NYSE, NASDAQ, ARCA, BATS and EDGX ([[cameron-level-2-market-data|Cameron Dec 2016]], 16:39–17:12).
@@ -52,6 +59,7 @@ The order book is the list of orders waiting to buy and to sell a share, each wi
 - **His claim about automatic routing.** A broker may send orders to a venue with which it has "an arranged discount rate", which "may be good for the broker but it may not be good for you". It may also try first to match the order inside the firm, so that the order never reaches the open market. He says both slow the order down ([[cameron-level-2-market-data|Cameron Dec 2016]], 18:14–18:45). See [[investment-industry-incentives]].
 - An order sent to one venue is passed on when another has the best price, because market makers "have an obligation to give you the fill at the current best bid" ([[cameron-level-2-market-data|Cameron Dec 2016]], 19:18–19:49). He does not name the rule.
 - He uses limit orders and not market orders ([[cameron-level-2-market-data|Cameron Dec 2016]], 16:39). See [[order-types]].
+- **The rule the day trader left unnamed.** By Shiller's account US brokers have had to seek the best price across exchanges since the National Market System of 1975 ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 49:19, 49:52), but "it's not a complete protection for customers" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 51:27). Under payment for order flow a dealer pays the broker for retail orders, which "may not serve the client well, because the client then might end up paying a higher price" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 48:48). He gives dates from memory and no figures.
 
 ### Hidden orders: dark pools
 
@@ -107,9 +115,13 @@ Data:
 
 ## Evidence
 
-None that is independent. The mechanics are one seller's description from memory, and the reading of large orders is shown on five trades he chose, all profitable. The claim that a price "statistically" jumps once a large sell order is used up comes with no count. No source in the wiki measures a routing outcome or the predictive value of anything in the order book. One broker publishes a figure for its own execution cost, by its own method. It is recorded above as a claim.
+None that is independent. The mechanics are one seller's description from memory, and the reading of large orders is shown on five trades he chose, all profitable. The claim that a price "statistically" jumps once a large sell order is used up comes with no count. No source in the wiki measures a routing outcome. One study measures the predictive value of the best quotes: on NASDAQ in 2008 and 2009 the imbalance between bid and offer size at the best quotes predicted the next second's return, and high-frequency firms traded in its direction ([[brogaard-hendershott-riordan-hft-price-discovery-2014|Brogaard, Hendershott and Riordan 2014]], pp. 35–36). That is a horizon of one second on the exchange's own data, and says nothing about reading a screen by eye (this page's reading). One broker publishes a figure for its own execution cost, by its own method. It is recorded above as a claim.
 
 The spread is measured for one group and period: households at a US discount broker from 1991 to 1996 paid about 1% for the spread on a round trip ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 8; [[barber-odean-online-investors-2002|Barber and Odean 2002]], p. 11). Nothing measures it for later years or for the thinly traded shares this page describes.
+
+### Measured spreads, New York Stock Exchange
+
+On 1,082 stocks from December 2002 to July 2003 the mean effective half-spread ran from 3.63 basis points in the largest fifth by market value to 14.50 in the smallest, and the quoted half-spread from 5.19 to 19.89 ([[hendershott-jones-menkveld-algorithmic-trading-2011|Hendershott, Jones and Menkveld 2011]], p. 17). From 2001 to 2005 spreads fell in every size group ([[hendershott-jones-menkveld-algorithmic-trading-2011|Hendershott, Jones and Menkveld 2011]], pp. 7 and 10). These are exchange-wide averages, not what a retail order paid, and not the thin shares the day traders here describe. The table is on [[trading-costs]].
 
 ## Criticisms and limits
 
@@ -132,7 +144,7 @@ The spread is measured for one group and period: households at a US discount bro
 - **The owner's broker.** Its website pages on data, routing and fees are read. Not read: its contract, the routing reports it files with regulators, and its user guide. Nothing independent measures its execution.
 - **The rules behind the claims.** The US rules on best prices across venues, on quoting steps, on trading halts and on what a broker must disclose about routing. He cites none.
 - **Europe and Switzerland.** How orders in shares and funds listed on European exchanges are quoted and routed, and what a Swiss resident's broker does with them. No source covers it.
-- **Measurement.** Research on what spreads cost investors since 1996 and in thinly traded shares, and on whether anything in the order book predicts the next move. A textbook on market structure is suggested in [[source-suggestions-2026-12]].
+- **Measurement.** Research on what spreads cost investors since 2005 and in thinly traded shares, and on whether anything in the order book predicts a move beyond the next second. Two studies of US exchanges to 2009 are on [[high-frequency-trading]] and [[trading-costs]]. A textbook on market structure is suggested in [[source-suggestions-2026-12]].
 - **Payment for routing.** How a broker that charges no commission is paid. See [[investment-industry-incentives]].
 
 ## Related

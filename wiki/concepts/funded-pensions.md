@@ -4,7 +4,7 @@ title: Pay-as-you-go and funded pensions
 aliases: ["funded pensions", "pay-as-you-go", "PAYG", "pension reform"]
 tags: [retirement, policy, capital-flows]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Pay-as-you-go and funded pensions
@@ -57,7 +57,7 @@ Franco Modigliani's prize lecture of 1985 (tier 2 for his account of his own the
 
 ## Switzerland
 
-The letter does not mention the Swiss pension system. Whether a Swiss resident can use the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) is in no source; see the gaps on [[tax-advantaged-accounts]]. The one Swiss source is the Federal Act on Direct Federal Tax, in its version of 2 September 2026, and it has only the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). How the three are organised and funded, and what they pay, is in no source. See [[tax-advantaged-accounts]].
+The letter does not mention the Swiss pension system. Whether a Swiss resident can use the US vehicles it discusses (Social Security, 401(k) plans, Trump Accounts) is in no source; see the gaps on [[tax-advantaged-accounts]]. The Federal Act on Direct Federal Tax, in its version of 2 September 2026, has the tax side. Contributions to the old-age, survivors' and disability insurance, to occupational pension schemes and to recognised forms of tied self-provision are deducted from income, and payouts from all three are taxable ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 200 and 141). Two ordinances, read on 25 December 2026, fill part of the rest. For the second pillar, the ordinance on occupational pensions sets what a pension fund may invest in; see [[asset-allocation]]. Only funds that insure nothing but salary parts above one and a half times the upper limit amount may let members choose among investment strategies, at most ten ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 35–36), and the result of a chosen strategy is credited to those who chose it ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 39). For a salary above 22,680 francs from one employer at least 3,780 francs must be insured, amounts in force since 1 January 2025 ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], paras. 76 and 85). A plan may let members retire at 58 at the earliest ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 51). For the third pillar see [[swiss-pillar-3a]]. What the first and second pillars pay, how they are funded, and the acts above the two ordinances are in no source. See [[tax-advantaged-accounts]].
 
 ## Criticisms and limits
 

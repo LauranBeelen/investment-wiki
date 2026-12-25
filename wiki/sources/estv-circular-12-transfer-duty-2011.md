@@ -149,6 +149,6 @@ This section is this page's reading and not a statement in the source.
 
 ## Feeds into
 
-- Concepts: [[etfs-for-european-investors]], [[swiss-securities-transfer-duty]], [[tax-advantaged-accounts]]
+- Concepts: [[etfs-for-european-investors]], [[swiss-pillar-3a]], [[swiss-securities-transfer-duty]], [[tax-advantaged-accounts]]
 - Strategies: [[monthly-index-fund-investing]]
 - Analyses: [[source-suggestions-2026-12]]

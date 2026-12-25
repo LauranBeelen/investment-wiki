@@ -7,14 +7,14 @@ ticker:
 isin:
 tags: [person, investor, value-investing, berkshire-hathaway]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Warren Buffett
 
 ## What it is
 
-An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] in every source read here, the latest of them his letter for 2017. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: twelve letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
+An investor who headed [[berkshire-hathaway|Berkshire Hathaway]] in every source read here, the latest of them his letter for 2024, dated 22 February 2025. In a talk to business students in the early 2000s he speaks of running the company and of its shareholders as his partners ([[buffett-lecture-investor-center|Buffett lecture]], 24:02, 30:19). That talk is the only recording in the wiki in which he speaks at length. The wiki also holds his own writing: seventeen letters to Berkshire's shareholders and the owner's manual. Everything else here is other people quoting him, clipping him or writing in his name.
 
 ## Key facts
 
@@ -78,7 +78,7 @@ These remarks are about US corporate tax, not personal tax.
 
 ### In his shareholder letters
 
-Twelve of Berkshire's yearly letters are read, for 1987, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2013, 2014, 2016 and 2017, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
+Seventeen of Berkshire's yearly letters are read, for 1984, 1987, 1988, 1992, 1993, 1996, 2002, 2005, 2008, 2011, 2012, 2013, 2014, 2016, 2017, 2018 and 2024, and the owner's manual he wrote for shareholders in 1996, in a later undated version (all tier 2). They are his own writing, published by the company.
 
 - **On index funds.** For the investor who is not a professional he recommends a low-cost [[s-and-p-500|S&P 500 index]] fund, and gives the same instruction for what he leaves his wife ([[berkshire-letter-2013|Buffett letter 2013]], p. 19). Three years later: "Both large and small investors should stick with low-cost index funds" ([[berkshire-letter-2016|Buffett letter 2016]], p. 23). These are the primary source for what the creator videos attribute to him. See [[index-funds]].
 - **The ten-year bet.** Against five funds-of-funds chosen by Ted Seides of Protégé Partners, an S&P 500 index fund gained 125.8% from 2008 to 2017 and the five between 2.8% and 87.7% ([[berkshire-letter-2017|Buffett letter 2017]], p. 11).
@@ -98,6 +98,12 @@ Twelve of Berkshire's yearly letters are read, for 1987, 1992, 1993, 1996, 2002,
 
 Each letter also promotes Berkshire, whose shares he owns. On index funds he argues against his own trade, which is this page's reading of why those passages carry weight.
 
+- **Holding period.** "when we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever" ([[berkshire-letter-1988|Buffett letter 1988]], para. 100).
+- **Arbitrage and efficient markets, 1988.** He describes Berkshire's arbitrage in announced deals, about $78 million before tax in 1988 on about $147 million of average funds ([[berkshire-letter-1988|Buffett letter 1988]], paras. 113 and 134–136), and uses that record against the theory that markets are always efficient. See [[market-efficiency-and-return-predictability]].
+- **Keeping or paying out earnings.** The test of one dollar of market value for each dollar retained is set out in the letter for 1984. See [[dividends-and-buybacks]].
+- **Mistakes.** "The cardinal sin is delaying the correction of mistakes"; of buying Berkshire itself he writes that it "was a mistake – my mistake" ([[berkshire-letter-2024|Buffett letter 2024]], pp. 1 and 5).
+- **Not timing.** "The risks of being out of the game are huge compared to the risks of being in it." ([[berkshire-letter-2012|Buffett letter 2012]], p. 5). See [[time-in-the-market]].
+
 ### How he is used in other sources
 
 None of the following is a statement by Buffett about the present. The comparison is on [[buffett-videos-compared]].
@@ -116,7 +122,7 @@ None of the following is a statement by Buffett about the present. The compariso
 - The 1979 Forbes article.
 - A primary source for what he has said about market value against GDP, and for the 1998 and 1983 statements the Fin Tek host quotes. His words on index funds are now read in the letters.
 - The date and place of the lecture.
-- His present role at Berkshire. No ingested source states it.
+- His role at Berkshire after February 2025. On 22 February 2025 he was chief executive and chairman and wrote that Greg Abel would soon replace him as chief executive, without a date ([[berkshire-letter-2024|Buffett letter 2024]], p. 2).
 
 ## Related
 

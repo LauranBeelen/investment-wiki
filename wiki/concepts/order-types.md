@@ -27,6 +27,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 - A limit order has a life. It can expire at the close of the session or stay good until a date; his app offers 15 February 2026. While it is open, the cash for it is set aside ([[yang-investing-2026-beginners-guide|Yang 2025]], 23:05, 24:10).
 - Short-term traders use limit orders as entries. One practitioner's mean reversion strategies first bought at the close or the open and later with limit orders, and his short strategy sells at "a very high limit intraday" ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 45:33–46:05, 50:12). See [[mean-reversion-trading]].
 - A [[day-trading|day trader]] who sells courses says he does not use market orders at all, only limit orders, and that with a wide gap between buying and selling prices he posts his sell order at the asking price and waits ([[cameron-level-2-market-data|Cameron Dec 2016]], 16:39, 28:39–29:11). What that gap is, and where an order is sent, is on [[order-book]].
+- In Shiller's lecture a limit order gives "both quantity and price" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 25:45) and may be "filled or partly filled" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 26:51). He reports, without endorsing or testing it: "A lot of advisors say, never place a market order." ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 28:58).
 
 ### Fractional orders
 
@@ -100,6 +101,8 @@ The last two are why his automated system failed after a good backtest. See [[ba
 >
 > The broker is the stronger source. It describes its own orders, which makes it tier 1 for them, against a tier 4 lecture that simplifies for beginners. The course's arithmetic gives the planned loss. The actual loss can be larger when the price jumps past the stop, as with the halts above.
 
+- **A lecture repeats the simple view.** With a share at $100 and a stop at $80, Shiller says, "at least I know I can't lose more than 20% of my investment" ([[yale-shiller-exchanges-brokers-dealers-2011|Shiller exchanges lecture 2011]], 27:56). He discusses no fill price. The broker's own definition above says a stop is not guaranteed a price, and it remains the stronger source on how a stop behaves; see the conflict note in this section.
+
 ### One broker's own definitions
 
 [[interactive-brokers|Interactive Brokers]], the broker planned for the trader, publishes a catalogue of its order types. Nine sections of it were read. This is the firm's description of its own orders as of 9 December 2026. How its practice simulator treats the same orders is on [[paper-trading]].
@@ -126,6 +129,8 @@ This page's reading. The broker's definitions agree with the day trader's accoun
 There is none beyond demonstration and definition. Four videos show orders being placed in a retail app, and they are listed under "In practice". One broker's own definitions are in the section above. No source measures what an order type costs or saves, and no source cites a study or an exchange's rules.
 
 One study bears on why stops are used at all: left to themselves, investors at a discount broker from 1987 to 1993 sold shares that were up far more readily than shares that were down ([[odean-reluctant-to-realize-losses-1998|Odean 1998]], pp. 9 and 12). It tests no stop order and no selling rule. See [[investor-behaviour]].
+
+One study adds measured spreads and a way to see a limit order. On the New York Stock Exchange from December 2002 to July 2003 the effective half-spread, which is what a market order paid against the midpoint of the quotes, averaged 3.63 basis points in the largest fifth of stocks and 14.50 in the smallest ([[hendershott-jones-menkveld-algorithmic-trading-2011|Hendershott, Jones and Menkveld 2011]], p. 17). The same paper describes a resting limit order as an option given to the rest of the market, which is taken up when the order has gone stale ([[hendershott-jones-menkveld-algorithmic-trading-2011|Hendershott, Jones and Menkveld 2011]], pp. 3–4). It gives no figure for how often limit orders go unfilled. See [[trading-costs]].
 
 ## Criticisms and limits
 

@@ -13,3 +13,5 @@ What is here:
 - `ingest-2026-12-25/`: the filing of the last three queued videos. `ed.py` holds the helpers, `b1.py` to `b6.py` wrote the changes into the topic pages, and `vq.py` checks every quotation cited to one of the three captions against the caption block at the cited timestamp.
 
 The tools that are maintained are in `tools/` and are listed in `CLAUDE.md`.
+
+- `research-2026-12-25/`: the research stretch of 25 December. `rs.py` is the helper for batch edits of wiki pages; `i1.py` to `i7.py` wrote the first wave's material into the topic pages, `ix1.py` added the index lines and `d1.py` the Drive ids.

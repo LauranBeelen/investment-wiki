@@ -4,7 +4,7 @@ title: Short selling
 aliases: ["shorting", "short position", "going short"]
 tags: [trading, risk, short-term]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Short selling
@@ -45,6 +45,8 @@ Alvarez's answer to the open-ended loss is a smaller position. Cameron's is to s
 ## Evidence
 
 None beyond Alvarez's own account, which carries no figures, and Cameron's one example, which names no stock. He does not say how often the large losses occurred or what the strategy returned.
+
+- How rare it is among private investors: at a large US discount broker, 1991 to 1996, short positions were 0.29% of all positions and 0.78% by value ([[barber-odean-all-that-glitters-2008|Barber and Odean 2008]], p. 2).
 
 ## Criticisms and limits
 

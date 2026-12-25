@@ -68,6 +68,12 @@ From the Nobel committee's survey of Richard Thaler's work ([[nobel-2017-thaler-
 - **Denmark.** Automatic-enrolment plans "neither crowd-out other savings nor increase debt" ([[nobel-2017-thaler-background|Nobel committee 2017]], p. 17).
 - **Switzerland.** The paper says nothing about it.
 
+Thaler's lecture of 2017 adds three figures from his own work (the same line of research as the survey, so one voice):
+
+- **Save More Tomorrow.** At one small Chicago company about 80% of the workers offered the plan joined, and after four pay rises their saving rate had gone from 3.5% to 13.6%. He gives no dates or headcount ([[thaler-nobel-lecture-2017|Thaler lecture 2017]], p. 21).
+- **Sweden.** In the Premium Pension Plan nearly 99% of recent entrants take the default fund ([[thaler-nobel-lecture-2017|Thaler lecture 2017]], p. 24).
+- **A default can carry risk nobody chose.** That default fund, a low-fee global index fund with over 4 million savers, took on 50% leverage in 2011. By his figure that would have meant an 82% fall in the financial crisis, and almost nobody reacted ([[thaler-nobel-lecture-2017|Thaler lecture 2017]], pp. 24–25).
+
 ## Criticisms and limits
 
 > [!warning] Conflict
@@ -94,13 +100,15 @@ What the sources say about the Swiss case, in full:
 - An official circular of March 2011 on the securities transfer duty lists, among Swiss pension institutions, "Bankstiftungen, die im Rahmen der Säule 3a Gelder zur Altersvorsorge entgegennehmen" (in English: bank foundations that take in money for old-age provision under pillar 3a) ([[estv-circular-12-transfer-duty-2011|ESTV circular 12]], para. 5). That shows such foundations exist. The circular says nothing on what pillar 3a is, who may pay in, the limits or the tax treatment. The act behind the circular speaks of institutions of occupational pension provision and of tied pension provision (*gebundene Vorsorge*) and names their carriers by pointing to other laws ([[swiss-stamp-duties-act-2024|Stamp Duties Act 2024]], paras. 104–105). It does not describe them either.
 - An official circular of July 2012 on federal income tax says capital gains on private assets are tax-free for direct federal tax unless the trading counts as a business ([[estv-circular-36-securities-trading-2012|ESTV circular 36]], para. 3). The exemption it describes attaches to private assets and not to a type of account (this page's reading). See [[professional-securities-trading-switzerland]].
 - The Federal Act on Direct Federal Tax, in its version of 2 September 2026, has the tax side of pension saving. Contributions to occupational pension schemes and to "anerkannten Formen der gebundenen Selbstvorsorge" (in English: recognised forms of tied self-provision) are deducted from income, and the Federal Council sets the recognised forms and the deductible amounts ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 200). The act itself gives no amount. Payouts are taxable income, lump sums included ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], para. 141). A lump sum is taxed apart from other income, at one fifth of the ordinary tariff ([[swiss-direct-federal-tax-act-2026|Direct Federal Tax Act 2026]], paras. 256–259). The act never uses the word pillar, so it does not say whether tied self-provision is what the circular calls pillar 3a, and it does not say what such a scheme may hold. See [[swiss-direct-federal-tax-act-2026]].
-- No other source describes a Swiss account or pension scheme. Swiss investment taxes are on [[withholding-tax]], [[etfs-for-european-investors]] and [[swiss-securities-transfer-duty]].
+- The Federal Council's ordinance on tied self-provision, known as BVV 3, is read in its version of 1 January 2025. It sets the two recognised forms, who may pay in, the yearly ceiling as a percentage of an amount fixed in pension law, a buy-in for missed years since 2025, and the withdrawal rules ([[swiss-pillar-3a-ordinance-bvv3-2025|BVV 3]], paras. 11–13, 26–29, 67 and 75–77). See [[swiss-pillar-3a]].
+- The ordinance on occupational pensions (BVV 2) is read in part. An employer's contribution rate must be the same in every plan it offers ([[swiss-occupational-pensions-ordinance-bvv2-2026|BVV 2]], para. 33); the ordinance has nothing on an employer match in the American sense. See [[funded-pensions]].
+- No source describes what Swiss pension products cost or earn. Swiss investment taxes are on [[swiss-cantonal-taxes]], [[withholding-tax]], [[etfs-for-european-investors]] and [[swiss-securities-transfer-duty]].
 
 Gaps, not filled in here:
 
-- What the recognised forms of tied self-provision are, who may pay in, the yearly amounts, what may be held in them and the withdrawal rules. The act leaves forms and amounts to the Federal Council, and that ordinance was not read. One circular names pillar 3a without describing it.
+- The yearly pillar 3a ceilings in francs as the tax administration publishes them, the reference age in years, and the tax on payouts by canton. The ordinance itself is read; see [[swiss-pillar-3a]].
 - How the Swiss workplace pension works for an employee, and whether there is an employer match in the sense the UK and US sources use.
-- How wealth is taxed, and how cantons tax dividends and capital gains. For direct federal tax, dividends and fund income are taxable and private capital gains are not; see [[etfs-for-european-investors]] and [[professional-securities-trading-switzerland]].
+- The rates and allowances of the cantonal income and wealth taxes, which depend on the canton. The frame every canton must follow is read; see [[swiss-cantonal-taxes]]. For direct federal tax, dividends and fund income are taxable and private capital gains are not; see [[etfs-for-european-investors]] and [[professional-securities-trading-switzerland]].
 - Whether a Swiss resident can open or keep any of the foreign accounts in the table.
 
 ## Synthesis

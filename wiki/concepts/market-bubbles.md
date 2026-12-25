@@ -4,7 +4,7 @@ title: Market bubbles
 aliases: ["bubbles", "asset bubble", "stock market bubble", "dot-com bubble", "AI bubble"]
 tags: [valuation, market-history, behaviour, ai]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Market bubbles
@@ -65,6 +65,8 @@ The rows from [[mark-tilbury|Tilbury]], Shah, Yang, Fin Tek, Crosshill and Call 
 - Tilbury's signs come from his memory of 2007–2008 and have no thresholds. The same video says nobody can predict the market ([[tilbury-next-recession|Tilbury 2024]], 07:46).
 - Only the Buffett and Grantham entries rest on something better than a tier 4 source.
 
+The sign of a favourable economy and easy money has a tier 2 description in the survey for the 2022 economics prize: crises tend to follow a credit boom after a long rise in asset prices ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 48). Before 2007 it lists fast-rising house prices, "very high levels of household indebtedness" and short-term debt that needed constant renewal ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 50). The survey tests no predictor and gives no threshold.
+
 ### How bubbles end, by the sources' accounts
 
 - The stocks that rose most fall most ([[doac-grantham-bubble-warning|Grantham 2026]], 00:31).
@@ -74,6 +76,8 @@ The rows from [[mark-tilbury|Tilbury]], Shah, Yang, Fin Tek, Crosshill and Call 
 
 > [!warning] Conflict
 > Creator videos treat recovery as close to certain: "a bull market almost always follows a bear market" ([[tilbury-next-recession|Tilbury 2024]], 14:02) and "the stock market always wins" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 15:00). Grantham's Japan and Buffett's Dow from 1929 to 1948 are cases where an investor waited decades, and Tilbury cites Japan himself in a later video ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:09:24). Buffett (tier 2) and Grantham (tier 3) are the stronger sources, and their examples are specific. The creators speak from the US market in their own lifetimes. See [[time-in-the-market]].
+
+- **Through credit, on Bernanke's account.** The US house price index peaked in mid-2006 and the economy grew near trend for two more years; most of the job losses came from September 2008 on, after the panic among lenders ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], pp. 16 and 21–22). He argues that falling prices alone are too small a cause and that the damage runs through the credit system. He chaired the Federal Reserve at the time, so this is a participant's reading. See [[bank-runs-and-deposit-insurance]].
 
 ### The AI valuation debate, 2025–2026
 
@@ -125,6 +129,10 @@ Robert Shiller and Eugene Fama shared the 2013 prize in economics and disagree a
 - **February 2003, three weeks before the low.** Buffett found shares still not cheap after three years of falls: "the hangover may prove to be proportional to the binge" ([[berkshire-letter-2002|Buffett letter 2002]], p. 15).
 - **February 2009.** The S&P 500 with dividends had lost 37.0% in the calendar year 2008 ([[berkshire-letter-2008|Buffett letter 2008]], p. 1). He expected the economy to be "in shambles throughout 2009" and added "that conclusion does not tell us whether the stock market will rise or fall" ([[berkshire-letter-2008|Buffett letter 2008]], p. 3). In the same letter he calls the rush into government bonds a bubble ([[berkshire-letter-2008|Buffett letter 2008]], p. 15).
 - **A dissent on debt and crashes.** Miller, in 1990, denies that company debt brought on the Depression: the US money supply fell 30% between 1930 and 1932, and "bankruptcies did not bring on the Great Depression" ([[miller-nobel-lecture-1990|Miller lecture 1990]], p. 7). That is in tension with the sign "borrowing to buy shares" above, and not a contradiction: he writes about the debt of companies and the sources above about investors' borrowing.
+
+> [!warning] Conflict
+> On the Depression, later work contradicts Miller. The 2022 prize survey leaves aside what started it, and says that the deposits of failed banks and the liabilities of failing businesses explain most of the fall in output, with money alone a modest part ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 38). Bernanke writes that "it is difficult to defend the strict monetarist view that declines in the money stock were the only reason for the Depression" ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 14). Both are tier 2 and rest on published studies; Miller's lecture of 1990 is argument without data and is the weaker on this point. Bernanke keeps money as a contributing cause, and he is one side of the dispute.
+
 
 ### Bubble or economy? One central bank economist in 2017
 

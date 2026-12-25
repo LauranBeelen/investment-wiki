@@ -4,7 +4,7 @@ title: Sharpe ratio
 aliases: ["Sharpe Ratio"]
 tags: [risk, performance-measurement, funds, systematic]
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 
 # Sharpe ratio
@@ -18,6 +18,7 @@ The Sharpe ratio is the average of a differential return, a fund's or a strategy
 - **Size does not change it.** The ratio is the same whatever the scale of the position ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 46). The article assumes that the investor can borrow and sell short ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], paras. 41–42).
 - **The period does.** "The Sharpe Ratio is not independent of the time period over which it is measured" ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 20). He advises measuring over short periods such as months and then annualizing ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], paras. 25–26).
 - **Its tie to significance.** The historic ratio times the square root of the number of returns equals the t-statistic of the average differential return ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 19). See [[backtesting-pitfalls]].
+- **In a lecture.** Shiller defines it as "the average return on the portfolio minus the risk-free rate, divided by the standard deviation of the portfolio" ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 1:15:32), and gives its use: to check a manager who advertises high returns that were earned by borrowing ([[yale-shiller-portfolio-diversification-2011|Shiller diversification lecture 2011]], 1:16:06).
 
 ## Evidence
 
@@ -30,6 +31,7 @@ None. The source shows no fund's ratio and tests nothing. On the ratio as a fore
 - **Risk here is variability.** Buffett rejects that meaning of risk ([[berkshire-letter-1993|Buffett letter 1993]], para. 84). The ratio uses no market index ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 37), so his objection to beta does not reach it, and his objection to volatility as the measure does (this page's reading). The dispute is on [[asset-allocation]].
 - **The author's stake.** He writes about the measure that carries his name, and the article recommends his own method of sorting funds by style ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], para. 40).
 - **Not read.** The article's equations and its one exhibit are images and are not in the capture. The formula for several periods ([[sharpe-the-sharpe-ratio-1994|Sharpe 1994]], paras. 21–23) was not read.
+- **It can be raised without skill.** A manager judged by the ratio can lift it by selling both tails of the return distribution, through options sold far from the current price; Shiller credits a paper by Goetzmann and co-authors ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 07:56, 08:27). His example, told from memory: an art museum lost almost all of $43 million in 2001 in a hedge fund that worked this way ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 09:00, 09:39). The paper itself is not in the wiki.
 
 ## In practice
 
