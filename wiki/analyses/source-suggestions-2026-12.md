@@ -17,6 +17,7 @@ The owner asked two things while the first batch was being ingested: what to tak
 
 - **Channels.** The five channels hold about 4,200 videos and 1,270 hours. Ingesting them whole would fill the wiki with tier 4 material. Eighteen videos were shortlisted and 13 captured. All 13 have since been read, the last three on 25 December 2026.
 - **What to ingest next.** The first batch gave the wiki its vocabulary and almost no evidence: 17 of its 20 videos are tier 4. The most useful additions are primary and tier 2 sources for the claims the videos repeat, and Swiss sources, where the wiki is empty.
+- **After the research stretch of 25 December 2026.** 81 more sources are read, none of them tier 4. What is still wanted, which hosts would open the most, and what to read next are in the last section before the gaps.
 
 Everything in the lists below that is not an ingested source comes from Claude's general knowledge and is marked as such. A title on this page is a suggestion to read it, not a claim about what it says.
 
@@ -262,6 +263,44 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Dalbar's yearly study of investor returns, read first-hand with its method | 3 | [[investor-behaviour]]: the gap between a fund's return and its investors', known here only as Malkiel retells it |
 | Research on the yearly cost of owning a home, which economists call the user cost of housing | 2 | [[housing-as-an-investment]]: whether the creators' 5% and 8.71% rules count what the research counts |
 | Research on how large a cash reserve households have needed, and on repaying debt before investing | 2 | [[financial-order-of-operations]]: the page rests on tier 4 videos and one letter with a stake |
+
+### After the research stretch of 25 December 2026
+
+The stretch read 81 sources; the log lists them wave by wave. Of the suggestions above it filled these: the Swiss rules of pension saving and the pillar 3a ceilings, the frame for cantonal taxes with an overview of the wealth tax, research on factors and trend following, first sources on futures, on deposit protection and on spending in retirement, and tested versions of buying after a fall. The lists below are what is left. Titles that are not ingested sources are suggestions from general knowledge (unsourced), as on the rest of this page.
+
+**Wanted in the Drive folder.** Sources that could not be obtained by script from a lawful copy. Each would be read once a copy is in the folder.
+
+| Source | Why it was not obtained | Fills |
+|---|---|---|
+| Merton's and Scholes's prize lectures of 1997 | The copies on the prize site are scans without text | [[options]] |
+| Sharpe, "Mutual Fund Performance", 1966 | The copy on his Stanford site is a scan without text | [[index-funds]]: a fund study at first hand |
+| Sharpe, "The Arithmetic of Investment Expenses", 2013 | Its host is not allowed | [[index-funds]], [[compounding]] |
+| Frazzini, Kabiller and Pedersen, "Buffett's Alpha"; Asness, Moskowitz and Pedersen, "Value and Momentum Everywhere"; Moskowitz, Ooi and Pedersen, "Time Series Momentum" | The publisher's site returns a two-page summary only | [[factor-premia]], [[trend-following-and-breakouts]], [[berkshire-hathaway]] |
+| Harvey, Liu and Zhu, "… and the Cross-Section of Expected Returns"; Bailey and López de Prado, "The Deflated Sharpe Ratio"; McLean and Pontiff, "Does Academic Research Destroy Stock Return Predictability?" | Not found on an allowed host | [[backtesting-pitfalls]], [[strategy-decay]] |
+| Bengen, "Determining Withdrawal Rates Using Historical Data", 1994; Cooley, Hubbard and Walz, the Trinity study, 1998 | Not found on an allowed host | [[retirement-withdrawal-rates]]: the origin of the 4% rule |
+| Greenwood and Shleifer, "Expectations of Returns and Expected Returns", 2014 | Not found on an allowed host | [[market-efficiency-and-return-predictability]] |
+| Tetlock, "Expert Political Judgment", the book | A book | [[expert-forecasts]]: the figures behind the talk |
+| Siegel, "Stocks for the Long Run"; Dimson, Marsh and Staunton, "Triumph of the Optimists" | Books | [[long-run-asset-returns]]: a second long-run dataset |
+| Interviews with Charles Ellis, Edward Thorp, Antti Ilmanen and Kenneth French; Taleb's second talk at Google | No captions could be downloaded | [[index-funds]], [[position-sizing]], [[factor-premia]] |
+| The US regulator's complaints against two further sellers of trading courses | The addresses found returned errors; the regulator's case pages were not tried | [[investment-industry-incentives]] |
+| Berkshire Hathaway's annual report for 2025, as a PDF | Read and captured as text; the file is larger than the Drive connector accepts | The original beside [[berkshire-annual-report-2025]] |
+
+**Swiss texts still to read.** On hosts already allowed unless noted: the ordinance to the vested benefits act; the banking ordinance; Art. 17 to 19 of the Intermediated Securities Act; the Financial Institutions Act; the ordinance to the fund act; Art. 21 of the old-age insurance act for the reference age; Art. 331d and 331e of the Code of Obligations; the ordinance to the Withholding Tax Act; other overviews of the tax authorities' series (income tax, tax rates and multipliers, withholding tax, stamp duties) with its canton sheets; and the owner's canton's tax act once the canton is known. On hosts not yet allowed: the supervisor's list of foreign funds approved for offer in Switzerland, the deposit insurance scheme's own rules, and the Federal Social Insurance Office's pages on the three pillars.
+
+**Hosts that would open the most** (which hosts are allowed is the owner's decision): `www.nber.org` and `arxiv.org` for working papers; `www.federalreserve.gov`, `www.newyorkfed.org`, `www.bis.org`, `www.snb.ch` and `www.ecb.europa.eu` for central bank research and data notes; `www.finma.ch` and `www.bsv.admin.ch` for Swiss supervision and pensions; `www.esma.europa.eu` for European fund costs and retail loss statistics; `images.aqr.com` for the full text of AQR's journal articles; `www.gutenberg.org` for books in the public domain.
+
+**What to read next, by gap** (unsourced suggestions):
+
+| Gap | Sources | Tier |
+|---|---|---|
+| No study of funds sold in Europe | The European securities regulator's yearly report on the costs and performance of retail investment products; the SPIVA Europe scorecard | 1 and 3 |
+| What private buyers of options earn | Bryzgalova, Pavlova and Sikorskaya on retail option trading; de Silva, Smith and So, "Losing is Optional"; the clearing house's disclosure document on the risks of standardised options | 2 and 1 |
+| Day trading outside Taiwan | Chague, De-Losso and Giovannetti, "Day Trading for a Living?" (Brazil); the European regulator's figures on retail losses in contracts for difference | 2 and 1 |
+| The original factor studies | Fama and French 1993; Jegadeesh and Titman 1993; Carhart 1997; Kenneth French's data library and its notes | 2 |
+| Data definitions for the tracker's five indicators | The series notes of the sources that publish Treasury yields, Shiller's own data page and its description, and the Swiss National Bank's data portal. Where price data comes from stays the owner's decision | 1 |
+| Forecasts investors meet | Studies of strategists' year-end index targets, analysts' earnings forecasts and economists' recession forecasts | 2 |
+| Swiss housing and banks | The Swiss National Bank's financial stability report; the statistical office's rent and price series; the supervisor's report on the events of March 2023 | 1 |
+| Books, through the Drive folder | Graham, "The Intelligent Investor"; Bogle, "Common Sense on Mutual Funds"; Ellis, "Winning the Loser's Game"; Swensen, "Unconventional Success"; Ilmanen, "Expected Returns"; Pedersen, "Efficiently Inefficient"; Carver, "Systematic Trading"; Natenberg, "Option Volatility and Pricing"; Thorp, "A Man for All Markets" | 2 and 3 |
 
 ## Gaps
 

@@ -1048,3 +1048,10 @@ The third batch of the same stretch.
 - Not captured and wanted: Sharpe's 1966 study of mutual fund performance (the copy on his site is a scan without text), his article on the arithmetic of investment expenses (its host is not allowed), two interviews with Charles Ellis and a second talk by Taleb (no captions).
 - The session's machine restarted twice during this wave. Captures had been pushed before reading and the fourteen source pages were committed as soon as it came back; the readers' reports were recovered from their logs.
 - Checks: `wiki_lint.py` 304 pages, no problems; `check_locators.py --all` 4478 timestamps, 2397 paragraphs and 11986 pages, 0 not found; `check_quotes.py --paras` 5154 quotations, 0 not found; quotations from the two talks on topic pages checked against the captions, 0 problems in the new text.
+
+## [2026-12-25] ingest | Research stretch of 25 December: overview and reading list brought up to date
+
+- [[overview]]: source counts by tier set to 41, 80, 47 and 29 (197 ingested, checked with `source_stats.py`); a paragraph on what the stretch added and how concentrated the new voices are; the sixteen new pages listed; three disagreements added (whether credit booms end in crises, whether the size and value premia are real, whether a valuation ratio forecasts); the sections on what is missing rewritten for evidence, Switzerland, systematic investing, options and indicators.
+- [[source-suggestions-2026-12]]: a section on what is still wanted in the Drive folder and why each item could not be obtained, the Swiss texts still to read, the hosts that would open the most, and what to read next by gap. The suggestions there are from general knowledge and marked so.
+- The stretch ended at the time the owner gave. After the machine's restarts no new source was captured; the time was used to file what had been read.
+- Checks: `wiki_lint.py` 304 pages, no problems; `check_locators.py --all` and `check_quotes.py --paras`, 0 not found.
