@@ -78,6 +78,8 @@ The letter does not mention the Swiss pension system. Whether a Swiss resident c
 - **Pension or capital.** There is a right to a quarter of the old-age assets as a lump sum, and a fund's rules may allow a lump sum in place of the whole pension ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 271 and 273).
 - **If the fund fails.** The Security Fund covers benefits above the statutory ones only up to a salary of one and a half times the upper limit amount ([[swiss-occupational-pensions-act-bvg-2025|BVG]], para. 503).
 
+- **Between the second pillar and pillar 3a.** A pillar 3a balance can be paid directly into a pension fund as a buy-in without tax, while a pension fund benefit cannot be moved directly into pillar 3a and is taxed first ([[estv-circular-18a-pillar-3a-2025|ESTV circular 18a]], pp. 10–11). See [[swiss-pillar-3a]].
+
 Left to the Federal Council and not in the act: the minimum interest rate and the pillar 3a deduction. Not read: the vested benefits act, which governs what happens to the money when a job ends.
 
 ## Criticisms and limits

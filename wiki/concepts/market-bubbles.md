@@ -146,6 +146,8 @@ A third voice from the same year takes Shiller's side. The president of the Fede
 > [!warning] Conflict
 > On the Depression, later work contradicts Miller. The 2022 prize survey leaves aside what started it, and says that the deposits of failed banks and the liabilities of failing businesses explain most of the fall in output, with money alone a modest part ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 38). Bernanke writes that "it is difficult to defend the strict monetarist view that declines in the money stock were the only reason for the Depression" ([[bernanke-nobel-lecture-2022|Bernanke lecture 2022]], p. 14). Both are tier 2 and rest on published studies; Miller's lecture of 1990 is argument without data and is the weaker on this point. Bernanke keeps money as a contributing cause, and he is one side of the dispute.
 
+- **A fourth, from a lecture hall in late 2008.** Lo on assets that nobody could value: "That's what's happening in spades today." ([[mit-15401-lo-efficient-markets-2|Lo efficient markets lecture II]], 24:32). On why risk controls had slipped: "profits are a very potent anesthetic" ([[mit-15401-lo-efficient-markets-3|Lo efficient markets lecture III]], 35:12). He defines no bubble.
+
 
 ### Bubble or economy? One central bank economist in 2017
 
@@ -158,6 +160,7 @@ A third voice from the same year takes Shiller's side. The president of the Fede
 - Howard Marks: "overpriced is not the same as going down tomorrow" ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 16:27). His example of paying too much for good companies is the favourite growth shares of 1968 to 1973, bought at 80 and 90 times earnings ([[google-talk-howard-marks-most-important-thing|Marks Google talk]], 32:50–33:20). The figures are from memory. Tier 3; his firm sells active management.
 - Aswath Damodaran separates pricing from valuing and says that the belief that price returns to value is "almost an article of faith" ([[google-talk-damodaran-valuation-four-lessons|Damodaran Google talk]], 56:41). Tier 3. See [[intrinsic-value]].
 - Mebane Faber gives a marker: markets are "really expensive-- over 45", the cyclically adjusted price-earnings ratio at the peak in the United States. He says China and India stood above 40 in 2006 and 2007 ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 28:11). Against those who hold that bubbles cannot be identified: "They do exist." ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 14:39). With the United States at about 26 in July 2014 he said "The US is not in a bubble. It's nowhere close." ([[google-talk-meb-faber-global-asset-allocation|Faber Google talk]], 32:16). Tier 3; he sells funds built on the measure. See [[s-and-p-500-pe-ratio]].
+- **A bearish forecast from a careful source that failed.** The San Francisco Fed's demographic forecast of 2011 and 2014, that the US price-earnings ratio would roughly halve by 2025, was reported by its own authors in 2018 to be far off: about 20.6 at the end of 2016 against a forecast of 9.1 ([[frbsf-boomer-retirement-equity-forecasts-2011-2018|FRBSF boomer retirement pieces]], para. 93). It is a stronger example than any creator's of how a reasoned call on valuation can miss for years.
 
 ## Criticisms and limits
 

@@ -41,6 +41,8 @@ One simulation measures a strategy that uses them: a trend rule across up to 67 
 
 A futures position can lose more than the deposit behind it, and the broker closes it when margin runs short; that makes futures a form of [[leverage]] before anything else (this page's reading). Under the trader rules of this repository, any strategy using them would need position limits and a loss limit in code first.
 
+- **What a contract costs at the planned broker.** As of 25 December 2026, USD 0.85 a contract for US futures plus exchange and regulatory fees, USD 2.24 in all in the firm's example, and CHF 4.00 fixed for a future listed under Switzerland ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], paras. 450, 762 and 1118). Its margin requirements were not captured.
+
 ## Gaps
 
 - An exchange's own contract specifications and margin rules, and the planned broker's margin requirements for futures.

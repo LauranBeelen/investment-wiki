@@ -58,6 +58,7 @@ When every fund that tracks an index trades its changes together, "This trading 
 
 - Costs are certain and returns are not: they are the one part of a result that is known before the trade (this page's reading).
 - A backtest that ignores them overstates what a rule would have earned; see [[backtesting-pitfalls]].
+- **Derivatives at the planned broker.** Commissions per contract, as of 25 December 2026, are on [[interactive-brokers]]. They are small beside the spread and the leverage of the contracts, on which the wiki holds no figures.
 
 ## Gaps
 

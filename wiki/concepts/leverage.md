@@ -123,7 +123,7 @@ This rests on the Buffett lecture and the Fin Tek clip, with Tilbury 2024, Cross
 
 - A margin debt series with a named source, which could become an indicator page.
 - Evidence on the outcomes of investors who borrow to invest.
-- The planned broker's margin requirements by product. Its practice on forced sales, its loan rates and its summary of the US day-trading rules are read; see [[interactive-brokers]].
+- The planned broker's margin requirements by product: its margin pages were captured on 25 December 2026 and show no figure until a country and product are chosen. Its practice on forced sales, its loan rates, its summary of the US day-trading rules and a daily exposure fee on risky accounts ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], para. 2074) are read; see [[interactive-brokers]].
 - How borrowing against securities or property works for a Swiss resident: the terms, and the tax beyond direct federal tax. The federal rules on deducting debt interest, today and as published for 2029, are under "Criticisms and limits"; how the 2029 wording will be applied is open.
 - Leverage through options and other derivatives, from data. Buffett's letters describe it and one dealer's losses; see [[options]]. No source measures what private investors who use options or futures for leverage have earned.
 

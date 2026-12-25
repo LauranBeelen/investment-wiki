@@ -172,6 +172,8 @@ Both speakers qualify the practitioner's checks above. A plain significance figu
 
 For this project (this page's reading): a strategy page with status `backtested` should state how many variants were tried, and the test log should keep every run and not only the ones that worked.
 
+- **A published fit that broke.** One variable explained 61% of the movement of the US price-earnings ratio over 57 years; five years after publication the ratio stood at more than twice the forecast, and the authors wrote that the relation "could be spurious" ([[frbsf-boomer-retirement-equity-forecasts-2011-2018|FRBSF boomer retirement pieces]], paras. 19 and 95). A high fit on one long sample is what Harvey's argument says to distrust.
+
 ## Evidence
 
 For Alvarez's checks, none is shown. Grimes's posts show tables; see [[moving-averages]]. The first part of this page is one practitioner's working habits, described from memory in a conversation. He gives no example with numbers apart from the client result above, and his first paid verification job itself contained a spreadsheet mistake that the client caught ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 24:53–25:24).

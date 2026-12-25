@@ -106,6 +106,18 @@ See [[llm-trading-agents]].
 
 Its figures, as of the end of the third quarter of 2026: $23.3 billion of equity capital, no long-term debt, and a rating of "A- Outlook Stable" from Standard & Poor's for the US company ([[interactive-brokers-website-2026-12|IBKR website 2026]], paras. 169, 172–173 and 176). The accounts and the rating report were not read.
 
+### Options and futures: commissions
+
+From five more pages of the firm's UK website, captured on 25 December 2026 (tier 1 for the firm's own prices on that day; its slogans, awards and a comparison with a rival are promotion). Only the page titles name a company, Interactive Brokers U.K. Limited; which company carries a Swiss resident's account is still open. Fee tables were flattened at capture, and exchange fee schedules are behind links that were not captured.
+
+- **US options.** As of 25 December 2026, USD 0.65 a contract for premiums of USD 0.10 or more and up to 10,000 contracts a month, with a minimum of USD 1.00 an order, plus exchange, clearing, regulatory and transaction fees ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], paras. 10, 18 and 21–25).
+- **Swiss index options (Eurex).** As of 25 December 2026, CHF 2.80 a contract on the fixed plan or CHF 1.40 on the tiered plan plus fees; CHF 2.58 in the firm's own example for an option on the Swiss market index ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], paras. 255 and 274).
+- **Futures.** As of 25 December 2026, a future listed under Switzerland cost CHF 4.00 fixed or CHF 1.40 tiered plus exchange, regulatory and overnight position fees ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], paras. 1118 and 1122–1126). A US future cost USD 0.85 on both plans, and both added exchange and regulatory fees: USD 2.24 in all for one contract on the S&P 500 in the firm's example ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], paras. 450 and 762).
+- **Exercise and assignment.** As of 25 December 2026, commissions were charged on the exercise and assignment of European options but not of US options ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], paras. 67 and 312).
+- **A fee on risky accounts.** As of 25 December 2026 the firm charged accounts it judged risky a daily exposure fee, whose calculation "may be subject to change without notice" ([[interactive-brokers-options-futures-pricing-2026-12|Interactive Brokers options and futures pages]], para. 2074).
+
+This qualifies the statement under "Costs" that the fixed plan includes exchange and regulatory fees: for US futures it does not, and for US options the pages show no fixed plan (the source page's reading). No margin requirement is in the capture: the page's selector has no entry for Switzerland and its figures load only after a choice is made.
+
 ## What sources say
 
 - **For large or sophisticated portfolios (Europe).** Crosshill says the choice of broker depends on where the investor lives, their experience and the amount invested. "For sophisticated investors with large portfolios, I often recommend major companies like Interactive Brokers or Saxo." For beginners he likes Trading 212, Trade Republic or Lightyear, and he uses [[trading-212]] for the demonstration ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:09–19:41). The video is from October 2025. He gives no reason for the split, no fees, no list of countries and no comparison.

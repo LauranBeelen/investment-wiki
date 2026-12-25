@@ -116,6 +116,16 @@ Andrew Lo, a finance academic, in a talk at Google on his book of 2017 (tier 3: 
 - **For those without the time** he says an index fund "is the right answer" ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 57:31).
 - The talk gives no way to tell which state a market is in, and no evidence that anyone has earned more by acting on the idea.
 
+Two lectures from his MIT course, given in late 2008 during the financial crisis, are the same voice at greater length (tier 3; the slides and his one chart are not captured).
+
+- **How much the standard theory covers.** He told his class that the course's theory "describes 80 to 90% of what happens in markets" ([[mit-15401-lo-efficient-markets-2|Lo efficient markets lecture II]], 1:17:16), without giving a basis.
+- **On the rival school.** "Behavioral finance is not a theory, it's simply a collection of anomalies." ([[mit-15401-lo-efficient-markets-2|Lo efficient markets lecture II]], 1:10:03).
+- **Why mispricing lasts.** He cites the line attributed to Keynes, that "the market can stay irrational much much longer than you can stay solvent" ([[mit-15401-lo-efficient-markets-2|Lo efficient markets lecture II]], 42:09). See "Why mispricing can last" above.
+- **A way to tell the state of a market.** His one chart is the rolling five-year autocorrelation of monthly S&P returns from 1871 to April 2003, which "is not zero, but more importantly, it does not decline monotonically over time" ([[mit-15401-lo-efficient-markets-3|Lo efficient markets lecture III]], 15:38). The capture holds only his description of it, and no rule is tested.
+- **Premia and strategies vary.** The risk premium "is not a universal constant" ([[mit-15401-lo-efficient-markets-3|Lo efficient markets lecture III]], 06:14), and "strategies will wax and wane through different cycles" ([[mit-15401-lo-efficient-markets-3|Lo efficient markets lecture III]], 09:54).
+- **A dated forecast.** Late in 2008: "Hedge funds are pulling out and markets will become less efficient over the next couple of years." ([[mit-15401-lo-efficient-markets-3|Lo efficient markets lecture III]], 23:54). The wiki holds nothing on whether that happened.
+- **His own caution.** He calls the hypothesis "a conjecture at this point" ([[mit-15401-lo-efficient-markets-3|Lo efficient markets lecture III]], 38:50).
+
 ### A lecturer's verdict: Shiller in 2011
 
 Shiller teaches the hypothesis as "you cannot beat the market, because the market has all the information in it" ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 00:31), and calls it "a theory that is a half-truth" ([[yale-shiller-efficient-markets-2011|Shiller efficient markets lecture 2011]], 00:01). Tier 3: a lecture by a party to the dispute, with simulations judged by eye and no test of his own.
@@ -132,6 +142,7 @@ Shiller teaches the hypothesis as "you cannot beat the market, because the marke
 - **A third reading: luck.** Harvey adds that many published patterns are neither risk nor mispricing but chance findings among many tests; on his raised hurdle the long-standing, very significant factors hold up and newer ones mostly do not ([[harvey-risks-of-historical-backtests|Harvey backtests talk 2015]], 1:09:07–1:09:39). See [[backtesting-pitfalls]].
 - **Indexing needs the others.** Sharpe, arguing for index funds, grants that not everyone can index: active managers' research keeps prices near value and lets indexed investors "catch a free ride without paying the costs" ([[sharpe-indexed-investing-prosaic-way|Sharpe indexed investing talk]], para. 50).
 - **Which risks fund buyers act on.** Buyers of US funds, 1996 to 2011, adjusted past returns for market risk and for little else ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], p. 40). The authors say this shows what investors attend to and not which risks are priced ([[barber-huang-odean-which-factors-matter-2016|Barber, Huang and Odean 2016]], pp. 7–8).
+- **A fit that failed after it was published.** A model that explained 61% of the movement in the US price-earnings ratio over 1954 to 2010 from demographics alone forecast a fall by half; by the end of 2016 the ratio stood at more than twice the forecast, and the authors granted that the relation could be spurious ([[frbsf-boomer-retirement-equity-forecasts-2011-2018|FRBSF boomer retirement pieces]], paras. 19, 93 and 95). It forecast a valuation ratio and never tested valuation against returns, so it bears on how far a good in-sample fit can be trusted and not on the findings above.
 
 ### Four famous records set against factors
 
