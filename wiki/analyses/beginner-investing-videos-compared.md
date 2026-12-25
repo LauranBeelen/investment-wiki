@@ -4,7 +4,7 @@ title: Beginner investing videos compared
 question: "Five 'how I would start investing' videos by four creators were ingested together. Where do they agree, where do they differ, and how much does their agreement count for?"
 tags: [beginners, index-funds, creators, comparison]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Beginner investing videos compared
@@ -65,6 +65,18 @@ Other differences:
 - **Overclaims.** "Almost guaranteed", "guarantees", "the stock market always wins". See [[finance-video-red-flags]].
 - **Other creators say the same.** Mark Tilbury's five videos and Shah's long interview repeat the same checklist with their own rules of thumb. See [[financial-order-of-operations]] and [[budget-rules]].
 
+### Two more guides by the same creators
+
+Two further beginner guides were read on 25 December 2026: [[nischa-how-to-invest-for-beginners|Shah Oct 2026]] and [[yang-stock-market-for-beginners|Yang Jan 2025]]. They are not added to the tables above, because each repeats a video that is already in them. What they add:
+
+- **They fit the agreed core.** Both make an index fund the main holding, show a fallen giant, quote 8 to 10% a year and promote something of the creator's own ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 07:51, 07:19, 02:05, 00:32; [[yang-stock-market-for-beginners|Yang Jan 2025]], 19:29, 20:00, 01:02, 30:17).
+- **A stock and bond split.** The five videos above give none. Shah now gives a rule by age, and Yang his own 60/30/10 ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 17:17–17:48; [[yang-stock-market-for-beginners|Yang Jan 2025]], 33:51). See [[asset-allocation]].
+- **Yang's earlier guide is not US-only.** 30% of his three-fund portfolio is international ([[yang-stock-market-for-beginners|Yang Jan 2025]], 33:51).
+- **Cash and debt first.** Shah has both steps, with a debt line of 8%. Yang has neither ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 14:12–14:42).
+- **The template crosses creators.** Shah's video of October 2026 shares two set pieces with Yang's of January 2025: the 2012 example of a market called overpriced, and a ticker explained as an airport code with London Heathrow as the case ([[yang-stock-market-for-beginners|Yang Jan 2025]], 08:44–09:15, 18:27; [[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 10:31, 12:37).
+- **Named origins.** Shah names Vanguard and J.P. Morgan for two figures, without titles ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 11:33, 13:08). Neither has been read.
+- **A stake in a recommended broker.** Yang says he owns Robinhood shares and recommends Robinhood ([[yang-stock-market-for-beginners|Yang Jan 2025]], 21:01–21:33, 30:17). See [[investment-industry-incentives]].
+
 ### For a Swiss resident
 
 - Crosshill is the only one who addresses Europe: fund selection through justETF, five brokers, and one sentence that accumulating ETFs do not avoid dividend tax in Switzerland (23:19).
@@ -75,6 +87,7 @@ Other differences:
 
 - Primary evidence for the shared claims. Read on 17 December 2026: the arithmetic and two studies on index funds against active management ([[index-funds]]), and long-run return data with its basis stated ([[long-run-asset-returns]]). Still unread: the SPIVA and Morningstar reports themselves, and the research on how few stocks drive market returns.
 - The original of the one argument that is sourced: Maggiulli's work on investing at all-time highs and on valuation and later returns.
+- The Vanguard comparison of lump-sum and regular investing and the J.P. Morgan figures on record highs, which Shah names in October 2026.
 - The Swiss case throughout. See [[source-suggestions-2026-12]].
 
 Related pages: [[monthly-index-fund-investing]], [[index-funds]], [[global-diversification]], [[stock-return-skew]], [[investor-behaviour]], [[compounding]], [[nischa-shah]], [[humphrey-yang]].

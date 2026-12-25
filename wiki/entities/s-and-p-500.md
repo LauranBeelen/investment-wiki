@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [index, us-equities]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # S&P 500
@@ -40,6 +40,9 @@ Long-run returns, each as reported by one source for one period:
 | 2017 to July 2025 | Roughly 10 to 12% a year. More than doubled. Up 90% in the last five years | Read out by a podcast host from a source he does not name | [[doac-nischa-shah-interview\|Shah interview 2025]], 43:47–44:18 |
 | 2000 to November 2025 | "More than four times" | Creator-quoted. Not stated | [[yang-investing-2026-beginners-guide\|Yang 2025]], 09:43–10:14 |
 | 2012 to November 2025 | From around 1,400 to "nearly 4.5x" that | Creator-quoted. Index level, so price only | [[yang-investing-2026-beginners-guide\|Yang 2025]], 12:50–13:20 |
+| 2012 to January 2025, and to October 2026 | From around 1,400 to close to 6,000, and to around 7,700 | Creator-quoted. Index level, so price only | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 08:44–09:15; [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 12:37 |
+| 1980 to October 2026 | $100 grew to about 21,500, more than 50 times after inflation | Creator-quoted. Dividends reinvested. No source | [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 04:11–04:42 |
+| 2022, 2023 and 2024 | Down close to 18%, up about 20%, up 25% | Creator-quoted. Not stated | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 07:13 |
 | October 2007 to April 2025 | One share of the ETF SPY: $154, then about $73 in the 2008 crisis, about $150 by February 2013 and "around $5 to $600" | Creator-quoted. Share price as recited, dividends not mentioned | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 13:57–15:00 |
 
 None of these figures includes investment costs or taxes.
@@ -50,6 +53,7 @@ Level and highs:
 
 - The index stood at record highs in June 2026; no level is given ([[nischa-changing-how-i-invest|Shah Jun 2026]], 00:00). One share of VOO, an ETF that tracks it, was quoted at $611 in November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 18:57).
 - Yang says the index spends about 8.3% of trading days at an all-time high, roughly 21 days a year, and that new highs are usually followed by more ([[yang-investing-2026-beginners-guide|Yang 2025]], 10:45). No source is given. He uses it to argue against waiting for a lower price.
+- Shah puts it at about 7% of trading days since 1950, about 17 days a year, and puts the index at around 7,700 in October 2026 ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 11:33, 12:37). She names no source, and her frequency does not match Yang's.
 
 ## What sources say
 

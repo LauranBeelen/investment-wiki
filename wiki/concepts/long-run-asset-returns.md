@@ -4,7 +4,7 @@ title: Long-run asset returns
 aliases: ["historical returns", "long-run returns", "real returns", "return on wealth", "equity premium"]
 tags: [returns, equities, housing, bonds, long-run, academic, switzerland]
 created: 2026-12-17
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Long-run asset returns
@@ -107,6 +107,7 @@ The return on everything a country owns, weighted by how much of each asset it h
 | 5.7% a year, rolling US Treasury bills, 1965 to 2011 | Before inflation and tax. By his arithmetic nothing was left after 4.3 points of inflation and 1.4 of tax at a 25% rate | [[berkshire-letter-2011\|Buffett letter 2011]], p. 17. Tier 2, figures given with no named source |
 | 9.2% a year, the S&P 500 with dividends, 1965 to 2011 | Before inflation and costs | [[berkshire-letter-2011\|Buffett letter 2011]], p. 1. Tier 2 |
 | 5.2% a year for shares and 1.3% for real estate, worldwide, 1900 to 2017, after inflation | As a creator reports a bank's yearbook | [[felix-renting-vs-buying-5-percent-rule\|Felix 2019]], 03:39. Tier 4 report of an unread source |
+| "Number one is stocks with 5.2%", real estate tenth at 3%, in a ranking of ten assets over 100 years | Not said to be after inflation. The figure for shares equals the yearbook figure in the row above | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 02:04. Tier 4, read off another creator's street-quiz clip |
 | 7.19% a year, S&P 500, after inflation, "over the past 30 years" | US shares | [[yang-renting-vs-buying\|Yang May 2023]], 03:38–04:09. Tier 4, no source named |
 | 6.7% a year after inflation, from 1802, and the same when updated to June 2022 | Shares, as the author of a book on their long-run return recalls his own figure | [[wharton-siegel-stocks-for-the-long-run-interview\|Siegel interview 2023]], 00:35. Tier 3, spoken from memory; see [[time-in-the-market]] |
 | 8% or 10% a year in compounding examples | Assumptions | Creators, tier 4; the table is on [[compounding]] |
@@ -116,6 +117,8 @@ The return on everything a country owns, weighted by how much of each asset it h
 
 > [!warning] Conflict
 > The yearbook figure that Felix reports puts real estate at 1.3% a year after inflation, worldwide, from 1900 to 2017 ([[felix-renting-vs-buying-5-percent-rule|Felix 2019]], 03:39). The paper puts housing at 7.05% a year across 16 countries from 1870 to 2015 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 15). The paper is the stronger source here: it is read, it is tier 2, and it states that rent is counted. The yearbook is known only through a tier 4 video whose captions do not say what kind of property it covers or whether rent is included. The two may measure different things, prices alone against prices plus rent (unsourced). Until the yearbook is read, neither figure replaces the other.
+>
+> A second creator shows a ranking that puts real estate last of ten assets at 3% a year over 100 years ([[yang-stock-market-for-beginners|Yang Jan 2025]], 02:04). It names no source and does not say what is measured, so it is weaker than either figure above.
 
 ## Criticisms and limits
 

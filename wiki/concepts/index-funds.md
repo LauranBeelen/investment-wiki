@@ -4,7 +4,7 @@ title: Index funds
 aliases: ["index fund", "ETF", "exchange-traded fund", "passive investing", "index investing", "expense ratio", "equal-weight index"]
 tags: [passive, funds, etf, costs]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Index funds
@@ -39,9 +39,11 @@ The expense ratio is the yearly fee for running a fund, taken out of the investm
 | [[tilbury-changing-investing-ai\|Tilbury Mar 2026]], 09:19 | The global fund VWRP charges 0.19%, about $1.90 a year per $1,000, which he calls "extremely low" | March 2026 |
 | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 22:14 | "Anything under 0.2% is okay". The S&P 500 ETF on his screen shows 0.03% | September 2026 |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 08:11–09:12 | Fees are "much, much lower" than a managed fund's. No figure | November 2025 |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 18:57 | Index funds have "super low fees because they have no fund manager". No figure | January 2025 |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 08:23–08:55 | An active manager's fee "can eat into your returns", and an index fund's fees are "much lower". No figure | October 2026 |
 | [[crosshill-investing-2026-europe\|Crosshill 2025]], 14:01 | "A tiny fee". No figure | October 2025 |
 
-The thresholds differ: 0.5% in one video, 0.2% in another. Tilbury adds that a fee of 1 or 2% a year over 30 or 40 years "can swallow a huge amount of wealth" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:12:30). No creator quotes a broker fee, a spread or a currency conversion charge. One study measures the first two, for shares and not for funds: at a US discount broker from 1991 to 1996 the average trade over $1,000 cost 1.58% in commission to buy and 1.45% to sell, plus a spread of 0.31% and 0.69%, about 4% for the round trip ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 8). Those are the commissions of that time and place. See [[order-types]].
+The thresholds differ: 0.5% in one video, 0.2% in another. Tilbury adds that a fee of 1 or 2% a year over 30 or 40 years "can swallow a huge amount of wealth" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:12:30). No creator quotes a broker fee, a spread or a currency conversion charge. One study measures the first two, for shares and not for funds: at a US discount broker from 1991 to 1996 the average trade over $1,000 cost 1.58% in commission to buy and 1.45% to sell, plus a spread of 0.31% and 0.69%, about 4% for the round trip ([[barber-odean-trading-is-hazardous-2000|Barber and Odean 2000]], p. 8). Those are the commissions of that time and place. See [[order-types]]. Yang's line that "if you just invest in index funds you will hit that market return" leaves the fund's costs out ([[yang-stock-market-for-beginners|Yang Jan 2025]], 17:57).
 
 ### What fund buyers respond to: a study of US fund fees
 
@@ -181,12 +183,14 @@ Names and tickers are as the source gives them. "Tie" means a sponsor or affilia
 | Vanguard Total World Stock ETF; iShares MSCI ACWI ETF | VT; ACWI | Whole world | "In the US" | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:10:25 | Same |
 | iShares Core S&P 500 ETF; iShares Core MSCI World ETF; iShares Core MSCI Emerging Markets ETF | not given | 500 US stocks; developed markets; emerging markets | European investors, found on justETF | [[crosshill-investing-2026-europe\|Crosshill 2025]], 17:36, 18:06 | No sponsor; sells his own course |
 | Vanguard S&P 500 ETF; "Spider" S&P 500 ETF | VOO; SPY | S&P 500 | US, bought on Robinhood | [[yang-investing-2026-beginners-guide\|Yang 2025]], 09:12, 18:27 | Affiliate links, one to a Vanguard brokerage sign-up |
+| Vanguard S&P 500 index fund and its ETF form | VFIAX; VOO | S&P 500 | US | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 18:27 | Affiliate links, among them M1 Finance and a Vanguard brokerage sign-up |
+| Vanguard Total Stock Market ETF, with an international fund and a bond fund whose tickers the captions garble | VTI | The US market; shares outside the US; bonds | US, held in his M1 Finance account | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 35:24–35:54 | Same. M1 Finance is the demonstration platform |
 | S&P 500 ETFs from several providers | SPLG, "VO", SPY, "IBV" (captions) | S&P 500 | US | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 04:41, 05:42 | Affiliate network; sells coaching |
 | Nasdaq 100 ETF | QQQ | "Top technology companies in the United States" | US | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 05:11 | Same |
 | "The Vanguard S&P 500 index fund" | not given | S&P 500 | US | [[insider-whales-buffett-portfolio-2026\|Insider Whales script]], 04:12 | None found; unverified script |
 | Vanguard High Dividend Yield Index Fund Admiral Shares | not given | Dividend stocks | US | [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]], 08:17–08:49 | None disclosed |
 
-Shah names no fund in any of her three videos; the global fund she shows on screen is not identified ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44). Grantham names no fund and points to broad indices of the world outside the US or of emerging markets ([[doac-grantham-bubble-warning|Grantham 2026]], 09:19). Gold and property funds are on [[asset-allocation]].
+Shah names no fund in any of her five videos; the global fund she shows on screen is not identified ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44). Grantham names no fund and points to broad indices of the world outside the US or of emerging markets ([[doac-grantham-bubble-warning|Grantham 2026]], 09:19). Gold and property funds are on [[asset-allocation]].
 
 ### How the sources use them
 

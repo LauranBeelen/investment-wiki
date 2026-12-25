@@ -4,7 +4,7 @@ title: Stock return skew
 aliases: ["skew of stock returns", "few stocks make most of the gains", "fallen giants", "concentration of wealth creation", "growing industries and investor returns"]
 tags: [stock-picking, diversification, index-funds, market-history]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Stock return skew
@@ -42,7 +42,9 @@ Yang makes the point without a figure: Nvidia did far better than the index, but
 | Enron, WorldCom, Lehman Brothers, Washington Mutual, Kodak, Kmart, Blockbuster Video | "Once hot and popular companies" that went to zero. No figures | October 2025 | [[crosshill-investing-2026-europe\|Crosshill 2025]], 09:17 |
 | Yahoo, AOL, Research in Motion, Intel, Sun Microsystems, GoPro, Fitbit, Snap, Twitter, Lyft, Nokia | Technology stocks that "have really struggled". No figures | October 2025 | [[crosshill-investing-2026-europe\|Crosshill 2025]], 09:48, 10:21 |
 | Intel | Bought at its 2000 high of $72 a share, it has still not recovered, while the S&P 500 "has returned more than four times" since 2000 | November 2025 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 09:43, 10:14 |
+| Intel | Still below its high of 2000. The captions give the market's rise since then as "425x", most likely 4.25 times | January 2025 | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 20:00 |
 | BlackBerry | Peaked at about $145 a share and later fell to $10. No dates | April 2025 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 02:05, 02:36 |
+| BlackBerry | Its shares "hit $144" in 2008 and are around $8, while the S&P 500 rose more than five times | October 2026 | [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 07:19 |
 | Kodak | Peaked at about $90 a share and later fell to $1. No dates | April 2025 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 02:05, 02:36 |
 | Nokia | About 37% of the phone market in 2010, under 1% by 2020; the share price fell by almost 70% | July 2026 | [[nischa-what-id-buy-2026\|Shah Jul 2026]], 06:41 |
 | Nike | $1,000 invested ten years earlier is worth about $700 | September 2026 | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 27:28 |

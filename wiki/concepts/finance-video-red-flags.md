@@ -4,7 +4,7 @@ title: Finance video red flags
 aliases: ["reading creator content critically", "influencer finance", "finfluencers", "source criticism for video"]
 tags: [sources, credibility, creators, conflicts-of-interest]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Finance video red flags
@@ -28,6 +28,8 @@ A finance video has three layers that can each say something different: the titl
 | [[tilbury-next-recession\|Tilbury 2024]] | "Use the next recession to get filthy rich" | The word "recession" is not in the captions |
 | [[fintek-buffett-advice-2026\|Fin Tek 2025]] | Buffett's advice "for 2026" | Old, general clips; the application to 2026 is the host's |
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]] | "Before it's too late" | She says it is not a view that America is doomed (08:18) |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]] | "Master Financial Literacy in 54 Minutes"; the opening promises "the exact strategies the top 1% use" (00:00) | A checklist for budgeting, debt and saving. Nothing is said about what wealthy households do, and the spreadsheets on screen are her paid product (02:04) |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]] | "The Ultimate Investing Guide" for "2026/2027" | He gives the date as 17 January, in 2025 (36:26). The paid community it pitches is marked discontinued in the description |
 | [[rayner-cesar-alvarez-interview\|Alvarez 2024]] | "Trading Strategies That Work" | The guest declines to give the rules of any strategy he trades (31:35) |
 | [[trading-channel-day-trading-strategy\|Trading Channel 2021]] | "The Only Day Trading Strategy You Will Ever Need"; the description calls it "rules-based and profitable" | He says repeatedly that the trend step cannot be made objective (04:13, 08:21, 18:13, 33:22), and no result is shown |
 | [[rayner-stock-trading-course\|Teo course 2019]] | "The Ultimate Stock Trading Course"; the description promises "A stock trading formula that works" and "high probability trading opportunities" | A framework shown on charts its author calls cherry-picked (1:03:26), with no count of trades, no result and no rule for selling (1:01:53–1:02:25) |
@@ -39,6 +41,8 @@ A finance video has three layers that can each say something different: the titl
 - A video uploaded on 2026-07-12 is titled "If I started investing in Nov 2026" ([[nischa-what-id-buy-2026|Shah Jul 2026]]).
 - A video uploaded on 2025-04-06 is titled "Starting from $0 in 2027?" ([[call-to-leap-starting-from-zero|Call to Leap 2025]]).
 - A video uploaded on 2024-08-22 says "Do this in 2026" ([[tilbury-next-recession|Tilbury 2024]]).
+- A video uploaded on 2025-01-31 is titled "Stock Market for Beginners 2026/2027" ([[yang-stock-market-for-beginners|Yang Jan 2025]]).
+- A video uploaded on 2026-10-18 is titled "How to Invest for Beginners in 2027" ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]]).
 
 Prices and rates in such a video are as of the upload date, not the date in the title.
 
@@ -46,11 +50,16 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 
 - Mark Tilbury's recommended broker is Public in 2024, Trading 212 in 2023, 2025 and March 2026, and eToro in September 2026. In each video that broker is the sponsor ([[tilbury-next-recession|Tilbury 2024]], 08:18; [[tilbury-68k-month-stocks|Tilbury 2023]], 05:38; [[tilbury-manage-money-like-1-percent|Tilbury 2025]], 07:15; [[tilbury-changing-investing-ai|Tilbury Mar 2026]], 09:51; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 14:29). See [[mark-tilbury]] and [[trading-212]].
 - Humphrey Yang's description carries a paid sign-up link for Vanguard while the video tells viewers to avoid Vanguard's interface ([[yang-investing-2026-beginners-guide|Yang 2025]], 24:41).
+- Yang names Robinhood among the three brokers he recommends, and says in the same video that he owns its shares ([[yang-stock-market-for-beginners|Yang Jan 2025]], 21:01–21:33, 30:17).
+- Shah tells viewers to look at "online banks and investment platforms" for their cash. The description of that video links two such platforms and says it contains affiliate links ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 28:54).
 - Tom Crosshill's description says he "will never recommend" a platform; in the video he names five brokers he recommends or likes ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:41).
 
 ### The video leads to the creator's own product
 
 - A free workshop with a "doors close" deadline ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44, 13:24).
+- The same workshop pitched three times in a video of 19 minutes, with the choice of fund again left to it ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 00:32, 09:28, 18:51).
+- A 54-minute lesson taught on the creator's paid spreadsheets and pitched four times. What is shown is "about 5% of what is included in the toolkit", and a discount goes to "the first 500 people" ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 25:46, 26:47).
+- A paid community where the creator posts his trades, pitched twice in a video whose description now marks it discontinued ([[yang-stock-market-for-beginners|Yang Jan 2025]], 30:17, 51:22).
 - A course to which the hard questions are deferred ([[crosshill-investing-2026-europe|Crosshill 2025]], 18:37, 23:51).
 - A beginners' class and a coaching programme ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 12:25, 16:03).
 - A paid community that holds the setup document ([[herk-claude-24-7-trader|Herk 2026]]).
@@ -81,6 +90,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 
 - Becoming a millionaire with index funds "is almost guaranteed" ([[yang-investing-2026-beginners-guide|Yang 2025]], 07:40).
 - Indexing "guarantees" holding the winners ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:24).
+- A 54-minute video introduced as "the only video you need to start building wealth regardless of your starting point" ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 00:32).
 - "The stock market always wins"; "you haven't lost anything unless you actually sell" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 14:30, 15:00).
 - An index fund "can't hurt me" ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 06:50).
 - Precious metals "will always rise" with inflation; land's "demand will never fall" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 01:02, 08:49).
@@ -91,15 +101,17 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 ### Numbers without a source, repeated from video to video
 
 - A long-run stock return of 7 to 12% a year appears in every beginner video, never with a source. See [[compounding]].
-- The "missed best days" statistic appears in four sources with different figures and periods. See [[time-in-the-market]].
+- The "missed best days" statistic appears in six sources with different figures and periods. See [[time-in-the-market]].
 - "90% of traders lose money" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 15:58). "Inevitably 90% of Traders will fail", from a seller of trading courses ([[cameron-level-2-market-data|Cameron Dec 2016]], 53:33). Neither gives a source.
 - Two videos by different creators, fifteen months apart, follow the same outline step by step ([[call-to-leap-starting-from-zero|Call to Leap 2025]]; [[nischa-what-id-buy-2026|Shah Jul 2026]]). Agreement between them is not corroboration. See [[beginner-investing-videos-compared]].
+- The 2012 example of a market called overpriced, and the picture of a ticker as an airport code with London Heathrow as the case, appear in Yang's video of January 2025 and again in Shah's of October 2026 ([[yang-stock-market-for-beginners|Yang Jan 2025]], 08:44–09:15, 18:27; [[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 10:31, 12:37). Yang credits the first to Nick Maggiulli. Shah names no origin.
 
 ### Results claimed, record not shown
 
 - A 30-day run that "beat the S&P by about 8%", shown as a chart; the balance at the end of the video is below the starting amount ([[herk-claude-24-7-trader|Herk 2026]], 00:00, 31:15).
 - Two winning calls recounted and no fund returns, fees or drawdowns ([[doac-cathie-wood-interview|Wood 2025]], 13:05, 40:20).
 - Workshop statistics that cannot be checked ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
+- One winning share purchase, "up over double", offered as the example of how to research a company. No statement is shown and no losing purchase is mentioned ([[yang-stock-market-for-beginners|Yang Jan 2025]], 30:17).
 - About 50% in 2023 for a strategy the guest sells signals for, quoted from memory ([[rayner-cesar-alvarez-interview|Alvarez 2024]], 1:12:59).
 - A win rate of "a little bit more than 50%", hedge fund clients "whose names you would know" and a correctly called top in gold, with nothing shown and nobody named ([[rayner-adam-grimes-interview|Grimes 2023]], 1:16:04, 1:39:28, 2:00:57).
 - The same guest says it of his own field: there are "a lot of people who are claiming to make money who don't actually make money" ([[rayner-adam-grimes-interview|Grimes 2023]], 1:54:36). The mail-order course that started him promised millions from a few hundred dollars, which he calls "essentially scam marketing" ([[rayner-adam-grimes-interview|Grimes 2023]], 21:02).
@@ -167,6 +179,8 @@ This page's reading: a method described this way cannot be shown wrong by a stud
 - A rule stated to two decimals, 8.71%, that is a sum of inputs rounded by eye: 5 points from 5.22, 1% from a range of 1% to 2%, and a loan rate of 7% from a range of 6.5% to 7.5% ([[yang-renting-vs-buying|Yang May 2023]], 00:31, 02:06–02:36, 04:40, 06:15). See [[housing-as-an-investment]].
 - A return from a price-to-earnings ratio "over 30" to "16 to 20" called "a 50% drop" ([[fintek-buffett-advice-2026|Fin Tek 2025]], 07:41, 08:13).
 - A $60 dividend growing 6% a year said to reach "$17" in ten years, as captioned ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 16:15).
+- 100,000 at "a 4.4% return" for 20 years given as 219,000. That is what 4.0% gives, and 4.4% gives about 236,600. It may be a slip or a caption error for 4% ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 15:54; the source page's arithmetic).
+- $1 million at 0.1% said to earn "$100 in one year", as captioned. 0.1% of $1 million is $1,000 ([[yang-stock-market-for-beginners|Yang Jan 2025]], 03:06).
 - "Over the next 10 trades statistically I'll be able to finish the day green", argued from an accuracy of 60% to 70% alone. A day's result also depends on the size of wins and losses, and on his own figures his losing days have losses more than twice the wins ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 36:35–37:06, 48:48). See [[position-sizing]].
 - "$583 into 100 Grand" in "less than 45 days", beside monthly figures of $16,000, $60,000 and $28,000 that pass $100,000 only in the third month. It fits only as trading days ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 23:59–24:31).
 - "After a string of rejections, a sale statistically is right around the corner", offered as a way to think about a run of losing trades ([[cameron-how-to-day-trade-audiobook|Cameron book 2024]], 2:37:15). A past run does not change the odds of the next trade (unsourced). See [[risk-reward-ratio]].

@@ -4,7 +4,7 @@ title: Source suggestions, December 2026
 question: "Which videos from the five channels are worth reading, and which sources should the wiki ingest next?"
 tags: [sources, reading-list, gaps]
 created: 2026-12-08
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Source suggestions, December 2026
@@ -15,7 +15,7 @@ The owner asked two things while the first batch was being ingested: what to tak
 
 ## Answer
 
-- **Channels.** The five channels hold about 4,200 videos and 1,270 hours. Ingesting them whole would fill the wiki with tier 4 material. Eighteen videos were shortlisted and 13 captured. Ten of those have since been read and three are still queued.
+- **Channels.** The five channels hold about 4,200 videos and 1,270 hours. Ingesting them whole would fill the wiki with tier 4 material. Eighteen videos were shortlisted and 13 captured. All 13 have since been read, the last three on 25 December 2026.
 - **What to ingest next.** The first batch gave the wiki its vocabulary and almost no evidence: 17 of its 20 videos are tier 4. The most useful additions are primary and tier 2 sources for the claims the videos repeat, and Swiss sources, where the wiki is empty.
 
 Everything in the lists below that is not an ingested source comes from Claude's general knowledge and is marked as such. A title on this page is a suggestion to read it, not a claim about what it says.
@@ -60,10 +60,10 @@ Queued, with transcripts captured:
 | [[cameron-level-2-market-data]] | 0:55 | Order-book mechanics; relevant to how orders fill. Read on 2026-12-09: a partial lesson by his own account. The mechanics are on [[order-book]], and its entry and stop are on the idea page [[low-float-momentum-pullback]] |
 | [[cameron-biggest-red-day]] | 1:02 | A loss, described by the trader; rare in this genre. Read on 2026-12-09: about $65,000 in a day, with his own rules set aside. Compared with those rules on [[cameron-rules-against-practice]] |
 | [[cameron-why-i-make-youtube-videos]] | 1:00 | His own account of the conflict of interest. Read on 2026-12-08: he says advertising pays little and memberships fund the company, and gives no figure for what they earn |
-| [[yang-stock-market-for-beginners]] | 0:52 | The channel's main guide; probably repeats what is already here |
+| [[yang-stock-market-for-beginners]] | 0:52 | The channel's main guide; probably repeats what is already here. Read on 2026-12-25: it does, as the earlier and longer form of his November 2025 guide. New are US tax on gains, five company measures and his holding of Robinhood shares |
 | [[yang-renting-vs-buying]] | 0:15 | One explicit rule for [[housing-as-an-investment]]. Read on 2026-12-17: 8.71% of the price a year, from American figures of May 2023 with no source. Worked through there, the rule overstates the cost of owning on its own inputs. It reworks a video by Ben Felix that is not captured |
-| [[nischa-financial-literacy-54-minutes]] | 0:55 | Her summary of the checklist; probably repeats what is already here |
-| [[nischa-how-to-invest-for-beginners]] | 0:19 | Her October 2026 guide; a check on whether her advice moved |
+| [[nischa-financial-literacy-54-minutes]] | 0:55 | Her summary of the checklist; probably repeats what is already here. Read on 2026-12-25: a walk through her paid toolkit. New are two ways to repay debt, a 50/30/20 split, a bond rule by age, two car rules and a rent-or-buy example |
+| [[nischa-how-to-invest-for-beginners]] | 0:19 | Her October 2026 guide; a check on whether her advice moved. Read on 2026-12-25: close to July 2026. The 8% debt line is back and the emergency fund is one, three, then six months. She names Vanguard and J.P. Morgan for two figures |
 
 Added on 2026-12-08, after the owner allowed the host `www.adamhgrimes.com`: six articles from Adam Grimes's blog. In [[rayner-adam-grimes-interview]] he says that the tests behind his statements are published there. The blog's own list of posts held 896 entries on that day. These six cover the two statements that bear most on the wiki, on moving averages and on Fibonacci levels. Their text is captured. Their charts and tables are images on a second host, `storage.ghost.io`, which was allowed the same day; the images are read from there at ingest and not stored.
 
@@ -183,8 +183,9 @@ Ordered by how much each would repair. Tier is the tier the source would probabl
 | Hendrik Bessembinder, "Do Stocks Outperform Treasury Bills?" (2018) | 2 | [[stock-return-skew]]: likely the origin of Crosshill's unsourced figures |
 | UBS Global Investment Returns Yearbook (Dimson, Marsh and Staunton), summary edition, free | 2 | [[compounding]], [[time-in-the-market]], [[global-diversification]]; includes Switzerland |
 | Robert Shiller's online data | 1–2 | [[s-and-p-500-pe-ratio]], [[market-bubbles]] |
-| Vanguard research on lump-sum versus regular investing | 2 | [[dollar-cost-averaging]] |
-| Nick Maggiulli, "Just Keep Buying" and his articles | 3 | The one named source in the beginner videos |
+| Vanguard research on lump-sum versus regular investing. Shah quotes a result from it in October 2026, without a title ([[nischa-how-to-invest-for-beginners]]) | 2 | [[dollar-cost-averaging]] |
+| J.P. Morgan's figures on returns in the year after the S&P 500 closes at a record high, from 1988. Shah quotes them in October 2026 without a title, so the publication has still to be identified ([[nischa-how-to-invest-for-beginners]]). Added 2026-12-25, as the owner agreed | 2–3 | [[time-in-the-market]] |
+| Nick Maggiulli, "Just Keep Buying" and his articles. Yang links the article in the description of his January 2025 video ([[yang-stock-market-for-beginners]]); its host is not yet allowed | 3 | The one named and linked source in the beginner videos |
 | Morningstar's "Mind the Gap" studies | 2 | [[investor-behaviour]]: fund returns against investor returns |
 | Barber and Odean, "Trading Is Hazardous to Your Wealth" (2000), and the studies of day traders' results | 2 | [[technical-analysis]]: the "most traders lose" claims |
 | Fama and French, "The Cross-Section of Expected Stock Returns" (1992), and later work on whether the effect has lasted. Added 2026-12-11, as the owner agreed | 2 | [[value-investing]]: the claim in [[rayner-stock-trading-course]] that stocks with a low price-to-book ratio are proven to outperform. No ingested source supports or tests it |

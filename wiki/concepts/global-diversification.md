@@ -4,7 +4,7 @@ title: Global diversification
 aliases: ["US versus global funds", "home bias", "country diversification", "international diversification", "world fund", "S&P 500 only"]
 tags: [diversification, global, us-equities, home-bias]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Global diversification
@@ -50,6 +50,8 @@ Companies the sources name as missing from a US-only fund: TSMC, Samsung, Toyota
 - Shah has "always invested globally alongside the US" and will direct "a larger percentage of my investments" to global stocks from now on. She says this is risk reduction, not a forecast that America will do badly, and she still calls the S&P 500 "a very good place to start" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 06:13, 08:18). She gives no percentages and names no fund. The fund she shows a month later holds thousands of companies in about 50 countries ([[nischa-what-id-buy-2026|Shah Jul 2026]], 08:44).
 - Tilbury puts less into the S&P 500 than before but keeps "the majority of my stock market portfolio" there, and adds an all-world fund ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 05:08–05:40, 08:17). Six months later he is "experimenting with more and more" global investing ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:08:51). In 2023 his only non-US holding was "a little bit" of emerging markets, which he called "definitely the most risky" ([[tilbury-68k-month-stocks|Tilbury 2023]], 13:27–14:30).
 - Crosshill names S&P 500, MSCI World and emerging markets ETFs as the large choices, says the right one depends on the investor, and buys the S&P 500 fund for his demonstration ([[crosshill-investing-2026-europe|Crosshill 2025]], 17:36–18:37).
+- In October 2026 Shah says "I do not just invest in the US or just invest in the UK", shows a single global index fund of thousands of companies in about 50 countries, and names "global diversified funds" as what she would buy each month ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 09:59, 18:51).
+- Yang's video of January 2025 belongs here, unlike his later one. His three-fund portfolio is 60% US shares, 30% international shares and 10% bonds ([[yang-stock-market-for-beginners|Yang Jan 2025]], 33:51).
 
 **Outside the US.** Grantham alone.
 

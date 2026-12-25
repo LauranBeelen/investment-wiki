@@ -4,7 +4,7 @@ title: Investment industry incentives
 aliases: ["career risk", "benchmark hugging", "research as marketing", "conflicts of interest in finance", "sponsored recommendations"]
 tags: [incentives, conflicts-of-interest, asset-management, creators]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Investment industry incentives
@@ -71,6 +71,7 @@ Jeremy Grantham's account, all from [[doac-grantham-bubble-warning|Grantham 2026
 
 - Mark Tilbury's recommended broker follows his sponsor. It is Trading 212 in 2023, 2025 and March 2026, Public in 2024 and eToro in September 2026 (locators in the table). In March 2026 he says Trading 212 is the broker he uses ([[tilbury-changing-investing-ai|Tilbury Mar 2026]], 08:17). Six months later he recommends eToro, the sponsor of that video ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 11:54). See [[mark-tilbury]] and [[trading-212]].
 - Tom Crosshill says a local bank asked to invest a customer's money will, in most cases, charge a big fee and choose the wrong stocks ([[crosshill-investing-2026-europe|Crosshill 2025]], 11:24). He gives no data, and he sells a course on doing it yourself.
+- Humphrey Yang owns shares in a broker he recommends. He says he bought Robinhood shares from February to August 2024 ([[yang-stock-market-for-beginners|Yang Jan 2025]], 30:17), and names Robinhood among the three brokers he uses and recommends to beginners ([[yang-stock-market-for-beginners|Yang Jan 2025]], 21:01–21:33). Ten months later he ran a whole demonstration in its app ([[yang-investing-2026-beginners-guide|Yang 2025]], 17:56). Whether he still held the shares then is not said.
 
 The ties recorded on the source pages, by video:
 
@@ -84,7 +85,10 @@ The ties recorded on the source pages, by video:
 | [[doac-nischa-shah-interview\|Shah interview 2025]] | The show's sponsors: Fiverr, Stan Store (co-owned by the host) and Intuit. The host's products. Her budget tracker | 56:37, 1:21:50, 1:22:51; description |
 | [[nischa-changing-how-i-invest\|Shah Jun 2026]] | Her free investing workshop, with a deadline. Her own products. Affiliate links to "favourite investment platforms" | 00:30–01:02, 05:10–06:13; description |
 | [[nischa-what-id-buy-2026\|Shah Jul 2026]] | The same workshop. Affiliate links | 08:44–09:46, 13:24; description |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]] | Her own paid toolkit, on screen throughout and pitched four times, with a discount code for "the first 500 people". Links to a savings platform and to Trading 212, in a description that says it contains affiliate links | 02:04, 08:45, 25:46–26:47, 53:24–54:25; description |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]] | The same workshop, pitched three times. "Recommended platforms" linked from her channel page and not named | 00:32, 09:28–09:59, 18:51; 05:13 |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]] | Affiliate links for savings accounts and for a Vanguard brokerage account, which the video advises against. Demonstration in Robinhood, with no sponsorship stated | description; 17:56–24:41 |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]] | Affiliate links for savings accounts, a Vanguard account and M1 Finance. A nine-minute demonstration in M1 Finance. A paid community of his own, marked discontinued in the description. Shares he owns in Robinhood, one of three brokers he recommends | description; 34:53–43:40; 30:17, 51:22; 21:01–21:33 |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]] | His own investing class and 1:1 coaching. An affiliate network | 12:25, 16:03; description |
 | [[crosshill-investing-2026-europe\|Crosshill 2025]] | His own course, to which the video hands its hardest questions | 18:37, 23:51; description |
 | [[fintek-buffett-advice-2026\|Fin Tek 2025]] | Storyblocks, a stock footage service, sponsors. Affiliate links. The host holds "a lot of tech stocks" | 05:10–06:41, 08:13; description |

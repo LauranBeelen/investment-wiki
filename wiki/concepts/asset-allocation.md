@@ -4,7 +4,7 @@ title: Asset allocation
 aliases: ["stock/bond mix", "three-fund portfolio", "target-date funds", "core and satellite", "rebalancing", "portfolio allocation"]
 tags: [allocation, bonds, cash, gold, rebalancing]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Asset allocation
@@ -79,29 +79,36 @@ David Swensen ran Yale's endowment from 1985 ([[yale-swensen-guest-lecture-2011|
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 15:23–15:53 | Someone retiring in five years should be more conservative than someone with 20 to 30 years left. No percentages | Horizon, age |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 09:20, 12:56 | Invest only money not needed for several years. Money for a house within one to two years stays out of stocks. Hold at least three to five years | Horizon |
 | [[doac-nischa-shah-interview\|Shah interview 2025]], 15:55, 1:42:29 | Cash for goals within five years. A beginner holds 100% index funds and target date funds | Horizon |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]], 37:14–37:45 | Round the age up to the nearest five and subtract 10: that percentage in bonds and the rest in shares. At 58, half in bonds. "It's not perfect, but it's a very helpful baseline" | Age, then comfort with risk |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 16:46–17:48 | The same rule: 20% in bonds at 30 and 50% at 58. Money needed within five years stays in cash | Age, horizon |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 33:51 | His own split: 60% US shares, 30% international shares, 10% bonds. No age is attached | His choice |
 | [[insider-whales-buffett-portfolio-2026\|Insider Whales script]], 32:19 | Money needed within five years belongs in "high quality bonds or CDs or money market funds" (a script attributed to Buffett, unverified) | Horizon |
 | [[doac-grantham-bubble-warning\|Grantham 2026]], 03:37–04:08, 08:49 | "Always be diversified": some bonds, some cash, perhaps a little precious metal. Stocks, if any, outside the US | Valuation in 2026 |
 | [[motley-fool-bogle-index-funds-interview\|Bogle interview]], 08:51–09:56, 22:29 | A bond share equal to one's age, as "a rule of thumb" and a place to begin. He would not apply it to a first investment, which he would put all in shares, and at 87 he holds about half in bonds. All in shares does better over 25 years in about three periods out of four, in his estimate | Age, with exceptions |
 | [[google-talk-malkiel-random-walk\|Malkiel Google talk]], 1:06:37 | For someone who is fifty, "at least half in stocks, maybe more". He tells of a client too nervous for that who agreed on a third | Age, nerves |
 | [[wharton-siegel-stocks-for-the-long-run-interview\|Siegel interview 2023]], 21:54–22:25 | 75% shares and 25% bonds in place of 60/40. By simulations that are not shown, "the probability of running out of money it's actually less with a 75-25 portfolio". The captions do not show whether Siegel or the interviewer, who works with him on it, is speaking | The gap between expected returns on shares and bonds |
 
-[[mark-tilbury|Tilbury]] names three inputs: risk tolerance (could you sit through a 30% drop), time horizon and goal ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 56:26–57:29). Shah says the right allocation is the one a person can hold through a fall, not only the one with the highest expected return ([[doac-nischa-shah-interview|Shah interview 2025]], 50:56). The reason given for more risk when young is that losses can be made up from wages and time ([[yang-investing-2026-beginners-guide|Yang 2025]], 15:53; [[tilbury-68k-month-stocks|Tilbury 2023]], 15:33).
+[[mark-tilbury|Tilbury]] names three inputs: risk tolerance (could you sit through a 30% drop), time horizon and goal ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 56:26–57:29). Shah says the right allocation is the one a person can hold through a fall, not only the one with the highest expected return ([[doac-nischa-shah-interview|Shah interview 2025]], 50:56). The reason given for more risk when young is that losses can be made up from wages and time ([[yang-investing-2026-beginners-guide|Yang 2025]], 15:53; [[tilbury-68k-month-stocks|Tilbury 2023]], 15:33). Shah's rule by age gives 6 to 10 points less in bonds than Bogle's rule of a bond share equal to age (this page's arithmetic). Neither comes with a test.
 
 ### The three-fund portfolio
 
 - Tilbury attributes it to the Bogleheads: a domestic equity fund, an international fund and a bond fund ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 22:45). In 2025 he describes the three as a US stock fund, a fund of companies outside the US, and a bond fund for stability ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 09:53–10:24).
 - "Domestic" need not be where the investor lives. Many people choose the US ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 23:48).
+- Yang describes the same three funds and gives the premise: professional managers struggle to beat the market, so an ordinary investor does better in index funds. He says the mix "can weather almost any Market condition", with no figures ([[yang-stock-market-for-beginners|Yang Jan 2025]], 32:19–33:21).
 - The funds he fills it with are listed on [[index-funds]]. His "international" fund is a world fund that also holds US stocks, so the mix is more American than its labels suggest. See [[global-diversification]].
 - Stocks and bonds "often move in opposite directions", but both can fall together ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 25:55). See [[bonds]].
 
 ### Target-date funds
 
-Only Shah covers them. A target date fund carries a year in its name. The investor picks the year nearest to planned retirement, for example 2050, and the fund shifts toward more conservative holdings as that year approaches. She holds them alongside index funds and names none ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36–55:36).
+Shah covers them, and Yang in one passage. A target date fund carries a year in its name. The investor picks the year nearest to planned retirement, for example 2050, and the fund shifts toward more conservative holdings as that year approaches. She holds them alongside index funds and names none ([[doac-nischa-shah-interview|Shah interview 2025]], 54:36–55:36). Yang gives the same description with 2060 as the example year and says the funds are most common in US 401(k) plans ([[yang-stock-market-for-beginners|Yang Jan 2025]], 18:57–19:29).
 
 ### A diversified core and a small share of single stocks
 
 - Shah keeps about 80% in diversified funds, the "foundation", and about 20% in individual stocks. For a newer investor she suggests "closer to 5% if that" ([[nischa-changing-how-i-invest|Shah Jun 2026]], 09:52, 10:22).
 - She calls the stock share "fun money": a "tiny portion" whose loss would not cost any sleep ([[nischa-what-id-buy-2026|Shah Jul 2026]], 12:53).
+- In October 2026 she puts index funds at 80% of her portfolio and tells viewers to keep single shares to "a very, very small slice" ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 07:51).
+- Yang offers beginners two versions: all index funds, or most of the money in index funds and a few single shares "for additional upside and growth potential" ([[yang-stock-market-for-beginners|Yang Jan 2025]], 19:29).
+- Shah warns of one concentration that builds up unnoticed: shares or options in one's employer, received as pay ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 38:16–38:48).
 - Tilbury calls individual stocks "a small, optional, and higher risk portion" and chases hype only with "fun money" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 27:58, 1:11:59). Earlier: keep it small and "treat it like a hobby" ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 05:44).
 - A script attributed to Buffett (unverified) reverses the proportions: 35% in an [[s-and-p-500|S&P 500]] fund as a "core holding" and 65% in three US companies ([[insider-whales-buffett-portfolio-2026|Insider Whales script]], 04:12, 05:14). It is not evidence of what Buffett recommends.
 - Shah's own portfolio is not the one she recommends to beginners: 40% funds, 30% UK property, about 25% in her business, the rest crypto and cash ([[doac-nischa-shah-interview|Shah interview 2025]], 54:03–56:07; self-reported, July 2025).

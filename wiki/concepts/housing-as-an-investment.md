@@ -4,7 +4,7 @@ title: Housing as an investment
 aliases: ["rent versus buy", "renting versus buying", "property versus shares", "real estate versus stocks", "house price to income"]
 tags: [housing, real-estate, rent-vs-buy, personal-finance]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Housing as an investment
@@ -16,12 +16,12 @@ Two related questions: whether buying the home one lives in builds more wealth t
 - **A home and a rental are different things.** Crosshill says a home one lives in should not be looked at as an investment; investing in real estate means renting it out ([[crosshill-investing-2026-europe|Crosshill 2025]], 04:39).
 - **Forced saving.** Shah says home ownership built wealth for the previous generation largely because a mortgage payment is not optional and builds equity ([[doac-nischa-shah-interview|Shah interview 2025]], 38:08–38:39). Fink also lists "a means of forced savings" among a home's benefits ([[fink-2026-chairmans-letter|Fink 2026]], p. 5). Yang calls a mortgage payment "almost a forced savings method", and says that many renters who mean to invest the difference do not ([[yang-renting-vs-buying|Yang May 2023]], 08:21–08:51).
 - **Rent and invest the difference.** Shah's method: compare rent with the full cost of owning (mortgage interest, stamp duty, property tax, repairs, maintenance, insurance) and, if renting is cheaper, invest the difference automatically every month as "my own version of a mortgage" ([[doac-nischa-shah-interview|Shah interview 2025]], 40:11–40:42).
-- **Costs of owning.** Property taxes, insurance, maintenance and transaction costs make long-term returns "more modest and more uneven than headline price increases suggest" ([[fink-2026-chairmans-letter|Fink 2026]], p. 5, citing Shiller's home price data, fn 13).
+- **Costs of owning.** Property taxes, insurance, maintenance and transaction costs make long-term returns "more modest and more uneven than headline price increases suggest" ([[fink-2026-chairmans-letter|Fink 2026]], p. 5, citing Shiller's home price data, fn 13). Shah lists the costs of buying that are never recovered, a purchase tax, legal fees and a valuation fee, and assumes 1% of the home's value a year for maintenance ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 47:13–48:45).
 - **Borrowing.** Property can be bought with a bank loan. That raises the return when prices rise and can wipe out the investment quickly when they fall, as for many people in 2008 ([[crosshill-investing-2026-europe|Crosshill 2025]], 06:10–06:42). [[mark-tilbury|Tilbury]] names the mortgage as the advantage of physical property over a property fund ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 48:41). See [[leverage]].
 - **Work.** Rental property is "like owning a small business" ([[crosshill-investing-2026-europe|Crosshill 2025]], 07:12). Shah lists maintenance, taxes and a landlord's duties ([[nischa-what-id-buy-2026|Shah Jul 2026]], 05:39).
 - **Liquidity.** Selling a $500,000 house usually takes at least 30 days, while a share can be bought and sold the same day ([[yang-investing-2026-beginners-guide|Yang 2025]], 03:36).
 - **Barrier to entry.** A deposit can take years to save, while shares can be bought for less than the price of a loaf of bread ([[nischa-what-id-buy-2026|Shah Jul 2026]], 05:08).
-- **What the numbers leave out.** Shah bought mainly for security: a landlord cannot give her notice. She calls this the "invisible side" ([[doac-nischa-shah-interview|Shah interview 2025]], 41:45–42:16). Fink names stability and community ([[fink-2026-chairmans-letter|Fink 2026]], p. 5).
+- **What the numbers leave out.** Shah bought mainly for security: a landlord cannot give her notice. She calls this the "invisible side" ([[doac-nischa-shah-interview|Shah interview 2025]], 41:45–42:16). Fink names stability and community ([[fink-2026-chairmans-letter|Fink 2026]], p. 5). In April 2025 she sets the owner's stability against the renter's flexibility ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 51:51–52:22).
 
 ## Evidence
 
@@ -110,6 +110,16 @@ He states the last two parts together as a cost of capital of 6.6%; the split an
 The table adds inflation to both of his after-inflation returns, which is an approximation. It is for the first year only: later the interest falls as the loan is repaid, and the rent and the home's value both move. It leaves out what Yang leaves out, the owner's insurance and the costs of buying and selling, which push the other way, and all tax. So on its own inputs the rule's 8.71% is too high, by a margin that depends on inflation. How far the omitted costs close the gap the wiki cannot say. Nothing here is tested against data, because the two returns are Yang's unsourced figures. The one sourced series in the wiki cannot be dropped into the rule as it stands: its housing return includes rent, and the rule needs the rise in price alone. What it does give, before inflation and over each country's whole sample, is a rise in house prices of 3.54% a year in the United States and 3.85% in Switzerland ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 27). After inflation and with rent counted, the gap between shares and housing since 1980 is 3.4 points a year in the United States and 3.9 in Switzerland, where Yang's price-only gap is 5.2 ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], p. 24; this page's arithmetic).
 
 The same step applied to Felix's inputs: his mortgage rate and his expected rise in the home's value are both 3%, so with the rise counted the borrowed part costs nothing, and the total falls from 5% to about 2.7% of the home's value, 1% tax, 1% maintenance and 3.57% on the fifth that is the owner's money ([[felix-renting-vs-buying-5-percent-rule|Felix 2019]], 02:37, 05:44–06:15; this page's arithmetic). Neither creator discusses the step. Whether economists' own formula for the cost of owning counts the whole home's expected rise, as this page does, needs a source; one is named under Gaps.
+
+### A deposit in shares against a home's price: Shah's example
+
+Shah works one case, with no currency ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 49:15–51:19):
+
+- A 400,000 home with 80,000 down and 320,000 borrowed at 5% over 20 years: about 2,100 a month, 506,000 repaid in all, 186,000 of it interest.
+- A home rising 3% a year is worth about 537,000 after 10 years, a gain of about 137,000.
+- The 80,000 put into shares at 7% a year is 157,000 after 10 years, a profit of 77,000.
+
+The sums hold, as the source page works out. The comparison settles nothing, on this page's reading. The home's gain is counted on the whole price and the shares' on the deposit alone. The 7% is after inflation in her words and the 3% is not said to be. The mortgage payments, the rent a renter pays, and the buying costs and maintenance she lists just before are left out. She draws no verdict from it and asks instead what would leave more wealth after two, five or ten years ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 51:19–51:51). The two rules above are attempts to bring those missing parts in.
 
 ### Price to income
 

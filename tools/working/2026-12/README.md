@@ -10,5 +10,6 @@ What is here:
 - `quotes_*.py`, `qcheck*.py`, `*_check.py`, `findq.py`: one-off checks of quotations.
 - `ytsearch.py`: searches YouTube from the command line and prints video ids, lengths, channels and titles.
 - `ingest-brief-2026-12-07.md`, `integrate-brief-2026-12-07.md`: the first briefs given to reader agents, since replaced by `docs/method/reader-brief.md`.
+- `ingest-2026-12-25/`: the filing of the last three queued videos. `ed.py` holds the helpers, `b1.py` to `b6.py` wrote the changes into the topic pages, and `vq.py` checks every quotation cited to one of the three captions against the caption block at the cited timestamp.
 
 The tools that are maintained are in `tools/` and are listed in `CLAUDE.md`.

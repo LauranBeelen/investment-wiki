@@ -4,7 +4,7 @@ title: Compounding
 aliases: ["compound interest", "compound growth", "compound returns", "eighth wonder of the world"]
 tags: [compounding, return-assumptions, beginner-investing, long-term]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Compounding
@@ -34,25 +34,33 @@ All are hypothetical. Each assumes the same return in every year. Amounts are in
 | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 02:02 | $1 million, once | About 3% in a savings account, about 10% in shares | 1 | $30,000 against $100,000 |
 | [[tilbury-next-recession\|Tilbury 2024]], 07:46–08:18 | $5,000 plus $250 a month | 5.1%, compounded daily, the sponsor's cash rate in August 2024 | 5 | $3,493 of interest |
 | [[nischa-what-id-buy-2026\|Shah Jul 2026]], 02:04–03:07 | 1,000 a month, no currency | 8% a year | Open | First 100,000 in about 7 years, the second in about 4, the third in about 3; near 1 million, a further 100,000 in about a year |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 02:36 | 1,000, once, no currency | 8% a year | 1, 2 and 20 | 1,080, 1,166 and 4,660 |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 10:31–11:02 | 500 a month | 8% a year | 35 | 1.15 million, of which 210,000 paid in |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]], 33:04 | 300 a month | "a conservative 7% return" | 10 | About 50,000, of which 36,000 paid in |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]], 15:54 | 100,000, once | "a 4.4% return", 8% and 10% | 20 | 219,000, 460,000 and 670,000. The first is what 4.0% gives, not 4.4% (the source page's arithmetic) |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 01:33–02:05 | $1,000 a month | 10% a year | Open | First $100,000 in about 6 years, then under 4, under 3, under 2 |
 | [[crosshill-investing-2026-europe\|Crosshill 2025]], 01:00–01:31 | €1,000 a month | 9% a year | 25 | "Your first million", against €300,000 in a bank account |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 02:05 | $1,000, once | 10% a year | 2 and 20 | $1,210 and $6,727.50 |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 10:14 | $500 a month into the S&P 500 | Not stated | 35 | "Well over a million dollars" |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 03:36 | $1,000, once | 10% a year | 1, 2 and 20 | $1,100, $1,210 and $6,727 |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 05:40–06:12 | $5,000 plus $1,000 a month | 8% a year | 30 | Over $1.5 million, of which $365,000 paid in |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 06:42 | $5,000 plus $2,000 a month | 8% a year | 30 | About $3 million |
 | [[doac-nischa-shah-interview\|Shah interview 2025]], 46:21 (the host) | $100, once | 10% a year | 40 | "Almost $5,000" |
 | [[insider-whales-buffett-portfolio-2026\|Insider Whales script]], 22:59–23:32 | $10,000 once; then with $200 a month added | 10% a year | 5 to 40 | $16,000, $26,000, $67,000, $174,000, "over 450,000"; with the additions, over $500,000 after 30 years and over $1.4 million after 40 |
 
 The last row is from a script attributed to Buffett (unverified). It is not Buffett's projection.
 
-Historical figures, as opposed to hypothetical ones, are few. Fink gives $1,000 in the S&P 500 growing to just over $18,000 after inflation between 1989 Q1 and 2025 Q3, dividends reinvested ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 2). Creators quote $100 from 1960 growing to about $71,218 as of June 2026 ([[nischa-changing-how-i-invest|Shah Jun 2026]], 01:34) and $100 from 1980 growing to over $17,000 as of November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 04:37–05:08), both without a source. The index's record is on [[s-and-p-500]].
+Historical figures, as opposed to hypothetical ones, are few. Fink gives $1,000 in the S&P 500 growing to just over $18,000 after inflation between 1989 Q1 and 2025 Q3, dividends reinvested ([[fink-2026-chairmans-letter|Fink 2026]], p. 1, fn 2). Creators quote $100 from 1960 growing to about $71,218 as of June 2026 ([[nischa-changing-how-i-invest|Shah Jun 2026]], 01:34) and $100 from 1980 growing to over $17,000 as of November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 04:37–05:08), both without a source. The index's record is on [[s-and-p-500]]. In October 2026 Shah gives $100 from 1980 as about 21,500 with dividends reinvested, more than 50 times after inflation, with no source ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 04:11–04:42).
 
 ### The return assumption
 
 Every illustration depends on its rate, and every creator quotes the rate without a source. A measured record is on [[long-run-asset-returns]]: across 16 countries from 1870 to 2015 shares returned 6.89% a year after inflation as a simple average and 4.64% as a compound rate, and 10.81% a year before inflation ([[jorda-rate-of-return-on-everything-2017|Jordà et al. 2017]], pp. 15 and 26). The creators' 8% to 10% is close to the figure before inflation; what a sum grows to in today's money follows the compound rate after inflation, which is less than half of it (this page's reading).
 
 - 8 to 10% a year for the stock market or the S&P 500 ([[tilbury-68k-month-stocks|Tilbury 2023]], 01:32, 10:50; [[doac-nischa-shah-interview|Shah interview 2025]], 28:15; [[yang-investing-2026-beginners-guide|Yang 2025]], 01:34, "over the past 80 years or so").
+- 8 to 10% again in two more videos ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 02:05; [[yang-stock-market-for-beginners|Yang Jan 2025]], 01:02–01:33). Shah adds a figure after inflation, "roughly 7% after inflation" ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 02:05), and uses 7% as the S&P 500's average after inflation in April 2025 ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 50:48).
 - About 10% ([[tilbury-manage-money-like-1-percent|Tilbury 2025]], 03:37; [[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 02:02; [[nischa-changing-how-i-invest|Shah Jun 2026]], 00:00; [[hormozi-4-paths-to-wealth|Hormozi 2026]], 18:10).
 - 7 to 12% ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 06:44), and 7 to 11% for both shares and property "looking at centuries of data" ([[crosshill-investing-2026-europe|Crosshill 2025]], 05:40).
-- None names an index provider, a study or exact dates, and none says whether the figure is before or after inflation, costs or tax. The videos follow one script skeleton, so their agreement on "8 to 10%" is repetition and not corroboration.
+- None names an index provider, a study or exact dates. Apart from Shah's two figures after inflation, none says whether the figure is before or after inflation, costs or tax. The videos follow one script skeleton, so their agreement on "8 to 10%" is repetition and not corroboration.
 - Sourced figures for the S&P 500 are narrower: 9% a year total return from 1999 to 31 December 2025 ([[fink-2026-chairmans-letter|Fink 2026]], p. 16, citing S&P Global) and 9.8% a year with dividends from 1965 to 2013 ([[berkshire-letter-2013|Buffett letter 2013]], p. 1), both before inflation. Each covers one period and one country.
 
 ## Criticisms and limits

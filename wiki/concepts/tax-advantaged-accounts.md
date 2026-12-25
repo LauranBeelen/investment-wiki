@@ -4,7 +4,7 @@ title: Tax-advantaged accounts
 aliases: ["tax-sheltered accounts", "tax wrappers", "ISA", "Roth IRA", "401(k)", "TFSA", "NISA", "retirement accounts"]
 tags: [accounts, tax, retirement, country-specific, switzerland]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Tax-advantaged accounts
@@ -47,7 +47,7 @@ Limits are as each speaker gave them on the date shown. All come from creators s
 | Greece, Cyprus, Georgia | No account named | ETFs could be held tax-free "if you choose the right funds to buy". He does not say which | [[crosshill-investing-2026-europe\|Crosshill 2025]], 22:16–22:48 |
 | Other countries | Not captured | Tilbury and Yang each show a list of other countries' accounts on screen only, so the captions do not record them. Elsewhere the advice is to use "whatever your country's version of that is", or a tax-free account "if your country offers you one" | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 08:50–09:21; [[yang-investing-2026-beginners-guide\|Yang 2025]], 05:38; [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 1:14:07; [[nischa-what-id-buy-2026\|Shah Jul 2026]], 04:37 |
 
-Tax outside the accounts, as one creator states it in September 2026: in the US, gains on holdings of a year or less are taxed as income and longer holdings at 0, 15 or 20%; in the UK there is a £3,000 yearly allowance and then "typically" 18 to 24% ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:03:41–1:04:42). The pension systems behind the employer accounts are on [[funded-pensions]].
+Tax outside the accounts, as one creator states it in September 2026: in the US, gains on holdings of a year or less are taxed as income and longer holdings at 0, 15 or 20%; in the UK there is a £3,000 yearly allowance and then "typically" 18 to 24% ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 1:03:41–1:04:42). The pension systems behind the employer accounts are on [[funded-pensions]]. Yang gives the US rules at more length in January 2025. Tax falls due only when a gain is realised by selling. A holding of under a year is taxed at the ordinary income rate, and a longer one at 15 or 20%, or at 0% below an income of about $47,000. A realised loss can be set against gains ([[yang-stock-market-for-beginners|Yang Jan 2025]], 47:47–50:21). He calls the Roth IRA the one thing to take from his video, with a limit of about $7,000 as of 2025 ([[yang-stock-market-for-beginners|Yang Jan 2025]], 22:05). Shah's order of accounts in October 2026 is the employer's plan up to the match, then the tax-free account, then an ordinary account ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 05:44–06:47). None of this describes Switzerland; see the section below.
 
 ### Claims made for the accounts
 

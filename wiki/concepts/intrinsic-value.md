@@ -4,7 +4,7 @@ title: Intrinsic value
 aliases: ["discounted cash flow", "DCF", "present value of future cash", "bird in the hand", "valuation multiples"]
 tags: [valuation, buffett, discounting, fundamental-analysis]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Intrinsic value
@@ -102,7 +102,12 @@ The creator sources do not discount cash. They compare the price with one year o
 |---|---|---|
 | Price to earnings (P/E) | The price paid for each $1 of annual earnings. A P/E of 20 means about $20 per $1. It needs context: a company growing earnings 30% a year "might reasonably" trade on a higher multiple | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 34:08–34:40 |
 | Price to sales, price to free cash flow, enterprise value to EBITDA | Named as other measures and not explained | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 35:10 |
+| Price to earnings (P/E) | At a ratio of 20, "investors are currently paying $20 for every $1 of that company's earnings". A high ratio suggests that growth is expected. The ratio is for comparing companies within one sector. Apple about 38 and Nvidia about 53 as of January 2025 | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 25:10–26:42 |
+| Price to sales | For a company with no profit yet, set against a profitable company in the same industry | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 26:42–27:13 |
+| Free cash flow | The cash left each year after all obligations. A rising trend is read as a good sign. It fits banks poorly | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 27:43–28:15 |
+| "Soft" factors | His own purchase of Robinhood shares in 2024: users still posting from the app, new features, the founder still in charge, a low ratio against peers. One purchase, reported as more than doubled and not shown | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 28:45–30:17 |
 | P/E and later returns | A higher P/E has gone with lower returns over the next five years, retold from Nick Maggiulli | [[yang-investing-2026-beginners-guide\|Yang 2025]], 11:47, 12:19 |
+| P/E and later returns | The same retelling in his earlier video | [[yang-stock-market-for-beginners\|Yang Jan 2025]], 07:43–08:13 |
 | P/E of the S&P 500 | "Over 30" as of 2025-10-23, against a range of 16 to 20 the host calls historical. The earnings measure is not named | [[fintek-buffett-advice-2026\|Fin Tek 2025]], 07:41, 08:13 |
 | P/E of the US market | 35 or 40 "depending on how you do it", against 35 in 2000. Undated, said before 2026-06-25. Tier 3 | [[doac-grantham-bubble-warning\|Grantham 2026]], 01:33 |
 

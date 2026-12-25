@@ -4,7 +4,7 @@ title: Dollar cost averaging
 aliases: ["DCA", "regular investing", "averaging in", "lump sum investing", "recurring investment", "just keep buying"]
 tags: [dollar-cost-averaging, regular-investing, lump-sum, behaviour]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Dollar cost averaging
@@ -55,6 +55,7 @@ Asked where she would put $1,000, Cathie Wood says she would average into an ETF
 | [[tilbury-68k-month-stocks\|Tilbury 2023]], [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]] | Automated monthly purchase | None. His own practice |
 | [[tilbury-next-recession\|Tilbury 2024]] | Weekly buying through a crash | His recollection of 2008 and after, with no dates, amounts or statements |
 | [[doac-nischa-shah-interview\|Shah interview 2025]], [[nischa-what-id-buy-2026\|Shah Jul 2026]] | Automated monthly investing | None |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]] | Either: "Stick to the one that you are most likely able to handle emotionally" (13:39) | She names a Vanguard finding that investing at once "won about 2/3 of the time", with no title or date (13:08) |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]] | Monthly purchase | His own practice. His SPY price history from 2007 argues for holding, not for averaging |
 | [[crosshill-investing-2026-europe\|Crosshill 2025]] | Monthly purchase | "I speak from experience" (21:45–22:16) |
 | [[doac-cathie-wood-interview\|Wood 2025]] | Averaging into her own funds | None. Her forecast for the funds |
@@ -62,7 +63,7 @@ Asked where she would put $1,000, Cathie Wood says she would average into an ETF
 
 One talk gives an example. Burton Malkiel shows a slide on which regular purchases made more in a volatile, flat market than in a rising one, and adds at once: "if the market is continuously rising you wanna put all your money in at the beginning" ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 11:10). What averaging does, he says, is lower the risk and the regret of having put everything in at a market top ([[google-talk-malkiel-random-walk|Malkiel Google talk]], 11:48). Tier 3; one example on a slide that the capture does not show, not a study.
 
-No source compares the two methods with data beyond that slide. The creator videos follow one script and repeat one another, so the number of them that recommend averaging adds nothing.
+No source compares the two methods with data beyond that slide. One creator points to such a comparison: "Vanguard found that investing everything at once actually won about 2/3 of the time because the markets rise more often than they fall" ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 13:08). The study has not been read, so this is a lead and not a finding. The creator videos follow one script and repeat one another, so the number of them that recommend averaging adds nothing.
 
 ## Criticisms and limits
 
@@ -81,11 +82,11 @@ No source compares the two methods with data beyond that slide. The creator vide
 
 ## Synthesis
 
-The question a textbook would ask, whether a lump sum does better invested at once or spread out, is raised by Yang, who answers it as a matter of comfort, and by Malkiel, who concedes that a lump sum does better in a rising market and shows one example. Yang's own argument for investing "as soon as you can" points toward investing a lump sum at once; he does not reconcile the two, and his windfalls went in at once. Every other source is describing something simpler: investing from income as it arrives, automatically, and not stopping when prices fall. That is a habit rule, and the reasons given for it are behavioural (see [[investor-behaviour]]), not a claim about returns. Rests on [[yang-investing-2026-beginners-guide|Yang 2025]], the Tilbury pages, [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]], the Shah pages and [[doac-cathie-wood-interview|Wood 2025]].
+The question a textbook would ask, whether a lump sum does better invested at once or spread out, is raised by Yang, who answers it as a matter of comfort, and by Malkiel, who concedes that a lump sum does better in a rising market and shows one example. Shah, in October 2026, reports a Vanguard result in favour of the lump sum and still leaves the choice to temperament ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 13:08–13:39). Yang's own argument for investing "as soon as you can" points toward investing a lump sum at once; he does not reconcile the two, and his windfalls went in at once. Every other source is describing something simpler: investing from income as it arrives, automatically, and not stopping when prices fall. That is a habit rule, and the reasons given for it are behavioural (see [[investor-behaviour]]), not a claim about returns. Rests on [[yang-investing-2026-beginners-guide|Yang 2025]], the Tilbury pages, [[call-to-leap-starting-from-zero|Call to Leap 2025]], [[crosshill-investing-2026-europe|Crosshill 2025]], the Shah pages and [[doac-cathie-wood-interview|Wood 2025]].
 
 ## Gaps
 
-- A study comparing lump-sum investing with averaging over many periods and markets. Maggiulli's own article, which Yang quotes, is the nearest lead and has not been ingested.
+- A study comparing lump-sum investing with averaging over many periods and markets. Maggiulli's own article, which Yang quotes, is one lead and has not been ingested. The Vanguard study that Shah names is another ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 13:08). Both are on the wanted list in [[source-suggestions-2026-12]].
 - What a recurring order costs per purchase at the brokers a Swiss resident can use.
 - Whether automated investors do in fact hold through falls better than others.
 

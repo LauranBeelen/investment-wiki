@@ -2,7 +2,7 @@
 type: meta
 title: Index
 created: 2026-12-07
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 
 # Index
@@ -114,12 +114,15 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[doac-nischa-shah-interview]]: Two-hour interview with creator Nischa Shah, July 2025. Emergency fund, debt order, index funds, renting against buying. UK and US.
 - [[nischa-what-id-buy-2026]]: Nischa Shah's beginner checklist and three behavioural mistakes, July 2026.
 - [[nischa-changing-how-i-invest]]: Nischa Shah on S&P 500 concentration in AI companies and moving toward global funds, June 2026.
+- [[nischa-financial-literacy-54-minutes]]: Nischa Shah's 54-minute personal-finance checklist, April 2025, taught on her own paid spreadsheets. Two ways to repay debt, a 50/30/20 budget, a bond share by age, two car rules and a rent-or-buy example. Nothing sourced.
+- [[nischa-how-to-invest-for-beginners]]: Nischa Shah's seven questions for a beginner, October 2026, under a title dated 2027. Close to her July video. Names Vanguard and J.P. Morgan for two figures, without titles.
 - [[tilbury-68k-month-stocks]]: Mark Tilbury's index fund basics, July 2023. Income-claim title; Trading 212 sponsorship.
 - [[tilbury-next-recession]]: Mark Tilbury on crashes, cash reserves and not selling, August 2024. Sponsored by Public.
 - [[tilbury-manage-money-like-1-percent]]: Mark Tilbury's 25/15/50/10 budget rule and a three-fund portfolio, May 2025.
 - [[tilbury-changing-investing-ai]]: Mark Tilbury on index concentration, global funds, small caps and gold, March 2026.
 - [[tilbury-40-years-investing-knowledge]]: Mark Tilbury's 75-minute beginner course, September 2026. Sponsored by eToro.
 - [[yang-investing-2026-beginners-guide]]: Humphrey Yang's US beginner guide, November 2025. S&P 500 ETF, lump sum against regular investing, order types.
+- [[yang-stock-market-for-beginners]]: Humphrey Yang's 52-minute US guide, January 2025, under a title dated 2026/2027. The earlier and longer form of his November guide, with a glossary, five company measures, a three-fund split, two broker demonstrations and US tax on gains.
 - [[call-to-leap-starting-from-zero]]: Call to Leap's US beginner checklist, April 2025. Debt, cash, S&P 500 ETF, hold.
 - [[crosshill-investing-2026-europe]]: Tom Crosshill's guide for European investors, October 2025. ETF selection, brokers, tax by country, one sentence on Switzerland.
 - [[hormozi-4-paths-to-wealth]]: Alex Hormozi on business ownership and private equity fund economics, June 2026. Little on securities.
@@ -138,11 +141,7 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 
 ### Queued
 
-Captured and not yet filed. Reasons are in [[source-suggestions-2026-12]].
-
-- [[yang-stock-market-for-beginners]]: Humphrey Yang's main beginner guide, 2025.
-- [[nischa-financial-literacy-54-minutes]]: Nischa Shah's personal-finance summary, 2025.
-- [[nischa-how-to-invest-for-beginners]]: Nischa Shah's beginner guide, October 2026.
+None. Every captured source is filed as of 25 December 2026.
 
 ## Concepts
 

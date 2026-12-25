@@ -4,7 +4,7 @@ title: Order types
 aliases: ["market order", "limit order", "recurring order", "fractional shares", "stop order", "trailing stop"]
 tags: [orders, brokers, execution]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Order types
@@ -17,6 +17,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 
 - Buys now, at the latest available price ([[crosshill-investing-2026-europe|Crosshill 2025]], 21:15). [[mark-tilbury|Tilbury]] compares it to a supermarket: "pay whatever price is on the tag right now" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 39:47).
 - If the market is closed, the order goes through when it opens. Tilbury gives the hours as 9:30 a.m. to 4:00 p.m. Eastern time for US-listed stocks and 8:00 a.m. to 4:30 p.m. UK time for UK-listed ones ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 40:50).
+- Yang, in a Fidelity demonstration: a market order is carried out "as quickly as possible at whatever the market price is" once the market is next open. He places one for a share of Coca-Cola while it is closed ([[yang-stock-market-for-beginners|Yang Jan 2025]], 45:14–45:44).
 - [[rayner-teo|Rayner Teo]]'s beginner course on trading sets four orders side by side, each with a use and a drawback: the market order, the limit order, the buy stop and the stop loss ([[rayner-stock-trading-course|Teo course 2019]], 25:51–32:32). Of the market order it says "you know for sure that you'll be in the trade okay guaranteed", at the cost of a worse price when the share moves fast ([[rayner-stock-trading-course|Teo course 2019]], 26:22). See the conflict under "When a stop or an order does not hold".
 
 ### Limit order
@@ -31,6 +32,7 @@ An order is the instruction a customer gives a broker to buy or sell. Its type s
 
 - The buyer names an amount of money instead of a number of shares. $100 buys 0.16378 shares of VOO at $611 ([[yang-investing-2026-beginners-guide|Yang 2025]], 18:57, 20:00).
 - One Apple share cost $190 in July 2023, and an app let the buyer put in as little as $1 ([[tilbury-68k-month-stocks|Tilbury 2023]], 05:38).
+- In January 2025 Yang shows the same at Fidelity with $50 of Coca-Cola and of VOO. He finds on screen that an order sized in dollars is accepted only while the market is open, while an order in whole shares can be placed when it is closed ([[yang-stock-market-for-beginners|Yang Jan 2025]], 46:15–47:17).
 - Call to Leap does not mention fractions and tells viewers to pick an ETF "within your price range" ([[call-to-leap-starting-from-zero|Call to Leap 2025]], 06:13).
 
 ### Recurring orders

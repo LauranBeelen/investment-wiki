@@ -4,7 +4,7 @@ title: Time in the market
 aliases: ["staying invested", "market timing", "missing the best days", "missed best days", "holding period", "investing at all-time highs", "stocks always recover"]
 tags: [behaviour, long-term, market-timing]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Time in the market
@@ -31,17 +31,18 @@ How to buy without choosing the moment is on [[dollar-cost-averaging]]. Why peop
 
 ### Missing the best days, by source
 
-All five versions are for the S&P 500 or "the stock market" in the US.
+All six versions are for the S&P 500 or "the stock market" in the US.
 
 | Source | Period | Staying invested | Missing the best days | Origin given |
 |---|---|---|---|---|
 | [[fink-2026-chairmans-letter\|Fink 2026]], p. 1, fn 1 | Two decades to 31 December 2025 | $1 grew to more than $8 | 10 best days: less than half | BlackRock; Bloomberg |
 | [[tilbury-next-recession\|Tilbury 2024]], 10:53–11:26 | 1 January 1980 to 31 December 2022 | $10,000 grew to $1,082,009 | 5 best days: $671,051. 50 best days: $76,104 | "A study by Fidelity", no title |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 11:17 | "The past 30 years", said in November 2025 | Not given | 10 best days: gains cut by 54%. 20 days: 73%. 30 days: 83% | A chart; source not read out |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 12:06–12:37 | 1996 to 2025 | Not given | 10 best days out of "roughly 7,800": returns "more than cut in half". 30 best days: 84% lower | "An article", no title |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 15:31–16:03 | Not given | $100,000 grows to "over $200,000" | 10 best days: "around $144,000", returns "cut by over half" | "Studies have shown" |
 | [[google-talk-malkiel-random-walk\|Malkiel Google talk]], 06:10–06:42 | 1994 to 2008 | 7% a year | 10 best days: "practically nothing". 30 best days: a negative return | None given |
 
-The figures differ because the periods differ. They agree in direction. Call to Leap's numbers fit "cut by over half" only if "returns" means the gain and not the final sum (the wiki's arithmetic).
+The figures differ because the periods differ. They agree in direction. Shah's figures of October 2026 are close to Yang's of November 2025 for nearly the same 30 years, so the two may go back to one chart and are best counted once (this page's reading). Call to Leap's numbers fit "cut by over half" only if "returns" means the gain and not the final sum (the wiki's arithmetic).
 
 ### Holding-period claims
 
@@ -50,12 +51,15 @@ The figures differ because the periods differ. They agree in direction. Call to 
 | [[tilbury-68k-month-stocks\|Tilbury 2023]], 09:46 | "No one has ever lost any money if they've bought and held an S&P 500 index fund for more than 20 years" | None |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 12:50, quoting Nick Maggiulli | "Over any 20-year period, US stocks have had no real negative returns when including dividends." Over 30 years returns "have generally converged" | "Real" returns, dividends included; the data is not described |
 | [[nischa-what-id-buy-2026\|Shah Jul 2026]], 10:47–11:19 | Investors who held the S&P 500 for a 20-year period "almost never lost money", including through the Great Depression, the tech bubble and the financial crisis | None |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]], 14:52–15:54 | Over 100 years nobody who held the S&P 500 for at least 20 years lost money: "In every 20 years stretch, the market delivered a positive return". The weakest period returned over 4%, "except for one unusual case", 1928 to 1948, at 2.86%. Returns were 8% or more in 79% of the periods | None. Dividends and inflation are not mentioned |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]], 16:25–16:56 | Most 10-year periods gave strong positive returns. Bought in 1998 and sold in 2008: "a small loss around 1.4%" | None |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 08:44, quoting Nick Maggiulli | "over any 20-year period US Stocks have had no real negative returns when including dividends". The same passage as in his video of November 2025 | As above |
 | [[insider-whales-buffett-portfolio-2026\|Insider Whales script]], 32:50 | "The S&P 500 has never had a negative return over any rolling 20-year period" (a script attributed to Buffett, unverified) | None |
 | [[crosshill-investing-2026-europe\|Crosshill 2025]], 15:01–15:32 | The market rises in three years out of four. A patient investor's portfolio "usually recovers within a few weeks, months, or at worst years" | None |
 | [[tilbury-next-recession\|Tilbury 2024]], 13:30–14:02 | The market "usually pushes above and beyond the last market highs"; "a bull market almost always follows a bear market" | His own experience |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 12:56, 15:00 | Hold "at least 3 to 5 years"; "the stock market always wins" | One episode, below |
 
-The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almost never" (Shah), and "no real negative returns when including dividends" for US stocks (Maggiulli, as quoted by Yang). Only the last states what is being measured.
+The 20-year claim comes in three strengths: "never" (Tilbury, the script, and Shah in April 2025), "almost never" (Shah in July 2026), and "no real negative returns when including dividends" for US stocks (Maggiulli, as quoted by Yang). Only the last states what is being measured. Shah's version of April 2025 undoes itself: the weakest period is said to be over 4%, and the next sentence names one at 2.86%.
 
 ### Investing at all-time highs
 
@@ -63,6 +67,9 @@ The 20-year claim comes in three strengths: "never" (Tilbury, the script), "almo
 - Yang quotes Nick Maggiulli's article "Just Keep Buying": "Market high or market low, just keep buying" ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:17, 11:47).
 - From the same article he reports the other side: as stocks get more expensive their future returns generally fall, and a higher price-to-earnings ratio goes with lower returns over the next five years. The 20-year quotation above is his answer to it ([[yang-investing-2026-beginners-guide|Yang 2025]], 11:47–12:50). See [[s-and-p-500-pe-ratio]].
 - His example of a wrong warning: in 2012 many articles called the market overpriced by 50%. The S&P 500 was then around 1,400 and was "nearly 4.5x" that in November 2025 ([[yang-investing-2026-beginners-guide|Yang 2025]], 12:50, 13:20). One chosen case.
+- Shah gives a different frequency: since 1950 the S&P 500 has closed at a record high on about 7% of trading days, about 17 days a year ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 11:33). No source is named, and the figure does not match Yang's 8.3%.
+- She attributes a comparison to J.P. Morgan. For the S&P 500 since 1988, investing on any random day gave an average return a year later of just under 12%, and investing only on days of a record high gave nearly 15% ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 11:33–12:06). No publication or date is given. This is a lead to a source worth reading and not a finding the wiki holds.
+- Yang's video of January 2025 carries the same Maggiulli material as his later one: the article, the five-year relation with the price to earnings ratio, the 20-year quotation and the 2012 example, with the index then close to 6,000 ([[yang-stock-market-for-beginners|Yang Jan 2025]], 07:43–09:15). Shah uses the 2012 example in October 2026 without naming an origin, with the index around 7,700 ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 12:37). These are one voice.
 
 ### Recovery times
 

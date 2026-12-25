@@ -4,7 +4,7 @@ title: Inflation and cash
 aliases: ["inflation", "cash", "savings account yields", "high-yield savings account", "cash is trash", "cash is king"]
 tags: [inflation, cash, savings, emergency-fund]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Inflation and cash
@@ -18,6 +18,7 @@ Inflation is a general rise in prices, so the same sum of money buys less as tim
 - **The cause, as two creators put it:** more money is printed, so money in circulation is worth less ([[tilbury-68k-month-stocks|Tilbury 2023]], 00:30; [[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 00:30). Neither offers support.
 - **The wider version.** Fink writes that around the world people put "their savings in bank accounts that earn little", and that Japanese households long kept savings in cash and low-yield deposits, which left them with slowly growing nest eggs ([[fink-2026-chairmans-letter|Fink 2026]], pp. 2, 10). Fink's firm earns fees when savings move into markets.
 - **The distinction most creators make** is between an ordinary account that pays almost nothing and a high-yield savings account ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 02:02; [[yang-investing-2026-beginners-guide|Yang 2025]], 00:31).
+- **Why a bank pays little.** Shah: a bank lends deposits out at a higher rate than it pays, and the gap, the net interest margin, is its profit. Her example is 1% paid to the saver and 6% charged to a borrower ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], 27:20–27:51).
 
 ## Evidence
 
@@ -31,11 +32,15 @@ Inflation is a general rise in prices, so the same sum of money buys less as tim
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 01:03–01:34 | A burrito went from $8.50 to about $12 in six years; $50,000 bought 5,882 in 2019 and 4,166 now | US dollars | November 2025 | Personal example |
 | [[yang-investing-2026-beginners-guide\|Yang 2025]], 04:37–05:08 | $100 of 1980 is $393 "today" | US dollars | November 2025 | No source |
 | [[nischa-what-id-buy-2026\|Shah Jul 2026]], 00:30–01:03 | A coffee went from 2.50 to about 4 in "a few years"; goods costing 10,000 in 2015 cost over 14,000 "according to an inflation calculator" | None given | July 2026 | Calculator not named |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 01:02 | Central banks "aim for inflation around 2% a year". 50,000 left in a bank account since 2019 buys what 38,500 used to | None given | October 2026 | No source; interest earned on the account is left out |
+| [[nischa-how-to-invest-for-beginners\|Shah Oct 2026]], 01:33 | A Tesco meal deal went from £3 to £4.25 | Pounds | October 2026 | Personal example |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 04:08 | The Federal Reserve targets "a 2% inflation rate per year" | United States | January 2025 | His later video says 2 to 3% |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 04:38 | A US postage stamp went from 8 cents in 1971 to 73 cents | US dollars | January 2025 | No source |
 | [[call-to-leap-starting-from-zero\|Call to Leap 2025]], 00:31–01:03 | A frappuccino went from $5 to almost $8 or $9 | US dollars | April 2025 | Anecdote |
 | [[crosshill-investing-2026-europe\|Crosshill 2025]], 00:30–01:00 | €1,000 buys 25 steaks at €40 today and 20 at €50 in ten years | Euros | October 2025 | Invented illustration |
 | [[wealth-rebuilds-6-assets-better-than-cash\|Wealth Rebuilds 2023]], 00:00 | Inflation is "soaring through the roof" and bank interest is "lagging way behind" | US dollars implied | April 2023 | No figure at all |
 
-**Flag: the Federal Reserve target.** Yang states "2 to 3%" as fact with no source. The Federal Reserve's own stated goal is 2% (unsourced), so the range as quoted looks wrong. Check it against the Federal Reserve's statement before any page repeats it ([[yang-investing-2026-beginners-guide|Yang 2025]], Limits and open questions).
+**Flag: the Federal Reserve target.** Yang states "2 to 3%" as fact with no source. The Federal Reserve's own stated goal is 2% (unsourced), so the range as quoted looks wrong. Check it against the Federal Reserve's statement before any page repeats it ([[yang-investing-2026-beginners-guide|Yang 2025]], Limits and open questions). His own earlier video gives 2% ([[yang-stock-market-for-beginners|Yang Jan 2025]], 04:08), and Shah gives about 2% for the Bank of England and the Federal Reserve ([[nischa-how-to-invest-for-beginners|Shah Oct 2026]], 01:02). All three are creators, and neither central bank's own statement has been read.
 
 No source gives a Swiss inflation figure, and none cites a statistical agency or central bank for any figure.
 
@@ -48,8 +53,10 @@ No source gives a Swiss inflation figure, and none cites a statistical agency or
 | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], 17:40–18:11 | High-yield savings accounts with no withdrawal penalty (US banks named) | "4 to 5%" | On or before May 2025 |
 | [[tilbury-manage-money-like-1-percent\|Tilbury 2025]], description | UK: Trading 212 Cash ISA 5.07% AER, Sidekick 4.76% AER, Revolut Ultra up to 5% AER. US: Axos 4.66% APY, Openbank 4.40% APY, Bread Savings 4.35% APY | 4.35 to 5.07% | May 2025 |
 | [[tilbury-40-years-investing-knowledge\|Tilbury Sep 2026]], 02:02 | A high-yield savings account, in an illustration | "Around, let's say, 3%" | September 2026 |
+| [[nischa-financial-literacy-54-minutes\|Shah Apr 2025]], 28:54–29:26 | Cash accounts at "online banks and investment platforms", set against a high-street bank; no product or country named | 3 to 4% against 1% | April 2025 |
+| [[yang-stock-market-for-beginners\|Yang Jan 2025]], 02:34 | A savings account at a big US bank | 0.1% to 0.15% | January 2025 |
 
-These are advertised or remembered rates from sponsored videos, in pounds and dollars. Trading 212 sponsors the video whose description ranks its Cash ISA first. No source quotes a rate for Swiss francs. Bond yields quoted by the sources are on [[bonds]].
+These are advertised or remembered rates from sponsored videos, in pounds and dollars. Trading 212 sponsors the video whose description ranks its Cash ISA first. No source quotes a rate for Swiss francs. Bond yields quoted by the sources are on [[bonds]]. The description of Shah's April 2025 video links one platform for "UK ISA and savings accounts" and another, Trading 212, for free fractional shares, and says it contains affiliate links ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], description).
 
 ### What inflation and tax left of the interest: US Treasury bills, 1965 to 2011
 

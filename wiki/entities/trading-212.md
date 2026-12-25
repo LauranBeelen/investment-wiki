@@ -7,7 +7,7 @@ ticker:
 isin:
 tags: [broker, investing-app, sponsor]
 created: 2026-12-07
-updated: 2026-12-19
+updated: 2026-12-25
 ---
 
 # Trading 212
@@ -46,6 +46,7 @@ In all five videos, the ones sponsored by Public and by eToro included, Tilbury 
 
 - **Crosshill** names it with Trade Republic and Lightyear as apps he likes for beginners who want "the simplest possible experience", and uses it to buy €50 of an ETF on screen ([[crosshill-investing-2026-europe|Crosshill 2025]], 19:41, 21:15). No sponsorship is read out and his description carries no broker link. He adds that its home screen, with most-traded stocks and top winners and losers, is for active traders and should be ignored by long-term investors ([[crosshill-investing-2026-europe|Crosshill 2025]], 20:13).
 - **The Diary Of A CEO.** A member of the host's team says he uses Trading 212 with two pies, "a safe one and a not so safe one", plus a high-interest account ([[doac-nischa-shah-interview|Shah interview 2025]], 1:33:10). The company is not among that episode's sponsors.
+- **Shah.** The description of her April 2025 video carries a link whose address names Trading 212, with a code of her own for "Free fractional shares worth up to £100", and says it contains affiliate links ([[nischa-financial-literacy-54-minutes|Shah Apr 2025]], description). The company is not named in the video.
 - No source says anything critical about the company, and no source compares it with another broker on cost.
 
 ## Gaps
