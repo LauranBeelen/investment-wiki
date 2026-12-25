@@ -107,6 +107,8 @@ What the wiki holds that bears on a Swiss resident using options, and no more:
 
 No strategy page uses options. One would need the gaps below filled first.
 
+- **Swiss tax in the cantons too.** By the tax authorities' overview with status 1 January 2023, gains on options and futures held as private assets are tax-free and losses not deductible, for the Confederation, the cantons and the communes; there is no withholding tax, and no stamp duty unless exercise delivers taxable securities ([[ssk-tax-information-bonds-derivatives-2023|SSK dossier on bonds and derivatives]], pp. 17–18). The overview is mainly based on circular no. 15, so it repeats that circular and does not confirm it independently; it names no canton.
+
 ## Synthesis
 
 One tier 2 source gives the wiki the vocabulary and the logic: an option is a one-sided right, its value depends on five things of which only volatility must be guessed, and the expected return on the share is not one of them. That is enough to read other sources on options and not enough to judge any way of trading them. That source is silent on outcomes, costs and risks to the user, and it was written before the events that later tested the method. Buffett's letters add one dealer's losses and his warnings. No source gives outcomes for private buyers or sellers.

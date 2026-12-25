@@ -7,7 +7,7 @@ authors: ["Team Steuerdokumentation, Eidgenössische Steuerverwaltung ESTV"]
 publisher: "Schweizerische Steuerkonferenz SSK (Swiss Tax Conference), series Dossier Steuerinformationen"
 published: 2023
 url: https://www.estv2.admin.ch/stp/ds/f-finanzinstrumente-de.pdf
-drive_id:
+drive_id: 1unl5pJ7C7QRMJS7VwYgt3Hs_numqUUJY
 raw: raw/reports/ssk-tax-information-bonds-derivatives-2023-raw.md
 status: ingested
 tier: 1
@@ -263,4 +263,5 @@ The dossier holds no data. It is a description of rules, and what stands behind 
 
 ## Feeds into
 
+- Concepts: [[bonds]], [[futures]], [[options]]
 - Not yet on any page: filed in the batch of 2026-12-25.

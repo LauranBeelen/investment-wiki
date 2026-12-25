@@ -7,7 +7,7 @@ authors: ["Team Steuerdokumentation, Eidgenössische Steuerverwaltung ESTV"]
 publisher: "Schweizerische Steuerkonferenz SSK (Swiss Tax Conference), series Dossier Steuerinformationen"
 published: 2026
 url: https://www.estv2.admin.ch/stp/ds/f-besteuerung-eigenmietwerte-de.pdf
-drive_id:
+drive_id: 1DxxSr3a8gwzkW-aIzpKNkHXzv9uRAz6b
 raw: raw/reports/ssk-tax-information-imputed-rental-value-raw.md
 status: ingested
 tier: 1
@@ -239,4 +239,5 @@ The dossier holds no data of its own. It describes rules and reports the cantons
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]]
 - Not yet on any page: filed in the batch of 2026-12-25.

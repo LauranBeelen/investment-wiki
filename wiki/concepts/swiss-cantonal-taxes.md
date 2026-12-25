@@ -22,6 +22,11 @@ A Swiss resident pays income tax to the Confederation and, on top, income and we
 - **Deductions are a closed list.** Management by third parties is named only for private real property ([[swiss-tax-harmonisation-act-2025|StHG]], paras. 121 and 123).
 - **Gains from land.** The tax falls on gains from private real property above its investment costs, is deferred when an owner-occupied home is replaced by another in Switzerland, and must weigh more heavily on short-term gains ([[swiss-tax-harmonisation-act-2025|StHG]], paras. 165, 167 and 169).
 - **Pension lump sums** are taxed alone at a full annual tax, with no rate given ([[swiss-tax-harmonisation-act-2025|StHG]], para. 157). See [[swiss-pillar-3a]].
+- **Wealth tax in the tax authorities' own overview,** status 1 January 2026 (the Swiss Tax Conference's dossier, written by the Federal Tax Administration; general information that disclaims being binding). There is no federal wealth tax: "Seit 1959 wird auf dem Vermögen natürlicher Personen keine direkte Bundessteuer (dBSt) mehr erhoben" (in English: since 1959 no direct federal tax has been levied on the wealth of natural persons) ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 6). A resident declares all wealth in Switzerland and abroad, and proven debts are deducted ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 9).
+- **How securities are valued.** All cantons assess listed securities by the Federal Tax Administration's yearly price list (*Kursliste*), as a rule at the prices of 31 December; unlisted ones are estimated under a circular of the Swiss Tax Conference ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 20). Redeemable life and annuity insurance counts at its surrender value ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 18).
+- **What is exempt.** Household effects are taxed in no canton, and claims in the second pillar and in pillar 3a are exempt in all cantons until payout ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 10).
+- **The date, and moving.** Wealth is measured on 31 December, and a person who moves canton during the year is taxed for the whole year in the new one ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], pp. 12 and 30).
+- **Tariffs.** Eight cantons have a proportional tariff and the others a progressive one, and the tax is a simple tax multiplied by a yearly multiplier ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 31). The dossier prints no tariff, no tax-free amount and no figure for the burden; it points to canton sheets and a calculator that are not captured.
 
 ## Where the frame differs from direct federal tax
 
@@ -45,7 +50,7 @@ For an investor the frame says three things that hold in every canton (this page
 ## Gaps
 
 - The owner's canton, and that canton's tax act, tariffs and wealth tax allowances.
-- How securities are valued for wealth tax in practice (the tax administration's list of year-end prices).
+- The tax administration's price list itself, and how securities listed only abroad are valued. That all cantons use the list is now sourced.
 - Cantonal practice on trading as a business.
 - The versions of the act dated 2028, 2029 and 2032.
 

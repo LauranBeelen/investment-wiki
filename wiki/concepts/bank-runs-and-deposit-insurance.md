@@ -39,13 +39,27 @@ A bank run is a rush by depositors or other short-term lenders to get their mone
 
 Diamond lists runs on money market mutual funds in 2008 and March 2020, on Lehman Brothers in 2008, on asset-backed commercial paper in 2007 and on two stablecoins in 2022 ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 14). His general statement: "The only contract that is free of runs is one where the payoffs are identical to the asset liquidation payoffs on both dates" ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 22). A claim that cannot be run on offers no more liquidity than the assets behind it (this page's reading).
 
+## Switzerland: what the Banking Act says
+
+From the Banking Act (*Bankengesetz*, BankG) in its version of 1 October 2026: the statute, not how it is applied (tier 1).
+
+- **The privileged amount.** Under Art. 37a(1), deposits in the depositor's name are privileged in a bank's bankruptcy "bis zum Höchstbetrag von 100 000 Franken je Gläubiger" (in English: up to a maximum of 100,000 francs per creditor) ([[swiss-banking-act-bankg-2026|BankG]], para. 348).
+- **Pension money counts apart.** Under Art. 37a(5), money at a pillar 3a bank foundation or a vested benefits foundation counts as the individual's deposit and is privileged up to the same maximum, apart from the person's other deposits ([[swiss-banking-act-bankg-2026|BankG]], para. 352).
+- **Paid first from the bank's own cash.** Under Art. 37b, privileged deposits booked at Swiss offices are paid at once from the bank's liquid assets, without set-off, up to an amount the supervisor FINMA sets ([[swiss-banking-act-bankg-2026|BankG]], paras. 361–362).
+- **The insurance is the banks' own.** Under Art. 37h(1), banks must join a self-regulation scheme approved by FINMA that insures privileged deposits at Swiss offices only, and under Art. 37jbis(2) depositors have no direct claim against it ([[swiss-banking-act-bankg-2026|BankG]], paras. 401 and 424). Under Art. 37h(3)(b) the banks' contributions total 1.6 percent of insured deposits and at least 6 billion francs, and under Art. 37j(4) payouts are pro rata if that falls short ([[swiss-banking-act-bankg-2026|BankG]], paras. 403 and 419).
+- **Deadlines.** Under Art. 37i(2) the scheme pays the liquidator within seven working days of FINMA's notice, and under Art. 37j(3) the liquidator pays depositors by the seventh working day after receiving their payment instructions ([[swiss-banking-act-bankg-2026|BankG]], paras. 410 and 418).
+- **Securities are not deposits.** Under Art. 16 and 37d, securities that a bank holds in custody for clients are segregated in its bankruptcy under the Intermediated Securities Act, and no ceiling is named ([[swiss-banking-act-bankg-2026|BankG]], paras. 205 and 366).
+- **Who is covered.** Under Art. 1(3)(a) firms that only trade securities are outside the act; under Art. 2(1) it applies by analogy to the Swiss branches and representatives of foreign banks; and under Art. 37a(3) deposits with firms that lack a licence are not privileged ([[swiss-banking-act-bankg-2026|BankG]], paras. 13, 36 and 350).
+
+Read against this page's opening definition (this page's reading): the Swiss scheme as the act sets it up is funded by the banks and has a ceiling for the system as a whole; the act names no state guarantee. The act does not name the body that runs the scheme, does not define a deposit, and says nothing about a foreign firm without a Swiss branch.
+
 ## Criticisms and limits
 
 - **Insurance has a cost.** "Deposit insurance does not always work as intended." ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 60): it can tempt banks to gamble at taxpayers' expense ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 60–61).
 - **Risk moves.** With banks insured and regulated, "run risk migrates out of the regulated and insured sector to shadow banks" ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 15).
 - **Unsettled.** How to regulate finance "is a question that is actively debated to this day" ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], p. 61). Diamond's own line: "One should not simply outlaw short-term debt nor leave it as an unregulated choice of financial intermediaries" ([[diamond-nobel-lecture-2022|Diamond lecture 2022]], p. 24).
 - **The laureates are parties.** Bernanke chaired the Federal Reserve in the crisis whose handling he grades, and the committee's verdict on 2007 to 2009 rests on his own study ([[nobel-2022-financial-intermediation-background|Nobel committee 2022]], pp. 52 and 55). Diamond reviews his own models.
-- **What is missing.** No source names any scheme's coverage limit. Switzerland appears only as an unlabelled bar in one chart of the survey. The survey is dated October 2022, and Diamond's lecture, finished in 2023 or later, names no run after 2022: the bank failures of March 2023 are not covered.
+- **What is missing.** The prize texts name no scheme's coverage limit, and Switzerland appears in them only as an unlabelled bar in one chart of the survey; the Swiss limit comes from the statute, in the section above. The survey is dated October 2022, and Diamond's lecture, finished in 2023 or later, names no run after 2022: the bank failures of March 2023 are not covered.
 
 ## In practice
 
@@ -53,11 +67,11 @@ What the sources imply for money a saver calls safe (this page's reading):
 
 - A deposit is only as safe as the bank plus the insurance behind it, and the insurance only as good as the state behind that.
 - A money market fund is not a deposit. Such funds had runs in 2008 and in March 2020 and are outside deposit insurance. Creators on [[inflation-and-cash]] name them for money needed soon.
-- The wiki cannot say what applies to a Swiss resident's deposits, at a Swiss bank or at a foreign broker: no source on the Swiss scheme has been read.
+- For a Swiss resident: deposits at a bank's Swiss offices are privileged up to 100,000 francs per creditor, and securities in custody are segregated without a ceiling ([[swiss-banking-act-bankg-2026|BankG]], paras. 348 and 366). Cash and securities at a foreign broker without a Swiss branch are outside what the act says; for the planned broker see [[interactive-brokers]].
 
 ## Gaps
 
-- The Swiss deposit protection scheme: who runs it, what it covers and up to what amount, and how cash held at a broker is treated.
+- The Swiss scheme beyond the statute: who runs it, its own rules, the banking ordinance, how several accounts of one person add up, and how cash held at a broker is treated.
 - The events of March 2023, in the United States and in Switzerland, from official reports.
 - The studies behind the lectures, above all Bernanke's of 1983 and 2018.
 

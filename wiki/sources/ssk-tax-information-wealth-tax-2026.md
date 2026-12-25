@@ -7,7 +7,7 @@ authors: ["Team Steuerdokumentation, Eidgenössische Steuerverwaltung ESTV"]
 publisher: "Schweizerische Steuerkonferenz SSK (Swiss Tax Conference), series Dossier Steuerinformationen"
 published: 2026
 url: https://www.estv2.admin.ch/stp/ds/d-vermoegenssteuer-np-de.pdf
-drive_id:
+drive_id: 1YOQ4plzjk4fi9VNPQo33Aj29YGYj3FJM
 raw: raw/reports/ssk-tax-information-wealth-tax-2026-raw.md
 status: ingested
 tier: 1
@@ -336,4 +336,5 @@ This section is this page's reading of the text and not a statement in the sourc
 
 ## Feeds into
 
+- Concepts: [[swiss-cantonal-taxes]], [[swiss-pillar-3a]]
 - Not yet on any page: filed in the batch of 2026-12-25.

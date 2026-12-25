@@ -97,6 +97,8 @@ The creators show no return series, default rate or price fall for any bond or b
 
 ## In practice
 
+- **The same rules in the cantons, with rates.** By the tax authorities' overview with status 1 January 2023, bond interest is income for the Confederation, the cantons and the communes, accrued interest received on a sale is not, and with predominantly one-off interest each seller is taxed on the whole difference between purchase and sale ([[ssk-tax-information-bonds-derivatives-2023|SSK dossier on bonds and derivatives]], pp. 8–11). Withholding tax is 35% on bonds of issuers resident in Switzerland and nil on foreign ones, and on the transfer duty for Swiss bonds: "Der Satz beträgt 1,5 ‰ bzw. 0,75 ‰ für jede Vertragspartei." (in English: the rate is 1.5 per mille, or 0.75 per mille for each contracting party) ([[ssk-tax-information-bonds-derivatives-2023|SSK dossier on bonds and derivatives]], p. 7). The overview is mainly based on circular no. 15.
+
 ### Where to buy, as stated
 
 All of these are US channels or US dollar funds. No source says whether a resident of Switzerland, or of any country outside the US, can use them.

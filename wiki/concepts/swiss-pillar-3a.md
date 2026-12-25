@@ -20,6 +20,7 @@ The Swiss form of tax-favoured private retirement saving: contributions are dedu
 - **Getting the money out (Art. 3).** Old-age benefits may be paid at the earliest five years before the reference age, fall due at that age, and can be deferred by at most five years by a holder who proves continued gainful work ([[swiss-pillar-3a-ordinance-bvv3-2025|BVV 3]], para. 26). Earlier payment is allowed on a full federal disability pension, on a change to a different kind of self-employment, in the cash-payment cases of the vested benefits act, and, every five years, for a home for own use or the repayment of mortgage loans ([[swiss-pillar-3a-ordinance-bvv3-2025|BVV 3]], paras. 27–29).
 - **What the money may be held in (Art. 5).** With a bank foundation it is a savings deposit or, through a bank, securities under the investment rules of the occupational pensions ordinance applied by analogy; two kinds of fund are excluded ([[swiss-pillar-3a-ordinance-bvv3-2025|BVV 3]], paras. 59 and 61). Those rules cap shares at 50 percent of assets, among other limits; see [[asset-allocation]].
 - **On death and divorce.** The order of beneficiaries starts with the spouse or registered partner, then descendants, supported persons and a partner of five unbroken years, then parents, siblings and other heirs ([[swiss-pillar-3a-ordinance-bvv3-2025|BVV 3]], para. 16). When the matrimonial property regime ends other than by death, claims can be assigned to the spouse and are moved to the spouse's own recognised form or pension fund ([[swiss-pillar-3a-ordinance-bvv3-2025|BVV 3]], para. 50).
+- **If the bank fails.** Under Art. 37a(5) of the Banking Act, money held at a bank foundation of tied pension provision counts as the individual's deposit and is privileged up to 100,000 francs, apart from the person's other deposits ([[swiss-banking-act-bankg-2026|BankG]], paras. 348 and 352). Whether the immediate payout and the banks' deposit insurance also cover it, the act does not say in so many words; see [[bank-runs-and-deposit-insurance]].
 
 ## As the tax administration applies it: circular 18a
 
@@ -57,12 +58,13 @@ For a person without a pension fund the amount is a cap on the percentage rule a
 - **Compared with an ordinary account.** A Swiss private investor's capital gains are already tax-free outside pillar 3a, so the relief here is the deduction on the way in and the separate, lower tax on the way out, in return for the lock-in (this page's reading). See [[tax-advantaged-accounts]].
 - **Always taxed in full on the way out.** "Denn ein Bezug aus der Säule 3a unterliegt immer vollumfänglich der Einkommenssteuer, unabhängig davon, ob die einbezahlten Beiträge steuerlich in Abzug gebracht wurden." (in English: a withdrawal from pillar 3a is always subject to income tax in full, regardless of whether the contributions paid in were deducted for tax) ([[estv-circular-18a-pillar-3a-2025|ESTV circular 18a]], p. 12). The circular confirms the one-fifth tariff for the direct federal tax ([[estv-circular-18a-pillar-3a-2025|ESTV circular 18a]], p. 9).
 - **While the money is inside.** "Die einbezahlten Beträge sind von der Vermögenssteuer ausgenommen und die Erträge daraus unterliegen nicht der Verrechnungssteuer." (in English: the amounts paid in are exempt from wealth tax and the income from them is not subject to withholding tax) ([[estv-circular-18a-pillar-3a-2025|ESTV circular 18a]], p. 12). Where a bank foundation holds securities for a holder, the foundation reclaims the withholding tax deducted from their income, and the holder has no claim to it ([[estv-circular-18a-pillar-3a-2025|ESTV circular 18a]], p. 12).
+- **Wealth tax in every canton.** As of 1 January 2026, claims in the second pillar and in pillar 3a are exempt from wealth tax in all cantons until they are paid out ([[ssk-tax-information-wealth-tax-2026|SSK wealth tax dossier]], p. 10).
 
 ## Criticisms and limits
 
 - **Rules, not products.** No source in the wiki covers the fees, the funds on offer or the returns of any pillar 3a foundation or insurer.
 - **One version.** The ordinance as of 1 January 2025; a version dated 1 June 2027 is listed by the official site and was not read.
-- **What sits in other laws.** The occupational pensions act is now read in part: it gives the upper limit amount, names 65 as the reference age where it sets the conversion rate, and leaves the deduction for tied self-provision to the Federal Council with the cantons ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 42, 92 and 764). The cash-payment cases are in the vested benefits act, which is not read.
+- **What sits in other laws.** The occupational pensions act is now read in part: it gives the upper limit amount, names 65 as the reference age where it sets the conversion rate, and leaves the deduction for tied self-provision to the Federal Council with the cantons ([[swiss-occupational-pensions-act-bvg-2025|BVG]], paras. 42, 92 and 764). The cash-payment cases the ordinance points to are in Art. 5 of the vested benefits act: leaving Switzerland for good, taking up self-employment outside compulsory provision, or a benefit smaller than one annual contribution, with the spouse's written consent ([[swiss-vested-benefits-act-fzg-2024|FZG]], paras. 38–39). That act never mentions pillar 3a, so how far its bar on cash for people who move to an EU state reaches there stays open.
 - **Tax at payout by canton** depends on the canton's own tariff, which no source here gives.
 
 ## In practice
@@ -72,7 +74,7 @@ The creators' order of saving on [[financial-order-of-operations]] puts a tax-sh
 ## Gaps
 
 - The ceilings in francs for 2026 and 2027 and the tax administration's circular are now read. Open after them: which year's 8 percent caps a buy-in, and whether several accounts may be drawn in different years and how such payouts are taxed together.
-- The occupational pensions act and the vested benefits act.
+- The ordinance to the vested benefits act. The act itself and the occupational pensions act are read.
 - What pillar 3a products cost, from providers' own fee schedules, and a comparison of saving inside and outside pillar 3a after all taxes.
 - The treatment of pillar 3a on leaving Switzerland.
 

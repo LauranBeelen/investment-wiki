@@ -325,4 +325,5 @@ Nothing in the act contradicts the other Swiss texts in the wiki. The comparison
 
 ## Feeds into
 
+- Concepts: [[funded-pensions]], [[swiss-pillar-3a]], [[tax-advantaged-accounts]]
 - Not yet on any page: filed in the batch of 2026-12-25.
