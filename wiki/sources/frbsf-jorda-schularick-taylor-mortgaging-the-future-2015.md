@@ -7,7 +7,7 @@ authors: ["Òscar Jordà", "Moritz Schularick", "Alan M. Taylor"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2015-09"
 published: 2015-03-23
 url:
-drive_id:
+drive_id: 1kEMCde969lLksGakcGKExC4vy_TF333-
 raw: raw/papers/frbsf-jorda-schularick-taylor-mortgaging-the-future-2015-raw.md
 status: ingested
 tier: 2
@@ -132,4 +132,5 @@ The second half asks whether the kind of credit matters for recessions. Using ab
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]], [[leverage]], [[market-bubbles]]
 - Not yet on any page: filed in the batch of 2026-12-25.

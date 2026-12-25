@@ -34,6 +34,7 @@ No source in the wiki tests the measure against later losses.
 - **The size of a limit is judgment.** The measure says how much could be lost at a probability; how much loss is acceptable is, in his words, "where intuition and experience" come in ([[mit-18s096-value-at-risk-models|MIT value at risk lecture 2013]], 04:41).
 - **Not treated in the lecture:** testing against later losses, positions that are hard to sell, correlations that change in a crisis, horizons beyond one day, and how large the losses beyond the cut-off are. The page needs a second source for these.
 - **A bank's view,** United States, 2013. Nothing on private accounts.
+- **An objection in principle: Taleb.** In a book talk he holds that "fragility is something I can measure" but "risk, you can't really measure" ([[google-talk-taleb-antifragile|Taleb Google talk]], 05:17), and that "With fat-tail processes you cannot make an inference from just a small sample" ([[google-talk-taleb-antifragile|Taleb Google talk]], 36:03). His test asks how the loss grows when the shock doubles, in a made-up case: "The market's down 5%, I lose a million. The market is down 10%, I lose $5 million. I'm fragile." ([[google-talk-taleb-antifragile|Taleb Google talk]], 55:06). He names no model and no crisis and tests nothing (tier 3), so the page still lacks a record of how such measures did in 2007 to 2009.
 
 ## In practice
 

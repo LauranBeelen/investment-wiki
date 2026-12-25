@@ -175,6 +175,8 @@ He also recalls what a trade cost a customer when he began: $50 a contract for a
 - **The host's own case.** Wood's interviewer says her research is how he came to her fund ([[doac-cathie-wood-interview|Wood 2025]], 1:37:46).
 - **The creator table** rests on what each video and its description show. That part can be checked by anyone who opens them.
 - **The course seller's figures** come from a regulator's complaint and are allegations ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 25, 28 and 72–73). The founder's own account of the business is tier 4 and puts no figure on it ([[cameron-why-i-make-youtube-videos|Cameron Sep 2024]], 14:35–15:39).
+- **Attention rewards the wrong trait, in one researcher's account.** Tetlock says of experts in the media that the traits that draw attention "tend to be inversely related to what makes them empirically accurate" ([[google-talk-tetlock-expert-political-judgment|Tetlock Google talk]], 02:40). He measured accuracy and not fame, and his experts were not investors. See [[expert-forecasts]].
+- **Upside for one, downside for others: an author's charge.** Taleb: "Bankers make the upside. The rest of society has a downside." ([[google-talk-taleb-antifragile|Taleb Google talk]], 32:21). An assertion in a book talk, with no data.
 
 ## Criticisms and limits
 

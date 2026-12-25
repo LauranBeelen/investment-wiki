@@ -189,4 +189,5 @@ A talk and not a study. He reports his own research from memory, pointing at cha
 
 ## Feeds into
 
+- Concepts: [[expert-forecasts]], [[finance-video-red-flags]], [[investment-industry-incentives]], [[market-bubbles]]
 - Not yet on any page: filed in the batch of 2026-12-25.

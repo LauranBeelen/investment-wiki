@@ -163,4 +163,5 @@ This is a talk and not a study. He argues from definitions, analogies and storie
 
 ## Feeds into
 
+- Concepts: [[asset-allocation]], [[investment-industry-incentives]], [[options]], [[value-at-risk]], [[volatility]]
 - Not yet on any page: filed in the batch of 2026-12-25.

@@ -94,6 +94,7 @@ A put did limit the holder's loss month by month, but renewed monthly it cut the
 - **Normal distributions.** Shiller says the formula "assumes normality of distributions, and so, it's not always reliable" ([[yale-shiller-options-markets-2011|Shiller options lecture 2011]], 1:08:50). Engle's figures on how often extreme returns occur are on [[volatility]].
 - **The formula itself is not on this page.** It stood in two images that the capture did not take. Only the text's description in words is used.
 - **Few sources.** The pricing logic rests on the committee's text alone. Buffett's letters add criticism and one dealer's losses, a Swiss circular adds the federal tax treatment, Engle's lecture the volatility input, and a Yale lecture by Shiller the value at expiry. One asset manager's backtest reports what two index option strategies would have earned; none reports what private investors earned. One creator says that most options traders lose, with no figure; see [[day-trading]].
+- **The shape of the payoff as a general idea.** Taleb builds a book on it: "If you make more when you're right than you lose when you're wrong, then you are anti-fragile." ([[google-talk-taleb-antifragile|Taleb Google talk]], 20:42). His talk has no option prices and no results, and its claim that derivatives came from practice and not from theory is unsupported there.
 
 ## In practice
 

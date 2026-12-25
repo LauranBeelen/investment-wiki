@@ -7,7 +7,7 @@ authors: ["Thomas Mertens", "Patrick Shultz", "Michael Tubbs"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2018-01"
 published: 2018-01-08
 url: https://www.frbsf.org/wp-content/uploads/el2018-01.pdf
-drive_id:
+drive_id: 1j-9EGGNVWghNP6po2ZXaGCImOjYlSTP2
 raw: raw/papers/frbsf-mertens-shultz-tubbs-valuation-ratios-2018-raw.md
 status: ingested
 tier: 2
@@ -118,4 +118,6 @@ They then argue for caution about that reading. Long-term interest rates were lo
 
 ## Feeds into
 
+- Concepts: [[backtesting-pitfalls]], [[expert-forecasts]], [[market-efficiency-and-return-predictability]]
+- Indicators: [[s-and-p-500-pe-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

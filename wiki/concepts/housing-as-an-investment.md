@@ -137,6 +137,8 @@ Grantham's figures for England, quoted from memory in a clip uploaded on 25 June
 
 Fink makes the related point that rising housing costs and tighter lending have made ownership harder to reach in many advanced economies, especially for the young ([[fink-2026-chairmans-letter|Fink 2026]], p. 5). Grantham's firm is known for bearish calls (unsourced), and he names no data source.
 
+- **A measured reading for the United States.** In 2006 US house prices stood about 40% above the 1950 to 2002 trend of their ratio to income ([[frbsf-jorda-schularick-taylor-interest-rates-house-prices-2015|Jordà, Schularick and Taylor 2015b]], pp. 2–3). The letter has no rent data and names no reading for Switzerland.
+
 ### Price to rent
 
 Two letters by Federal Reserve Bank of San Francisco staff and one by its president (tier 2, review and argument; figures are American).
@@ -158,6 +160,7 @@ The letter of 2004 judged that bubbles "do not appear to be empirically importan
 - **Absolutes.** Wealth Rebuilds says demand for land "will never fall" and that on a mortgaged rental "your rent will take care of the expenses and mortgage payments" ([[wealth-rebuilds-6-assets-better-than-cash|Wealth Rebuilds 2023]], 08:49–09:20, 10:53). Tilbury introduces property as an asset that "pays you every month you own it" ([[tilbury-40-years-investing-knowledge|Tilbury Sep 2026]], 47:08). None is supported.
 - **"Predictable."** Shah calls shares "a lot more predictable" than property and later in the same video says markets fall ([[nischa-what-id-buy-2026|Shah Jul 2026]], 05:39, 12:53).
 - **Country.** Shah's flat, stamp duty and the "nine out of 12 regions" are British. Grantham's ratios are for England. Yang's example and his rent-or-buy rule, Fink's footnote and Hormozi's remark are American. Crosshill speaks to Europe and gives no country data. One source gives long-run returns on Swiss housing; none gives present Swiss prices, rents or mortgage terms. On the tax treatment of a home one federal statute is read; see the Switzerland section.
+- **Housing bought on credit is where the damage to economies has been largest.** After a housing bubble with high credit growth, output per head "stays in negative territory even five years after the start of the recession" ([[frbsf-jorda-schularick-taylor-bubbles-credit-consequences-2016|Jordà, Schularick and Taylor 2016]], p. 4). US home ownership rose from 40% in the 1930s to nearly 70% by 2005 as mortgage debt grew ([[frbsf-jorda-schularick-taylor-mortgaging-the-future-2015|Jordà, Schularick and Taylor 2015a]], p. 3). These are findings about economies and not about what an owner earns.
 
 ## In practice
 

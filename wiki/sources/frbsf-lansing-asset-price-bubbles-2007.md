@@ -7,7 +7,7 @@ authors: ["Kevin J. Lansing"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2007-32"
 published: 2007-10-26
 url: https://www.frbsf.org/wp-content/uploads/el2007-32.pdf
-drive_id:
+drive_id: 13YEjA34CJGQ4AZhZRvE5RWNeUmWzHH6e
 raw: raw/papers/frbsf-lansing-asset-price-bubbles-2007-raw.md
 status: ingested
 tier: 2
@@ -118,4 +118,5 @@ The conclusion is about research and not about policy. It recalls Keynes's beaut
 
 ## Feeds into
 
+- Concepts: [[market-bubbles]], [[market-efficiency-and-return-predictability]]
 - Not yet on any page: filed in the batch of 2026-12-25.

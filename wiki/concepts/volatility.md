@@ -48,6 +48,7 @@ Volatility is how widely an asset's returns vary, measured as the square root of
 - Volatility is the denominator of the [[sharpe-ratio]] and one way to set the size of a position; see [[position-sizing]].
 - A forecast of volatility is not a forecast of direction (this page's reading of p. 5).
 - **Calm as a hazard.** In a talk published in September 2017 Andrew Lo says "right now we have very low volatility", and that in such periods people take more risk while believing that risk has fallen ([[google-talk-andrew-lo-adaptive-markets|Lo Google talk]], 58:02). An assertion in a talk. Tier 3.
+- **A second voice on calm.** Taleb says that the stabilising of the Greenspan years left "a lot of hidden risk in the system" ([[google-talk-taleb-antifragile|Taleb Google talk]], 43:31). An assertion in a book talk. Tier 3.
 
 ## Gaps
 

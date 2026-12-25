@@ -170,5 +170,5 @@ A classroom lecture and not a study. One chart is shown; the rest is argument, a
 
 ## Feeds into
 
-- Concepts: [[investor-behaviour]], [[market-bubbles]], [[market-efficiency-and-return-predictability]], [[strategy-decay]]
+- Concepts: [[expert-forecasts]], [[investor-behaviour]], [[market-bubbles]], [[market-efficiency-and-return-predictability]], [[strategy-decay]]
 - Not yet on any page: filed in the batch of 2026-12-25.

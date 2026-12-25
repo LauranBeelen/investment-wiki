@@ -7,7 +7,7 @@ authors: ["Òscar Jordà", "Moritz Schularick", "Alan M. Taylor"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2015-25"
 published: 2015-08-03
 url:
-drive_id:
+drive_id: 1lye4HTSnZMpd28HWFBfSpVza-xkkh0-E
 raw: raw/papers/frbsf-jorda-schularick-taylor-interest-rates-house-prices-2015-raw.md
 status: ingested
 tier: 2
@@ -143,4 +143,6 @@ The experiment is a rise of 1 percentage point in the short-term interest rate, 
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]], [[market-bubbles]]
+- Indicators: [[house-price-to-rent-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

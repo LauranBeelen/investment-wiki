@@ -162,6 +162,7 @@ None of the creators shows the worst fall of the mix they propose. A simulation 
 - **Grantham's advice pulls two ways.** "Don't own US stocks" is absolute, while his first rule is to be diversified ([[doac-grantham-bubble-warning|Grantham 2026]], 03:37, 08:49).
 - **Country and currency.** The bond funds named hold US Treasuries in dollars. One asset manager's note puts a figure on it for the euro: a euro investor's global 60/40 portfolio with unhedged shares is 39% in dollars, and hedging has seemed expensive "especially for EUR- and CHF-domiciled investors" ([[aqr-capital-market-assumptions-2026|AQR assumptions 2026]], pp. 11–12). None of the creators mentions Swiss francs. The Swiss pension ordinance caps unhedged foreign currency at 30 percent, for institutions; see "Limits the law sets for Swiss pension funds" above. The tax point in the rebalancing advice is UK and US only.
 - **The age rules ignore price, and the valuation view ignores age.** No source combines them.
+- **The opposite of a middle mix, asserted.** Taleb, without a test: "It's much better to put 80% of your money risk free, if you can find something like that, and 20% speculative, rather than the whole thing medium risk." ([[google-talk-taleb-antifragile|Taleb Google talk]], 28:09). He declines to describe his own portfolio. Tier 3, one voice.
 
 ## In practice
 

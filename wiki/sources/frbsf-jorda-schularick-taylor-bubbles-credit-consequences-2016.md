@@ -7,7 +7,7 @@ authors: ["Òscar Jordà", "Moritz Schularick", "Alan M. Taylor"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2016-27"
 published: 2016-09-12
 url:
-drive_id:
+drive_id: 1Hcs22IOlCmK5DshsST38mXVsD7s0nGzk
 raw: raw/papers/frbsf-jorda-schularick-taylor-bubbles-credit-consequences-2016-raw.md
 status: ingested
 tier: 2
@@ -131,4 +131,5 @@ Average path of real GDP per head from the start of a recession, for recessions 
 
 ## Feeds into
 
+- Concepts: [[housing-as-an-investment]], [[market-bubbles]]
 - Not yet on any page: filed in the batch of 2026-12-25.

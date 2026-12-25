@@ -96,6 +96,13 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[yale-swensen-guest-lecture-2011]]: David Swensen's guest lecture at Yale, 2011: asset allocation as the main source of return, why timing and selection lose, and index funds for individuals. Tier 2 for his own account.
 - [[frbsf-lansing-stock-market-valuation-2017]]: An economic letter of the Federal Reserve Bank of San Francisco, 2017: the cyclically adjusted price-earnings ratio defined, its level in 2017, and how much of it the economy explains.
 - [[frbsf-boomer-retirement-equity-forecasts-2011-2018]]: Three San Francisco Fed pieces: a forecast of 2011 and 2014 that ageing would halve the US price-earnings ratio by 2025, and the authors' own check in 2018, which found it far off.
+- [[frbsf-fernald-trehan-is-a-recession-imminent-2006]]: A San Francisco Fed letter of November 2006 that sets a yield-curve model's 47% recession probability beside lower forecasts and discounts it.
+- [[frbsf-jorda-schularick-taylor-bubbles-credit-consequences-2016]]: A letter on 17 countries since 1870: how often crises and recessions came with a bubble, and why housing bubbles on credit cost most.
+- [[frbsf-jorda-schularick-taylor-mortgaging-the-future-2015]]: A letter on the long rise of mortgage lending and on mortgage booms making recessions deeper.
+- [[frbsf-jorda-schularick-taylor-interest-rates-house-prices-2015]]: A letter estimating what interest rates do to house prices, and what it would have taken to stop the US boom.
+- [[frbsf-lansing-tubbs-sentiment-momentum-stock-returns-2018]]: A letter in which sentiment times momentum predicts next month's S&P 500 change, shown without statistics or costs.
+- [[frbsf-mertens-shultz-tubbs-valuation-ratios-2018]]: A letter of January 2018 on the CAPE and household net worth to income, with a ten-year test of the 1996 reading.
+- [[frbsf-lansing-asset-price-bubbles-2007]]: Kevin Lansing's letter of October 2007 defining a bubble and arguing that investors extrapolate.
 - [[modigliani-nobel-lecture-1985]]: Franco Modigliani's prize lecture: the life-cycle account of saving, what the old do with their wealth, bequests and state pensions. Argument and review.
 - [[barber-odean-online-investors-2002]]: Barber and Odean on 1,607 households at a US broker before and after they began trading by computer: more trading, worse results. Part of the sample of their study of 2000.
 - [[berkshire-letter-1984]]: Buffett's letter for 1984: when a company should keep its earnings, pay a dividend or buy back its shares.
@@ -147,6 +154,8 @@ Every page in the wiki, one line each. See also [[overview]] and [[log]].
 - [[google-talk-andrew-lo-adaptive-markets]]: Andrew Lo's talk on his adaptive markets hypothesis: markets as neither efficient nor inefficient, and what he draws from it. No test.
 - [[mit-15401-lo-efficient-markets-2]]: Andrew Lo's MIT lecture of late 2008 on the limits of market efficiency: behavioural findings, limits of arbitrage, and the crisis as it happened.
 - [[mit-15401-lo-efficient-markets-3]]: The closing lecture of the same course: his adaptive markets hypothesis, a chart of autocorrelation since 1871, and a forecast about hedge funds.
+- [[google-talk-tetlock-expert-political-judgment]]: Philip Tetlock on his twenty-year study of expert forecasts: scoring, simple baselines, and why the confident do worse. Political forecasts, not markets.
+- [[google-talk-taleb-antifragile]]: Nassim Taleb's talk on his book: fragility as accelerating loss, fat tails, one-sided payoffs. Argument without data.
 - [[motley-fool-bogle-index-funds-interview]]: John Bogle interviewed in 2016: the arithmetic of costs, index funds against exchange-traded funds, his rule of thumb for bonds, and who fund companies are run for.
 - [[google-talk-malkiel-random-walk]]: Burton Malkiel's talk on his book, 2010: index funds against active funds, what he concedes on bubbles, and his advice on spreading, rebalancing and costs.
 - [[wharton-siegel-stocks-for-the-long-run-interview]]: Jeremy Siegel interviewed on the new edition of his book: the long-run real return on shares, bonds as a hedge, and his criticism of the cyclically adjusted price-earnings ratio.
@@ -242,6 +251,7 @@ None. Every captured source is filed as of 25 December 2026.
 - [[time-in-the-market]]: The claim that staying invested beats timing; "missing the best days"; long flat periods as the counter-evidence.
 - [[market-efficiency-and-return-predictability]]: What research finds about predicting prices: little at short horizons after costs, more at long ones, and the value, size and momentum patterns.
 - [[factor-premia]]: Sizes of the value, momentum and size premia in US shares before costs, where they sit, their crashes, and why the figures come from interested authors.
+- [[expert-forecasts]]: How accurate expert forecasts are and how to score them, from one researcher's talk, with a table of the dated forecasts this wiki holds and what became of them.
 - [[sharpe-ratio]]: Return above a benchmark against the variability of that difference: definition, how to read a figure, and what the measure misses. One source, no data.
 - [[volatility]]: How widely returns vary: why it can be forecast when direction cannot, the VIX, value at risk and the skew in option prices. One source, one index.
 - [[value-at-risk]]: One number for how much a set of positions could lose at a stated probability: how a bank computes it, what it depends on, and what one lecture leaves out.

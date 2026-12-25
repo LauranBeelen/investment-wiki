@@ -169,6 +169,6 @@ The post does not define its ratio. The rows from it belong to the same series o
 
 ## Feeds into
 
-- Concepts: [[backtesting-pitfalls]], [[long-run-asset-returns]], [[market-bubbles]], [[market-efficiency-and-return-predictability]]
+- Concepts: [[backtesting-pitfalls]], [[expert-forecasts]], [[long-run-asset-returns]], [[market-bubbles]], [[market-efficiency-and-return-predictability]]
 - Indicators: [[s-and-p-500-pe-ratio]]
 - Not yet on any page: filed in the batch of 2026-12-25.

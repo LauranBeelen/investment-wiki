@@ -44,6 +44,7 @@ A high ratio means buyers are paying more for each unit of rent. In US data from
 - **Indices, not levels.** The series are indices, so the ratio has no natural level and is read against its own history. Home improvements raise the price index without raising the rent index (the source page's caveat).
 - **Charts not captured.** The levels, Norway's peak year and the yearly survey figures are in charts that the captures do not hold.
 - **Nothing on what followed in Norway,** and no Swiss or European series.
+- **Another yardstick.** A letter of 2015 measures US house prices against income and not rent, and puts them about 40% above trend in 2006 ([[frbsf-jorda-schularick-taylor-interest-rates-house-prices-2015|Jordà, Schularick and Taylor 2015b]], pp. 2–3); see [[housing-as-an-investment]].
 
 ## Gaps
 

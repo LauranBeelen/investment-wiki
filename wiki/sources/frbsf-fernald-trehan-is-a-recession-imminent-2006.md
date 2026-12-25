@@ -7,7 +7,7 @@ authors: ["John Fernald", "Bharat Trehan"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2006-32"
 published: 2006-11-24
 url:
-drive_id:
+drive_id: 1XxT0Sf-OnV0NCfNYFnefchJLxDRbVc2p
 raw: raw/papers/frbsf-fernald-trehan-is-a-recession-imminent-2006-raw.md
 status: ingested
 tier: 2
@@ -132,4 +132,6 @@ All for the United States. The horizons differ, so the rows are not strictly com
 
 ## Feeds into
 
+- Concepts: [[expert-forecasts]]
+- Indicators: [[yield-curve-spread]]
 - Not yet on any page: filed in the batch of 2026-12-25.

@@ -178,7 +178,7 @@ The rest is reasoning from falling technology costs, two past calls (Tesla and B
 
 ## Feeds into
 
-- Concepts: [[ai-infrastructure-buildout]], [[disruptive-innovation-investing]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[finance-video-red-flags]], [[index-funds]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[stock-return-skew]]
+- Concepts: [[ai-infrastructure-buildout]], [[disruptive-innovation-investing]], [[dollar-cost-averaging]], [[etfs-for-european-investors]], [[expert-forecasts]], [[finance-video-red-flags]], [[index-funds]], [[intrinsic-value]], [[investment-industry-incentives]], [[investor-behaviour]], [[market-bubbles]], [[stock-return-skew]]
 - Entities: [[ark-invest]], [[cathie-wood]], [[diary-of-a-ceo]], [[s-and-p-500]]
 - Strategies: [[monthly-index-fund-investing]]
 - Indicators: [[s-and-p-500-pe-ratio]], [[s-and-p-500-top-10-weight]]

@@ -173,6 +173,7 @@ Both speakers qualify the practitioner's checks above. A plain significance figu
 For this project (this page's reading): a strategy page with status `backtested` should state how many variants were tried, and the test log should keep every run and not only the ones that worked.
 
 - **A published fit that broke.** One variable explained 61% of the movement of the US price-earnings ratio over 57 years; five years after publication the ratio stood at more than twice the forecast, and the authors wrote that the relation "could be spurious" ([[frbsf-boomer-retirement-equity-forecasts-2011-2018|FRBSF boomer retirement pieces]], paras. 19 and 95). A high fit on one long sample is what Harvey's argument says to distrust.
+- **Two letters to practise on.** A predictor of next month's return built from sentiment and momentum is published without fit statistics, costs or a count of what else was tried ([[frbsf-lansing-tubbs-sentiment-momentum-stock-returns-2018|Lansing and Tubbs 2018]], pp. 3–4). A valuation line fitted to data until 1996 predicted a decline for the next ten years, in which the market then grew by 4% a year, and the line changed slope when refitted ([[frbsf-mertens-shultz-tubbs-valuation-ratios-2018|Mertens, Shultz and Tubbs 2018]], p. 2). Both come from careful authors; the questions on this page apply to them as to anyone.
 
 ## Evidence
 

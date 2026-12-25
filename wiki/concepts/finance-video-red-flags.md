@@ -97,6 +97,7 @@ Prices and rates in such a video are as of the upload date, not the date in the 
 - "The only day trading strategy you will ever need" as a title; a refund offer called "kind of a no risk offer"; a risk plan said to cut the chance of losing an account "by 99" percent ([[trading-channel-day-trading-strategy|Trading Channel 2021]], 41:40, 44:14).
 - "I guarantee you that next week, the week after, the week after that, I'll be trading the one or two stocks each day that move up 20 to 30 percent"; "Learn To Trade With Certainty"; a viewer told that "you are one strategy away from living the life of your dreams" ([[ftc-v-warrior-trading-2022|FTC complaint 2022]], paras. 32 and 54).
 - "I can pretty much guarantee you that there is a $100,000 green day in my future not too far away", said on the day of a $65,000 loss ([[cameron-biggest-red-day|Cameron Jan 2021]], 35:09–35:41).
+- **What research on forecasters says about certainty.** In Tetlock's study of political and economic experts, the forecasters most given to probabilities of zero and one were the less accurate group: "they're more extreme by a factor of about 2" ([[google-talk-tetlock-expert-political-judgment|Tetlock Google talk]], 48:19). Most public forecasts cannot be scored at all: "they're not time framed they're not quantified" ([[google-talk-tetlock-expert-political-judgment|Tetlock Google talk]], 06:51). His experts were not finance creators, so this applies by analogy. See [[expert-forecasts]].
 
 ### Numbers without a source, repeated from video to video
 

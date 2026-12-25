@@ -7,7 +7,7 @@ authors: ["Kevin J. Lansing", "Michael Tubbs"]
 publisher: "Federal Reserve Bank of San Francisco, FRBSF Economic Letter 2018-29"
 published: 2018-12-24
 url: https://www.frbsf.org/wp-content/uploads/el2018-29.pdf
-drive_id:
+drive_id: 1J6pA4KqgqmfxAqY572BwLBYcz51Ew-Jf
 raw: raw/papers/frbsf-lansing-tubbs-sentiment-momentum-stock-returns-2018-raw.md
 status: ingested
 tier: 2
@@ -120,4 +120,5 @@ The authors' explanation is attention. The variable moves with Google searches f
 
 ## Feeds into
 
+- Concepts: [[backtesting-pitfalls]], [[market-efficiency-and-return-predictability]]
 - Not yet on any page: filed in the batch of 2026-12-25.
